@@ -17,7 +17,41 @@
 
     <!-- Game Content -->
     <div class="flex-1 flex flex-col items-center justify-center px-4 pb-6">
-      <template v-if="gameStore.personA && gameStore.personB">
+
+      <!-- === CLOSEST CONTEMPORARY === -->
+      <template v-if="gameStore.roundType === 'closest-contemporary' && gameStore.anchorPerson">
+        <!-- Question Phase -->
+        <template v-if="!gameStore.isRevealed">
+          <ContemporaryQuestion
+            :anchor="gameStore.anchorPerson"
+            :options="gameStore.optionPeople"
+            @select="handleContemporaryAnswer"
+          />
+        </template>
+
+        <!-- Reveal Phase -->
+        <template v-else>
+          <ContemporaryReveal
+            :anchor="gameStore.anchorPerson"
+            :sorted-options="gameStore.sortedOptions"
+            :player-choice="gameStore.playerOptionChoice"
+            :score="gameStore.currentRoundScore"
+            :streak="gameStore.streak"
+          />
+          <div class="text-center pt-2 pb-8">
+            <button
+              @click="nextRound"
+              class="bg-accent-teal text-white px-8 py-3 rounded-xl text-base font-semibold
+                     hover:bg-accent-teal/90 active:scale-95 transition-all touch-target shadow-md"
+            >
+              Next Round
+            </button>
+          </div>
+        </template>
+      </template>
+
+      <!-- === TIME GAP (existing) === -->
+      <template v-else-if="gameStore.personA && gameStore.personB">
         <!-- Question Phase -->
         <template v-if="!gameStore.isRevealed">
           <p class="text-ink-300 text-sm mb-6">How far apart did they live?</p>
@@ -30,7 +64,7 @@
             <PersonCard :person="gameStore.personB" />
           </div>
 
-          <AnswerButtons @select="handleAnswer" />
+          <AnswerButtons :visibleBuckets="gameStore.visibleBuckets" @select="handleAnswer" />
         </template>
 
         <!-- Reveal Phase -->
@@ -105,6 +139,8 @@ import TimelineVisualization from '@/components/game/TimelineVisualization.vue'
 import BiographyCard from '@/components/game/BiographyCard.vue'
 import ConnectionCard from '@/components/game/ConnectionCard.vue'
 import ScoreDisplay from '@/components/game/ScoreDisplay.vue'
+import ContemporaryQuestion from '@/components/game/ContemporaryQuestion.vue'
+import ContemporaryReveal from '@/components/game/ContemporaryReveal.vue'
 
 const gameStore = useGameStore()
 
@@ -128,6 +164,10 @@ const feedbackColor = computed(() => {
 
 function handleAnswer(bucketIndex) {
   gameStore.submitAnswer(bucketIndex)
+}
+
+function handleContemporaryAnswer(optionIndex) {
+  gameStore.submitAnswer(optionIndex)
 }
 
 function nextRound() {

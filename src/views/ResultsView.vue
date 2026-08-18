@@ -33,7 +33,17 @@
             class="bg-white/60 rounded-lg px-4 py-2 flex items-center justify-between text-sm"
           >
             <div class="flex-1 min-w-0">
-              <p class="text-ink-700 truncate">{{ round.personA.name }} & {{ round.personB.name }}</p>
+              <p class="text-ink-700 truncate">
+                <template v-if="round.roundType === 'closest-contemporary'">
+                  {{ round.anchor.name }} &rarr; {{ round.options[round.correctChoice].name }}
+                </template>
+                <template v-else>
+                  {{ round.personA.name }} & {{ round.personB.name }}
+                </template>
+              </p>
+              <span class="text-ink-300 text-xs">
+                {{ round.roundType === 'closest-contemporary' ? 'Closest' : 'Time Gap' }}
+              </span>
             </div>
             <div class="flex items-center gap-2 ml-2">
               <span

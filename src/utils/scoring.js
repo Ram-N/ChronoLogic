@@ -50,6 +50,14 @@ export function determineCorrectBucket({ gap, overlap }) {
 }
 
 /**
+ * Return 5 visible bucket indices as a contiguous window centered on the correct answer.
+ */
+export function getVisibleBuckets(correctBucketIndex) {
+  const start = Math.min(Math.max(correctBucketIndex - 2, 0), 2)
+  return [start, start + 1, start + 2, start + 3, start + 4]
+}
+
+/**
  * Score the player's answer.
  */
 export function scoreAnswer(playerBucket, correctBucket, currentStreak) {
@@ -64,4 +72,48 @@ export function scoreAnswer(playerBucket, correctBucket, currentStreak) {
   const total = Math.round(base * streakMultiplier)
 
   return { base, streakMultiplier, total, distance }
+}
+
+/**
+ * Calculate the absolute time distance between two people.
+ * Uses the midpoint of each person's life for a simple, consistent measure.
+ */
+export function timeDist(a, b) {
+  const midA = a.birthYear + ((a.deathYear ?? new Date().getFullYear()) - a.birthYear) / 2
+  const midB = b.birthYear + ((b.deathYear ?? new Date().getFullYear()) - b.birthYear) / 2
+  return Math.abs(midA - midB)
+}
+
+/**
+ * Given an anchor and an array of option people, return the options
+ * sorted by proximity (closest first) with their distances.
+ */
+export function calculateClosestContemporary(anchor, options) {
+  return options
+    .map((person, originalIndex) => ({
+      person,
+      originalIndex,
+      distance: timeDist(anchor, person),
+    }))
+    .sort((a, b) => a.distance - b.distance)
+}
+
+/**
+ * Score a closest-contemporary answer.
+ * playerChoice and correctChoice are indices into the options array.
+ * sortedOptions is the result of calculateClosestContemporary.
+ */
+export function scoreContemporaryAnswer(playerChoice, correctChoice, sortedOptions, currentStreak) {
+  // Find where the player's pick ranks (0 = closest, 1 = middle, 2 = farthest)
+  const rank = sortedOptions.findIndex(o => o.originalIndex === playerChoice)
+
+  let base = 0
+  let exact = false
+  if (rank === 0) { base = 100; exact = true }
+  else if (rank === 1) base = 30
+
+  const streakMultiplier = exact ? 1 + (currentStreak * 0.1) : 1
+  const total = Math.round(base * streakMultiplier)
+
+  return { base, streakMultiplier, total, exact, rank }
 }
