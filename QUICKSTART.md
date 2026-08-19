@@ -27,7 +27,7 @@ src/
 ├── components/game/ # PersonCard, AnswerButtons, Timeline, Bio, Connection, Score
 ├── utils/           # scoring.js (buckets + gap calc), connections.js (fun facts)
 └── router/          # 4 lazy-loaded routes: / /play /results /settings
-public/data/         # people.json — 109 historical figures (static, no API)
+public/data/         # people.json — 307 historical figures (static, no API)
 docs/                # 01_App_Idea.md, 02_Implementation_Log.md
 ```
 
@@ -70,6 +70,55 @@ Each entry in `public/data/people.json`:
 ```
 
 BCE dates use negative numbers (e.g., Cleopatra: `birthYear: -69`).
+
+## Expanding people.json
+
+The `scripts/fetch_people.py` script pulls biographical data from Wikipedia and Wikidata and merges it into `people.json`. It skips anyone already present (matched by id).
+
+### 1. Create a CSV in `scripts/input/`
+
+Each row needs at minimum `name` and `wikipedia_slug`. `difficulty` and `categories` are optional.
+
+```csv
+name,wikipedia_slug,difficulty,categories
+Ada Lovelace,Ada_Lovelace,medium,Scientists|Writers
+Nikola Tesla,Nikola_Tesla,easy,Scientists|Inventors
+```
+
+- `wikipedia_slug` — the part after `/wiki/` in the Wikipedia URL (use underscores)
+- `difficulty` — `easy`, `medium`, `hard`, or `expert` (defaults to `medium`)
+- `categories` — pipe-separated list; if omitted the script derives them from Wikidata occupations
+
+### 2. Run the script
+
+```bash
+# fetch from all CSVs in scripts/input/
+python scripts/fetch_people.py
+
+# or target a specific file
+python scripts/fetch_people.py --input scripts/input/my_list.csv
+```
+
+The script hits Wikipedia and Wikidata APIs (rate-limited at 0.5s per request), so a batch of 100 people takes a few minutes.
+
+### 3. Check the results
+
+```bash
+node scripts/dashboard.js
+```
+
+The dashboard shows data quality gaps (missing `region`, empty `interestingFacts`), difficulty/category distribution, and game balance warnings.
+
+### What the script fills vs. what it leaves empty
+
+| Field | Filled by script | Notes |
+|---|---|---|
+| name, id, birthYear, deathYear | Yes | From Wikidata |
+| description, birthPlace, wikipedia | Yes | From Wikipedia summary |
+| categories | Yes | From CSV or Wikidata occupations |
+| difficulty | Yes | From CSV, defaults to `medium` |
+| region | No | Left empty — fill manually or via `--enrich` (stub) |
+| interestingFacts | No | Left empty — fill manually or via `--enrich` (stub) |
 
 ## No Tests Yet
 
