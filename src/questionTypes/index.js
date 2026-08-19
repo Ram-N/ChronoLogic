@@ -17,6 +17,8 @@ import historicalIntersection from './historicalIntersection'
 import ageAtEvent from './ageAtEvent'
 import whoWasOlder from './whoWasOlder'
 import historicalAgeMatch from './historicalAgeMatch'
+import deathOrder from './deathOrder'
+import ageAtDeathOrder from './ageAtDeathOrder'
 
 export function registerAllQuestionTypes() {
   // Phase 0: existing types
@@ -46,4 +48,8 @@ export function registerAllQuestionTypes() {
   registerQuestionType(ageAtEvent)
   registerQuestionType(whoWasOlder)
   registerQuestionType(historicalAgeMatch)
+
+  // Phase 5: ordering variations
+  registerQuestionType(deathOrder)
+  registerQuestionType(ageAtDeathOrder)
 }

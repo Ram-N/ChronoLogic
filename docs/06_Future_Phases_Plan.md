@@ -1,7 +1,7 @@
 # ChronoSense — Future Phases Plan (3–6)
 
 **Date:** 2026-08-19
-**Status:** Not started — depends on Phases 0–2 being tested and stable
+**Status:** Phases 3–5 implemented. Phases 6–7 remain as future TODOs.
 
 ---
 
@@ -204,37 +204,37 @@ Consider:
 | 8 | Longest Overlap | 2 | medium | people | Implemented |
 | 9 | Time Twins | 2 | medium | people | Implemented |
 | 10 | Same Generation? | 2 | easy | people | Implemented |
-| 11 | Person vs. Event | 3 | easy | events | Planned |
-| 12 | Who Was Alive During? | 3 | medium | events | Planned |
-| 13 | How Many Were Alive? | 3 | hard | events | Planned |
-| 14 | Birth Closest to Event | 3 | medium | events | Planned |
-| 15 | Historical Intersection | 4 | hard | events | Planned |
-| 16 | Age at Event | 4 | hard | events | Planned |
-| 17 | Who Was Older | 4 | hard | events | Planned |
-| 18 | Historical Age Match | 4 | expert | events | Planned |
-| 19 | Could They Have Met? | 5 | medium | geo | Planned |
-| 20 | Historical Chain | 6 | hard | people | Stretch |
-| 21 | Shortest Historical Chain | 6 | expert | people | Stretch |
+| 11 | Person vs. Event | 3 | easy | events | Implemented |
+| 12 | Who Was Alive During? | 3 | medium | events | Implemented |
+| 13 | How Many Were Alive? | 3 | hard | events | Implemented |
+| 14 | Birth Closest to Event | 3 | medium | events | Implemented |
+| 15 | Historical Intersection | 4 | hard | people | Implemented |
+| 16 | Age at Event | 4 | hard | events | Implemented |
+| 17 | Who Was Older | 4 | hard | events | Implemented |
+| 18 | Historical Age Match | 4 | expert | events | Implemented |
+| 19 | Death Order | 5 | medium | people | Implemented |
+| 20 | Age-at-Death Order | 5 | hard | people | Implemented |
+| 21 | Could They Have Met? | 6 | medium | geo | TODO |
+| 22 | Historical Chain | 7 | hard | people | TODO |
+| 23 | Shortest Historical Chain | 7 | expert | people | TODO |
 
 ---
 
-## Shared Components Still Needed
+## Shared Components
 
-| Component | Phase | Purpose |
-|-----------|-------|---------|
-| `EventCard.vue` | 3 | Renders event name + date range |
-| `PersonEventTimeline.vue` | 3 | People + events on shared axis |
-| `CountSelector.vue` | 3 | Buttons for 0–4 count selection |
-| `DateRangeSelector.vue` | 4 | 4 year-range option buttons |
+All shared components have been built:
+
+| Component | Phase | Purpose | Status |
+|-----------|-------|---------|--------|
+| `EventCard.vue` | 3 | Renders event name + date range | Done |
+| `PersonEventTimeline.vue` | 3 | People + events on shared axis | Done |
+| `CountSelector.vue` | 3 | Buttons for 0–4 count selection | Done |
+| `DateRangeSelector.vue` | 4 | 4 year-range option buttons | Done |
 
 ---
 
-## Implementation Order
+## Remaining Work
 
-1. **Play-test Phases 0–2** — verify all 10 types work correctly
-2. **Phase 3** — events data + 4 event-based types
-3. **Phase 4** — 4 advanced reasoning types
-4. **Phase 5** — geographic data enrichment + Could They Have Met
-5. **Phase 6** — chain puzzle modes (stretch goal)
-
-Each phase is independently shippable. Each type within a phase can ship independently too.
+See `07_Remaining_Phases_Plan.md` for details on Phases 6–7:
+- **Phase 6** — Could They Have Met? (requires geographic data enrichment)
+- **Phase 7** — Historical Chain puzzle modes (separate game mode)
