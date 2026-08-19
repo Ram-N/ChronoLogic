@@ -2,6 +2,7 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import App from './App.vue'
 import router from './router'
+import { registerAllQuestionTypes } from './questionTypes'
 import './style.css'
 
 const app = createApp(App)
@@ -19,4 +20,7 @@ window.addEventListener('unhandledrejection', event => {
 
 app.use(pinia)
 app.use(router)
+
+registerAllQuestionTypes()
+
 app.mount('#app')

@@ -99,9 +99,9 @@ function toggleCategory(cat) {
   gameStore.setCategories(cats)
 }
 
-function startGame() {
+async function startGame() {
   gameStore.resetSession()
-  gameStore.startNewRound()
+  await gameStore.startNewRound()
   router.push('/play')
 }
 </script>

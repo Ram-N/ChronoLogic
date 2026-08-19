@@ -1,31 +1,16 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
 import { usePeopleStore } from './people'
-import {
-  calculateTimeGap,
-  determineCorrectBucket,
-  scoreAnswer,
-  getVisibleBuckets,
-  calculateClosestContemporary,
-  scoreContemporaryAnswer,
-  timeDist,
-} from '@/utils/scoring'
+import { useEventsStore } from './events'
+import { pickRandomType, getQuestionType } from '@/questionTypes/registry'
 
 export const useGameStore = defineStore('game', () => {
-  // Current round
-  const personA = ref(null)
-  const personB = ref(null)
-  const playerAnswer = ref(null)
+  // Current round — generic
+  const roundType = ref(null)       // question type id string
+  const roundData = ref(null)       // opaque object from generateRound()
+  const playerAnswer = ref(null)    // whatever the player submitted
   const isRevealed = ref(false)
-
-  // Round type: 'time-gap' or 'closest-contemporary'
-  const roundType = ref('time-gap')
-
-  // Closest-contemporary state
-  const anchorPerson = ref(null)
-  const optionPeople = ref([])       // array of 3
-  const playerOptionChoice = ref(null) // index into optionPeople
-  const sortedOptions = ref([])       // cached sorted results
+  const currentScore = ref(null)    // result from scoreAnswer()
 
   // Session
   const totalRounds = ref(0)
@@ -42,45 +27,13 @@ export const useGameStore = defineStore('game', () => {
   // Recently shown people (avoid repeats)
   const recentPeopleIds = ref([])
 
-  // Computed — time-gap
-  const correctBucket = computed(() => {
-    if (!personA.value || !personB.value) return null
-    const gap = calculateTimeGap(personA.value, personB.value)
-    return determineCorrectBucket(gap)
-  })
-
-  const visibleBuckets = computed(() => {
-    if (correctBucket.value === null) return [0, 1, 2, 3, 4]
-    return getVisibleBuckets(correctBucket.value)
-  })
-
-  const currentRoundScore = computed(() => {
-    if (roundType.value === 'closest-contemporary') {
-      if (playerOptionChoice.value === null || sortedOptions.value.length === 0) return null
-      const correctIdx = sortedOptions.value[0].originalIndex
-      return scoreContemporaryAnswer(playerOptionChoice.value, correctIdx, sortedOptions.value, streak.value)
-    }
-    if (playerAnswer.value === null || correctBucket.value === null) return null
-    return scoreAnswer(playerAnswer.value, correctBucket.value, streak.value)
-  })
-
-  const timeGap = computed(() => {
-    if (!personA.value || !personB.value) return null
-    return calculateTimeGap(personA.value, personB.value)
-  })
-
+  // Computed
   const accuracy = computed(() => {
     if (totalRounds.value === 0) return 0
     return Math.round((correctCount.value / totalRounds.value) * 100)
   })
 
-  // Computed — closest-contemporary
-  const correctOptionIndex = computed(() => {
-    if (sortedOptions.value.length === 0) return null
-    return sortedOptions.value[0].originalIndex
-  })
-
-  // Helpers
+  // Shared helpers (passed to generateRound)
   function getFilteredPool() {
     const peopleStore = usePeopleStore()
     let pool = [...peopleStore.allPeople]
@@ -110,111 +63,57 @@ export const useGameStore = defineStore('game', () => {
   }
 
   // Actions
-  function startNewRound() {
-    // Alternate between question types
-    const type = Math.random() < 0.5 ? 'time-gap' : 'closest-contemporary'
-    roundType.value = type
-
-    if (type === 'closest-contemporary') {
-      startContemporaryRound()
-    } else {
-      startTimeGapRound()
-    }
-  }
-
-  function startTimeGapRound() {
-    const pool = getFilteredPool()
-    const picked = pickAvailable(pool, 2)
-
-    personA.value = picked[0]
-    personB.value = picked[1]
-    playerAnswer.value = null
-    isRevealed.value = false
-
-    // Clear contemporary state
-    anchorPerson.value = null
-    optionPeople.value = []
-    playerOptionChoice.value = null
-    sortedOptions.value = []
-
-    trackRecent([picked[0].id, picked[1].id])
-  }
-
-  function startContemporaryRound() {
-    const pool = getFilteredPool()
-    if (pool.length < 4) {
-      // Not enough people, fall back to time-gap
-      roundType.value = 'time-gap'
-      startTimeGapRound()
+  async function startNewRound() {
+    const type = pickRandomType()
+    if (!type) {
+      console.error('No question types registered')
       return
     }
 
-    // Pick 4 people: 1 anchor + 3 options
-    const picked = pickAvailable(pool, 4)
-    const anchor = picked[0]
-    const options = picked.slice(1)
+    const pool = getFilteredPool()
 
-    // Check that the closest is meaningfully closer than runner-up
-    const sorted = calculateClosestContemporary(anchor, options)
-    const closestDist = sorted[0].distance
-    const runnerUpDist = sorted[1].distance
-
-    // Require at least 30% closer OR 50+ years closer
-    const hasGoodSpread = runnerUpDist > 0 &&
-      (closestDist < runnerUpDist * 0.7 || (runnerUpDist - closestDist) >= 50)
-
-    if (!hasGoodSpread) {
-      // Try a few more times with different picks
-      for (let attempt = 0; attempt < 5; attempt++) {
-        const retry = pickAvailable(pool, 4)
-        const rAnchor = retry[0]
-        const rOptions = retry.slice(1)
-        const rSorted = calculateClosestContemporary(rAnchor, rOptions)
-        const rClosest = rSorted[0].distance
-        const rRunner = rSorted[1].distance
-
-        if (rRunner > 0 && (rClosest < rRunner * 0.7 || (rRunner - rClosest) >= 50)) {
-          setContemporaryState(rAnchor, rOptions, rSorted)
-          return
-        }
-      }
-      // Accept whatever we have after retries
+    // Load events if this type needs them
+    let events = []
+    if (type.requiresEvents) {
+      const eventsStore = useEventsStore()
+      await eventsStore.loadEvents()
+      events = eventsStore.allEvents
     }
 
-    setContemporaryState(anchor, options, sorted)
-  }
+    const data = type.generateRound(pool, pickAvailable, events)
 
-  function setContemporaryState(anchor, options, sorted) {
-    anchorPerson.value = anchor
-    optionPeople.value = options
-    sortedOptions.value = sorted
-    playerOptionChoice.value = null
-    isRevealed.value = false
+    if (!data) {
+      // Type couldn't generate (e.g. not enough people) — try another
+      const fallback = getQuestionType('time-gap')
+      const fallbackData = fallback.generateRound(pool, pickAvailable, [])
+      roundType.value = fallback.id
+      roundData.value = fallbackData
+    } else {
+      roundType.value = type.id
+      roundData.value = data
+    }
 
-    // Clear time-gap state
-    personA.value = null
-    personB.value = null
     playerAnswer.value = null
+    isRevealed.value = false
+    currentScore.value = null
 
-    trackRecent([anchor.id, ...options.map(o => o.id)])
+    if (roundData.value?.usedPeopleIds) {
+      trackRecent(roundData.value.usedPeopleIds)
+    }
   }
 
   function submitAnswer(answer) {
-    if (roundType.value === 'closest-contemporary') {
-      submitContemporaryAnswer(answer)
-    } else {
-      submitTimeGapAnswer(answer)
-    }
-  }
+    const type = getQuestionType(roundType.value)
+    if (!type) return
 
-  function submitTimeGapAnswer(bucketIndex) {
-    playerAnswer.value = bucketIndex
+    playerAnswer.value = answer
     isRevealed.value = true
     totalRounds.value++
 
-    const score = scoreAnswer(bucketIndex, correctBucket.value, streak.value)
+    const scoreResult = type.scoreAnswer(roundData.value, answer, streak.value)
+    currentScore.value = scoreResult
 
-    if (bucketIndex === correctBucket.value) {
+    if (scoreResult.exact) {
       correctCount.value++
       streak.value++
       if (streak.value > bestStreak.value) {
@@ -224,60 +123,18 @@ export const useGameStore = defineStore('game', () => {
       streak.value = 0
     }
 
-    totalScore.value += score.total
+    totalScore.value += scoreResult.total
 
-    roundHistory.value.push({
-      roundType: 'time-gap',
-      personA: { id: personA.value.id, name: personA.value.name },
-      personB: { id: personB.value.id, name: personB.value.name },
-      playerAnswer: bucketIndex,
-      correctAnswer: correctBucket.value,
-      score: score.total,
-      exact: bucketIndex === correctBucket.value,
-    })
-  }
-
-  function submitContemporaryAnswer(optionIndex) {
-    playerOptionChoice.value = optionIndex
-    isRevealed.value = true
-    totalRounds.value++
-
-    const correctIdx = sortedOptions.value[0].originalIndex
-    const score = scoreContemporaryAnswer(optionIndex, correctIdx, sortedOptions.value, streak.value)
-
-    if (score.exact) {
-      correctCount.value++
-      streak.value++
-      if (streak.value > bestStreak.value) {
-        bestStreak.value = streak.value
-      }
-    } else {
-      streak.value = 0
-    }
-
-    totalScore.value += score.total
-
-    roundHistory.value.push({
-      roundType: 'closest-contemporary',
-      anchor: { id: anchorPerson.value.id, name: anchorPerson.value.name },
-      options: optionPeople.value.map(p => ({ id: p.id, name: p.name })),
-      playerChoice: optionIndex,
-      correctChoice: correctIdx,
-      score: score.total,
-      exact: score.exact,
-    })
+    const historyEntry = type.buildHistoryEntry(roundData.value, answer, scoreResult)
+    roundHistory.value.push(historyEntry)
   }
 
   function resetSession() {
-    personA.value = null
-    personB.value = null
+    roundType.value = null
+    roundData.value = null
     playerAnswer.value = null
     isRevealed.value = false
-    roundType.value = 'time-gap'
-    anchorPerson.value = null
-    optionPeople.value = []
-    playerOptionChoice.value = null
-    sortedOptions.value = []
+    currentScore.value = null
     totalRounds.value = 0
     correctCount.value = 0
     streak.value = 0
@@ -296,16 +153,11 @@ export const useGameStore = defineStore('game', () => {
   }
 
   return {
-    personA,
-    personB,
+    roundType,
+    roundData,
     playerAnswer,
     isRevealed,
-    roundType,
-    anchorPerson,
-    optionPeople,
-    playerOptionChoice,
-    sortedOptions,
-    correctOptionIndex,
+    currentScore,
     totalRounds,
     correctCount,
     streak,
@@ -314,10 +166,6 @@ export const useGameStore = defineStore('game', () => {
     roundHistory,
     difficulty,
     selectedCategories,
-    correctBucket,
-    visibleBuckets,
-    currentRoundScore,
-    timeGap,
     accuracy,
     startNewRound,
     submitAnswer,

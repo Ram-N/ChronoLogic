@@ -2,19 +2,19 @@
   <div class="w-full max-w-lg">
     <!-- Anchor person -->
     <div class="mb-6">
-      <PersonCard :person="anchor" />
+      <PersonCard :person="roundData.anchor" />
     </div>
 
     <p class="text-ink-300 text-sm mb-4 text-center">
-      Who lived closest to <span class="text-ink-700 font-medium">{{ anchor.name }}</span>?
+      Who lived closest to <span class="text-ink-700 font-medium">{{ roundData.anchor.name }}</span>?
     </p>
 
     <!-- Three option buttons -->
     <div class="space-y-2">
       <button
-        v-for="(person, index) in options"
+        v-for="(person, index) in roundData.options"
         :key="person.id"
-        @click="$emit('select', index)"
+        @click="$emit('answer', index)"
         class="w-full bg-white/70 hover:bg-white/90 active:scale-[0.98] text-ink-700
                rounded-xl px-4 py-3 text-left shadow-sm hover:shadow-md transition-all touch-target"
       >
@@ -29,9 +29,8 @@
 import PersonCard from '@/components/game/PersonCard.vue'
 
 defineProps({
-  anchor: { type: Object, required: true },
-  options: { type: Array, required: true },
+  roundData: { type: Object, required: true },
 })
 
-defineEmits(['select'])
+defineEmits(['answer'])
 </script>

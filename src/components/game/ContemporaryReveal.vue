@@ -16,7 +16,7 @@
     <!-- All three options with gaps -->
     <div class="space-y-2">
       <div
-        v-for="entry in sortedOptions"
+        v-for="entry in roundData.sortedOptions"
         :key="entry.person.id"
         class="rounded-xl px-4 py-3 flex items-center justify-between text-sm"
         :class="optionClass(entry)"
@@ -26,7 +26,7 @@
             {{ entry.person.name }}
           </span>
           <span
-            v-if="entry.originalIndex === playerChoice"
+            v-if="entry.originalIndex === playerAnswer"
             class="ml-2 text-xs text-ink-300"
           >
             (your pick)
@@ -40,19 +40,19 @@
 
     <!-- Timeline: anchor + correct answer -->
     <TimelineVisualization
-      :person-a="anchor"
+      :person-a="roundData.anchor"
       :person-b="closestPerson"
     />
 
     <!-- Bios -->
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-      <BiographyCard :person="anchor" side="a" />
+      <BiographyCard :person="roundData.anchor" side="a" />
       <BiographyCard :person="closestPerson" side="b" />
     </div>
 
     <!-- Connection -->
     <ConnectionCard
-      :person-a="anchor"
+      :person-a="roundData.anchor"
       :person-b="closestPerson"
       :time-gap="anchorClosestGap"
     />
@@ -67,18 +67,17 @@ import BiographyCard from '@/components/game/BiographyCard.vue'
 import ConnectionCard from '@/components/game/ConnectionCard.vue'
 
 const props = defineProps({
-  anchor: { type: Object, required: true },
-  sortedOptions: { type: Array, required: true },
-  playerChoice: { type: Number, required: true },
+  roundData: { type: Object, required: true },
+  playerAnswer: { required: true },
   score: { type: Object, required: true },
   streak: { type: Number, default: 0 },
 })
 
-const correctIndex = computed(() => props.sortedOptions[0].originalIndex)
-const closestPerson = computed(() => props.sortedOptions[0].person)
+const correctIndex = computed(() => props.roundData.sortedOptions[0].originalIndex)
+const closestPerson = computed(() => props.roundData.sortedOptions[0].person)
 
 const anchorClosestGap = computed(() =>
-  calculateTimeGap(props.anchor, closestPerson.value)
+  calculateTimeGap(props.roundData.anchor, closestPerson.value)
 )
 
 function optionClass(entry) {
