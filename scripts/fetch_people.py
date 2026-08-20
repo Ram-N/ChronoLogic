@@ -21,11 +21,11 @@ INPUT_DIR = SCRIPT_DIR / "input"
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 WIKIPEDIA_SUMMARY = "https://en.wikipedia.org/api/rest_v1/page/summary"
 
-USER_AGENT = "ChronoSense/1.0 (https://github.com/chronosense; educational project)"
+USER_AGENT = "ChronoLogic/1.0 (https://github.com/chronosense; educational project)"
 
 REQUEST_DELAY = 0.5  # seconds between API calls
 
-# Maps Wikidata occupation labels to ChronoSense game categories.
+# Maps Wikidata occupation labels to ChronoLogic game categories.
 # First match wins, so order matters (more specific before general).
 OCCUPATION_TO_CATEGORY = {
     # Rulers
@@ -144,7 +144,7 @@ def query_wikidata_occupations(entity_id: str) -> list[str]:
 
 
 def occupations_to_categories(occupations: list[str]) -> list[str]:
-    """Map Wikidata occupation labels to ChronoSense game categories."""
+    """Map Wikidata occupation labels to ChronoLogic game categories."""
     categories = []
     seen = set()
     for occ in occupations:

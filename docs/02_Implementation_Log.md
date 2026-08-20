@@ -1,4 +1,4 @@
-# ChronoSense — Implementation Log
+# ChronoLogic — Implementation Log
 
 **Date:** 2026-08-16
 **Status:** MVP complete, not yet deployed
@@ -21,7 +21,7 @@ A fully functional Vue 3 single-page application implementing the core ChronoPai
 ### Project Structure
 
 ```
-ChronoSense/
+ChronoLogic/
 ├── package.json
 ├── vite.config.js            # @ alias → src/, vue-vendor chunk splitting
 ├── tailwind.config.js        # parchment/ink/accent/timeline color palette
@@ -112,7 +112,7 @@ Birth/death years for ancient figures use negative numbers (e.g., Cleopatra: bir
 
 ### Deployment
 - `vercel.json` is configured but the app is not deployed anywhere
-- Plan was to create a GitHub org named "ChronoSense" and deploy to `chronosense.github.io`
+- Plan was to create a GitHub org named "ChronoLogic" and deploy to `chronologic.github.io`
 - Alternative: deploy via Vercel
 
 ### Not in MVP scope (future)
@@ -139,14 +139,14 @@ Birth/death years for ancient figures use negative numbers (e.g., Cleopatra: bir
 ## How to Resume
 
 ```bash
-cd /home/ram/projects/ChronoSense
+cd /home/ram/projects/ChronoLogic
 npm run dev
 # App runs at http://localhost:5173
 ```
 
 ### Next steps (in suggested order)
-1. Create GitHub org "ChronoSense" at https://github.com/organizations/plan
-2. Create repo `chronosense.github.io` under the org
+1. Create GitHub org "ChronoLogic" at https://github.com/organizations/plan
+2. Create repo `chronologic.github.io` under the org
 3. Set up GitHub Actions workflow for Pages deployment (or use Vercel)
 4. Push code and verify deployment
 5. Play-test and fix any UX issues

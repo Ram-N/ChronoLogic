@@ -1,4 +1,4 @@
-# ChronoSense — Remaining Phases Plan (6–7)
+# ChronoLogic — Remaining Phases Plan (6–7)
 
 **Date:** 2026-08-19
 **Status:** Phases 0–5 complete (20 question types). Phases 6–7 are future TODOs.

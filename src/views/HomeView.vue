@@ -2,7 +2,7 @@
   <div class="min-h-screen flex flex-col items-center justify-center px-6 py-12 relative z-10">
     <div class="text-center max-w-md mx-auto">
       <!-- Title -->
-      <h1 class="font-serif text-4xl font-bold text-ink-700 mb-2">ChronoSense</h1>
+      <h1 class="font-serif text-4xl font-bold text-ink-700 mb-2">ChronoLogic</h1>
       <p class="text-ink-300 text-lg mb-10">How well do you know the timeline of history?</p>
 
       <!-- Description -->

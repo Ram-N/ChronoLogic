@@ -1,4 +1,4 @@
-# ChronoSense — Future Phases Plan (3–6)
+# ChronoLogic — Future Phases Plan (3–6)
 
 **Date:** 2026-08-19
 **Status:** Phases 3–5 implemented. Phases 6–7 remain as future TODOs.

@@ -1,11 +1,11 @@
-# ChronoSense — Quick Start
+# ChronoLogic — Quick Start
 
 History education game: guess how far apart two historical figures lived.
 
 ## Run It
 
 ```bash
-cd /home/ram/projects/ChronoSense
+cd /home/ram/projects/ChronoLogic
 npm run dev
 ```
 
@@ -135,7 +135,7 @@ There are no automated tests. To verify manually:
 
 Not yet deployed. Options:
 
-- **GitHub Pages**: Create org "ChronoSense", repo `chronosense.github.io`, add GH Actions workflow
+- **GitHub Pages**: Create org "ChronoLogic", repo `chronologic.github.io`, add GH Actions workflow
 - **Vercel**: `vercel.json` is already configured, just connect the repo
 
 ## Troubleshooting

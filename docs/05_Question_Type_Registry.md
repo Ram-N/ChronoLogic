@@ -1,4 +1,4 @@
-# ChronoSense — Question Type Registry & Gameplay Extension
+# ChronoLogic — Question Type Registry & Gameplay Extension
 
 **Date:** 2026-08-19
 **Status:** Phases 0–2 implemented, Phases 3–6 planned
