@@ -1,0 +1,766 @@
+{
+  "puzzle_id": "2026-09-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "subhas-chandra-bose",
+            "name": "Subhas Chandra Bose",
+            "birthYear": 1897,
+            "deathYear": 1945,
+            "description": "Subhas Chandra Bose was an Indian anti-colonial nationalist whose defiance of British authority in India made him a hero among many Indians, but his wartime alliances with Nazi Germany and the Empire",
+            "categories": [
+              "military",
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuttack",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "maimonides",
+            "name": "Maimonides",
+            "birthYear": 1138,
+            "deathYear": 1204,
+            "description": "Sephardic Jewish philosopher, astronomer, and physician, one of the most prolific Torah scholars",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders",
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Córdoba, Spain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maimonides",
+            "interestingFacts": [
+              "He was personal physician to Saladin's vizier and later to Saladin himself",
+              "His Guide for the Perplexed influenced Thomas Aquinas and other Christian thinkers"
+            ]
+          },
+          {
+            "id": "nikola-tesla",
+            "name": "Nikola Tesla",
+            "birthYear": 1856,
+            "deathYear": 1943,
+            "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Smiljan, Croatia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+            "interestingFacts": [
+              "He could visualize inventions completely in his head before building them",
+              "He held over 300 patents and died nearly penniless in a New York hotel room"
+            ]
+          },
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "maimonides",
+          "name": "Maimonides",
+          "birthYear": 1138,
+          "deathYear": 1204,
+          "description": "Sephardic Jewish philosopher, astronomer, and physician, one of the most prolific Torah scholars",
+          "categories": [
+            "Philosophers",
+            "Religious Leaders",
+            "Scientists"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "expert",
+          "birthPlace": "Córdoba, Spain",
+          "wikipedia": "https://en.wikipedia.org/wiki/Maimonides",
+          "interestingFacts": [
+            "He was personal physician to Saladin's vizier and later to Saladin himself",
+            "His Guide for the Perplexed influenced Thomas Aquinas and other Christian thinkers"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "nikola-tesla",
+            "name": "Nikola Tesla",
+            "birthYear": 1856,
+            "deathYear": 1943,
+            "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Smiljan, Croatia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+            "interestingFacts": [
+              "He could visualize inventions completely in his head before building them",
+              "He held over 300 patents and died nearly penniless in a New York hotel room"
+            ]
+          },
+          {
+            "id": "subhas-chandra-bose",
+            "name": "Subhas Chandra Bose",
+            "birthYear": 1897,
+            "deathYear": 1945,
+            "description": "Subhas Chandra Bose was an Indian anti-colonial nationalist whose defiance of British authority in India made him a hero among many Indians, but his wartime alliances with Nazi Germany and the Empire",
+            "categories": [
+              "military",
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuttack",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1886,
+        "usedPeopleIds": [
+          "subhas-chandra-bose",
+          "maimonides",
+          "nikola-tesla",
+          "grace-hopper"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-einstein",
+            "name": "Albert Einstein",
+            "birthYear": 1879,
+            "deathYear": 1955,
+            "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ulm, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+            "interestingFacts": [
+              "He published four groundbreaking papers in 1905, his 'miracle year'",
+              "His brain was removed and preserved after his death without his family's permission"
+            ]
+          },
+          {
+            "id": "ali-mazrui",
+            "name": "Ali_Mazrui",
+            "birthYear": 1933,
+            "deathYear": 2014,
+            "description": "Ali Al'amin Mazrui, was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya.",
+            "categories": [
+              "academic",
+              "political_scientist",
+              "writer",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mombasa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ali_Mazrui",
+            "interestingFacts": []
+          },
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "albert-einstein",
+            "name": "Albert Einstein",
+            "birthYear": 1879,
+            "deathYear": 1955,
+            "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ulm, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+            "interestingFacts": [
+              "He published four groundbreaking papers in 1905, his 'miracle year'",
+              "His brain was removed and preserved after his death without his family's permission"
+            ]
+          },
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          },
+          {
+            "id": "ali-mazrui",
+            "name": "Ali_Mazrui",
+            "birthYear": 1933,
+            "deathYear": 2014,
+            "description": "Ali Al'amin Mazrui, was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya.",
+            "categories": [
+              "academic",
+              "political_scientist",
+              "writer",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mombasa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ali_Mazrui",
+            "interestingFacts": []
+          },
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "albert-einstein",
+          "oskar-schindler",
+          "shah-rukh-khan",
+          "ali-mazrui"
+        ]
+      },
+      "correctAnswer": [
+        "albert-einstein",
+        "oskar-schindler",
+        "ali-mazrui",
+        "shah-rukh-khan"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "harald-hardrada",
+            "name": "Harald Hardrada",
+            "birthYear": 1015,
+            "deathYear": 1066,
+            "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ringerike",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-i-of-scotland",
+            "name": "Queen Mary I of Scotland",
+            "birthYear": 1542,
+            "deathYear": 1587,
+            "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 37,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 37
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 330
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 367
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 527
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 857
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 894
+          }
+        ],
+        "usedPeopleIds": [
+          "harald-hardrada",
+          "queen-mary-i-of-scotland",
+          "sri-aurobindo",
+          "aruna-asaf-ali"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "evelyn-waugh",
+          "name": "Evelyn Waugh",
+          "birthYear": 1903,
+          "deathYear": 1966,
+          "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+          "categories": [
+            "writer",
+            "novelist",
+            "satirist",
+            "traveler"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          },
+          {
+            "id": "tom-hanks",
+            "name": "Tom Hanks",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Thomas Jeffrey Hanks is an American actor and filmmaker. Known for both his comedic and dramatic roles, he is one of the most popular and recognizable film stars worldwide, and is regarded as an",
+            "categories": [
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Concord",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Hanks",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "habib-bourguiba",
+              "name": "Habib_Bourguiba",
+              "birthYear": 1903,
+              "deathYear": 2000,
+              "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Monastir",
+              "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 0
+          },
+          {
+            "person": {
+              "id": "claude-debussy",
+              "name": "Claude Debussy",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+              "categories": [
+                "composer",
+                "classical_music",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saint-Germain-en-Laye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 41
+          },
+          {
+            "person": {
+              "id": "tom-hanks",
+              "name": "Tom Hanks",
+              "birthYear": 1956,
+              "deathYear": null,
+              "description": "Thomas Jeffrey Hanks is an American actor and filmmaker. Known for both his comedic and dramatic roles, he is one of the most popular and recognizable film stars worldwide, and is regarded as an",
+              "categories": [
+                "actor",
+                "filmmaker"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Concord",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tom_Hanks",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 53
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "habib-bourguiba",
+          "name": "Habib_Bourguiba",
+          "birthYear": 1903,
+          "deathYear": 2000,
+          "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Monastir",
+          "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "evelyn-waugh",
+          "habib-bourguiba",
+          "tom-hanks",
+          "claude-debussy"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "salman-rushdie",
+            "name": "Salman Rushdie",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Ahmed Salman Rushdie is an Indian-born British and American novelist. His work often combines magical realism with historical fiction and primarily deals with connections, disruptions, and",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_Rushdie",
+            "interestingFacts": []
+          },
+          {
+            "id": "clive-cussler",
+            "name": "Clive Cussler",
+            "birthYear": 1931,
+            "deathYear": 2020,
+            "description": "Clive Eric Cussler was an American adventure novelist and underwater explorer. His thriller novels, many featuring the character Dirk Pitt, have been listed on The New York Times fiction best-seller",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aurora",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clive_Cussler",
+            "interestingFacts": []
+          },
+          {
+            "id": "wizkid",
+            "name": "Wizkid",
+            "birthYear": 1990,
+            "deathYear": null,
+            "description": "Ayodeji Ibrahim Balogun, known professionally as Wizkid, is a Nigerian singer and songwriter. Born in the Ojuelegba suburb of Surulere, Lagos, Wizkid is a voice in the emerging Afrobeats movement.",
+            "categories": [
+              "singer",
+              "musician",
+              "Afrobeats"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wizkid",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1950,
+            1980
+          ],
+          [
+            1931,
+            2026
+          ],
+          [
+            1990,
+            2020
+          ],
+          [
+            2030,
+            2060
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1990,
+          2020
+        ],
+        "usedPeopleIds": [
+          "salman-rushdie",
+          "clive-cussler",
+          "wizkid"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

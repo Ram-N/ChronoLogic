@@ -1,0 +1,874 @@
+{
+  "puzzle_id": "2026-09-29",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dwight-d-eisenhower",
+            "name": "Dwight D. Eisenhower",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+            "categories": [
+              "president",
+              "general",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+            "interestingFacts": []
+          },
+          {
+            "id": "suleiman-the-magnificent",
+            "name": "Suleiman the Magnificent",
+            "birthYear": 1494,
+            "deathYear": 1566,
+            "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Trabzon, Turkey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+            "interestingFacts": [
+              "He personally led 13 major military campaigns",
+              "He was also known as 'The Lawgiver' for his extensive legal reforms"
+            ]
+          },
+          {
+            "id": "ignatius-of-loyola",
+            "name": "Ignatius of Loyola",
+            "birthYear": 1491,
+            "deathYear": 1556,
+            "description": "Ignatius of Loyola, venerated as Saint Ignatius of Loyola, was a Spanish Basque Catholic priest and theologian, who, with six companions, founded the religious order of the Society of Jesus",
+            "categories": [
+              "religious_leader",
+              "theologian",
+              "Jesuits"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Oratory of the Holy House of Loyola",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola",
+            "interestingFacts": []
+          },
+          {
+            "id": "teresa-of-avila",
+            "name": "Teresa of Ávila",
+            "birthYear": 1515,
+            "deathYear": 1582,
+            "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+            "categories": [
+              "saint",
+              "mystic",
+              "writer",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ávila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "dwight-d-eisenhower",
+          "name": "Dwight D. Eisenhower",
+          "birthYear": 1890,
+          "deathYear": 1969,
+          "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+          "categories": [
+            "president",
+            "general",
+            "military_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Denison",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "ignatius-of-loyola",
+            "name": "Ignatius of Loyola",
+            "birthYear": 1491,
+            "deathYear": 1556,
+            "description": "Ignatius of Loyola, venerated as Saint Ignatius of Loyola, was a Spanish Basque Catholic priest and theologian, who, with six companions, founded the religious order of the Society of Jesus",
+            "categories": [
+              "religious_leader",
+              "theologian",
+              "Jesuits"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Oratory of the Holy House of Loyola",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola",
+            "interestingFacts": []
+          },
+          {
+            "id": "suleiman-the-magnificent",
+            "name": "Suleiman the Magnificent",
+            "birthYear": 1494,
+            "deathYear": 1566,
+            "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Trabzon, Turkey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+            "interestingFacts": [
+              "He personally led 13 major military campaigns",
+              "He was also known as 'The Lawgiver' for his extensive legal reforms"
+            ]
+          },
+          {
+            "id": "teresa-of-avila",
+            "name": "Teresa of Ávila",
+            "birthYear": 1515,
+            "deathYear": 1582,
+            "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+            "categories": [
+              "saint",
+              "mystic",
+              "writer",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ávila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1500,
+        "usedPeopleIds": [
+          "dwight-d-eisenhower",
+          "suleiman-the-magnificent",
+          "ignatius-of-loyola",
+          "teresa-of-avila"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "abdul-hamid-ii",
+              "name": "Abdul Hamid II",
+              "birthYear": 1842,
+              "deathYear": 1918,
+              "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "Ottoman_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Istanbul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+              "interestingFacts": []
+            },
+            {
+              "id": "j-r-d-tata",
+              "name": "J. R. D. Tata",
+              "birthYear": 1904,
+              "deathYear": 1993,
+              "description": "Jehangir Ratanji Dadabhoy Tata was a French-born Indian industrialist, and aviator, who was the chairman of Tata Sons and Tata Group from 1938 to 1991.",
+              "categories": [
+                "businessperson",
+                "industrialist",
+                "aviation"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._R._D._Tata",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "oginga-odinga",
+              "name": "Oginga_Odinga",
+              "birthYear": 1911,
+              "deathYear": 1994,
+              "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bondo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-george-ii",
+              "name": "King George II",
+              "birthYear": 1683,
+              "deathYear": 1760,
+              "description": "George II was King of Great Britain and Ireland, Duke of Brunswick-Lüneburg (Hanover) and a prince-elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hanover",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_II_of_Great_Britain",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "lyndon-b-johnson",
+              "name": "Lyndon B. Johnson",
+              "birthYear": 1908,
+              "deathYear": 1973,
+              "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stonewall",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+              "interestingFacts": []
+            },
+            {
+              "id": "michelangelo",
+              "name": "Michelangelo",
+              "birthYear": 1475,
+              "deathYear": 1564,
+              "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Caprese, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+              "interestingFacts": [
+                "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+                "He wrote a poem complaining about the neck pain from painting the ceiling"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "ralph-waldo-emerson",
+              "name": "Ralph Waldo Emerson",
+              "birthYear": 1803,
+              "deathYear": 1882,
+              "description": "Ralph Waldo Emerson, who went by his middle name Waldo, was an American essayist, lecturer, philosopher, minister, abolitionist, and poet who led the Transcendentalist movement of the mid-19th",
+              "categories": [
+                "writer",
+                "philosopher",
+                "essayist",
+                "transcendentalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Boston",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
+              "interestingFacts": []
+            },
+            {
+              "id": "umberto-eco",
+              "name": "Umberto Eco",
+              "birthYear": 1932,
+              "deathYear": 2016,
+              "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+              "categories": [
+                "writer",
+                "philosopher",
+                "semiotician",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alessandria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-r-d-tata",
+            "name": "J. R. D. Tata",
+            "birthYear": 1904,
+            "deathYear": 1993,
+            "description": "Jehangir Ratanji Dadabhoy Tata was a French-born Indian industrialist, and aviator, who was the chairman of Tata Sons and Tata Group from 1938 to 1991.",
+            "categories": [
+              "businessperson",
+              "industrialist",
+              "aviation"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._D._Tata",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "abdul-hamid-ii",
+          "j-r-d-tata",
+          "oginga-odinga",
+          "king-george-ii",
+          "lyndon-b-johnson",
+          "michelangelo",
+          "ralph-waldo-emerson",
+          "umberto-eco"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "leo-szilard",
+            "name": "Leo Szilard",
+            "birthYear": 1898,
+            "deathYear": 1964,
+            "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanley-kubrick",
+            "name": "Stanley Kubrick",
+            "birthYear": 1928,
+            "deathYear": 1999,
+            "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "The Bronx",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+            "interestingFacts": []
+          },
+          {
+            "id": "cleopatra",
+            "name": "Cleopatra VII",
+            "birthYear": -69,
+            "deathYear": -30,
+            "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "easy",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+            "interestingFacts": [
+              "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+              "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+            ]
+          },
+          {
+            "id": "george-vi",
+            "name": "George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "leo-szilard",
+            "name": "Leo Szilard",
+            "birthYear": 1898,
+            "deathYear": 1964,
+            "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-vi",
+            "name": "George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 30
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 33
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1964
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 1967
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 1997
+          }
+        ],
+        "usedPeopleIds": [
+          "leo-szilard",
+          "stanley-kubrick",
+          "cleopatra",
+          "george-vi"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "martin-luther-king-jr",
+          "name": "Martin Luther King Jr.",
+          "birthYear": 1929,
+          "deathYear": 1968,
+          "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+          "categories": [
+            "civil_rights_leader",
+            "activist",
+            "minister",
+            "orator"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Atlanta",
+          "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "dian-fossey",
+            "name": "Dian Fossey",
+            "birthYear": 1932,
+            "deathYear": 1985,
+            "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+            "categories": [
+              "primatologist",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+            "interestingFacts": []
+          },
+          {
+            "id": "fei-fei-li",
+            "name": "Fei-Fei Li",
+            "birthYear": 1976,
+            "deathYear": null,
+            "description": "Fei-Fei Li is a Chinese-born American computer scientist best known for establishing ImageNet, the dataset that enabled rapid advances in computer vision in the 2010s.",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+            "interestingFacts": []
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dian-fossey",
+              "name": "Dian Fossey",
+              "birthYear": 1932,
+              "deathYear": 1985,
+              "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+              "categories": [
+                "primatologist",
+                "conservationist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 3
+          },
+          {
+            "person": {
+              "id": "fei-fei-li",
+              "name": "Fei-Fei Li",
+              "birthYear": 1976,
+              "deathYear": null,
+              "description": "Fei-Fei Li is a Chinese-born American computer scientist best known for establishing ImageNet, the dataset that enabled rapid advances in computer vision in the 2010s.",
+              "categories": [
+                "computer_scientist",
+                "artificial_intelligence",
+                "researcher"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 47
+          },
+          {
+            "person": {
+              "id": "virginia-woolf",
+              "name": "Virginia Woolf",
+              "birthYear": 1882,
+              "deathYear": 1941,
+              "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+              "categories": [
+                "novelist",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 47
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "dian-fossey",
+          "name": "Dian Fossey",
+          "birthYear": 1932,
+          "deathYear": 1985,
+          "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+          "categories": [
+            "primatologist",
+            "conservationist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "San Francisco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "martin-luther-king-jr",
+          "dian-fossey",
+          "fei-fei-li",
+          "virginia-woolf"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-gordon-byron",
+            "name": "George Gordon Byron",
+            "birthYear": 1788,
+            "deathYear": 1824,
+            "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+            "categories": [
+              "poet",
+              "writer",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "City of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Gordon_Byron",
+            "interestingFacts": []
+          },
+          {
+            "id": "isabella-bird",
+            "name": "Isabella Bird",
+            "birthYear": 1831,
+            "deathYear": 1904,
+            "description": "Isabella Lucy Bishop  was an English explorer, writer, photographer and naturalist. Alongside fellow Englishwoman Fanny Jane Butler, she founded the John Bishop Memorial Hospital in Srinagar in",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Boroughbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isabella_Bird",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-gordon-byron",
+            "name": "George Gordon Byron",
+            "birthYear": 1788,
+            "deathYear": 1824,
+            "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+            "categories": [
+              "poet",
+              "writer",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "City of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Gordon_Byron",
+            "interestingFacts": []
+          },
+          {
+            "id": "isabella-bird",
+            "name": "Isabella Bird",
+            "birthYear": 1831,
+            "deathYear": 1904,
+            "description": "Isabella Lucy Bishop  was an English explorer, writer, photographer and naturalist. Alongside fellow Englishwoman Fanny Jane Butler, she founded the John Bishop Memorial Hospital in Srinagar in",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Boroughbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isabella_Bird",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "george-gordon-byron",
+          "isabella-bird",
+          "george-washington",
+          "bruce-lee"
+        ]
+      },
+      "correctAnswer": [
+        "george-washington",
+        "george-gordon-byron",
+        "isabella-bird",
+        "bruce-lee"
+      ]
+    }
+  ]
+}

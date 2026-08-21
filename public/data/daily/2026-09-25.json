@@ -1,0 +1,680 @@
+{
+  "puzzle_id": "2026-09-25",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "henri-matisse",
+            "name": "Henri Matisse",
+            "birthYear": 1869,
+            "deathYear": 1954,
+            "description": "Henri Émile Benoît Matisse was a French visual artist, known for both his use of colour and his fluid and original draughtsmanship.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Cateau-Cambrésis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Matisse",
+            "interestingFacts": []
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "imam-al-ghazali",
+            "name": "Al-Ghazali",
+            "birthYear": 1058,
+            "deathYear": 1111,
+            "description": "Persian theologian and philosopher who reconciled Sufism with orthodox Islam",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tus, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Ghazali",
+            "interestingFacts": [
+              "He suffered a spiritual crisis that left him unable to speak for months",
+              "His work The Incoherence of the Philosophers challenged the authority of Aristotelian logic"
+            ]
+          },
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "imam-al-ghazali",
+          "name": "Al-Ghazali",
+          "birthYear": 1058,
+          "deathYear": 1111,
+          "description": "Persian theologian and philosopher who reconciled Sufism with orthodox Islam",
+          "categories": [
+            "Philosophers",
+            "Religious Leaders"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "expert",
+          "birthPlace": "Tus, Persia (modern Iran)",
+          "wikipedia": "https://en.wikipedia.org/wiki/Al-Ghazali",
+          "interestingFacts": [
+            "He suffered a spiritual crisis that left him unable to speak for months",
+            "His work The Incoherence of the Philosophers challenged the authority of Aristotelian logic"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "henri-matisse",
+            "name": "Henri Matisse",
+            "birthYear": 1869,
+            "deathYear": 1954,
+            "description": "Henri Émile Benoît Matisse was a French visual artist, known for both his use of colour and his fluid and original draughtsmanship.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Cateau-Cambrésis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Matisse",
+            "interestingFacts": []
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1870,
+        "usedPeopleIds": [
+          "henri-matisse",
+          "sri-aurobindo",
+          "imam-al-ghazali",
+          "gertrude-bell"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "daniel-arap-moi",
+            "name": "Daniel_arap_Moi",
+            "birthYear": 1924,
+            "deathYear": 2020,
+            "description": "Daniel Toroitich arap Moi was a Kenyan politician who served as the second president of Kenya from 1978 to 2002. He is the country's longest-serving president to date.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Kenyan_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sacho",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daniel_arap_Moi",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          },
+          {
+            "id": "christopher-columbus",
+            "name": "Christopher Columbus",
+            "birthYear": 1451,
+            "deathYear": 1506,
+            "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Genoa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+            "interestingFacts": [
+              "He never set foot on mainland North America and died believing he had reached Asia",
+              "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "christopher-columbus",
+            "name": "Christopher Columbus",
+            "birthYear": 1451,
+            "deathYear": 1506,
+            "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Genoa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+            "interestingFacts": [
+              "He never set foot on mainland North America and died believing he had reached Asia",
+              "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+            ]
+          },
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          },
+          {
+            "id": "daniel-arap-moi",
+            "name": "Daniel_arap_Moi",
+            "birthYear": 1924,
+            "deathYear": 2020,
+            "description": "Daniel Toroitich arap Moi was a Kenyan politician who served as the second president of Kenya from 1978 to 2002. He is the country's longest-serving president to date.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Kenyan_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sacho",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daniel_arap_Moi",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "muhammad-ali-jinnah",
+          "wilbur-smith",
+          "christopher-columbus",
+          "daniel-arap-moi"
+        ]
+      },
+      "correctAnswer": [
+        "christopher-columbus",
+        "muhammad-ali-jinnah",
+        "daniel-arap-moi",
+        "wilbur-smith"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "miriam-makeba",
+          "name": "Miriam_Makeba",
+          "birthYear": 1932,
+          "deathYear": 2008,
+          "description": "Zenzile Miriam Makeba, nicknamed Mama Africa, was a South African singer, songwriter, actress, and civil rights activist.",
+          "categories": [
+            "singer",
+            "activist",
+            "anti_apartheid_activist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Johannesburg",
+          "wikipedia": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-sisulu",
+            "name": "Walter_Sisulu",
+            "birthYear": 1912,
+            "deathYear": 2003,
+            "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Transkei",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-puyi",
+            "name": "Emperor Puyi",
+            "birthYear": 1906,
+            "deathYear": 1967,
+            "description": "Puyi was the last emperor of China, having reigned as the Xuantong Emperor of the Qing dynasty and later as the Kangde Emperor of Manchukuo, a Japanese puppet state during World War II.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xicheng District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Puyi",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "walter-sisulu",
+              "name": "Walter_Sisulu",
+              "birthYear": 1912,
+              "deathYear": 2003,
+              "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Transkei",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 71
+          },
+          {
+            "person": {
+              "id": "emperor-puyi",
+              "name": "Emperor Puyi",
+              "birthYear": 1906,
+              "deathYear": 1967,
+              "description": "Puyi was the last emperor of China, having reigned as the Xuantong Emperor of the Qing dynasty and later as the Kangde Emperor of Manchukuo, a Japanese puppet state during World War II.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Qing_dynasty",
+                "abdication"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Xicheng District",
+              "wikipedia": "https://en.wikipedia.org/wiki/Puyi",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 35
+          },
+          {
+            "person": {
+              "id": "duchess-anastasia",
+              "name": "Duchess Anastasia",
+              "birthYear": 1901,
+              "deathYear": 1918,
+              "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+              "categories": [
+                "royal",
+                "Romanov",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Peterhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "miriam-makeba",
+          "duchess-anastasia",
+          "walter-sisulu",
+          "emperor-puyi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "evelyn-waugh",
+          "name": "Evelyn Waugh",
+          "birthYear": 1903,
+          "deathYear": 1966,
+          "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+          "categories": [
+            "writer",
+            "novelist",
+            "satirist",
+            "traveler"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "vinoba-bhave",
+            "name": "Vinoba Bhave",
+            "birthYear": 1895,
+            "deathYear": 1982,
+            "description": "Vinayak Narahar Bhave, also known as Vinoba Bhave, was an Indian philosopher and an advocate of nonviolence and human rights.",
+            "categories": [
+              "social_reformer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Raigad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+            "interestingFacts": []
+          },
+          {
+            "id": "lewis-hamilton",
+            "name": "Lewis Hamilton",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+            "categories": [
+              "racing_driver",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stevenage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+            "interestingFacts": []
+          },
+          {
+            "id": "lady-gaga",
+            "name": "Lady Gaga",
+            "birthYear": 1986,
+            "deathYear": null,
+            "description": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lenox Hill Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lady_Gaga",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "vinoba-bhave",
+              "name": "Vinoba Bhave",
+              "birthYear": 1895,
+              "deathYear": 1982,
+              "description": "Vinayak Narahar Bhave, also known as Vinoba Bhave, was an Indian philosopher and an advocate of nonviolence and human rights.",
+              "categories": [
+                "social_reformer",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Raigad district",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 63
+          },
+          {
+            "person": {
+              "id": "lewis-hamilton",
+              "name": "Lewis Hamilton",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+              "categories": [
+                "racing_driver",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stevenage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "lady-gaga",
+              "name": "Lady Gaga",
+              "birthYear": 1986,
+              "deathYear": null,
+              "description": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lenox Hill Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lady_Gaga",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "evelyn-waugh",
+          "vinoba-bhave",
+          "lewis-hamilton",
+          "lady-gaga"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "claude-shannon",
+          "name": "Claude Shannon",
+          "birthYear": 1916,
+          "deathYear": 2001,
+          "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+          "categories": [
+            "mathematician",
+            "computer_scientist",
+            "information_theory"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Petoskey",
+          "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "cuban-revolution",
+          "name": "Cuban Revolution",
+          "startYear": 1953,
+          "endYear": 1959,
+          "description": "Armed revolt led by Fidel Castro that overthrew the Batista regime",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 37,
+        "ageOptions": [
+          18,
+          37,
+          56,
+          52
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "claude-shannon"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

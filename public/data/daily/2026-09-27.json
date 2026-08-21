@@ -1,0 +1,834 @@
+{
+  "puzzle_id": "2026-09-27",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "satyendra-nath-bose",
+            "name": "Satyendra Nath Bose",
+            "birthYear": 1894,
+            "deathYear": 1974,
+            "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+            "categories": [
+              "scientist",
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "edmund-hillary",
+            "name": "Edmund Hillary",
+            "birthYear": 1919,
+            "deathYear": 2008,
+            "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "humanitarian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Auckland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+            "interestingFacts": []
+          },
+          {
+            "id": "homer",
+            "name": "Homer",
+            "birthYear": -900,
+            "deathYear": -800,
+            "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "epic_poetry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilfred-thesiger",
+            "name": "Wilfred Thesiger",
+            "birthYear": 1910,
+            "deathYear": 2003,
+            "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Addis Ababa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "homer",
+          "name": "Homer",
+          "birthYear": -900,
+          "deathYear": -800,
+          "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+          "categories": [
+            "poet",
+            "writer",
+            "epic_poetry"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+          "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "satyendra-nath-bose",
+            "name": "Satyendra Nath Bose",
+            "birthYear": 1894,
+            "deathYear": 1974,
+            "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+            "categories": [
+              "scientist",
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilfred-thesiger",
+            "name": "Wilfred Thesiger",
+            "birthYear": 1910,
+            "deathYear": 2003,
+            "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Addis Ababa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+            "interestingFacts": []
+          },
+          {
+            "id": "edmund-hillary",
+            "name": "Edmund Hillary",
+            "birthYear": 1919,
+            "deathYear": 2008,
+            "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "humanitarian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Auckland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1908,
+        "usedPeopleIds": [
+          "satyendra-nath-bose",
+          "edmund-hillary",
+          "homer",
+          "wilfred-thesiger"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "shaka-zulu",
+            "name": "Shaka Zulu",
+            "birthYear": 1787,
+            "deathYear": 1828,
+            "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "KwaZulu-Natal, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+            "interestingFacts": [
+              "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+              "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+            ]
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "bob-dylan",
+            "name": "Bob Dylan",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Bob Dylan is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "poet",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Duluth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Dylan",
+            "interestingFacts": []
+          },
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "shaka-zulu",
+            "name": "Shaka Zulu",
+            "birthYear": 1787,
+            "deathYear": 1828,
+            "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "KwaZulu-Natal, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+            "interestingFacts": [
+              "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+              "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+            ]
+          },
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "bob-dylan",
+            "name": "Bob Dylan",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Bob Dylan is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "poet",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Duluth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Dylan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "pablo-neruda",
+          "habib-bourguiba",
+          "shaka-zulu",
+          "bob-dylan"
+        ]
+      },
+      "correctAnswer": [
+        "shaka-zulu",
+        "habib-bourguiba",
+        "pablo-neruda",
+        "bob-dylan"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "chandrasekhara-venkata-raman",
+          "name": "Chandrasekhara Venkata Raman",
+          "birthYear": 1888,
+          "deathYear": 1970,
+          "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+          "categories": [
+            "physicist",
+            "optics",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Tiruchirappalli",
+          "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "henry-david-thoreau",
+            "name": "Henry David Thoreau",
+            "birthYear": 1817,
+            "deathYear": 1862,
+            "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+            "categories": [
+              "writer",
+              "philosopher",
+              "naturalist",
+              "transcendentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Concord",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+            "interestingFacts": []
+          },
+          {
+            "id": "guglielmo-marconi",
+            "name": "Guglielmo Marconi",
+            "birthYear": 1874,
+            "deathYear": 1937,
+            "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "radio",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bologna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "guglielmo-marconi",
+              "name": "Guglielmo Marconi",
+              "birthYear": 1874,
+              "deathYear": 1937,
+              "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "radio",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bologna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 14
+          },
+          {
+            "person": {
+              "id": "henry-david-thoreau",
+              "name": "Henry David Thoreau",
+              "birthYear": 1817,
+              "deathYear": 1862,
+              "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+              "categories": [
+                "writer",
+                "philosopher",
+                "naturalist",
+                "transcendentalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Concord",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 71
+          },
+          {
+            "person": {
+              "id": "nicole-kidman",
+              "name": "Nicole Kidman",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Honolulu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 79
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "guglielmo-marconi",
+          "name": "Guglielmo Marconi",
+          "birthYear": 1874,
+          "deathYear": 1937,
+          "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+          "categories": [
+            "inventor",
+            "electrical_engineer",
+            "radio",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bologna",
+          "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "chandrasekhara-venkata-raman",
+          "henry-david-thoreau",
+          "guglielmo-marconi",
+          "nicole-kidman"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "ludwig-van-beethoven",
+            "name": "Ludwig van Beethoven",
+            "birthYear": 1770,
+            "deathYear": 1827,
+            "description": "Ludwig van Beethoven was a German composer, conductor, and pianist. Regarded as one of the greatest composers in the history of Western music, he was mentored during the Classical period, and his",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bonn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+            "interestingFacts": []
+          },
+          {
+            "id": "dhyan-chand",
+            "name": "Dhyan Chand",
+            "birthYear": 1905,
+            "deathYear": 1979,
+            "description": "Major Dhyan Chand was an Indian field hockey player. He is widely regarded as the greatest field hockey player in history.",
+            "categories": [
+              "hockey_player",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+            "interestingFacts": []
+          },
+          {
+            "id": "kamal-haasan",
+            "name": "Kamal Haasan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Kamal Haasan is an Indian filmmaker and politician, currently serving as a Member of Parliament, Rajya Sabha for Tamil Nadu.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paramakudi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kamal_Haasan",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "kamal-haasan",
+            "name": "Kamal Haasan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Kamal Haasan is an Indian filmmaker and politician, currently serving as a Member of Parliament, Rajya Sabha for Tamil Nadu.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paramakudi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kamal_Haasan",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 49
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 52
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 135
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 184
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 187
+          }
+        ],
+        "usedPeopleIds": [
+          "masayoshi-son",
+          "ludwig-van-beethoven",
+          "dhyan-chand",
+          "kamal-haasan"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          },
+          {
+            "id": "homi-j-bhabha",
+            "name": "Homi J. Bhabha",
+            "birthYear": 1909,
+            "deathYear": 1966,
+            "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+            "interestingFacts": []
+          },
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          },
+          {
+            "id": "marie-curie",
+            "name": "Marie Curie",
+            "birthYear": 1867,
+            "deathYear": 1934,
+            "description": "Polish-French physicist and chemist who conducted pioneering research on radioactivity",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Warsaw, Poland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marie_Curie",
+            "interestingFacts": [
+              "She was the first person to win Nobel Prizes in two different sciences",
+              "Her personal belongings are still radioactive and kept in lead-lined boxes"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "marie-curie",
+            "name": "Marie Curie",
+            "birthYear": 1867,
+            "deathYear": 1934,
+            "description": "Polish-French physicist and chemist who conducted pioneering research on radioactivity",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Warsaw, Poland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marie_Curie",
+            "interestingFacts": [
+              "She was the first person to win Nobel Prizes in two different sciences",
+              "Her personal belongings are still radioactive and kept in lead-lined boxes"
+            ]
+          },
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          },
+          {
+            "id": "homi-j-bhabha",
+            "name": "Homi J. Bhabha",
+            "birthYear": 1909,
+            "deathYear": 1966,
+            "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+            "interestingFacts": []
+          },
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "marie-curie",
+          "jawaharlal-nehru",
+          "clement-attlee",
+          "homi-j-bhabha"
+        ]
+      },
+      "correctAnswer": [
+        "marie-curie",
+        "jawaharlal-nehru",
+        "homi-j-bhabha",
+        "clement-attlee"
+      ]
+    }
+  ]
+}

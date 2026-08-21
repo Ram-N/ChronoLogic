@@ -1,0 +1,854 @@
+{
+  "puzzle_id": "2026-09-28",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "kofi-annan",
+              "name": "Kofi_Annan",
+              "birthYear": 1938,
+              "deathYear": 2018,
+              "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+              "categories": [
+                "diplomat",
+                "UN_secretary_general",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kumasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+              "interestingFacts": []
+            },
+            {
+              "id": "daisuke-matsuzaka",
+              "name": "Daisuke Matsuzaka",
+              "birthYear": 1980,
+              "deathYear": null,
+              "description": "Daisuke Matsuzaka   is a Japanese former professional baseball pitcher, who pitched professionally for 23 seasons, 16 of them in NPB, 7 in MLB.",
+              "categories": [
+                "baseball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daisuke_Matsuzaka",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "chinua-achebe",
+              "name": "Chinua_Achebe",
+              "birthYear": 1930,
+              "deathYear": 2013,
+              "description": "Chinua Achebe was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet",
+                "literary_critic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ogidi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-george-iii",
+              "name": "King George III",
+              "birthYear": 1738,
+              "deathYear": 1820,
+              "description": "George III was King of Great Britain and Ireland from 25 October 1760 until his death in 1820. During his reign, the Acts of Union 1800 merged Great Britain and Ireland into the United Kingdom.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Norfolk House",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_III",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "walt-whitman",
+              "name": "Walt Whitman",
+              "birthYear": 1819,
+              "deathYear": 1892,
+              "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+              "categories": [
+                "poet",
+                "writer",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Long Island",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+              "interestingFacts": []
+            },
+            {
+              "id": "freddie-mercury",
+              "name": "Freddie Mercury",
+              "birthYear": 1946,
+              "deathYear": 1991,
+              "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Zanzibar City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ibn-sina",
+              "name": "Ibn Sina (Avicenna)",
+              "birthYear": 980,
+              "deathYear": 1037,
+              "description": "Persian polymath regarded as the father of early modern medicine, author of The Canon of Medicine",
+              "categories": [
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Afshana, Bukhara (modern Uzbekistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+              "interestingFacts": [
+                "His Canon of Medicine was used as a textbook in European universities until the 17th century",
+                "He memorized the Quran by age 10 and was a practicing physician by age 16"
+              ]
+            },
+            {
+              "id": "george-orwell",
+              "name": "George Orwell",
+              "birthYear": 1903,
+              "deathYear": 1950,
+              "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+              "categories": [
+                "novelist",
+                "essayist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Motihari",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "kofi-annan",
+            "name": "Kofi_Annan",
+            "birthYear": 1938,
+            "deathYear": 2018,
+            "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+            "categories": [
+              "diplomat",
+              "UN_secretary_general",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kumasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+            "interestingFacts": []
+          },
+          {
+            "id": "daisuke-matsuzaka",
+            "name": "Daisuke Matsuzaka",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Daisuke Matsuzaka   is a Japanese former professional baseball pitcher, who pitched professionally for 23 seasons, 16 of them in NPB, 7 in MLB.",
+            "categories": [
+              "baseball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daisuke_Matsuzaka",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "kofi-annan",
+          "daisuke-matsuzaka",
+          "chinua-achebe",
+          "king-george-iii",
+          "walt-whitman",
+          "freddie-mercury",
+          "ibn-sina",
+          "george-orwell"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "al-khwarizmi",
+            "name": "Al-Khwarizmi",
+            "birthYear": 780,
+            "deathYear": 850,
+            "description": "Persian mathematician and astronomer, considered the father of algebra",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Khwarezm (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+            "interestingFacts": [
+              "The word 'algorithm' is derived from the Latin form of his name",
+              "The word 'algebra' comes from the title of his most famous book"
+            ]
+          },
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "niccolo-machiavelli",
+            "name": "Niccolò Machiavelli",
+            "birthYear": 1469,
+            "deathYear": 1527,
+            "description": "Niccolò di Bernardo dei Machiavelli was a Florentine diplomat, author, philosopher, and historian who lived during the Italian Renaissance.",
+            "categories": [
+              "political_theorist",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niccolò_Machiavelli",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-stuart-mill",
+            "name": "John Stuart Mill",
+            "birthYear": 1806,
+            "deathYear": 1873,
+            "description": "John Stuart Mill was an English philosopher, political economist, and politician. He was a paradigmatic philosopher of liberalism and has been described as \"the most influential English-speaking",
+            "categories": [
+              "philosopher",
+              "political_economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London Borough of Islington",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "al-khwarizmi",
+            "name": "Al-Khwarizmi",
+            "birthYear": 780,
+            "deathYear": 850,
+            "description": "Persian mathematician and astronomer, considered the father of algebra",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Khwarezm (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+            "interestingFacts": [
+              "The word 'algorithm' is derived from the Latin form of his name",
+              "The word 'algebra' comes from the title of his most famous book"
+            ]
+          },
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "niccolo-machiavelli",
+            "name": "Niccolò Machiavelli",
+            "birthYear": 1469,
+            "deathYear": 1527,
+            "description": "Niccolò di Bernardo dei Machiavelli was a Florentine diplomat, author, philosopher, and historian who lived during the Italian Renaissance.",
+            "categories": [
+              "political_theorist",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niccolò_Machiavelli",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-stuart-mill",
+            "name": "John Stuart Mill",
+            "birthYear": 1806,
+            "deathYear": 1873,
+            "description": "John Stuart Mill was an English philosopher, political economist, and politician. He was a paradigmatic philosopher of liberalism and has been described as \"the most influential English-speaking",
+            "categories": [
+              "philosopher",
+              "political_economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London Borough of Islington",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "niccolo-machiavelli",
+          "vladimir-the-great",
+          "john-stuart-mill",
+          "al-khwarizmi"
+        ]
+      },
+      "correctAnswer": [
+        "al-khwarizmi",
+        "vladimir-the-great",
+        "niccolo-machiavelli",
+        "john-stuart-mill"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "carl-jung",
+          "name": "Carl Jung",
+          "birthYear": 1875,
+          "deathYear": 1961,
+          "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+          "categories": [
+            "psychologist",
+            "psychiatrist",
+            "analytical_psychology"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kesswil",
+          "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          },
+          {
+            "id": "napoleon-bonaparte",
+            "name": "Napoleon Bonaparte",
+            "birthYear": 1769,
+            "deathYear": 1821,
+            "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ajaccio, Corsica",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+            "interestingFacts": [
+              "He was actually average height for his era — the myth of his shortness came from British propaganda",
+              "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+            ]
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "khan-abdul-ghaffar-khan",
+              "name": "Khan Abdul Ghaffar Khan",
+              "birthYear": 1890,
+              "deathYear": 1988,
+              "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+              "categories": [
+                "independence_leader",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Hashtnagar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 15
+          },
+          {
+            "person": {
+              "id": "claude-shannon",
+              "name": "Claude Shannon",
+              "birthYear": 1916,
+              "deathYear": 2001,
+              "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "information_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Petoskey",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 41
+          },
+          {
+            "person": {
+              "id": "napoleon-bonaparte",
+              "name": "Napoleon Bonaparte",
+              "birthYear": 1769,
+              "deathYear": 1821,
+              "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ajaccio, Corsica",
+              "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+              "interestingFacts": [
+                "He was actually average height for his era — the myth of his shortness came from British propaganda",
+                "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 106
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "khan-abdul-ghaffar-khan",
+          "name": "Khan Abdul Ghaffar Khan",
+          "birthYear": 1890,
+          "deathYear": 1988,
+          "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+          "categories": [
+            "independence_leader",
+            "social_reformer"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Hashtnagar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "carl-jung",
+          "claude-shannon",
+          "napoleon-bonaparte",
+          "khan-abdul-ghaffar-khan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "eleanor-roosevelt",
+          "name": "Eleanor Roosevelt",
+          "birthYear": 1884,
+          "deathYear": 1962,
+          "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+          "categories": [
+            "activist",
+            "diplomat",
+            "writer",
+            "first_lady",
+            "humanitarian"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Manhattan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "angela-merkel",
+            "name": "Angela Merkel",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+            "categories": [
+              "politician",
+              "statesman",
+              "German_history",
+              "chancellor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Elim hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+            "interestingFacts": []
+          },
+          {
+            "id": "wright-brothers",
+            "name": "Wilbur Wright",
+            "birthYear": 1867,
+            "deathYear": 1912,
+            "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Millville, Indiana, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+            "interestingFacts": [
+              "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+              "Neither brother ever married — they devoted their lives to aviation"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ella-maillart",
+              "name": "Ella Maillart",
+              "birthYear": 1903,
+              "deathYear": 1997,
+              "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+              "categories": [
+                "traveler",
+                "writer",
+                "photographer",
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Plainpalais",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 59
+          },
+          {
+            "person": {
+              "id": "wright-brothers",
+              "name": "Wilbur Wright",
+              "birthYear": 1867,
+              "deathYear": 1912,
+              "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+              "categories": [
+                "Inventors"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Millville, Indiana, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+              "interestingFacts": [
+                "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+                "Neither brother ever married — they devoted their lives to aviation"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 28
+          },
+          {
+            "person": {
+              "id": "angela-merkel",
+              "name": "Angela Merkel",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+              "categories": [
+                "politician",
+                "statesman",
+                "German_history",
+                "chancellor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Elim hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 8
+          }
+        ],
+        "usedPeopleIds": [
+          "eleanor-roosevelt",
+          "ella-maillart",
+          "angela-merkel",
+          "wright-brothers"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jean-jacques-rousseau",
+            "name": "Jean-Jacques Rousseau",
+            "birthYear": 1712,
+            "deathYear": 1778,
+            "description": "Jean-Jacques Rousseau was a Genevan philosopher, philosophe, writer, and composer. His political philosophy influenced the progress of the Age of Enlightenment throughout Europe, as well as aspects",
+            "categories": [
+              "philosopher",
+              "writer",
+              "political_theorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Geneva",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+            "interestingFacts": []
+          },
+          {
+            "id": "edward-jenner",
+            "name": "Edward Jenner",
+            "birthYear": 1749,
+            "deathYear": 1823,
+            "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+            "categories": [
+              "physician",
+              "vaccination",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berkeley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-k-narayan",
+            "name": "R. K. Narayan",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Rasipuram Krishnaswami Narayanaswami, better known as R. K. Narayan, was an Indian writer and novelist known for his work set in the fictional South Indian town of Malgudi.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Narayan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "jean-jacques-rousseau",
+            "name": "Jean-Jacques Rousseau",
+            "birthYear": 1712,
+            "deathYear": 1778,
+            "description": "Jean-Jacques Rousseau was a Genevan philosopher, philosophe, writer, and composer. His political philosophy influenced the progress of the Age of Enlightenment throughout Europe, as well as aspects",
+            "categories": [
+              "philosopher",
+              "writer",
+              "political_theorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Geneva",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+            "interestingFacts": []
+          },
+          {
+            "id": "edward-jenner",
+            "name": "Edward Jenner",
+            "birthYear": 1749,
+            "deathYear": 1823,
+            "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+            "categories": [
+              "physician",
+              "vaccination",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berkeley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-k-narayan",
+            "name": "R. K. Narayan",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Rasipuram Krishnaswami Narayanaswami, better known as R. K. Narayan, was an Indian writer and novelist known for his work set in the fictional South Indian town of Malgudi.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Narayan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "bruce-lee",
+          "r-k-narayan",
+          "edward-jenner",
+          "jean-jacques-rousseau"
+        ]
+      },
+      "correctAnswer": [
+        "jean-jacques-rousseau",
+        "edward-jenner",
+        "bruce-lee",
+        "r-k-narayan"
+      ]
+    }
+  ]
+}

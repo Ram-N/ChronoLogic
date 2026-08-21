@@ -1,0 +1,714 @@
+{
+  "puzzle_id": "2026-09-26",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "lal-bahadur-shastri",
+            "name": "Lal Bahadur Shastri",
+            "birthYear": 1904,
+            "deathYear": 1966,
+            "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+            "interestingFacts": []
+          },
+          {
+            "id": "cheikh-anta-diop",
+            "name": "Cheikh_Anta_Diop",
+            "birthYear": 1923,
+            "deathYear": 1986,
+            "description": "Cheikh Anta Diop was a Senegalese historian, anthropologist, physicist, and politician who studied the human race's origins and pre-colonial African culture.",
+            "categories": [
+              "historian",
+              "anthropologist",
+              "scientist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Diourbel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+            "interestingFacts": []
+          },
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "teresa-of-avila",
+            "name": "Teresa of Ávila",
+            "birthYear": 1515,
+            "deathYear": 1582,
+            "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+            "categories": [
+              "saint",
+              "mystic",
+              "writer",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ávila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "teresa-of-avila",
+          "name": "Teresa of Ávila",
+          "birthYear": 1515,
+          "deathYear": 1582,
+          "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+          "categories": [
+            "saint",
+            "mystic",
+            "writer",
+            "Catholicism"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Ávila",
+          "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "lal-bahadur-shastri",
+            "name": "Lal Bahadur Shastri",
+            "birthYear": 1904,
+            "deathYear": 1966,
+            "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+            "interestingFacts": []
+          },
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "cheikh-anta-diop",
+            "name": "Cheikh_Anta_Diop",
+            "birthYear": 1923,
+            "deathYear": 1986,
+            "description": "Cheikh Anta Diop was a Senegalese historian, anthropologist, physicist, and politician who studied the human race's origins and pre-colonial African culture.",
+            "categories": [
+              "historian",
+              "anthropologist",
+              "scientist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Diourbel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1914,
+        "usedPeopleIds": [
+          "lal-bahadur-shastri",
+          "cheikh-anta-diop",
+          "maurice-wilkins",
+          "teresa-of-avila"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "arthur-wellesley-1st-duke-of-wellington",
+            "name": "Arthur Wellesley, 1st Duke of Wellington",
+            "birthYear": 1769,
+            "deathYear": 1852,
+            "description": "Field Marshal Arthur Wellesley, 1st Duke of Wellington, was a British Army officer and statesman. A leading figure in early-19th-century British politics, Wellesley served as Prime Minister of the",
+            "categories": [
+              "military_leader",
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          },
+          {
+            "id": "henri-poincare",
+            "name": "Henri Poincaré",
+            "birthYear": 1854,
+            "deathYear": 1912,
+            "description": "Jules Henri Poincaré was a French mathematician, theoretical physicist, engineer, and philosopher of science.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Nancy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Poincaré",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          },
+          {
+            "id": "arthur-wellesley-1st-duke-of-wellington",
+            "name": "Arthur Wellesley, 1st Duke of Wellington",
+            "birthYear": 1769,
+            "deathYear": 1852,
+            "description": "Field Marshal Arthur Wellesley, 1st Duke of Wellington, was a British Army officer and statesman. A leading figure in early-19th-century British politics, Wellesley served as Prime Minister of the",
+            "categories": [
+              "military_leader",
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "henri-poincare",
+            "name": "Henri Poincaré",
+            "birthYear": 1854,
+            "deathYear": 1912,
+            "description": "Jules Henri Poincaré was a French mathematician, theoretical physicist, engineer, and philosopher of science.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Nancy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Poincaré",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "henri-poincare",
+          "julius-caesar",
+          "king-harald-v",
+          "arthur-wellesley-1st-duke-of-wellington"
+        ]
+      },
+      "correctAnswer": [
+        "julius-caesar",
+        "arthur-wellesley-1st-duke-of-wellington",
+        "henri-poincare",
+        "king-harald-v"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "blaise-cendrars",
+          "name": "Blaise Cendrars",
+          "birthYear": 1887,
+          "deathYear": 1961,
+          "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+          "categories": [
+            "writer",
+            "poet",
+            "traveler",
+            "adventurer"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "La Chaux-de-Fonds",
+          "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-s-subbulakshmi",
+            "name": "M. S. Subbulakshmi",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Madurai Shanmukhavadivu Subbulakshmi was an Indian Carnatic singer. She was the first musician ever to be awarded the Bharat Ratna, India's highest civilian honour, and also the first Indian musician",
+            "categories": [
+              "singer",
+              "musician",
+              "carnatic_music"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madurai",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Subbulakshmi",
+            "interestingFacts": []
+          },
+          {
+            "id": "indra-nooyi",
+            "name": "Indra Nooyi",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Indra Nooyi is an Indian-born American business executive who was the chairman and chief executive officer (CEO) of PepsiCo from 2006 to 2018.",
+            "categories": [
+              "businessperson",
+              "executive"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indra_Nooyi",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "m-s-subbulakshmi",
+              "name": "M. S. Subbulakshmi",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Madurai Shanmukhavadivu Subbulakshmi was an Indian Carnatic singer. She was the first musician ever to be awarded the Bharat Ratna, India's highest civilian honour, and also the first Indian musician",
+              "categories": [
+                "singer",
+                "musician",
+                "carnatic_music"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madurai",
+              "wikipedia": "https://en.wikipedia.org/wiki/M._S._Subbulakshmi",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 45
+          },
+          {
+            "person": {
+              "id": "robert-falcon-scott",
+              "name": "Robert Falcon Scott",
+              "birthYear": 1868,
+              "deathYear": 1912,
+              "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+              "categories": [
+                "explorer",
+                "naval_officer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Plymouth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 25
+          },
+          {
+            "person": {
+              "id": "indra-nooyi",
+              "name": "Indra Nooyi",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Indra Nooyi is an Indian-born American business executive who was the chairman and chief executive officer (CEO) of PepsiCo from 2006 to 2018.",
+              "categories": [
+                "businessperson",
+                "executive"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Indra_Nooyi",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 6
+          }
+        ],
+        "usedPeopleIds": [
+          "blaise-cendrars",
+          "robert-falcon-scott",
+          "m-s-subbulakshmi",
+          "indra-nooyi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-abdullah-ii",
+          "name": "King Abdullah II",
+          "birthYear": 1962,
+          "deathYear": null,
+          "description": "Abdullah II is the King of Jordan, having ascended the throne on 7 February 1999. He is a member of the Hashemites, who have been the reigning royal family of Jordan since 1921, and is traditionally",
+          "categories": [
+            "king",
+            "monarch",
+            "statesman",
+            "Jordan"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Amman",
+          "wikipedia": "https://en.wikipedia.org/wiki/Abdullah_II_of_Jordan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "j-m-w-turner",
+            "name": "J. M. W. Turner",
+            "birthYear": 1775,
+            "deathYear": 1851,
+            "description": "Joseph Mallord William Turner, known in his time as William Turner, was an English Romantic painter and elevated the status of landscape painting.",
+            "categories": [
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maiden Lane",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._M._W._Turner",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-forsyth",
+            "name": "Frederick Forsyth",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ashford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-louis-xiii",
+            "name": "King Louis XIII",
+            "birthYear": 1601,
+            "deathYear": 1643,
+            "description": "Louis XIII was King of France from 1610 until his death in 1643 and King of Navarre from 1610 to 1620, when the crown of Navarre was merged with the French crown.",
+            "categories": [
+              "monarch",
+              "king",
+              "Bourbon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fontainebleau",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIII",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "frederick-forsyth",
+              "name": "Frederick Forsyth",
+              "birthYear": 1938,
+              "deathYear": 2025,
+              "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ashford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 63
+          },
+          {
+            "person": {
+              "id": "j-m-w-turner",
+              "name": "J. M. W. Turner",
+              "birthYear": 1775,
+              "deathYear": 1851,
+              "description": "Joseph Mallord William Turner, known in his time as William Turner, was an English Romantic painter and elevated the status of landscape painting.",
+              "categories": [
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Maiden Lane",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._M._W._Turner",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "king-louis-xiii",
+              "name": "King Louis XIII",
+              "birthYear": 1601,
+              "deathYear": 1643,
+              "description": "Louis XIII was King of France from 1610 until his death in 1643 and King of Navarre from 1610 to 1620, when the crown of Navarre was merged with the French crown.",
+              "categories": [
+                "monarch",
+                "king",
+                "Bourbon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fontainebleau",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIII",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "king-abdullah-ii",
+          "j-m-w-turner",
+          "frederick-forsyth",
+          "king-louis-xiii"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "emperor-franz-joseph-i",
+            "name": "Emperor Franz Joseph I",
+            "birthYear": 1830,
+            "deathYear": 1916,
+            "description": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Schönbrunn Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "werner-heisenberg",
+            "name": "Werner Heisenberg",
+            "birthYear": 1901,
+            "deathYear": 1976,
+            "description": "Werner Karl Heisenberg was a German theoretical physicist, one of the main pioneers of the theory of quantum mechanics and a principal scientist in the German nuclear program during World War II.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Würzburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+            "interestingFacts": []
+          },
+          {
+            "id": "dwight-d-eisenhower",
+            "name": "Dwight D. Eisenhower",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+            "categories": [
+              "president",
+              "general",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1830,
+            1976
+          ],
+          [
+            1926,
+            1941
+          ],
+          [
+            1876,
+            1891
+          ],
+          [
+            1901,
+            1916
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1901,
+          1916
+        ],
+        "usedPeopleIds": [
+          "emperor-franz-joseph-i",
+          "werner-heisenberg",
+          "dwight-d-eisenhower"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

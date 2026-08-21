@@ -1,0 +1,741 @@
+{
+  "puzzle_id": "2026-09-08",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-bernard-shaw",
+            "name": "George Bernard Shaw",
+            "birthYear": 1856,
+            "deathYear": 1950,
+            "description": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist.",
+            "categories": [
+              "playwright",
+              "critic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmanuelle-charpentier",
+            "name": "Emmanuelle Charpentier",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Emmanuelle Marie Charpentier is a French professor and researcher in microbiology, genetics, and biochemistry.",
+            "categories": [
+              "microbiologist",
+              "geneticist",
+              "CRISPR",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Juvisy-sur-Orge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmanuelle_Charpentier",
+            "interestingFacts": []
+          },
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "george-bernard-shaw",
+            "name": "George Bernard Shaw",
+            "birthYear": 1856,
+            "deathYear": 1950,
+            "description": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist.",
+            "categories": [
+              "playwright",
+              "critic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+            "interestingFacts": []
+          },
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmanuelle-charpentier",
+            "name": "Emmanuelle Charpentier",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Emmanuelle Marie Charpentier is a French professor and researcher in microbiology, genetics, and biochemistry.",
+            "categories": [
+              "microbiologist",
+              "geneticist",
+              "CRISPR",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Juvisy-sur-Orge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmanuelle_Charpentier",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "freddie-mercury",
+          "emmanuelle-charpentier",
+          "elvis-presley",
+          "george-bernard-shaw"
+        ]
+      },
+      "correctAnswer": [
+        "george-bernard-shaw",
+        "elvis-presley",
+        "freddie-mercury",
+        "emmanuelle-charpentier"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          },
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "rene-descartes",
+          "name": "René Descartes",
+          "birthYear": 1596,
+          "deathYear": 1650,
+          "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+          "categories": [
+            "philosopher",
+            "mathematician",
+            "scientist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Descartes",
+          "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          },
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1929,
+        "usedPeopleIds": [
+          "recep-tayyip-erdogan",
+          "rene-descartes",
+          "leopold-sedar-senghor",
+          "miles-davis"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "steve-martin",
+          "name": "Steve Martin",
+          "birthYear": 1945,
+          "deathYear": null,
+          "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+          "categories": [
+            "comedian",
+            "actor",
+            "writer",
+            "musician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Waco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "david-lloyd-george",
+            "name": "David Lloyd George",
+            "birthYear": 1863,
+            "deathYear": 1945,
+            "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-cook",
+            "name": "James Cook",
+            "birthYear": 1728,
+            "deathYear": 1779,
+            "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marton",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+            "interestingFacts": []
+          },
+          {
+            "id": "denzel-washington",
+            "name": "Denzel Washington",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+            "categories": [
+              "actor",
+              "director",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Vernon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "denzel-washington",
+              "name": "Denzel Washington",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+              "categories": [
+                "actor",
+                "director",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mount Vernon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 72
+          },
+          {
+            "person": {
+              "id": "david-lloyd-george",
+              "name": "David Lloyd George",
+              "birthYear": 1863,
+              "deathYear": 1945,
+              "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "james-cook",
+              "name": "James Cook",
+              "birthYear": 1728,
+              "deathYear": 1779,
+              "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "cartographer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marton",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "steve-martin",
+          "david-lloyd-george",
+          "james-cook",
+          "denzel-washington"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "neil-gaiman",
+          "name": "Neil Gaiman",
+          "birthYear": 1960,
+          "deathYear": null,
+          "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+          "categories": [
+            "writer",
+            "novelist",
+            "comic_book_writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Portchester",
+          "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "aretha-franklin",
+            "name": "Aretha Franklin",
+            "birthYear": 1942,
+            "deathYear": 2018,
+            "description": "Aretha Louise Franklin was an American singer, songwriter and pianist. Regarded as the \"Queen of Soul\", she was twice named by Rolling Stone magazine as the greatest singer of all time.",
+            "categories": [
+              "singer",
+              "musician",
+              "civil_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Memphis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-austen",
+            "name": "Jane Austen",
+            "birthYear": 1775,
+            "deathYear": 1817,
+            "description": "English novelist known for her social commentary and wit, author of Pride and Prejudice",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Steventon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
+            "interestingFacts": [
+              "All her novels were published anonymously during her lifetime, credited only to 'A Lady'",
+              "She died at 41 of an unknown illness, possibly Addison's disease"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "aretha-franklin",
+              "name": "Aretha Franklin",
+              "birthYear": 1942,
+              "deathYear": 2018,
+              "description": "Aretha Louise Franklin was an American singer, songwriter and pianist. Regarded as the \"Queen of Soul\", she was twice named by Rolling Stone magazine as the greatest singer of all time.",
+              "categories": [
+                "singer",
+                "musician",
+                "civil_rights_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Memphis",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 18
+          },
+          {
+            "person": {
+              "id": "jane-austen",
+              "name": "Jane Austen",
+              "birthYear": 1775,
+              "deathYear": 1817,
+              "description": "English novelist known for her social commentary and wit, author of Pride and Prejudice",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Steventon, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
+              "interestingFacts": [
+                "All her novels were published anonymously during her lifetime, credited only to 'A Lady'",
+                "She died at 41 of an unknown illness, possibly Addison's disease"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 185
+          },
+          {
+            "person": {
+              "id": "catherine-the-great",
+              "name": "Catherine the Great",
+              "birthYear": 1729,
+              "deathYear": 1796,
+              "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Stettin, Prussia (modern Poland)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+              "interestingFacts": [
+                "She was born a German princess and learned Russian after moving to Russia at age 15",
+                "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 231
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "aretha-franklin",
+          "name": "Aretha Franklin",
+          "birthYear": 1942,
+          "deathYear": 2018,
+          "description": "Aretha Louise Franklin was an American singer, songwriter and pianist. Regarded as the \"Queen of Soul\", she was twice named by Rolling Stone magazine as the greatest singer of all time.",
+          "categories": [
+            "singer",
+            "musician",
+            "civil_rights_activist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Memphis",
+          "wikipedia": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "neil-gaiman",
+          "catherine-the-great",
+          "aretha-franklin",
+          "jane-austen"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "oprah-winfrey",
+            "name": "Oprah Winfrey",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Oprah Gail Winfrey is an American talk show host, television producer, actress, author, and media proprietor.",
+            "categories": [
+              "television_personality",
+              "producer",
+              "actress",
+              "businesswoman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kosciusko",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+            "interestingFacts": []
+          },
+          {
+            "id": "strive-masiyiwa",
+            "name": "Strive_Masiyiwa",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+            "categories": [
+              "businessman",
+              "entrepreneur",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zimbabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+            "interestingFacts": []
+          },
+          {
+            "id": "park-ji-sung",
+            "name": "Park Ji-sung",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Park Ji-sung is a South Korean former professional footballer who played as a midfielder. Born in the South Korean capital of Seoul, Park is regarded as one of the greatest and most successful Asian",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Seoul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Park_Ji-sung",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1954,
+            2026
+          ],
+          [
+            1981,
+            2026
+          ],
+          [
+            2036,
+            2081
+          ],
+          [
+            1926,
+            1971
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1981,
+          2026
+        ],
+        "usedPeopleIds": [
+          "oprah-winfrey",
+          "strive-masiyiwa",
+          "park-ji-sung"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "puzzle_id": "2026-09-24",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          },
+          {
+            "id": "guglielmo-marconi",
+            "name": "Guglielmo Marconi",
+            "birthYear": 1874,
+            "deathYear": 1937,
+            "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "radio",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bologna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikolai-gogol",
+            "name": "Nikolai Gogol",
+            "birthYear": 1809,
+            "deathYear": 1852,
+            "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+            "categories": [
+              "writer",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Velyki Sorochyntsi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "nikolai-gogol",
+            "name": "Nikolai Gogol",
+            "birthYear": 1809,
+            "deathYear": 1852,
+            "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+            "categories": [
+              "writer",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Velyki Sorochyntsi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+            "interestingFacts": []
+          },
+          {
+            "id": "guglielmo-marconi",
+            "name": "Guglielmo Marconi",
+            "birthYear": 1874,
+            "deathYear": 1937,
+            "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "radio",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bologna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "guglielmo-marconi",
+          "alexander-fleming",
+          "nikolai-gogol",
+          "claude-shannon"
+        ]
+      },
+      "correctAnswer": [
+        "nikolai-gogol",
+        "guglielmo-marconi",
+        "alexander-fleming",
+        "claude-shannon"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "qin-shi-huang",
+            "name": "Qin Shi Huang",
+            "birthYear": -259,
+            "deathYear": -210,
+            "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Handan, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+            "interestingFacts": [
+              "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+              "He standardized weights, measures, and writing across China"
+            ]
+          },
+          {
+            "id": "indira-gandhi",
+            "name": "Indira Gandhi",
+            "birthYear": 1917,
+            "deathYear": 1984,
+            "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-ben-gurion",
+            "name": "David Ben-Gurion",
+            "birthYear": 1886,
+            "deathYear": 1973,
+            "description": "David Ben-Gurion was the primary national founder and first prime minister of the State of Israel. As head of the Jewish Agency from 1935, and later president of the Jewish Agency Executive, he was",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Płońsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "qin-shi-huang",
+          "name": "Qin Shi Huang",
+          "birthYear": -259,
+          "deathYear": -210,
+          "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Ancient China",
+          "difficulty": "medium",
+          "birthPlace": "Handan, China",
+          "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+          "interestingFacts": [
+            "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+            "He standardized weights, measures, and writing across China"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "david-ben-gurion",
+            "name": "David Ben-Gurion",
+            "birthYear": 1886,
+            "deathYear": 1973,
+            "description": "David Ben-Gurion was the primary national founder and first prime minister of the State of Israel. As head of the Jewish Agency from 1935, and later president of the Jewish Agency Executive, he was",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Płońsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "indira-gandhi",
+            "name": "Indira Gandhi",
+            "birthYear": 1917,
+            "deathYear": 1984,
+            "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1902,
+        "usedPeopleIds": [
+          "qin-shi-huang",
+          "indira-gandhi",
+          "pablo-neruda",
+          "david-ben-gurion"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "lal-bahadur-shastri",
+          "name": "Lal Bahadur Shastri",
+          "birthYear": 1904,
+          "deathYear": 1966,
+          "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+          "categories": [
+            "politician",
+            "prime_minister"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "david-attenborough",
+            "name": "David Attenborough",
+            "birthYear": 1926,
+            "deathYear": null,
+            "description": "Sir David Frederick Attenborough is an English broadcaster, natural historian, and writer. His presenting career began as host of Zoo Quest in 1954, and has spanned seven decades; it includes the",
+            "categories": [
+              "broadcaster",
+              "biologist",
+              "natural_historian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Isleworth",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Attenborough",
+            "interestingFacts": []
+          },
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "freya-stark",
+              "name": "Freya Stark",
+              "birthYear": 1893,
+              "deathYear": 1993,
+              "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+              "categories": [
+                "explorer",
+                "traveler",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 62
+          },
+          {
+            "person": {
+              "id": "david-attenborough",
+              "name": "David Attenborough",
+              "birthYear": 1926,
+              "deathYear": null,
+              "description": "Sir David Frederick Attenborough is an English broadcaster, natural historian, and writer. His presenting career began as host of Zoo Quest in 1954, and has spanned seven decades; it includes the",
+              "categories": [
+                "broadcaster",
+                "biologist",
+                "natural_historian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Isleworth",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Attenborough",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 40
+          },
+          {
+            "person": {
+              "id": "toyotomi-hideyoshi",
+              "name": "Toyotomi Hideyoshi",
+              "birthYear": 1537,
+              "deathYear": 1598,
+              "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+              "categories": [
+                "military_leader",
+                "statesman",
+                "daimyo"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nakamura-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "lal-bahadur-shastri",
+          "david-attenborough",
+          "toyotomi-hideyoshi",
+          "freya-stark"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicholas-ii",
+            "name": "Nicholas II",
+            "birthYear": 1868,
+            "deathYear": 1918,
+            "description": "Nicholas II was Emperor of Russia from 1 November 1894 until his abdication in 1917. He was the last Russian monarch before the Russian Revolution and oversaw the Russian Empire's participation in",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pushkin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "deng-xiaoping",
+            "name": "Deng Xiaoping",
+            "birthYear": 1904,
+            "deathYear": 1997,
+            "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+            "categories": [
+              "politician",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Guang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+            "interestingFacts": []
+          },
+          {
+            "id": "tenzing-norgay",
+            "name": "Tenzing Norgay",
+            "birthYear": 1914,
+            "deathYear": 1986,
+            "description": "Tenzing Norgay, born Namgyal Wangdi, and also referred to as Sherpa Tenzing, was a Nepalese-Indian Sherpa mountaineer.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ü-Tsang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "deng-xiaoping",
+            "name": "Deng Xiaoping",
+            "birthYear": 1904,
+            "deathYear": 1997,
+            "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+            "categories": [
+              "politician",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Guang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+            "interestingFacts": []
+          },
+          {
+            "id": "tenzing-norgay",
+            "name": "Tenzing Norgay",
+            "birthYear": 1914,
+            "deathYear": 1986,
+            "description": "Tenzing Norgay, born Namgyal Wangdi, and also referred to as Sherpa Tenzing, was a Nepalese-Indian Sherpa mountaineer.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ü-Tsang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 10,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 10
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 36
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 40
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 50
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 86
+          }
+        ],
+        "usedPeopleIds": [
+          "recep-tayyip-erdogan",
+          "nicholas-ii",
+          "deng-xiaoping",
+          "tenzing-norgay"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "clive-cussler",
+            "name": "Clive Cussler",
+            "birthYear": 1931,
+            "deathYear": 2020,
+            "description": "Clive Eric Cussler was an American adventure novelist and underwater explorer. His thriller novels, many featuring the character Dirk Pitt, have been listed on The New York Times fiction best-seller",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aurora",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clive_Cussler",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-ii",
+            "name": "Queen Elizabeth II",
+            "birthYear": 1926,
+            "deathYear": 2022,
+            "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "17 Bruton Street, Mayfair",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1893,
+            2022
+          ],
+          [
+            1966,
+            1991
+          ],
+          [
+            1931,
+            1956
+          ],
+          [
+            1896,
+            1921
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1931,
+          1956
+        ],
+        "usedPeopleIds": [
+          "meghnad-saha",
+          "clive-cussler",
+          "queen-elizabeth-ii"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

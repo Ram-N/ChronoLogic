@@ -1,0 +1,782 @@
+{
+  "puzzle_id": "2026-09-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          },
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          },
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "recep-tayyip-erdogan",
+          "dorothy-vaughan",
+          "roy-lichtenstein",
+          "wilbur-smith"
+        ]
+      },
+      "correctAnswer": [
+        "dorothy-vaughan",
+        "roy-lichtenstein",
+        "wilbur-smith",
+        "recep-tayyip-erdogan"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "queen-isabella-i",
+              "name": "Queen Isabella I",
+              "birthYear": 1451,
+              "deathYear": 1504,
+              "description": "Isabella I, also known as Isabella the Catholic, was Queen of Castile and León from 1474 until her death in 1504.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Spanish_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monasterio de Nuestra Señora de Gracia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile",
+              "interestingFacts": []
+            },
+            {
+              "id": "vijay-mallya",
+              "name": "Vijay Mallya",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+              "categories": [
+                "businessperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "naomi-osaka",
+              "name": "Naomi Osaka",
+              "birthYear": 1997,
+              "deathYear": null,
+              "description": "Naomi Osaka is a Japanese professional tennis player. She was ranked as the world No. 1 in women's singles by the WTA for 25 weeks starting in January 2019, the first Asian player to hold the top",
+              "categories": [
+                "tennis_player",
+                "athlete",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chūō-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Naomi_Osaka",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-philippe-of-belgium",
+              "name": "King Philippe of Belgium",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Philippe Léopold Louis Marie is King of the Belgians, and is the eldest child of King Albert II and Queen Paola.",
+              "categories": [
+                "king",
+                "monarch",
+                "Belgium"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Laeken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "johannes-kepler",
+              "name": "Johannes Kepler",
+              "birthYear": 1572,
+              "deathYear": 1630,
+              "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+              "categories": [
+                "scientist",
+                "astronomer",
+                "mathematician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Weil der Stadt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+              "interestingFacts": []
+            },
+            {
+              "id": "aamir-khan",
+              "name": "Aamir Khan",
+              "birthYear": 1965,
+              "deathYear": null,
+              "description": "Aamir Hussain Khan is an Indian actor, filmmaker, and television personality who works in Hindi films. Referred to as \"Mr.",
+              "categories": [
+                "actor",
+                "film",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aamir_Khan",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "harsha",
+              "name": "Harsha",
+              "birthYear": 590,
+              "deathYear": 647,
+              "description": "Harshavardhana was the emperor of Kannauj from April 606 until his death in 647. He was the king of Thanesar who had defeated the Alchon Huns, and the younger brother of Rajyavardhana, son of",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Indian_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Thanesar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harsha",
+              "interestingFacts": []
+            },
+            {
+              "id": "pablo-picasso",
+              "name": "Pablo Picasso",
+              "birthYear": 1881,
+              "deathYear": 1973,
+              "description": "Pablo Ruiz Picasso was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist",
+              "categories": [
+                "artist",
+                "painter",
+                "sculptor",
+                "cubism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Málaga",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "naomi-osaka",
+            "name": "Naomi Osaka",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Naomi Osaka is a Japanese professional tennis player. She was ranked as the world No. 1 in women's singles by the WTA for 25 weeks starting in January 2019, the first Asian player to hold the top",
+            "categories": [
+              "tennis_player",
+              "athlete",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chūō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naomi_Osaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-philippe-of-belgium",
+            "name": "King Philippe of Belgium",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Philippe Léopold Louis Marie is King of the Belgians, and is the eldest child of King Albert II and Queen Paola.",
+            "categories": [
+              "king",
+              "monarch",
+              "Belgium"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Laeken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "queen-isabella-i",
+          "vijay-mallya",
+          "naomi-osaka",
+          "king-philippe-of-belgium",
+          "johannes-kepler",
+          "aamir-khan",
+          "harsha",
+          "pablo-picasso"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nikita-khrushchev",
+          "name": "Nikita Khrushchev",
+          "birthYear": 1894,
+          "deathYear": 1971,
+          "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+          "categories": [
+            "Political Leaders",
+            "Rulers"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "medium",
+          "birthPlace": "Kalinovka, Russia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+          "interestingFacts": [
+            "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+            "He initiated the 'de-Stalinization' of the Soviet Union"
+          ]
+        },
+        "options": [
+          {
+            "id": "washington-irving",
+            "name": "Washington Irving",
+            "birthYear": 1783,
+            "deathYear": 1859,
+            "description": "Washington Irving was an American short-story writer, essayist, biographer, historian, and diplomat of the early 19th century.",
+            "categories": [
+              "writer",
+              "historian",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Washington_Irving",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-stuart-mill",
+            "name": "John Stuart Mill",
+            "birthYear": 1806,
+            "deathYear": 1873,
+            "description": "John Stuart Mill was an English philosopher, political economist, and politician. He was a paradigmatic philosopher of liberalism and has been described as \"the most influential English-speaking",
+            "categories": [
+              "philosopher",
+              "political_economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London Borough of Islington",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+            "interestingFacts": []
+          },
+          {
+            "id": "rainer-maria-rilke",
+            "name": "Rainer Maria Rilke",
+            "birthYear": 1875,
+            "deathYear": 1926,
+            "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+            "categories": [
+              "poet",
+              "writer",
+              "German_literature"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "rainer-maria-rilke",
+              "name": "Rainer Maria Rilke",
+              "birthYear": 1875,
+              "deathYear": 1926,
+              "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+              "categories": [
+                "poet",
+                "writer",
+                "German_literature"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Prague",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "washington-irving",
+              "name": "Washington Irving",
+              "birthYear": 1783,
+              "deathYear": 1859,
+              "description": "Washington Irving was an American short-story writer, essayist, biographer, historian, and diplomat of the early 19th century.",
+              "categories": [
+                "writer",
+                "historian",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Washington_Irving",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "john-stuart-mill",
+              "name": "John Stuart Mill",
+              "birthYear": 1806,
+              "deathYear": 1873,
+              "description": "John Stuart Mill was an English philosopher, political economist, and politician. He was a paradigmatic philosopher of liberalism and has been described as \"the most influential English-speaking",
+              "categories": [
+                "philosopher",
+                "political_economist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London Borough of Islington",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "nikita-khrushchev",
+          "washington-irving",
+          "john-stuart-mill",
+          "rainer-maria-rilke"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "louis-pasteur",
+          "name": "Louis Pasteur",
+          "birthYear": 1822,
+          "deathYear": 1895,
+          "description": "Louis Pasteur was a French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was",
+          "categories": [
+            "scientist",
+            "chemist",
+            "microbiologist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Dole",
+          "wikipedia": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sitting-bull",
+            "name": "Sitting Bull",
+            "birthYear": 1831,
+            "deathYear": 1890,
+            "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+            "categories": [
+              "Political Leaders",
+              "Military Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Grand River, South Dakota, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+            "interestingFacts": [
+              "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+              "He briefly performed in Buffalo Bill's Wild West show"
+            ]
+          },
+          {
+            "id": "king-james-v",
+            "name": "King James V",
+            "birthYear": 1512,
+            "deathYear": 1542,
+            "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "charlemagne",
+            "name": "Charlemagne",
+            "birthYear": 742,
+            "deathYear": 814,
+            "description": "King of the Franks and first Holy Roman Emperor who united much of Western Europe for the first time since the Roman Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "medium",
+            "birthPlace": "Aachen, Francia (modern Germany)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charlemagne",
+            "interestingFacts": [
+              "He could speak Latin and Greek but struggled to learn to write",
+              "Most Europeans of European descent are likely descended from him"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "sitting-bull",
+              "name": "Sitting Bull",
+              "birthYear": 1831,
+              "deathYear": 1890,
+              "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+              "categories": [
+                "Political Leaders",
+                "Military Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Grand River, South Dakota, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+              "interestingFacts": [
+                "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+                "He briefly performed in Buffalo Bill's Wild West show"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 9
+          },
+          {
+            "person": {
+              "id": "king-james-v",
+              "name": "King James V",
+              "birthYear": 1512,
+              "deathYear": 1542,
+              "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Linlithgow Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 310
+          },
+          {
+            "person": {
+              "id": "charlemagne",
+              "name": "Charlemagne",
+              "birthYear": 742,
+              "deathYear": 814,
+              "description": "King of the Franks and first Holy Roman Emperor who united much of Western Europe for the first time since the Roman Empire",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Aachen, Francia (modern Germany)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charlemagne",
+              "interestingFacts": [
+                "He could speak Latin and Greek but struggled to learn to write",
+                "Most Europeans of European descent are likely descended from him"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 1080
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "sitting-bull",
+          "name": "Sitting Bull",
+          "birthYear": 1831,
+          "deathYear": 1890,
+          "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+          "categories": [
+            "Political Leaders",
+            "Military Leaders"
+          ],
+          "region": "Americas",
+          "difficulty": "medium",
+          "birthPlace": "Grand River, South Dakota, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+          "interestingFacts": [
+            "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+            "He briefly performed in Buffalo Bill's Wild West show"
+          ]
+        },
+        "usedPeopleIds": [
+          "louis-pasteur",
+          "sitting-bull",
+          "king-james-v",
+          "charlemagne"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "giuseppe-verdi",
+            "name": "Giuseppe Verdi",
+            "birthYear": 1813,
+            "deathYear": 1901,
+            "description": "Giuseppe Fortunino Francesco Verdi was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving",
+            "categories": [
+              "composer",
+              "opera"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Roncole",
+            "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1813,
+            1970
+          ],
+          [
+            1888,
+            1901
+          ],
+          [
+            1865,
+            1878
+          ],
+          [
+            1911,
+            1924
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1888,
+          1901
+        ],
+        "usedPeopleIds": [
+          "giuseppe-verdi",
+          "claude-debussy",
+          "chandrasekhara-venkata-raman"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,785 @@
+{
+  "puzzle_id": "2026-09-18",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "gertrude-bell",
+              "name": "Gertrude Bell",
+              "birthYear": 1868,
+              "deathYear": 1926,
+              "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+              "categories": [
+                "explorer",
+                "writer",
+                "archaeologist",
+                "diplomat"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Washington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+              "interestingFacts": []
+            },
+            {
+              "id": "buddha",
+              "name": "Siddhartha Gautama (Buddha)",
+              "birthYear": -563,
+              "deathYear": -483,
+              "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+              "categories": [
+                "Religious Leaders",
+                "Philosophers"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini, Nepal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": [
+                "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+                "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "kabir",
+              "name": "Kabir",
+              "birthYear": 1398,
+              "deathYear": 1518,
+              "description": "Kabir was a famous Indian devotional mystic poet and saint. His writings influenced Hinduism's Bhakti movement, and his verses are found in Sikhism's scripture Guru Granth Sahib, the Satguru Granth",
+              "categories": [
+                "poet",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Varanasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kabir",
+              "interestingFacts": []
+            },
+            {
+              "id": "neil-gaiman",
+              "name": "Neil Gaiman",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+              "categories": [
+                "writer",
+                "novelist",
+                "comic_book_writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Portchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "tom-hanks",
+              "name": "Tom Hanks",
+              "birthYear": 1956,
+              "deathYear": null,
+              "description": "Thomas Jeffrey Hanks is an American actor and filmmaker. Known for both his comedic and dramatic roles, he is one of the most popular and recognizable film stars worldwide, and is regarded as an",
+              "categories": [
+                "actor",
+                "filmmaker"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Concord",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tom_Hanks",
+              "interestingFacts": []
+            },
+            {
+              "id": "walter-sisulu",
+              "name": "Walter_Sisulu",
+              "birthYear": 1912,
+              "deathYear": 2003,
+              "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Transkei",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "kim-jong-il",
+              "name": "Kim Jong Il",
+              "birthYear": 1941,
+              "deathYear": 2011,
+              "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+              "categories": [
+                "politician",
+                "dictator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Vyatskoye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+              "interestingFacts": []
+            },
+            {
+              "id": "bal-gangadhar-tilak",
+              "name": "Bal Gangadhar Tilak",
+              "birthYear": 1856,
+              "deathYear": 1920,
+              "description": "Bal Gangadhar Tilak, was an Indian nationalist and self-rule activist in the Indian independence movement. He was one third of the Lal Bal Pal triumvirate.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ratnagiri",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "tom-hanks",
+            "name": "Tom Hanks",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Thomas Jeffrey Hanks is an American actor and filmmaker. Known for both his comedic and dramatic roles, he is one of the most popular and recognizable film stars worldwide, and is regarded as an",
+            "categories": [
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Concord",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Hanks",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-sisulu",
+            "name": "Walter_Sisulu",
+            "birthYear": 1912,
+            "deathYear": 2003,
+            "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Transkei",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "gertrude-bell",
+          "buddha",
+          "kabir",
+          "neil-gaiman",
+          "tom-hanks",
+          "walter-sisulu",
+          "kim-jong-il",
+          "bal-gangadhar-tilak"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "vaclav-havel",
+            "name": "Václav Havel",
+            "birthYear": 1936,
+            "deathYear": 2011,
+            "description": "Václav Havel was a Czech statesman, author, poet, playwright, and dissident. Havel served as the last president of Czechoslovakia from 1989 until 1992, prior to the dissolution of Czechoslovakia on",
+            "categories": [
+              "politician",
+              "writer",
+              "dissident",
+              "Czech_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Václav_Havel",
+            "interestingFacts": []
+          },
+          {
+            "id": "chinua-achebe",
+            "name": "Chinua_Achebe",
+            "birthYear": 1930,
+            "deathYear": 2013,
+            "description": "Chinua Achebe was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogidi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+            "interestingFacts": []
+          },
+          {
+            "id": "xerxes-i",
+            "name": "Xerxes I",
+            "birthYear": -518,
+            "deathYear": -464,
+            "description": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC. He was the son of Darius the Great and Atossa.",
+            "categories": [
+              "king",
+              "monarch",
+              "Achaemenid_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Achaemenid Empire",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xerxes_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "elizabeth-taylor",
+            "name": "Elizabeth Taylor",
+            "birthYear": 1932,
+            "deathYear": 2011,
+            "description": "Dame Elizabeth Rosemond Taylor was a British and American actress. She began her career as a child actress in the early 1940s and was one of the most popular stars of classical Hollywood cinema in",
+            "categories": [
+              "actor",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead Garden Suburb",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Taylor",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "xerxes-i",
+          "name": "Xerxes I",
+          "birthYear": -518,
+          "deathYear": -464,
+          "description": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC. He was the son of Darius the Great and Atossa.",
+          "categories": [
+            "king",
+            "monarch",
+            "Achaemenid_Empire",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Achaemenid Empire",
+          "wikipedia": "https://en.wikipedia.org/wiki/Xerxes_I",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "chinua-achebe",
+            "name": "Chinua_Achebe",
+            "birthYear": 1930,
+            "deathYear": 2013,
+            "description": "Chinua Achebe was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogidi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+            "interestingFacts": []
+          },
+          {
+            "id": "elizabeth-taylor",
+            "name": "Elizabeth Taylor",
+            "birthYear": 1932,
+            "deathYear": 2011,
+            "description": "Dame Elizabeth Rosemond Taylor was a British and American actress. She began her career as a child actress in the early 1940s and was one of the most popular stars of classical Hollywood cinema in",
+            "categories": [
+              "actor",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead Garden Suburb",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Taylor",
+            "interestingFacts": []
+          },
+          {
+            "id": "vaclav-havel",
+            "name": "Václav Havel",
+            "birthYear": 1936,
+            "deathYear": 2011,
+            "description": "Václav Havel was a Czech statesman, author, poet, playwright, and dissident. Havel served as the last president of Czechoslovakia from 1989 until 1992, prior to the dissolution of Czechoslovakia on",
+            "categories": [
+              "politician",
+              "writer",
+              "dissident",
+              "Czech_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Václav_Havel",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1933,
+        "usedPeopleIds": [
+          "vaclav-havel",
+          "chinua-achebe",
+          "xerxes-i",
+          "elizabeth-taylor"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "f-scott-fitzgerald",
+          "name": "F. Scott Fitzgerald",
+          "birthYear": 1896,
+          "deathYear": 1940,
+          "description": "Francis Scott Key Fitzgerald, widely known as F. Scott Fitzgerald or simply Scott Fitzgerald, was an American novelist, essayist, and short story writer.",
+          "categories": [
+            "writer",
+            "novelist",
+            "short_story_writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Saint Paul",
+          "wikipedia": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jonathan-swift",
+            "name": "Jonathan Swift",
+            "birthYear": 1667,
+            "deathYear": 1745,
+            "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+            "categories": [
+              "writer",
+              "satirist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "avicenna",
+            "name": "Avicenna",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world.",
+            "categories": [
+              "physician",
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Afshona",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-berry",
+            "name": "Mary Berry",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "Dame Mary Rosa Alleyne Hunnings is an English food writer, chef, baker and television presenter. After being encouraged in domestic science classes at school, she studied catering at college.",
+            "categories": [
+              "food_writer",
+              "chef",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bath",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Berry",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "mary-berry",
+              "name": "Mary Berry",
+              "birthYear": 1935,
+              "deathYear": null,
+              "description": "Dame Mary Rosa Alleyne Hunnings is an English food writer, chef, baker and television presenter. After being encouraged in domestic science classes at school, she studied catering at college.",
+              "categories": [
+                "food_writer",
+                "chef",
+                "television_presenter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bath",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Berry",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 5
+          },
+          {
+            "person": {
+              "id": "jonathan-swift",
+              "name": "Jonathan Swift",
+              "birthYear": 1667,
+              "deathYear": 1745,
+              "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+              "categories": [
+                "writer",
+                "satirist",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dublin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "avicenna",
+              "name": "Avicenna",
+              "birthYear": 980,
+              "deathYear": 1037,
+              "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world.",
+              "categories": [
+                "physician",
+                "philosopher",
+                "scientist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Afshona",
+              "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "f-scott-fitzgerald",
+          "jonathan-swift",
+          "avicenna",
+          "mary-berry"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "michael-palin",
+            "name": "Michael Palin",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Sir Michael Edward Palin is an English actor, comedian, writer, and television presenter. He was a member of the Monty Python comedy group.",
+            "categories": [
+              "comedian",
+              "traveler",
+              "writer",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ranmoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Palin",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-ii",
+            "name": "King James II",
+            "birthYear": 1633,
+            "deathYear": 1701,
+            "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "geoffrey-chaucer",
+            "name": "Geoffrey Chaucer",
+            "birthYear": 1343,
+            "deathYear": 1400,
+            "description": "Geoffrey Chaucer was an English poet, writer and civil servant best known for The Canterbury Tales. He has been called the 'father of English literature', or alternatively, the 'father of English",
+            "categories": [
+              "poet",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "michael-palin",
+            "name": "Michael Palin",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Sir Michael Edward Palin is an English actor, comedian, writer, and television presenter. He was a member of the Monty Python comedy group.",
+            "categories": [
+              "comedian",
+              "traveler",
+              "writer",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ranmoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Palin",
+            "interestingFacts": []
+          },
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 19,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 19
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 290
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 310
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 329
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 600
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 619
+          }
+        ],
+        "usedPeopleIds": [
+          "michael-palin",
+          "king-james-ii",
+          "shinya-yamanaka",
+          "geoffrey-chaucer"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-mswati-iii",
+            "name": "King Mswati III",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Mswati III is the Ngwenyama (King) of Eswatini and head of the Swazi royal family since 1986. He is the head of an absolute monarchy, holding executive authority over all branches of government and",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manzini",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mswati_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-picasso",
+            "name": "Pablo Picasso",
+            "birthYear": 1881,
+            "deathYear": 1973,
+            "description": "Pablo Ruiz Picasso was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist",
+            "categories": [
+              "artist",
+              "painter",
+              "sculptor",
+              "cubism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Málaga",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+            "interestingFacts": []
+          },
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1968,
+            1973
+          ],
+          [
+            1953,
+            1958
+          ],
+          [
+            1881,
+            2026
+          ],
+          [
+            1983,
+            1988
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1968,
+          1973
+        ],
+        "usedPeopleIds": [
+          "king-mswati-iii",
+          "pablo-picasso",
+          "oskar-schindler"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

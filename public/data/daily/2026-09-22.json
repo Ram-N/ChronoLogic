@@ -1,0 +1,860 @@
+{
+  "puzzle_id": "2026-09-22",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "princess-diana",
+            "name": "Princess Diana",
+            "birthYear": 1961,
+            "deathYear": 1997,
+            "description": "Diana, Princess of Wales, was a member of the British royal family. She was the first wife of Charles III and mother of Princes William and Harry.",
+            "categories": [
+              "British_royalty",
+              "humanitarian",
+              "public_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Park House",
+            "wikipedia": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther",
+            "name": "Martin Luther",
+            "birthYear": 1483,
+            "deathYear": 1546,
+            "description": "Martin Luther was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar.",
+            "categories": [
+              "theologian",
+              "religious_leader",
+              "Reformation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisleben",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther",
+            "interestingFacts": []
+          },
+          {
+            "id": "akira-kurosawa",
+            "name": "Akira Kurosawa",
+            "birthYear": 1910,
+            "deathYear": 1998,
+            "description": "Akira Kurosawa  was a Japanese filmmaker who directed 30 feature films in a career spanning six decades.",
+            "categories": [
+              "film_director",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ōi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "ashoka",
+            "name": "Ashoka the Great",
+            "birthYear": -304,
+            "deathYear": -232,
+            "description": "Indian emperor of the Maurya Dynasty who converted to Buddhism and spread it across Asia",
+            "categories": [
+              "Rulers",
+              "Religious Leaders"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ashoka",
+            "interestingFacts": [
+              "After the bloody Kalinga War, he renounced violence and embraced Buddhism",
+              "The Ashoka Chakra on India's flag is named after him"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ashoka",
+            "name": "Ashoka the Great",
+            "birthYear": -304,
+            "deathYear": -232,
+            "description": "Indian emperor of the Maurya Dynasty who converted to Buddhism and spread it across Asia",
+            "categories": [
+              "Rulers",
+              "Religious Leaders"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ashoka",
+            "interestingFacts": [
+              "After the bloody Kalinga War, he renounced violence and embraced Buddhism",
+              "The Ashoka Chakra on India's flag is named after him"
+            ]
+          },
+          {
+            "id": "martin-luther",
+            "name": "Martin Luther",
+            "birthYear": 1483,
+            "deathYear": 1546,
+            "description": "Martin Luther was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar.",
+            "categories": [
+              "theologian",
+              "religious_leader",
+              "Reformation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisleben",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther",
+            "interestingFacts": []
+          },
+          {
+            "id": "akira-kurosawa",
+            "name": "Akira Kurosawa",
+            "birthYear": 1910,
+            "deathYear": 1998,
+            "description": "Akira Kurosawa  was a Japanese filmmaker who directed 30 feature films in a career spanning six decades.",
+            "categories": [
+              "film_director",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ōi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "princess-diana",
+            "name": "Princess Diana",
+            "birthYear": 1961,
+            "deathYear": 1997,
+            "description": "Diana, Princess of Wales, was a member of the British royal family. She was the first wife of Charles III and mother of Princes William and Harry.",
+            "categories": [
+              "British_royalty",
+              "humanitarian",
+              "public_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Park House",
+            "wikipedia": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "martin-luther",
+          "akira-kurosawa",
+          "princess-diana",
+          "ashoka"
+        ]
+      },
+      "correctAnswer": [
+        "ashoka",
+        "martin-luther",
+        "akira-kurosawa",
+        "princess-diana"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "erwin-schrodinger",
+              "name": "Erwin Schrödinger",
+              "birthYear": 1887,
+              "deathYear": 1961,
+              "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_mechanics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Vienna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+              "interestingFacts": []
+            },
+            {
+              "id": "siddhartha-gautama",
+              "name": "Siddhartha Gautama",
+              "birthYear": -500,
+              "deathYear": -500,
+              "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded",
+              "categories": [
+                "religious_figure",
+                "philosopher",
+                "spiritual_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "c-v-raman",
+              "name": "C. V. Raman",
+              "birthYear": 1888,
+              "deathYear": 1970,
+              "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+              "categories": [
+                "scientist",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tiruchirappalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+              "interestingFacts": []
+            },
+            {
+              "id": "rumi",
+              "name": "Rumi",
+              "birthYear": 1207,
+              "deathYear": 1273,
+              "description": "13th-century Persian poet, scholar, and Sufi mystic whose poetry is among the most widely read in the world",
+              "categories": [
+                "Writers",
+                "Religious Leaders"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Balkh (modern Afghanistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rumi",
+              "interestingFacts": [
+                "He is the best-selling poet in the United States",
+                "His followers founded the Mevlevi Order, famous for the Whirling Dervishes"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "simon-bolivar",
+              "name": "Simón Bolívar",
+              "birthYear": 1783,
+              "deathYear": 1830,
+              "description": "Simón José Antonio de la Santísima Trinidad Bolívar Palacios Ponte y Blanco was a Venezuelan military officer and statesman who led what are currently the countries of Bolivia, Colombia, Ecuador,",
+              "categories": [
+                "revolutionary",
+                "military_leader",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Caracas",
+              "wikipedia": "https://en.wikipedia.org/wiki/Simón_Bolívar",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-simeon-ii",
+              "name": "King Simeon II",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+              "categories": [
+                "king",
+                "monarch",
+                "politician",
+                "Bulgaria"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sofia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sean-connery",
+              "name": "Sean Connery",
+              "birthYear": 1930,
+              "deathYear": 2020,
+              "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fountainbridge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+              "interestingFacts": []
+            },
+            {
+              "id": "reinhold-messner",
+              "name": "Reinhold Messner",
+              "birthYear": 1944,
+              "deathYear": null,
+              "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+              "categories": [
+                "mountaineer",
+                "explorer",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brixen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "sean-connery",
+            "name": "Sean Connery",
+            "birthYear": 1930,
+            "deathYear": 2020,
+            "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fountainbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+            "interestingFacts": []
+          },
+          {
+            "id": "reinhold-messner",
+            "name": "Reinhold Messner",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "erwin-schrodinger",
+          "siddhartha-gautama",
+          "c-v-raman",
+          "rumi",
+          "simon-bolivar",
+          "king-simeon-ii",
+          "sean-connery",
+          "reinhold-messner"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alexander-graham-bell",
+          "name": "Alexander Graham Bell",
+          "birthYear": 1847,
+          "deathYear": 1922,
+          "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+          "categories": [
+            "inventor",
+            "scientist",
+            "engineer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Edinburgh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "george-lucas",
+            "name": "George Lucas",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "George Walton Lucas Jr. is an American filmmaker, philanthropist, and entrepreneur. He created the Star Wars franchise and its fictional universe, the Indiana Jones franchise, and founded Lucasfilm,",
+            "categories": [
+              "filmmaker",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Modesto",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Lucas",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-kani",
+            "name": "John_Kani",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Bonisile John Kani is a South African actor. He is known for portraying T'Chaka in the Marvel Cinematic Universe films Captain America: Civil War (2016) and Black Panther (2018), Rafiki in The Lion",
+            "categories": [
+              "actor",
+              "playwright",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Brighton",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Kani",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "patrick-leigh-fermor",
+              "name": "Patrick Leigh Fermor",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+              "categories": [
+                "writer",
+                "traveler",
+                "soldier",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 7
+          },
+          {
+            "person": {
+              "id": "george-lucas",
+              "name": "George Lucas",
+              "birthYear": 1944,
+              "deathYear": null,
+              "description": "George Walton Lucas Jr. is an American filmmaker, philanthropist, and entrepreneur. He created the Star Wars franchise and its fictional universe, the Indiana Jones franchise, and founded Lucasfilm,",
+              "categories": [
+                "filmmaker",
+                "producer",
+                "screenwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Modesto",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Lucas",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "john-kani",
+              "name": "John_Kani",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Bonisile John Kani is a South African actor. He is known for portraying T'Chaka in the Marvel Cinematic Universe films Captain America: Civil War (2016) and Black Panther (2018), Rafiki in The Lion",
+              "categories": [
+                "actor",
+                "playwright",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New Brighton",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Kani",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-graham-bell",
+          "george-lucas",
+          "patrick-leigh-fermor",
+          "john-kani"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "charlie-chaplin",
+            "name": "Charlie Chaplin",
+            "birthYear": 1889,
+            "deathYear": 1977,
+            "description": "Sir Charles Spencer Chaplin Jr. was an English comic actor, filmmaker, singer, film editor and composer who rose to fame in the era of silent film.",
+            "categories": [
+              "actor",
+              "comedian",
+              "filmmaker",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walworth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          },
+          {
+            "id": "pierre-de-fermat",
+            "name": "Pierre de Fermat",
+            "birthYear": 1601,
+            "deathYear": 1665,
+            "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+            "categories": [
+              "mathematician",
+              "lawyer",
+              "number_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beaumont-de-Lomagne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 22,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 26
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 48
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 288
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 314
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 336
+          }
+        ],
+        "usedPeopleIds": [
+          "charlie-chaplin",
+          "arthur-miller",
+          "king-harald-v",
+          "pierre-de-fermat"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          },
+          {
+            "id": "murasaki-shikibu",
+            "name": "Murasaki Shikibu",
+            "birthYear": 978,
+            "deathYear": 1014,
+            "description": "Japanese novelist and lady-in-waiting at the Imperial court, author of The Tale of Genji",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+            "interestingFacts": [
+              "The Tale of Genji is often considered the world's first novel",
+              "Her real name is unknown — 'Murasaki Shikibu' is a nickname based on her novel"
+            ]
+          },
+          {
+            "id": "rudyard-kipling",
+            "name": "Rudyard Kipling",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+            "categories": [
+              "writer",
+              "poet",
+              "journalist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "murasaki-shikibu",
+            "name": "Murasaki Shikibu",
+            "birthYear": 978,
+            "deathYear": 1014,
+            "description": "Japanese novelist and lady-in-waiting at the Imperial court, author of The Tale of Genji",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+            "interestingFacts": [
+              "The Tale of Genji is often considered the world's first novel",
+              "Her real name is unknown — 'Murasaki Shikibu' is a nickname based on her novel"
+            ]
+          },
+          {
+            "id": "rudyard-kipling",
+            "name": "Rudyard Kipling",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+            "categories": [
+              "writer",
+              "poet",
+              "journalist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+            "interestingFacts": []
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ella-maillart",
+          "murasaki-shikibu",
+          "claude-shannon",
+          "rudyard-kipling"
+        ]
+      },
+      "correctAnswer": [
+        "murasaki-shikibu",
+        "rudyard-kipling",
+        "ella-maillart",
+        "claude-shannon"
+      ]
+    }
+  ]
+}

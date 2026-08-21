@@ -1,0 +1,834 @@
+{
+  "puzzle_id": "2026-09-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "shaka-zulu",
+            "name": "Shaka Zulu",
+            "birthYear": 1787,
+            "deathYear": 1828,
+            "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "KwaZulu-Natal, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+            "interestingFacts": [
+              "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+              "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+            ]
+          },
+          {
+            "id": "hippocrates",
+            "name": "Hippocrates",
+            "birthYear": -459,
+            "deathYear": -369,
+            "description": "Hippocrates of Kos, also known as Hippocrates II, named after his grandfather Hippocrates I was a Greek physician and philosopher of the classical period who is considered one of the most outstanding",
+            "categories": [
+              "physician",
+              "ancient_Greece",
+              "medicine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hippocrates",
+            "interestingFacts": []
+          },
+          {
+            "id": "andy-goldsworthy",
+            "name": "Andy Goldsworthy",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Andy Goldsworthy is an English sculptor, photographer, and environmentalist who produces site-specific sculptures and land art situated in natural or urban settings.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "environmental_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sale",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Goldsworthy",
+            "interestingFacts": []
+          },
+          {
+            "id": "yitzhak-rabin",
+            "name": "Yitzhak Rabin",
+            "birthYear": 1922,
+            "deathYear": 1995,
+            "description": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jerusalem",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "hippocrates",
+            "name": "Hippocrates",
+            "birthYear": -459,
+            "deathYear": -369,
+            "description": "Hippocrates of Kos, also known as Hippocrates II, named after his grandfather Hippocrates I was a Greek physician and philosopher of the classical period who is considered one of the most outstanding",
+            "categories": [
+              "physician",
+              "ancient_Greece",
+              "medicine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hippocrates",
+            "interestingFacts": []
+          },
+          {
+            "id": "shaka-zulu",
+            "name": "Shaka Zulu",
+            "birthYear": 1787,
+            "deathYear": 1828,
+            "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "KwaZulu-Natal, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+            "interestingFacts": [
+              "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+              "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+            ]
+          },
+          {
+            "id": "yitzhak-rabin",
+            "name": "Yitzhak Rabin",
+            "birthYear": 1922,
+            "deathYear": 1995,
+            "description": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jerusalem",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "andy-goldsworthy",
+            "name": "Andy Goldsworthy",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Andy Goldsworthy is an English sculptor, photographer, and environmentalist who produces site-specific sculptures and land art situated in natural or urban settings.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "environmental_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sale",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Goldsworthy",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "hippocrates",
+          "shaka-zulu",
+          "andy-goldsworthy",
+          "yitzhak-rabin"
+        ]
+      },
+      "correctAnswer": [
+        "hippocrates",
+        "shaka-zulu",
+        "yitzhak-rabin",
+        "andy-goldsworthy"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "emily-dickinson",
+              "name": "Emily Dickinson",
+              "birthYear": 1830,
+              "deathYear": 1886,
+              "description": "Emily Elizabeth Dickinson was an American poet. Largely unpublished and unknown during her lifetime, her work is now widely regarded as canonical.",
+              "categories": [
+                "poet",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amherst",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emily_Dickinson",
+              "interestingFacts": []
+            },
+            {
+              "id": "bismillah-khan",
+              "name": "Bismillah Khan",
+              "birthYear": 1916,
+              "deathYear": 2006,
+              "description": "Ustad Bismillah Khan, often referred to by the title Ustad, was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument.",
+              "categories": [
+                "musician",
+                "shehnai_player"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Dumraon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ayi-kwei-armah",
+              "name": "Ayi_Kwei_Armah",
+              "birthYear": 1939,
+              "deathYear": null,
+              "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sekondi-Takoradi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+              "interestingFacts": []
+            },
+            {
+              "id": "bill-bryson",
+              "name": "Bill Bryson",
+              "birthYear": 1951,
+              "deathYear": null,
+              "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+              "categories": [
+                "writer",
+                "traveler",
+                "humorist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Des Moines",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "faith-kipyegon",
+              "name": "Faith_Kipyegon",
+              "birthYear": 1994,
+              "deathYear": null,
+              "description": "Faith Chepngetich Kipyegon is a Kenyan middle and long-distance runner. Kipyegon is the world record holder for the 1500 metres and the mile, and she is the former world record holder for the 5000",
+              "categories": [
+                "athlete",
+                "middle_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bomet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Faith_Kipyegon",
+              "interestingFacts": []
+            },
+            {
+              "id": "alan-turing",
+              "name": "Alan Turing",
+              "birthYear": 1912,
+              "deathYear": 1954,
+              "description": "English mathematician and computer scientist, widely considered the father of theoretical computer science",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alan_Turing",
+              "interestingFacts": [
+                "He cracked the Enigma code during WWII, helping shorten the war significantly",
+                "He was chemically castrated for being homosexual and died of cyanide poisoning at 41"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "queen-mary-i-of-scotland",
+              "name": "Queen Mary I of Scotland",
+              "birthYear": 1542,
+              "deathYear": 1587,
+              "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Linlithgow Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+              "interestingFacts": []
+            },
+            {
+              "id": "jacob-zuma",
+              "name": "Jacob_Zuma",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+              "categories": [
+                "politician",
+                "statesman",
+                "South_African_politics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkandla",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "ayi-kwei-armah",
+            "name": "Ayi_Kwei_Armah",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sekondi-Takoradi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "emily-dickinson",
+          "bismillah-khan",
+          "ayi-kwei-armah",
+          "bill-bryson",
+          "faith-kipyegon",
+          "alan-turing",
+          "queen-mary-i-of-scotland",
+          "jacob-zuma"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dennis-ritchie",
+          "name": "Dennis Ritchie",
+          "birthYear": 1941,
+          "deathYear": 2011,
+          "description": "Dennis MacAlistair Ritchie was an American computer scientist. He created, together with long-time colleague Ken Thompson, the Unix operating system, C programming language, and B programming",
+          "categories": [
+            "computer_scientist",
+            "programmer",
+            "Unix"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Bronxville",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jennifer-doudna",
+            "name": "Jennifer Doudna",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+            "categories": [
+              "biochemist",
+              "geneticist",
+              "CRISPR",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-eliot",
+            "name": "George Eliot",
+            "birthYear": 1819,
+            "deathYear": 1880,
+            "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nuneaton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+            "interestingFacts": []
+          },
+          {
+            "id": "ivan-pavlov",
+            "name": "Ivan Pavlov",
+            "birthYear": 1849,
+            "deathYear": 1936,
+            "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+            "categories": [
+              "scientist",
+              "physiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ryazan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jennifer-doudna",
+              "name": "Jennifer Doudna",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+              "categories": [
+                "biochemist",
+                "geneticist",
+                "CRISPR",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Washington, D.C.",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 47
+          },
+          {
+            "person": {
+              "id": "george-eliot",
+              "name": "George Eliot",
+              "birthYear": 1819,
+              "deathYear": 1880,
+              "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+              "categories": [
+                "novelist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nuneaton",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "ivan-pavlov",
+              "name": "Ivan Pavlov",
+              "birthYear": 1849,
+              "deathYear": 1936,
+              "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+              "categories": [
+                "scientist",
+                "physiologist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ryazan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dennis-ritchie",
+          "jennifer-doudna",
+          "george-eliot",
+          "ivan-pavlov"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "christopher-nolan",
+          "name": "Christopher Nolan",
+          "birthYear": 1970,
+          "deathYear": null,
+          "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+          "categories": [
+            "film_director",
+            "screenwriter",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          },
+          {
+            "id": "toni-morrison",
+            "name": "Toni Morrison",
+            "birthYear": 1931,
+            "deathYear": 2019,
+            "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+            "categories": [
+              "writer",
+              "novelist",
+              "editor",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lorain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "toni-morrison",
+              "name": "Toni Morrison",
+              "birthYear": 1931,
+              "deathYear": 2019,
+              "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+              "categories": [
+                "writer",
+                "novelist",
+                "editor",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lorain",
+              "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 49
+          },
+          {
+            "person": {
+              "id": "bessie-coleman",
+              "name": "Bessie Coleman",
+              "birthYear": 1892,
+              "deathYear": 1926,
+              "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+              "categories": [
+                "aviator",
+                "explorer",
+                "pioneer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "michelangelo",
+              "name": "Michelangelo",
+              "birthYear": 1475,
+              "deathYear": 1564,
+              "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Caprese, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+              "interestingFacts": [
+                "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+                "He wrote a poem complaining about the neck pain from painting the ceiling"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "christopher-nolan",
+          "bessie-coleman",
+          "michelangelo",
+          "toni-morrison"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "bob-hope",
+            "name": "Bob Hope",
+            "birthYear": 1903,
+            "deathYear": 2003,
+            "description": "Lester Townes \"Bob\" Hope was a British-born American comedian, actor, entertainer and producer with a career that spanned nearly 80 years and achievements in vaudeville, network radio, television,",
+            "categories": [
+              "comedian",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q2057625",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Hope",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "samori-ture",
+            "name": "Samori_Ture",
+            "birthYear": 1830,
+            "deathYear": 1900,
+            "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+            "categories": [
+              "military_leader",
+              "anti_colonial_leader",
+              "West_African_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manyambaladugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-ferdinand-ii",
+            "name": "King Ferdinand II",
+            "birthYear": 1452,
+            "deathYear": 1516,
+            "description": "Ferdinand II was King of Aragon from 1479 until his death in 1516. As the husband and co-ruler of Queen Isabella I of Castile, he was also King of Castile from 1475 to 1504.",
+            "categories": [
+              "monarch",
+              "king",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palacio de los Sada",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-ferdinand-ii",
+            "name": "King Ferdinand II",
+            "birthYear": 1452,
+            "deathYear": 1516,
+            "description": "Ferdinand II was King of Aragon from 1479 until his death in 1516. As the husband and co-ruler of Queen Isabella I of Castile, he was also King of Castile from 1475 to 1504.",
+            "categories": [
+              "monarch",
+              "king",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palacio de los Sada",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon",
+            "interestingFacts": []
+          },
+          {
+            "id": "samori-ture",
+            "name": "Samori_Ture",
+            "birthYear": 1830,
+            "deathYear": 1900,
+            "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+            "categories": [
+              "military_leader",
+              "anti_colonial_leader",
+              "West_African_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manyambaladugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "bob-hope",
+            "name": "Bob Hope",
+            "birthYear": 1903,
+            "deathYear": 2003,
+            "description": "Lester Townes \"Bob\" Hope was a British-born American comedian, actor, entertainer and producer with a career that spanned nearly 80 years and achievements in vaudeville, network radio, television,",
+            "categories": [
+              "comedian",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q2057625",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Hope",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-ferdinand-ii",
+          "samori-ture",
+          "georgia-o-keeffe",
+          "bob-hope"
+        ]
+      },
+      "correctAnswer": [
+        "king-ferdinand-ii",
+        "samori-ture",
+        "georgia-o-keeffe",
+        "bob-hope"
+      ]
+    }
+  ]
+}

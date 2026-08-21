@@ -1,0 +1,854 @@
+{
+  "puzzle_id": "2026-09-06",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "euclid",
+              "name": "Euclid",
+              "birthYear": -325,
+              "deathYear": -265,
+              "description": "Greek mathematician often referred to as the father of geometry, author of Elements",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Euclid",
+              "interestingFacts": [
+                "His Elements was used as a mathematics textbook for over 2,000 years",
+                "When asked if there was a shorter way to learn geometry, he reportedly said 'There is no royal road'"
+              ]
+            },
+            {
+              "id": "robin-williams",
+              "name": "Robin Williams",
+              "birthYear": 1951,
+              "deathYear": 2014,
+              "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+              "categories": [
+                "actor",
+                "comedian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chicago",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "william-blake",
+              "name": "William Blake",
+              "birthYear": 1757,
+              "deathYear": 1827,
+              "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+              "categories": [
+                "poet",
+                "artist",
+                "engraver"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+              "interestingFacts": []
+            },
+            {
+              "id": "fei-fei-li",
+              "name": "Fei-Fei Li",
+              "birthYear": 1976,
+              "deathYear": null,
+              "description": "Fei-Fei Li is a Chinese-born American computer scientist best known for establishing ImageNet, the dataset that enabled rapid advances in computer vision in the 2010s.",
+              "categories": [
+                "computer_scientist",
+                "artificial_intelligence",
+                "researcher"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mohamed-salah",
+              "name": "Mohamed_Salah",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Egypt"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nagrig",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+              "interestingFacts": []
+            },
+            {
+              "id": "frank-sinatra",
+              "name": "Frank Sinatra",
+              "birthYear": 1915,
+              "deathYear": 1998,
+              "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+              "categories": [
+                "singer",
+                "actor",
+                "entertainer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hoboken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "shah-jahan",
+              "name": "Shah Jahan",
+              "birthYear": 1592,
+              "deathYear": 1666,
+              "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Mughal_Empire",
+                "patron_of_architecture"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lahore Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+              "interestingFacts": []
+            },
+            {
+              "id": "alvar-nunez-cabeza-de-vaca",
+              "name": "Álvar Núñez Cabeza de Vaca",
+              "birthYear": 1485,
+              "deathYear": 1559,
+              "description": "Álvar Núñez Cabeza de Vaca was a Spanish explorer of the New World, and one of four survivors of the 1527 Narváez expedition.",
+              "categories": [
+                "explorer",
+                "writer",
+                "conquistador"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jerez de la Frontera",
+              "wikipedia": "https://en.wikipedia.org/wiki/Álvar_Núñez_Cabeza_de_Vaca",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "mohamed-salah",
+            "name": "Mohamed_Salah",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+            "categories": [
+              "footballer",
+              "athlete",
+              "Egypt"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagrig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+            "interestingFacts": []
+          },
+          {
+            "id": "frank-sinatra",
+            "name": "Frank Sinatra",
+            "birthYear": 1915,
+            "deathYear": 1998,
+            "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+            "categories": [
+              "singer",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hoboken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "euclid",
+          "robin-williams",
+          "william-blake",
+          "fei-fei-li",
+          "mohamed-salah",
+          "frank-sinatra",
+          "shah-jahan",
+          "alvar-nunez-cabeza-de-vaca"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "nefertiti",
+            "name": "Nefertiti",
+            "birthYear": -1370,
+            "deathYear": -1330,
+            "description": "Queen of Egypt and wife of Pharaoh Akhenaten, famous for her painted sandstone bust",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nefertiti",
+            "interestingFacts": [
+              "Her bust is one of the most copied works of ancient Egypt",
+              "She may have ruled as pharaoh under a different name after Akhenaten's death"
+            ]
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-rajagopalachari",
+            "name": "C. Rajagopalachari",
+            "birthYear": 1878,
+            "deathYear": 1972,
+            "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+            "categories": [
+              "politician",
+              "statesman",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Thorapalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+            "interestingFacts": []
+          },
+          {
+            "id": "max-planck",
+            "name": "Max Planck",
+            "birthYear": 1858,
+            "deathYear": 1947,
+            "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kiel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "nefertiti",
+          "name": "Nefertiti",
+          "birthYear": -1370,
+          "deathYear": -1330,
+          "description": "Queen of Egypt and wife of Pharaoh Akhenaten, famous for her painted sandstone bust",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Ancient Egypt",
+          "difficulty": "medium",
+          "birthPlace": "Thebes, Egypt",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nefertiti",
+          "interestingFacts": [
+            "Her bust is one of the most copied works of ancient Egypt",
+            "She may have ruled as pharaoh under a different name after Akhenaten's death"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "max-planck",
+            "name": "Max Planck",
+            "birthYear": 1858,
+            "deathYear": 1947,
+            "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kiel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-rajagopalachari",
+            "name": "C. Rajagopalachari",
+            "birthYear": 1878,
+            "deathYear": 1972,
+            "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+            "categories": [
+              "politician",
+              "statesman",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Thorapalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+            "interestingFacts": []
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1873,
+        "usedPeopleIds": [
+          "nefertiti",
+          "igor-stravinsky",
+          "c-rajagopalachari",
+          "max-planck"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "frederick-the-great",
+          "name": "Frederick the Great",
+          "birthYear": 1712,
+          "deathYear": 1786,
+          "description": "Frederick II was the monarch of Prussia from 1740 until his death in 1786. He was the last Hohenzollern monarch titled King in Prussia, declaring himself King of Prussia after annexing Royal Prussia",
+          "categories": [
+            "king",
+            "monarch",
+            "military_leader",
+            "reformer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Berlin",
+          "wikipedia": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "carl-linnaeus",
+            "name": "Carl Linnaeus",
+            "birthYear": 1707,
+            "deathYear": 1778,
+            "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+            "categories": [
+              "botanist",
+              "zoologist",
+              "taxonomy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Råshult",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+            "interestingFacts": []
+          },
+          {
+            "id": "rafael-nadal",
+            "name": "Rafael Nadal",
+            "birthYear": 1986,
+            "deathYear": null,
+            "description": "Excmo. Sr. D. Rafael \"Rafa\" Nadal Parera, 1st Marquess of Llevant de Mallorca is a Spanish former professional tennis player. He was ranked as the world No.",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Spanish_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manacor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+            "interestingFacts": []
+          },
+          {
+            "id": "ram-manohar-lohia",
+            "name": "Ram Manohar Lohia",
+            "birthYear": 1910,
+            "deathYear": 1967,
+            "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+            "categories": [
+              "politician",
+              "socialist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Akbarpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "carl-linnaeus",
+              "name": "Carl Linnaeus",
+              "birthYear": 1707,
+              "deathYear": 1778,
+              "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+              "categories": [
+                "botanist",
+                "zoologist",
+                "taxonomy"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Råshult",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "ram-manohar-lohia",
+              "name": "Ram Manohar Lohia",
+              "birthYear": 1910,
+              "deathYear": 1967,
+              "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+              "categories": [
+                "politician",
+                "socialist",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Akbarpur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 198
+          },
+          {
+            "person": {
+              "id": "rafael-nadal",
+              "name": "Rafael Nadal",
+              "birthYear": 1986,
+              "deathYear": null,
+              "description": "Excmo. Sr. D. Rafael \"Rafa\" Nadal Parera, 1st Marquess of Llevant de Mallorca is a Spanish former professional tennis player. He was ranked as the world No.",
+              "categories": [
+                "athlete",
+                "tennis",
+                "Spanish_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manacor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 274
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "carl-linnaeus",
+          "name": "Carl Linnaeus",
+          "birthYear": 1707,
+          "deathYear": 1778,
+          "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+          "categories": [
+            "botanist",
+            "zoologist",
+            "taxonomy"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Råshult",
+          "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "frederick-the-great",
+          "carl-linnaeus",
+          "rafael-nadal",
+          "ram-manohar-lohia"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "marcel-proust",
+          "name": "Marcel Proust",
+          "birthYear": 1871,
+          "deathYear": 1922,
+          "description": "Valentin Louis Georges Eugène Marcel Proust was a French novelist, literary critic, and essayist best known for his novel À la recherche du temps perdu, which was published in seven volumes between",
+          "categories": [
+            "writer",
+            "novelist",
+            "French_literature",
+            "modernism"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "16th arrondissement of Paris",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marcel_Proust",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "david-grann",
+            "name": "David Grann",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "David Elliot Grann is an American journalist, a staff writer for The New Yorker, and author.",
+            "categories": [
+              "writer",
+              "journalist",
+              "explorer",
+              "historian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Grann",
+            "interestingFacts": []
+          },
+          {
+            "id": "buddha",
+            "name": "Siddhartha Gautama (Buddha)",
+            "birthYear": -563,
+            "deathYear": -483,
+            "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+            "categories": [
+              "Religious Leaders",
+              "Philosophers"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Lumbini, Nepal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+            "interestingFacts": [
+              "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+              "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+            ]
+          },
+          {
+            "id": "werner-heisenberg",
+            "name": "Werner Heisenberg",
+            "birthYear": 1901,
+            "deathYear": 1976,
+            "description": "Werner Karl Heisenberg was a German theoretical physicist, one of the main pioneers of the theory of quantum mechanics and a principal scientist in the German nuclear program during World War II.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Würzburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "werner-heisenberg",
+              "name": "Werner Heisenberg",
+              "birthYear": 1901,
+              "deathYear": 1976,
+              "description": "Werner Karl Heisenberg was a German theoretical physicist, one of the main pioneers of the theory of quantum mechanics and a principal scientist in the German nuclear program during World War II.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_mechanics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Würzburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 21
+          },
+          {
+            "person": {
+              "id": "david-grann",
+              "name": "David Grann",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "David Elliot Grann is an American journalist, a staff writer for The New Yorker, and author.",
+              "categories": [
+                "writer",
+                "journalist",
+                "explorer",
+                "historian"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Grann",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "buddha",
+              "name": "Siddhartha Gautama (Buddha)",
+              "birthYear": -563,
+              "deathYear": -483,
+              "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+              "categories": [
+                "Religious Leaders",
+                "Philosophers"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini, Nepal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": [
+                "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+                "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "marcel-proust",
+          "david-grann",
+          "buddha",
+          "werner-heisenberg"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "junko-tabei",
+            "name": "Junko Tabei",
+            "birthYear": 1939,
+            "deathYear": 2016,
+            "description": "Junko Tabei  was a Japanese mountaineer, author and teacher. She was the first woman to reach the summit of Mount Everest and ascend the Seven Summits, climbing the highest peak on every continent.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Miharu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Junko_Tabei",
+            "interestingFacts": []
+          },
+          {
+            "id": "christopher-columbus",
+            "name": "Christopher Columbus",
+            "birthYear": 1451,
+            "deathYear": 1506,
+            "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Genoa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+            "interestingFacts": [
+              "He never set foot on mainland North America and died believing he had reached Asia",
+              "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+            ]
+          },
+          {
+            "id": "horatio-nelson",
+            "name": "Horatio Nelson",
+            "birthYear": 1758,
+            "deathYear": 1805,
+            "description": "Vice-Admiral of the White Horatio Nelson, 1st Viscount Nelson, 1st Duke of Bronte was a British Royal Navy officer whose leadership, grasp of strategy, and unconventional tactics led to multiple",
+            "categories": [
+              "naval_officer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burnham Thorpe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Horatio_Nelson,_1st_Viscount_Nelson",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "christopher-columbus",
+            "name": "Christopher Columbus",
+            "birthYear": 1451,
+            "deathYear": 1506,
+            "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Genoa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+            "interestingFacts": [
+              "He never set foot on mainland North America and died believing he had reached Asia",
+              "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+            ]
+          },
+          {
+            "id": "horatio-nelson",
+            "name": "Horatio Nelson",
+            "birthYear": 1758,
+            "deathYear": 1805,
+            "description": "Vice-Admiral of the White Horatio Nelson, 1st Viscount Nelson, 1st Duke of Bronte was a British Royal Navy officer whose leadership, grasp of strategy, and unconventional tactics led to multiple",
+            "categories": [
+              "naval_officer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burnham Thorpe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Horatio_Nelson,_1st_Viscount_Nelson",
+            "interestingFacts": []
+          },
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "junko-tabei",
+            "name": "Junko Tabei",
+            "birthYear": 1939,
+            "deathYear": 2016,
+            "description": "Junko Tabei  was a Japanese mountaineer, author and teacher. She was the first woman to reach the summit of Mount Everest and ascend the Seven Summits, climbing the highest peak on every continent.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Miharu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Junko_Tabei",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "junko-tabei",
+          "christopher-columbus",
+          "percy-fawcett",
+          "horatio-nelson"
+        ]
+      },
+      "correctAnswer": [
+        "christopher-columbus",
+        "horatio-nelson",
+        "percy-fawcett",
+        "junko-tabei"
+      ]
+    }
+  ]
+}

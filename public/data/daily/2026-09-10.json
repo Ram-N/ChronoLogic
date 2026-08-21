@@ -1,0 +1,736 @@
+{
+  "puzzle_id": "2026-09-10",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "archduke-franz-ferdinand",
+            "name": "Archduke Franz Ferdinand",
+            "birthYear": 1863,
+            "deathYear": 1914,
+            "description": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.",
+            "categories": [
+              "royalty",
+              "Austrian_history",
+              "World_War_I"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Graz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "b-r-ambedkar",
+            "name": "B. R. Ambedkar",
+            "birthYear": 1891,
+            "deathYear": 1956,
+            "description": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "lawyer",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dr. Ambedkar Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "tamerlane",
+            "name": "Tamerlane",
+            "birthYear": 1336,
+            "deathYear": 1405,
+            "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+            "categories": [
+              "conqueror",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shahrisabz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "tamerlane",
+          "name": "Tamerlane",
+          "birthYear": 1336,
+          "deathYear": 1405,
+          "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+          "categories": [
+            "conqueror",
+            "military_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shahrisabz",
+          "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "archduke-franz-ferdinand",
+            "name": "Archduke Franz Ferdinand",
+            "birthYear": 1863,
+            "deathYear": 1914,
+            "description": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.",
+            "categories": [
+              "royalty",
+              "Austrian_history",
+              "World_War_I"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Graz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "b-r-ambedkar",
+            "name": "B. R. Ambedkar",
+            "birthYear": 1891,
+            "deathYear": 1956,
+            "description": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "lawyer",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dr. Ambedkar Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1885,
+        "usedPeopleIds": [
+          "archduke-franz-ferdinand",
+          "b-r-ambedkar",
+          "paul-dirac",
+          "tamerlane"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "hypatia",
+              "name": "Hypatia",
+              "birthYear": 360,
+              "deathYear": 415,
+              "description": "Alexandrian mathematician, astronomer, and philosopher, one of the first notable women in mathematics",
+              "categories": [
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "expert",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hypatia",
+              "interestingFacts": [
+                "She was murdered by a Christian mob, possibly for her pagan philosophical views",
+                "She edited Ptolemy's Almagest and Euclid's Elements"
+              ]
+            },
+            {
+              "id": "king-zog-i",
+              "name": "King Zog I",
+              "birthYear": 1895,
+              "deathYear": 1961,
+              "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+              "categories": [
+                "king",
+                "monarch",
+                "Albania"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burgajet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "martin-luther-king-jr",
+              "name": "Martin Luther King Jr.",
+              "birthYear": 1929,
+              "deathYear": 1968,
+              "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+              "categories": [
+                "civil_rights_leader",
+                "activist",
+                "minister",
+                "orator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+              "interestingFacts": []
+            },
+            {
+              "id": "george-mallory",
+              "name": "George Mallory",
+              "birthYear": 1886,
+              "deathYear": 1924,
+              "description": "George Herbert Leigh-Mallory was an English mountaineer who participated in the first three British Mount Everest expeditions from the early to mid-1920s.",
+              "categories": [
+                "mountaineer",
+                "explorer",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mobberley",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Mallory",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "stephen-king",
+              "name": "Stephen King",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Stephen Edwin King is an American author. Dubbed the \"King of Horror\", he is widely known for his horror fiction and has also explored other genres, among them suspense, crime, science-fiction,",
+              "categories": [
+                "writer",
+                "novelist",
+                "screenwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Portland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephen_King",
+              "interestingFacts": []
+            },
+            {
+              "id": "miles-davis",
+              "name": "Miles Davis",
+              "birthYear": 1926,
+              "deathYear": 1991,
+              "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+              "categories": [
+                "musician",
+                "trumpeter",
+                "jazz_pioneer",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "novak-djokovic",
+              "name": "Novak Djokovic",
+              "birthYear": 1987,
+              "deathYear": null,
+              "description": "Novak Djokovic is a Serbian professional tennis player. He has been ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for a record 428 weeks, finished as the",
+              "categories": [
+                "athlete",
+                "tennis",
+                "Serbian_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Belgrade",
+              "wikipedia": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+              "interestingFacts": []
+            },
+            {
+              "id": "isabella-bird",
+              "name": "Isabella Bird",
+              "birthYear": 1831,
+              "deathYear": 1904,
+              "description": "Isabella Lucy Bishop  was an English explorer, writer, photographer and naturalist. Alongside fellow Englishwoman Fanny Jane Butler, she founded the John Bishop Memorial Hospital in Srinagar in",
+              "categories": [
+                "explorer",
+                "traveler",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Boroughbridge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Isabella_Bird",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "stephen-king",
+            "name": "Stephen King",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Stephen Edwin King is an American author. Dubbed the \"King of Horror\", he is widely known for his horror fiction and has also explored other genres, among them suspense, crime, science-fiction,",
+            "categories": [
+              "writer",
+              "novelist",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Portland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_King",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "hypatia",
+          "king-zog-i",
+          "martin-luther-king-jr",
+          "george-mallory",
+          "stephen-king",
+          "miles-davis",
+          "novak-djokovic",
+          "isabella-bird"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bruce-springsteen",
+          "name": "Bruce Springsteen",
+          "birthYear": 1949,
+          "deathYear": null,
+          "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+          "categories": [
+            "singer",
+            "songwriter",
+            "musician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Long Branch",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sarojini-naidu",
+            "name": "Sarojini Naidu",
+            "birthYear": 1879,
+            "deathYear": 1949,
+            "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+            "categories": [
+              "poet",
+              "politician",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-peel",
+            "name": "Robert Peel",
+            "birthYear": 1788,
+            "deathYear": 1850,
+            "description": "Sir Robert Peel, 2nd Baronet, was a British Conservative statesman who twice was British Prime Minister, and simultaneously was Chancellor of the Exchequer (1834–1835).",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ramsbottom",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Peel",
+            "interestingFacts": []
+          },
+          {
+            "id": "nursultan-nazarbayev",
+            "name": "Nursultan Nazarbayev",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shamalgan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nursultan-nazarbayev",
+              "name": "Nursultan Nazarbayev",
+              "birthYear": 1940,
+              "deathYear": null,
+              "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+              "categories": [
+                "politician",
+                "president",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Shamalgan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 9
+          },
+          {
+            "person": {
+              "id": "sarojini-naidu",
+              "name": "Sarojini Naidu",
+              "birthYear": 1879,
+              "deathYear": 1949,
+              "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+              "categories": [
+                "poet",
+                "politician",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hyderabad",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 70
+          },
+          {
+            "person": {
+              "id": "robert-peel",
+              "name": "Robert Peel",
+              "birthYear": 1788,
+              "deathYear": 1850,
+              "description": "Sir Robert Peel, 2nd Baronet, was a British Conservative statesman who twice was British Prime Minister, and simultaneously was Chancellor of the Exchequer (1834–1835).",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ramsbottom",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Peel",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 161
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "nursultan-nazarbayev",
+          "name": "Nursultan Nazarbayev",
+          "birthYear": 1940,
+          "deathYear": null,
+          "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+          "categories": [
+            "politician",
+            "president",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Shamalgan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "bruce-springsteen",
+          "sarojini-naidu",
+          "robert-peel",
+          "nursultan-nazarbayev"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "wright-brothers",
+          "name": "Wilbur Wright",
+          "birthYear": 1867,
+          "deathYear": 1912,
+          "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+          "categories": [
+            "Inventors"
+          ],
+          "region": "Americas",
+          "difficulty": "easy",
+          "birthPlace": "Millville, Indiana, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+          "interestingFacts": [
+            "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+            "Neither brother ever married — they devoted their lives to aviation"
+          ]
+        },
+        "options": [
+          {
+            "id": "bertolt-brecht",
+            "name": "Bertolt Brecht",
+            "birthYear": 1898,
+            "deathYear": 1956,
+            "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+            "categories": [
+              "playwright",
+              "poet",
+              "theater_director"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Augsburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+            "interestingFacts": []
+          },
+          {
+            "id": "ernest-rutherford",
+            "name": "Ernest Rutherford",
+            "birthYear": 1871,
+            "deathYear": 1937,
+            "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+            "categories": [
+              "physicist",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Spring Grove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+            "interestingFacts": []
+          },
+          {
+            "id": "antoine-lavoisier",
+            "name": "Antoine Lavoisier",
+            "birthYear": 1743,
+            "deathYear": 1794,
+            "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+            "categories": [
+              "chemist",
+              "scientist",
+              "father_of_modern_chemistry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ernest-rutherford",
+              "name": "Ernest Rutherford",
+              "birthYear": 1871,
+              "deathYear": 1937,
+              "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+              "categories": [
+                "physicist",
+                "chemist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Spring Grove",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 41
+          },
+          {
+            "person": {
+              "id": "bertolt-brecht",
+              "name": "Bertolt Brecht",
+              "birthYear": 1898,
+              "deathYear": 1956,
+              "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+              "categories": [
+                "playwright",
+                "poet",
+                "theater_director"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Augsburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 14
+          },
+          {
+            "person": {
+              "id": "antoine-lavoisier",
+              "name": "Antoine Lavoisier",
+              "birthYear": 1743,
+              "deathYear": 1794,
+              "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+              "categories": [
+                "chemist",
+                "scientist",
+                "father_of_modern_chemistry"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "wright-brothers",
+          "bertolt-brecht",
+          "ernest-rutherford",
+          "antoine-lavoisier"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "walt-disney",
+          "name": "Walt Disney",
+          "birthYear": 1901,
+          "deathYear": 1966,
+          "description": "Walter Elias Disney was an American animator, film producer, voice actor, and entrepreneur. A pioneer of the American animation industry, he introduced several developments in the production of",
+          "categories": [
+            "animator",
+            "entrepreneur",
+            "film_producer",
+            "businessman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chicago",
+          "wikipedia": "https://en.wikipedia.org/wiki/Walt_Disney",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "russian-revolution",
+          "name": "Russian Revolution",
+          "startYear": 1917,
+          "endYear": 1923,
+          "description": "Revolution that overthrew the Russian monarchy and established the Soviet Union",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 16,
+        "ageOptions": [
+          31,
+          16,
+          24,
+          8
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "walt-disney"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}
