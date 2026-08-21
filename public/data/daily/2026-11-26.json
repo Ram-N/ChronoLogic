@@ -1,0 +1,747 @@
+{
+  "puzzle_id": "2026-11-26",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "wilfred-thesiger",
+            "name": "Wilfred Thesiger",
+            "birthYear": 1910,
+            "deathYear": 2003,
+            "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Addis Ababa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+            "interestingFacts": []
+          },
+          {
+            "id": "mirabai",
+            "name": "Mirabai",
+            "birthYear": 1498,
+            "deathYear": 1546,
+            "description": "Meera, better known as Mirabai, and venerated as Sant Meerabai, was a 16th-century Hindu mystic poet and devotee of Krishna.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Merta City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mirabai",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-ii-of-russia",
+            "name": "Alexander II of Russia",
+            "birthYear": 1818,
+            "deathYear": 1881,
+            "description": "Alexander II was Emperor of Russia, King of Poland, and Grand Duke of Finland from 2 March 1855 until his assassination on 13 March 1881.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Small Nicholas Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_II_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "yaroslav-the-wise",
+            "name": "Yaroslav the Wise",
+            "birthYear": 978,
+            "deathYear": 1054,
+            "description": "Yaroslav I Vladimirovich, better known as Yaroslav the Wise, was Grand Prince of Kiev from 1019 until his death in 1054.",
+            "categories": [
+              "prince",
+              "monarch",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "yaroslav-the-wise",
+            "name": "Yaroslav the Wise",
+            "birthYear": 978,
+            "deathYear": 1054,
+            "description": "Yaroslav I Vladimirovich, better known as Yaroslav the Wise, was Grand Prince of Kiev from 1019 until his death in 1054.",
+            "categories": [
+              "prince",
+              "monarch",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise",
+            "interestingFacts": []
+          },
+          {
+            "id": "mirabai",
+            "name": "Mirabai",
+            "birthYear": 1498,
+            "deathYear": 1546,
+            "description": "Meera, better known as Mirabai, and venerated as Sant Meerabai, was a 16th-century Hindu mystic poet and devotee of Krishna.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Merta City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mirabai",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-ii-of-russia",
+            "name": "Alexander II of Russia",
+            "birthYear": 1818,
+            "deathYear": 1881,
+            "description": "Alexander II was Emperor of Russia, King of Poland, and Grand Duke of Finland from 2 March 1855 until his assassination on 13 March 1881.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Small Nicholas Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_II_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilfred-thesiger",
+            "name": "Wilfred Thesiger",
+            "birthYear": 1910,
+            "deathYear": 2003,
+            "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Addis Ababa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "wilfred-thesiger",
+          "yaroslav-the-wise",
+          "mirabai",
+          "alexander-ii-of-russia"
+        ]
+      },
+      "correctAnswer": [
+        "yaroslav-the-wise",
+        "mirabai",
+        "alexander-ii-of-russia",
+        "wilfred-thesiger"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "john-coltrane",
+              "name": "John Coltrane",
+              "birthYear": 1926,
+              "deathYear": 1967,
+              "description": "John William Coltrane was an American jazz saxophonist, bandleader, and composer. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+              "categories": [
+                "jazz_musician",
+                "saxophonist",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hamlet",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Coltrane",
+              "interestingFacts": []
+            },
+            {
+              "id": "sun-tzu",
+              "name": "Sun Tzu",
+              "birthYear": -544,
+              "deathYear": -496,
+              "description": "Chinese military strategist and philosopher, author of The Art of War",
+              "categories": [
+                "Military Leaders",
+                "Philosophers"
+              ],
+              "region": "Ancient China",
+              "difficulty": "medium",
+              "birthPlace": "Qi, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sun_Tzu",
+              "interestingFacts": [
+                "The Art of War is still studied at military academies and business schools worldwide",
+                "Some historians debate whether he was a single real person or a composite figure"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "hatshepsut",
+              "name": "Hatshepsut",
+              "birthYear": -1507,
+              "deathYear": -1458,
+              "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Thebes, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+              "interestingFacts": [
+                "She wore a false beard and male clothing in official representations",
+                "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+              ]
+            },
+            {
+              "id": "alexander-von-humboldt",
+              "name": "Alexander von Humboldt",
+              "birthYear": 1769,
+              "deathYear": 1859,
+              "description": "Friedrich Wilhelm Heinrich Alexander von Humboldt was a German polymath, geographer, naturalist, explorer, and proponent of Romantic philosophy and science.",
+              "categories": [
+                "naturalist",
+                "explorer",
+                "geographer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Berlin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ali-farka-toure",
+              "name": "Ali_Farka_Touré",
+              "birthYear": 1939,
+              "deathYear": 2006,
+              "description": "Ali Ibrahim \"Ali Farka\" Touré was a Malian singer and multi-instrumentalist, and one of the African continent's most internationally renowned musicians.",
+              "categories": [
+                "musician",
+                "blues",
+                "guitarist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Timbuktu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ali_Farka_Toure",
+              "interestingFacts": []
+            },
+            {
+              "id": "lin-manuel-miranda",
+              "name": "Lin-Manuel Miranda",
+              "birthYear": 1980,
+              "deathYear": null,
+              "description": "Lin-Manuel Miranda is an American songwriter, actor, filmmaker, librettist, and producer. He created the Broadway musicals In the Heights and Hamilton, and the soundtracks for the animated films",
+              "categories": [
+                "composer",
+                "lyricist",
+                "actor",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "charles-darwin",
+              "name": "Charles Darwin",
+              "birthYear": 1809,
+              "deathYear": 1882,
+              "description": "English naturalist who formulated the theory of evolution by natural selection",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Shrewsbury, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charles_Darwin",
+              "interestingFacts": [
+                "He spent five years on HMS Beagle, but suffered from seasickness the entire voyage",
+                "He waited 20 years to publish his theory, afraid of the controversy it would cause"
+              ]
+            },
+            {
+              "id": "tim-berners-lee",
+              "name": "Tim Berners-Lee",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+              "categories": [
+                "computer_scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "ali-farka-toure",
+            "name": "Ali_Farka_Touré",
+            "birthYear": 1939,
+            "deathYear": 2006,
+            "description": "Ali Ibrahim \"Ali Farka\" Touré was a Malian singer and multi-instrumentalist, and one of the African continent's most internationally renowned musicians.",
+            "categories": [
+              "musician",
+              "blues",
+              "guitarist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Timbuktu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ali_Farka_Toure",
+            "interestingFacts": []
+          },
+          {
+            "id": "lin-manuel-miranda",
+            "name": "Lin-Manuel Miranda",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Lin-Manuel Miranda is an American songwriter, actor, filmmaker, librettist, and producer. He created the Broadway musicals In the Heights and Hamilton, and the soundtracks for the animated films",
+            "categories": [
+              "composer",
+              "lyricist",
+              "actor",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "john-coltrane",
+          "sun-tzu",
+          "hatshepsut",
+          "alexander-von-humboldt",
+          "ali-farka-toure",
+          "lin-manuel-miranda",
+          "charles-darwin",
+          "tim-berners-lee"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "kanshi-ram",
+          "name": "Kanshi Ram",
+          "birthYear": 1934,
+          "deathYear": 2006,
+          "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+          "categories": [
+            "politician",
+            "social_reformer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Rupnagar district",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-hussein-of-jordan",
+            "name": "King Hussein of Jordan",
+            "birthYear": 1935,
+            "deathYear": 1999,
+            "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Jordan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amman",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+            "interestingFacts": []
+          },
+          {
+            "id": "napoleon-bonaparte",
+            "name": "Napoleon Bonaparte",
+            "birthYear": 1769,
+            "deathYear": 1821,
+            "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ajaccio, Corsica",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+            "interestingFacts": [
+              "He was actually average height for his era — the myth of his shortness came from British propaganda",
+              "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+            ]
+          },
+          {
+            "id": "rihanna",
+            "name": "Rihanna",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Robyn Rihanna Fenty is a Barbadian singer, songwriter, businesswoman, and actress. An influential figure in popular culture, she is known for her multifaceted career, artistic reinventions, and",
+            "categories": [
+              "singer",
+              "songwriter",
+              "businesswoman",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint Michael",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rihanna",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-hussein-of-jordan",
+              "name": "King Hussein of Jordan",
+              "birthYear": 1935,
+              "deathYear": 1999,
+              "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Jordan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amman",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 1
+          },
+          {
+            "person": {
+              "id": "rihanna",
+              "name": "Rihanna",
+              "birthYear": 1988,
+              "deathYear": null,
+              "description": "Robyn Rihanna Fenty is a Barbadian singer, songwriter, businesswoman, and actress. An influential figure in popular culture, she is known for her multifaceted career, artistic reinventions, and",
+              "categories": [
+                "singer",
+                "songwriter",
+                "businesswoman",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saint Michael",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rihanna",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 54
+          },
+          {
+            "person": {
+              "id": "napoleon-bonaparte",
+              "name": "Napoleon Bonaparte",
+              "birthYear": 1769,
+              "deathYear": 1821,
+              "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ajaccio, Corsica",
+              "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+              "interestingFacts": [
+                "He was actually average height for his era — the myth of his shortness came from British propaganda",
+                "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 165
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "king-hussein-of-jordan",
+          "name": "King Hussein of Jordan",
+          "birthYear": 1935,
+          "deathYear": 1999,
+          "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+          "categories": [
+            "king",
+            "monarch",
+            "statesman",
+            "Jordan"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Amman",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "kanshi-ram",
+          "king-hussein-of-jordan",
+          "napoleon-bonaparte",
+          "rihanna"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "subhas-chandra-bose",
+          "name": "Subhas Chandra Bose",
+          "birthYear": 1897,
+          "deathYear": 1945,
+          "description": "Subhas Chandra Bose was an Indian anti-colonial nationalist whose defiance of British authority in India made him a hero among many Indians, but his wartime alliances with Nazi Germany and the Empire",
+          "categories": [
+            "military",
+            "independence_leader",
+            "politician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Cuttack",
+          "wikipedia": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          },
+          {
+            "id": "dhyan-chand",
+            "name": "Dhyan Chand",
+            "birthYear": 1905,
+            "deathYear": 1979,
+            "description": "Major Dhyan Chand was an Indian field hockey player. He is widely regarded as the greatest field hockey player in history.",
+            "categories": [
+              "hockey_player",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+            "interestingFacts": []
+          },
+          {
+            "id": "samori-ture",
+            "name": "Samori_Ture",
+            "birthYear": 1830,
+            "deathYear": 1900,
+            "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+            "categories": [
+              "military_leader",
+              "anti_colonial_leader",
+              "West_African_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manyambaladugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dhyan-chand",
+              "name": "Dhyan Chand",
+              "birthYear": 1905,
+              "deathYear": 1979,
+              "description": "Major Dhyan Chand was an Indian field hockey player. He is widely regarded as the greatest field hockey player in history.",
+              "categories": [
+                "hockey_player",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 40
+          },
+          {
+            "person": {
+              "id": "samori-ture",
+              "name": "Samori_Ture",
+              "birthYear": 1830,
+              "deathYear": 1900,
+              "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+              "categories": [
+                "military_leader",
+                "anti_colonial_leader",
+                "West_African_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manyambaladugu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 3
+          },
+          {
+            "person": {
+              "id": "kublai-khan",
+              "name": "Kublai Khan",
+              "birthYear": 1215,
+              "deathYear": 1294,
+              "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Mongolia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+              "interestingFacts": [
+                "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+                "He hosted Marco Polo at his court for 17 years"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "subhas-chandra-bose",
+          "kublai-khan",
+          "dhyan-chand",
+          "samori-ture"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "angelique-kidjo",
+          "name": "Angélique_Kidjo",
+          "birthYear": 1960,
+          "deathYear": null,
+          "description": "Angélique Kpasseloko Hinto Hounsinou Kandjo Manta Zogbin Kidjo is a French-Beninese musician, actress, and activist. Kidjo has won five Grammy Awards and a Polar Music Prize.",
+          "categories": [
+            "singer",
+            "musician",
+            "activist",
+            "Grammy_winner"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Ouidah",
+          "wikipedia": "https://en.wikipedia.org/wiki/Angélique_Kidjo",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "iranian-revolution",
+          "name": "Iranian Revolution",
+          "startYear": 1978,
+          "endYear": 1979,
+          "description": "Revolution that overthrew the Shah and established an Islamic republic",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Middle East"
+        },
+        "correctAge": 18,
+        "ageOptions": [
+          33,
+          9,
+          27,
+          18
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "angelique-kidjo"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

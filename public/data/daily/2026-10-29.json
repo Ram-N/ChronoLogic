@@ -1,0 +1,765 @@
+{
+  "puzzle_id": "2026-10-29",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "roger-federer",
+              "name": "Roger Federer",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Roger Federer is a Swiss former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 310 weeks, including a record 237",
+              "categories": [
+                "athlete",
+                "tennis",
+                "Swiss_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Basel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Roger_Federer",
+              "interestingFacts": []
+            },
+            {
+              "id": "alexander-i-of-russia",
+              "name": "Alexander I of Russia",
+              "birthYear": 1777,
+              "deathYear": 1825,
+              "description": "Alexander I of Russia, nicknamed \"the Blessed\", was Emperor of Russia from 1801, the first King of Congress Poland from 1815, and the Grand Duke of Finland from 1809 to his death in 1825.",
+              "categories": [
+                "tsar",
+                "monarch",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Saint Petersburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-richard-ii",
+              "name": "King Richard II",
+              "birthYear": 1367,
+              "deathYear": 1400,
+              "description": "Richard II, also known as Richard of Bordeaux, was King of England from 1377 until he was deposed in 1399. He was the son of Edward the Black Prince and Joan of Kent.",
+              "categories": [
+                "monarch",
+                "king",
+                "Plantagenet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bordeaux",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "anton-chekhov",
+              "name": "Anton Chekhov",
+              "birthYear": 1860,
+              "deathYear": 1904,
+              "description": "Anton Pavlovich Chekhov was a Russian playwright and short story writer. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best",
+              "categories": [
+                "writer",
+                "playwright",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Taganrog",
+              "wikipedia": "https://en.wikipedia.org/wiki/Anton_Chekhov",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "john-steinbeck",
+              "name": "John Steinbeck",
+              "birthYear": 1902,
+              "deathYear": 1968,
+              "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Salinas",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+              "interestingFacts": []
+            },
+            {
+              "id": "margaret-thatcher",
+              "name": "Margaret Thatcher",
+              "birthYear": 1925,
+              "deathYear": 2013,
+              "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "stateswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Grantham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "euclid",
+              "name": "Euclid",
+              "birthYear": -325,
+              "deathYear": -265,
+              "description": "Greek mathematician often referred to as the father of geometry, author of Elements",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Euclid",
+              "interestingFacts": [
+                "His Elements was used as a mathematics textbook for over 2,000 years",
+                "When asked if there was a shorter way to learn geometry, he reportedly said 'There is no royal road'"
+              ]
+            },
+            {
+              "id": "tony-elumelu",
+              "name": "Tony_Elumelu",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Anthony Onyemaechi Elumelu is a Nigerian economist, entrepreneur, investor, banker and philanthropist.",
+              "categories": [
+                "businessman",
+                "entrepreneur",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tony_Elumelu",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "john-steinbeck",
+            "name": "John Steinbeck",
+            "birthYear": 1902,
+            "deathYear": 1968,
+            "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salinas",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+            "interestingFacts": []
+          },
+          {
+            "id": "margaret-thatcher",
+            "name": "Margaret Thatcher",
+            "birthYear": 1925,
+            "deathYear": 2013,
+            "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "stateswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Grantham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "roger-federer",
+          "alexander-i-of-russia",
+          "king-richard-ii",
+          "anton-chekhov",
+          "john-steinbeck",
+          "margaret-thatcher",
+          "euclid",
+          "tony-elumelu"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "miguel-de-cervantes",
+            "name": "Miguel de Cervantes",
+            "birthYear": 1547,
+            "deathYear": 1616,
+            "description": "Miguel de Cervantes Saavedra was a Spanish writer widely regarded as the greatest writer in the Spanish language and one of the world's pre-eminent novelists.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Spanish_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alcalá de Henares",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-kurzweil",
+            "name": "Ray Kurzweil",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Raymond Kurzweil is an American computer scientist, author, entrepreneur, futurist, and inventor. He is involved in fields such as optical character recognition (OCR), text-to-speech synthesis,",
+            "categories": [
+              "inventor",
+              "computer_scientist",
+              "futurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-burns",
+            "name": "Robert Burns",
+            "birthYear": 1759,
+            "deathYear": 1796,
+            "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Alloway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "miguel-de-cervantes",
+            "name": "Miguel de Cervantes",
+            "birthYear": 1547,
+            "deathYear": 1616,
+            "description": "Miguel de Cervantes Saavedra was a Spanish writer widely regarded as the greatest writer in the Spanish language and one of the world's pre-eminent novelists.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Spanish_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alcalá de Henares",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-burns",
+            "name": "Robert Burns",
+            "birthYear": 1759,
+            "deathYear": 1796,
+            "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Alloway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-kurzweil",
+            "name": "Ray Kurzweil",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Raymond Kurzweil is an American computer scientist, author, entrepreneur, futurist, and inventor. He is involved in fields such as optical character recognition (OCR), text-to-speech synthesis,",
+            "categories": [
+              "inventor",
+              "computer_scientist",
+              "futurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "robert-burns",
+          "blaise-cendrars",
+          "ray-kurzweil",
+          "miguel-de-cervantes"
+        ]
+      },
+      "correctAnswer": [
+        "miguel-de-cervantes",
+        "robert-burns",
+        "blaise-cendrars",
+        "ray-kurzweil"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "abdulrazak-gurnah",
+            "name": "Abdulrazak_Gurnah",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Abdulrazak Gurnah is a Tanzanian novelist and academic of Yemeni origin. He was born in the Sultanate of Zanzibar and moved to the United Kingdom in the 1960s as a refugee during the Zanzibar",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah",
+            "interestingFacts": []
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "moliere",
+            "name": "Molière",
+            "birthYear": 1622,
+            "deathYear": 1673,
+            "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+            "categories": [
+              "playwright",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-ford-coppola",
+            "name": "Francis Ford Coppola",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Francis Ford Coppola is an American filmmaker. One of the leading figures of the New Hollywood, Coppola is widely regarded as one of the greatest and most influential filmmakers in the history of",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Detroit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Ford_Coppola",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "abdulrazak-gurnah",
+            "name": "Abdulrazak_Gurnah",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Abdulrazak Gurnah is a Tanzanian novelist and academic of Yemeni origin. He was born in the Sultanate of Zanzibar and moved to the United Kingdom in the 1960s as a refugee during the Zanzibar",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-ford-coppola",
+            "name": "Francis Ford Coppola",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Francis Ford Coppola is an American filmmaker. One of the leading figures of the New Hollywood, Coppola is widely regarded as one of the greatest and most influential filmmakers in the history of",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Detroit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Ford_Coppola",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 9,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 9
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 36
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 45
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 281
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 317
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 326
+          }
+        ],
+        "usedPeopleIds": [
+          "abdulrazak-gurnah",
+          "ella-maillart",
+          "moliere",
+          "francis-ford-coppola"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "homi-j-bhabha",
+          "name": "Homi J. Bhabha",
+          "birthYear": 1909,
+          "deathYear": 1966,
+          "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+          "categories": [
+            "scientist",
+            "physicist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "johannes-kepler",
+            "name": "Johannes Kepler",
+            "birthYear": 1572,
+            "deathYear": 1630,
+            "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Weil der Stadt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+            "interestingFacts": []
+          },
+          {
+            "id": "maimonides",
+            "name": "Maimonides",
+            "birthYear": 1138,
+            "deathYear": 1204,
+            "description": "Sephardic Jewish philosopher, astronomer, and physician, one of the most prolific Torah scholars",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders",
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Córdoba, Spain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maimonides",
+            "interestingFacts": [
+              "He was personal physician to Saladin's vizier and later to Saladin himself",
+              "His Guide for the Perplexed influenced Thomas Aquinas and other Christian thinkers"
+            ]
+          },
+          {
+            "id": "amelia-earhart",
+            "name": "Amelia Earhart",
+            "birthYear": 1897,
+            "deathYear": 1937,
+            "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atchison, Kansas, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+            "interestingFacts": [
+              "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+              "She set numerous aviation records before her disappearance at age 39"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "amelia-earhart",
+              "name": "Amelia Earhart",
+              "birthYear": 1897,
+              "deathYear": 1937,
+              "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Atchison, Kansas, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+              "interestingFacts": [
+                "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+                "She set numerous aviation records before her disappearance at age 39"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "johannes-kepler",
+              "name": "Johannes Kepler",
+              "birthYear": 1572,
+              "deathYear": 1630,
+              "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+              "categories": [
+                "scientist",
+                "astronomer",
+                "mathematician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Weil der Stadt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 337
+          },
+          {
+            "person": {
+              "id": "maimonides",
+              "name": "Maimonides",
+              "birthYear": 1138,
+              "deathYear": 1204,
+              "description": "Sephardic Jewish philosopher, astronomer, and physician, one of the most prolific Torah scholars",
+              "categories": [
+                "Philosophers",
+                "Religious Leaders",
+                "Scientists"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Córdoba, Spain",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maimonides",
+              "interestingFacts": [
+                "He was personal physician to Saladin's vizier and later to Saladin himself",
+                "His Guide for the Perplexed influenced Thomas Aquinas and other Christian thinkers"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 771
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "amelia-earhart",
+          "name": "Amelia Earhart",
+          "birthYear": 1897,
+          "deathYear": 1937,
+          "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Americas",
+          "difficulty": "easy",
+          "birthPlace": "Atchison, Kansas, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+          "interestingFacts": [
+            "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+            "She set numerous aviation records before her disappearance at age 39"
+          ]
+        },
+        "usedPeopleIds": [
+          "homi-j-bhabha",
+          "johannes-kepler",
+          "maimonides",
+          "amelia-earhart"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "stanley-kubrick",
+          "name": "Stanley Kubrick",
+          "birthYear": 1928,
+          "deathYear": 1999,
+          "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+          "categories": [
+            "film_director",
+            "screenwriter",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "The Bronx",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "iranian-revolution",
+          "name": "Iranian Revolution",
+          "startYear": 1978,
+          "endYear": 1979,
+          "description": "Revolution that overthrew the Shah and established an Islamic republic",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Middle East"
+        },
+        "correctAge": 50,
+        "ageOptions": [
+          50,
+          25,
+          65,
+          75
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "stanley-kubrick"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

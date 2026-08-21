@@ -1,0 +1,834 @@
+{
+  "puzzle_id": "2027-08-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "emmeline-pankhurst",
+            "name": "Emmeline Pankhurst",
+            "birthYear": 1858,
+            "deathYear": 1928,
+            "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+            "categories": [
+              "activist",
+              "suffragette"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-zuckerberg",
+            "name": "Mark Zuckerberg",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Mark Elliot Zuckerberg is an American businessman and programmer who co-founded the social media service Facebook and its parent company Meta Platforms.",
+            "categories": [
+              "entrepreneur",
+              "programmer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Plains",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+            "interestingFacts": []
+          },
+          {
+            "id": "katalin-kariko",
+            "name": "Katalin Kariko",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Katalin \"Kati\" Karikó is a Hungarian and American biochemist who specializes in ribonucleic acid (RNA)-mediated mechanisms, particularly in vitro-transcribed messenger RNA (mRNA) for protein",
+            "categories": [
+              "biochemist",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Szolnok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katalin_Karikó",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmeline-pankhurst",
+            "name": "Emmeline Pankhurst",
+            "birthYear": 1858,
+            "deathYear": 1928,
+            "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+            "categories": [
+              "activist",
+              "suffragette"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+            "interestingFacts": []
+          },
+          {
+            "id": "katalin-kariko",
+            "name": "Katalin Kariko",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Katalin \"Kati\" Karikó is a Hungarian and American biochemist who specializes in ribonucleic acid (RNA)-mediated mechanisms, particularly in vitro-transcribed messenger RNA (mRNA) for protein",
+            "categories": [
+              "biochemist",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Szolnok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katalin_Karikó",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-zuckerberg",
+            "name": "Mark Zuckerberg",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Mark Elliot Zuckerberg is an American businessman and programmer who co-founded the social media service Facebook and its parent company Meta Platforms.",
+            "categories": [
+              "entrepreneur",
+              "programmer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Plains",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mark-zuckerberg",
+          "katalin-kariko",
+          "emmeline-pankhurst",
+          "william-wordsworth"
+        ]
+      },
+      "correctAnswer": [
+        "william-wordsworth",
+        "emmeline-pankhurst",
+        "katalin-kariko",
+        "mark-zuckerberg"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "gutenberg",
+              "name": "Johannes Gutenberg",
+              "birthYear": 1400,
+              "deathYear": 1468,
+              "description": "German inventor who introduced mechanical movable type printing to Europe, revolutionizing communication",
+              "categories": [
+                "Inventors"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Mainz, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+              "interestingFacts": [
+                "His printing press is often cited as the most important invention of the second millennium",
+                "He went bankrupt and lost his press to his investor Johann Fust before seeing its full impact"
+              ]
+            },
+            {
+              "id": "claude-monet",
+              "name": "Claude Monet",
+              "birthYear": 1840,
+              "deathYear": 1926,
+              "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+              "categories": [
+                "painter",
+                "artist",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "malala-yousafzai",
+              "name": "Malala Yousafzai",
+              "birthYear": 1997,
+              "deathYear": null,
+              "description": "Malala Yousafzai is a Pakistani female education activist, and producer of film and television. She is the youngest Nobel Prize laureate in history, receiving the Peace Prize in 2014 at age 17, and",
+              "categories": [
+                "activist",
+                "education_advocate",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mingora",
+              "wikipedia": "https://en.wikipedia.org/wiki/Malala_Yousafzai",
+              "interestingFacts": []
+            },
+            {
+              "id": "dante-alighieri",
+              "name": "Dante Alighieri",
+              "birthYear": 1265,
+              "deathYear": 1321,
+              "description": "Italian poet whose Divine Comedy is considered one of the greatest works of world literature",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Florence, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+              "interestingFacts": [
+                "He wrote the Divine Comedy in Italian vernacular rather than Latin, helping establish the Italian language",
+                "He placed several popes in Hell in his poem"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "king-charles-i",
+              "name": "King Charles I",
+              "birthYear": 1600,
+              "deathYear": 1649,
+              "description": "Charles I was King of England, Scotland, and Ireland from 27 March 1625 until his execution in 1649.",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart",
+                "English_Civil_War"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dunfermline Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "muhammad-ali-jinnah",
+              "name": "Muhammad Ali Jinnah",
+              "birthYear": 1876,
+              "deathYear": 1948,
+              "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Karachi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "viswanathan-anand",
+              "name": "Viswanathan Anand",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+              "categories": [
+                "chess_player",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+              "interestingFacts": []
+            },
+            {
+              "id": "ruth-bader-ginsburg",
+              "name": "Ruth Bader Ginsburg",
+              "birthYear": 1933,
+              "deathYear": 2020,
+              "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+              "categories": [
+                "judge",
+                "lawyer",
+                "jurist",
+                "womens_rights_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brooklyn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "viswanathan-anand",
+            "name": "Viswanathan Anand",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+            "categories": [
+              "chess_player",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+            "interestingFacts": []
+          },
+          {
+            "id": "ruth-bader-ginsburg",
+            "name": "Ruth Bader Ginsburg",
+            "birthYear": 1933,
+            "deathYear": 2020,
+            "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+            "categories": [
+              "judge",
+              "lawyer",
+              "jurist",
+              "womens_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "gutenberg",
+          "claude-monet",
+          "malala-yousafzai",
+          "dante-alighieri",
+          "king-charles-i",
+          "muhammad-ali-jinnah",
+          "viswanathan-anand",
+          "ruth-bader-ginsburg"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "haruki-murakami",
+          "name": "Haruki Murakami",
+          "birthYear": 1949,
+          "deathYear": null,
+          "description": "Haruki Murakami  is a Japanese writer. His novels, essays, and short stories have been best-sellers in Japan and internationally, with his work translated into 50 languages and having sold millions",
+          "categories": [
+            "writer",
+            "novelist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Fushimi-ku",
+          "wikipedia": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "wolfgang-amadeus-mozart",
+            "name": "Wolfgang Amadeus Mozart",
+            "birthYear": 1756,
+            "deathYear": 1791,
+            "description": "Wolfgang Amadeus Mozart was a Classical composer and musician. He completed more than 800 works in his life—including outstanding examples of most of the genres of his time: symphonies, concertos,",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salzburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+            "interestingFacts": []
+          },
+          {
+            "id": "marlon-brando",
+            "name": "Marlon Brando",
+            "birthYear": 1924,
+            "deathYear": 2004,
+            "description": "Marlon Brando Jr. was an American actor. Widely regarded as one of the greatest and most influential performers in the history of cinema, he received numerous accolades, including two Academy Awards,",
+            "categories": [
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marlon_Brando",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "marlon-brando",
+              "name": "Marlon Brando",
+              "birthYear": 1924,
+              "deathYear": 2004,
+              "description": "Marlon Brando Jr. was an American actor. Widely regarded as one of the greatest and most influential performers in the history of cinema, he received numerous accolades, including two Academy Awards,",
+              "categories": [
+                "actor",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Omaha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marlon_Brando",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 55
+          },
+          {
+            "person": {
+              "id": "wolfgang-amadeus-mozart",
+              "name": "Wolfgang Amadeus Mozart",
+              "birthYear": 1756,
+              "deathYear": 1791,
+              "description": "Wolfgang Amadeus Mozart was a Classical composer and musician. He completed more than 800 works in his life—including outstanding examples of most of the genres of his time: symphonies, concertos,",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Salzburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "booker-t-washington",
+              "name": "Booker T. Washington",
+              "birthYear": 1856,
+              "deathYear": 1915,
+              "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+              "categories": [
+                "educator",
+                "writer",
+                "orator",
+                "civil_rights_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hale's Ford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "haruki-murakami",
+          "wolfgang-amadeus-mozart",
+          "marlon-brando",
+          "booker-t-washington"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "cristiano-ronaldo",
+          "name": "Cristiano Ronaldo",
+          "birthYear": 1985,
+          "deathYear": null,
+          "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+          "categories": [
+            "athlete",
+            "footballer",
+            "Portuguese_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Funchal",
+          "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jiddu-krishnamurti",
+            "name": "Jiddu Krishnamurti",
+            "birthYear": 1895,
+            "deathYear": 1986,
+            "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+            "categories": [
+              "philosopher",
+              "spiritual_teacher",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madanapalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+            "interestingFacts": []
+          },
+          {
+            "id": "larry-page",
+            "name": "Larry Page",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Lawrence Edward Page is an American businessman and computer scientist who co-founded Google with Sergey Brin. Page is a centibillionaire and among the richest people in the world.",
+            "categories": [
+              "computer_scientist",
+              "entrepreneur",
+              "Google"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "East Lansing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Larry_Page",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-iv",
+            "name": "King Edward IV",
+            "birthYear": 1442,
+            "deathYear": 1483,
+            "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rouen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "larry-page",
+              "name": "Larry Page",
+              "birthYear": 1973,
+              "deathYear": null,
+              "description": "Lawrence Edward Page is an American businessman and computer scientist who co-founded Google with Sergey Brin. Page is a centibillionaire and among the richest people in the world.",
+              "categories": [
+                "computer_scientist",
+                "entrepreneur",
+                "Google"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "East Lansing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Larry_Page",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "jiddu-krishnamurti",
+              "name": "Jiddu Krishnamurti",
+              "birthYear": 1895,
+              "deathYear": 1986,
+              "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+              "categories": [
+                "philosopher",
+                "spiritual_teacher",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madanapalle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 90
+          },
+          {
+            "person": {
+              "id": "king-edward-iv",
+              "name": "King Edward IV",
+              "birthYear": 1442,
+              "deathYear": 1483,
+              "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+              "categories": [
+                "monarch",
+                "king",
+                "York"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rouen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 543
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "larry-page",
+          "name": "Larry Page",
+          "birthYear": 1973,
+          "deathYear": null,
+          "description": "Lawrence Edward Page is an American businessman and computer scientist who co-founded Google with Sergey Brin. Page is a centibillionaire and among the richest people in the world.",
+          "categories": [
+            "computer_scientist",
+            "entrepreneur",
+            "Google"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "East Lansing",
+          "wikipedia": "https://en.wikipedia.org/wiki/Larry_Page",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "cristiano-ronaldo",
+          "jiddu-krishnamurti",
+          "larry-page",
+          "king-edward-iv"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "gertrude-b-elion",
+            "name": "Gertrude B. Elion",
+            "birthYear": 1918,
+            "deathYear": 1999,
+            "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+            "categories": [
+              "biochemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-constable",
+            "name": "John Constable",
+            "birthYear": 1776,
+            "deathYear": 1837,
+            "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+            "categories": [
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Bergholt",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+            "interestingFacts": []
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "john-constable",
+            "name": "John Constable",
+            "birthYear": 1776,
+            "deathYear": 1837,
+            "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+            "categories": [
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Bergholt",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-b-elion",
+            "name": "Gertrude B. Elion",
+            "birthYear": 1918,
+            "deathYear": 1999,
+            "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+            "categories": [
+              "biochemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "john-constable",
+          "gertrude-b-elion",
+          "robert-millikan",
+          "khan-abdul-ghaffar-khan"
+        ]
+      },
+      "correctAnswer": [
+        "john-constable",
+        "robert-millikan",
+        "khan-abdul-ghaffar-khan",
+        "gertrude-b-elion"
+      ]
+    }
+  ]
+}

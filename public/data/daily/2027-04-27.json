@@ -1,0 +1,741 @@
+{
+  "puzzle_id": "2027-04-27",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "john-coltrane",
+              "name": "John Coltrane",
+              "birthYear": 1926,
+              "deathYear": 1967,
+              "description": "John William Coltrane was an American jazz saxophonist, bandleader, and composer. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+              "categories": [
+                "jazz_musician",
+                "saxophonist",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hamlet",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Coltrane",
+              "interestingFacts": []
+            },
+            {
+              "id": "sushruta",
+              "name": "Sushruta",
+              "birthYear": -599,
+              "deathYear": -499,
+              "description": "Suśruta was an ancient Indian physician and surgeon, who made significant contributions to the field of plastic and cataract surgery.",
+              "categories": [
+                "physician",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Varanasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sushruta",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "louis-pasteur",
+              "name": "Louis Pasteur",
+              "birthYear": 1822,
+              "deathYear": 1895,
+              "description": "Louis Pasteur was a French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was",
+              "categories": [
+                "scientist",
+                "chemist",
+                "microbiologist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dole",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+              "interestingFacts": []
+            },
+            {
+              "id": "winston-churchill",
+              "name": "Winston Churchill",
+              "birthYear": 1874,
+              "deathYear": 1965,
+              "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+              "categories": [
+                "politician",
+                "statesman",
+                "prime_minister",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Blenheim Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hicham-el-guerrouj",
+              "name": "Hicham_El_Guerrouj",
+              "birthYear": 1974,
+              "deathYear": null,
+              "description": "Hicham El Guerrouj is a retired Moroccan middle-distance runner who is the current world record holder in the 1500 metres. He formerly held the world records in the 2000 metres and mile.",
+              "categories": [
+                "athlete",
+                "middle_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Berkane",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+              "interestingFacts": []
+            },
+            {
+              "id": "kublai-khan",
+              "name": "Kublai Khan",
+              "birthYear": 1215,
+              "deathYear": 1294,
+              "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Mongolia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+              "interestingFacts": [
+                "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+                "He hosted Marco Polo at his court for 17 years"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "king-rama-ix",
+              "name": "King Rama IX",
+              "birthYear": 1927,
+              "deathYear": 2016,
+              "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+              "categories": [
+                "king",
+                "monarch",
+                "Thailand"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mount Auburn Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+              "interestingFacts": []
+            },
+            {
+              "id": "rumi",
+              "name": "Rumi",
+              "birthYear": 1207,
+              "deathYear": 1273,
+              "description": "13th-century Persian poet, scholar, and Sufi mystic whose poetry is among the most widely read in the world",
+              "categories": [
+                "Writers",
+                "Religious Leaders"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Balkh (modern Afghanistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rumi",
+              "interestingFacts": [
+                "He is the best-selling poet in the United States",
+                "His followers founded the Mevlevi Order, famous for the Whirling Dervishes"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "louis-pasteur",
+            "name": "Louis Pasteur",
+            "birthYear": 1822,
+            "deathYear": 1895,
+            "description": "Louis Pasteur was a French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was",
+            "categories": [
+              "scientist",
+              "chemist",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dole",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+            "interestingFacts": []
+          },
+          {
+            "id": "winston-churchill",
+            "name": "Winston Churchill",
+            "birthYear": 1874,
+            "deathYear": 1965,
+            "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+            "categories": [
+              "politician",
+              "statesman",
+              "prime_minister",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Blenheim Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "john-coltrane",
+          "sushruta",
+          "louis-pasteur",
+          "winston-churchill",
+          "hicham-el-guerrouj",
+          "kublai-khan",
+          "king-rama-ix",
+          "rumi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "boudicca",
+            "name": "Boudicca",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "boudicca",
+          "name": "Boudicca",
+          "birthYear": 30,
+          "deathYear": 61,
+          "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Roman Britain",
+          "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          }
+        ],
+        "clusterAvgBirth": 1906,
+        "usedPeopleIds": [
+          "boudicca",
+          "hideki-yukawa",
+          "jomo-kenyatta",
+          "nelson-mandela"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "nikolai-gogol",
+            "name": "Nikolai Gogol",
+            "birthYear": 1809,
+            "deathYear": 1852,
+            "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+            "categories": [
+              "writer",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Velyki Sorochyntsi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-kagame",
+            "name": "Paul_Kagame",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Paul Kagame is a Rwandan politician and former military officer who has been the president of Rwanda since 2000.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Rwandan_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ruhango",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Kagame",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "nikolai-gogol",
+            "name": "Nikolai Gogol",
+            "birthYear": 1809,
+            "deathYear": 1852,
+            "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+            "categories": [
+              "writer",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Velyki Sorochyntsi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 77,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 77
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 148
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 225
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 280
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 357
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 505
+          }
+        ],
+        "usedPeopleIds": [
+          "nikolai-gogol",
+          "paul-kagame",
+          "richard-iii",
+          "george-washington"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "thabo-mbeki",
+          "name": "Thabo_Mbeki",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Thabo Mvuyelwa Mbeki is a South African politician and economist who served as the president of South Africa from 14 June 1999 to 24 September 2008, when he resigned at the request of his party, the",
+          "categories": [
+            "politician",
+            "statesman",
+            "pan_Africanist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mbewuleni",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thabo_Mbeki",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "naguib-mahfouz",
+            "name": "Naguib Mahfouz",
+            "birthYear": 1911,
+            "deathYear": 2006,
+            "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Al-Jamāliyah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-s-lewis",
+            "name": "C. S. Lewis",
+            "birthYear": 1898,
+            "deathYear": 1963,
+            "description": "Clive Staples Lewis was a British author, literary scholar and Anglican lay theologian. He held academic positions in English literature at both Magdalen College, Oxford (1925–1954), and Magdalene",
+            "categories": [
+              "novelist",
+              "academic",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Belfast",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._S._Lewis",
+            "interestingFacts": []
+          },
+          {
+            "id": "tamerlane",
+            "name": "Tamerlane",
+            "birthYear": 1336,
+            "deathYear": 1405,
+            "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+            "categories": [
+              "conqueror",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shahrisabz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "naguib-mahfouz",
+              "name": "Naguib Mahfouz",
+              "birthYear": 1911,
+              "deathYear": 2006,
+              "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Al-Jamāliyah",
+              "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 64
+          },
+          {
+            "person": {
+              "id": "c-s-lewis",
+              "name": "C. S. Lewis",
+              "birthYear": 1898,
+              "deathYear": 1963,
+              "description": "Clive Staples Lewis was a British author, literary scholar and Anglican lay theologian. He held academic positions in English literature at both Magdalen College, Oxford (1925–1954), and Magdalene",
+              "categories": [
+                "novelist",
+                "academic",
+                "theologian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Belfast",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._S._Lewis",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 21
+          },
+          {
+            "person": {
+              "id": "tamerlane",
+              "name": "Tamerlane",
+              "birthYear": 1336,
+              "deathYear": 1405,
+              "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+              "categories": [
+                "conqueror",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shahrisabz",
+              "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "thabo-mbeki",
+          "naguib-mahfouz",
+          "c-s-lewis",
+          "tamerlane"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "louisa-may-alcott",
+          "name": "Louisa May Alcott",
+          "birthYear": 1832,
+          "deathYear": 1888,
+          "description": "Louisa May Alcott was an American novelist, short story writer, and poet best known for writing the novel Little Women (1868) and its sequels Good Wives (1869), Little Men (1871), and Jo's Boys",
+          "categories": [
+            "writer",
+            "novelist",
+            "poet"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Germantown",
+          "wikipedia": "https://en.wikipedia.org/wiki/Louisa_May_Alcott",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "opium-wars",
+          "name": "Opium Wars",
+          "startYear": 1839,
+          "endYear": 1860,
+          "description": "Conflicts between China and Western powers over trade and sovereignty",
+          "categories": [
+            "war"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 7,
+        "ageOptions": [
+          7,
+          11,
+          3,
+          22
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "louisa-may-alcott"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

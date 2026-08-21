@@ -1,0 +1,798 @@
+{
+  "puzzle_id": "2027-03-24",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          },
+          {
+            "id": "boudicca",
+            "name": "Boudicca",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "rachel-carson",
+            "name": "Rachel Carson",
+            "birthYear": 1907,
+            "deathYear": 1964,
+            "description": "Rachel Louise Carson was an American marine biologist, writer, and conservationist whose sea trilogy (1941–1955) and book Silent Spring (1962) are credited with advancing marine conservation and the",
+            "categories": [
+              "biologist",
+              "writer",
+              "conservationist",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rachel Carson Homestead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rachel_Carson",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-lloyd-george",
+            "name": "David Lloyd George",
+            "birthYear": 1863,
+            "deathYear": 1945,
+            "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "boudicca",
+          "name": "Boudicca",
+          "birthYear": 30,
+          "deathYear": 61,
+          "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Roman Britain",
+          "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "david-lloyd-george",
+            "name": "David Lloyd George",
+            "birthYear": 1863,
+            "deathYear": 1945,
+            "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          },
+          {
+            "id": "rachel-carson",
+            "name": "Rachel Carson",
+            "birthYear": 1907,
+            "deathYear": 1964,
+            "description": "Rachel Louise Carson was an American marine biologist, writer, and conservationist whose sea trilogy (1941–1955) and book Silent Spring (1962) are credited with advancing marine conservation and the",
+            "categories": [
+              "biologist",
+              "writer",
+              "conservationist",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rachel Carson Homestead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rachel_Carson",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1879,
+        "usedPeopleIds": [
+          "alexandra-david-neel",
+          "boudicca",
+          "rachel-carson",
+          "david-lloyd-george"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "boris-johnson",
+              "name": "Boris Johnson",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+              "interestingFacts": []
+            },
+            {
+              "id": "sheikh-mujibur-rahman",
+              "name": "Sheikh Mujibur Rahman",
+              "birthYear": 1920,
+              "deathYear": 1975,
+              "description": "Sheikh Mujibur Rahman was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tungipara Upazila",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "percy-fawcett",
+              "name": "Percy Fawcett",
+              "birthYear": 1867,
+              "deathYear": 1925,
+              "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+              "categories": [
+                "explorer",
+                "archaeologist",
+                "soldier"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Torquay",
+              "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+              "interestingFacts": []
+            },
+            {
+              "id": "salman-rushdie",
+              "name": "Salman Rushdie",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Sir Ahmed Salman Rushdie is an Indian-born British and American novelist. His work often combines magical realism with historical fiction and primarily deals with connections, disruptions, and",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Salman_Rushdie",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "oliver-tambo",
+              "name": "Oliver_Tambo",
+              "birthYear": 1917,
+              "deathYear": 1993,
+              "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkantolo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-edward-ii",
+              "name": "King Edward II",
+              "birthYear": 1284,
+              "deathYear": 1327,
+              "description": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
+              "categories": [
+                "monarch",
+                "king",
+                "Plantagenet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Caernarfon Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_II_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hidetoshi-nakata",
+              "name": "Hidetoshi Nakata",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Hidetoshi Nakata, OSSI  is a Japanese former professional footballer who played as a midfielder. Considered as one of the greatest Asian football players of all time and coming from an Asian Football",
+              "categories": [
+                "footballer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kofu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hidetoshi_Nakata",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-victoria",
+              "name": "Queen Victoria",
+              "birthYear": 1819,
+              "deathYear": 1901,
+              "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+              "interestingFacts": [
+                "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+                "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "boris-johnson",
+            "name": "Boris Johnson",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "sheikh-mujibur-rahman",
+            "name": "Sheikh Mujibur Rahman",
+            "birthYear": 1920,
+            "deathYear": 1975,
+            "description": "Sheikh Mujibur Rahman was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tungipara Upazila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "boris-johnson",
+          "sheikh-mujibur-rahman",
+          "percy-fawcett",
+          "salman-rushdie",
+          "oliver-tambo",
+          "king-edward-ii",
+          "hidetoshi-nakata",
+          "queen-victoria"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-henry-vi",
+          "name": "King Henry VI",
+          "birthYear": 1421,
+          "deathYear": 1471,
+          "description": "Henry VI was King of England from 1422 to 1461 and again from 1470 to 1471, and claimant to the French throne from 1422 to 1453 under the terms of the Treaty of Troyes.",
+          "categories": [
+            "monarch",
+            "king",
+            "Lancaster"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Windsor Castle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_VI_of_England",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          },
+          {
+            "id": "strive-masiyiwa",
+            "name": "Strive_Masiyiwa",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+            "categories": [
+              "businessman",
+              "entrepreneur",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zimbabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "toyotomi-hideyoshi",
+              "name": "Toyotomi Hideyoshi",
+              "birthYear": 1537,
+              "deathYear": 1598,
+              "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+              "categories": [
+                "military_leader",
+                "statesman",
+                "daimyo"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nakamura-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 116
+          },
+          {
+            "person": {
+              "id": "w-e-b-du-bois",
+              "name": "W. E. B. Du Bois",
+              "birthYear": 1868,
+              "deathYear": 1963,
+              "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+              "categories": [
+                "sociologist",
+                "writer",
+                "civil_rights_activist",
+                "historian",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Great Barrington",
+              "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 447
+          },
+          {
+            "person": {
+              "id": "strive-masiyiwa",
+              "name": "Strive_Masiyiwa",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+              "categories": [
+                "businessman",
+                "entrepreneur",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zimbabwe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 540
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "toyotomi-hideyoshi",
+          "name": "Toyotomi Hideyoshi",
+          "birthYear": 1537,
+          "deathYear": 1598,
+          "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+          "categories": [
+            "military_leader",
+            "statesman",
+            "daimyo"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Nakamura-ku",
+          "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "king-henry-vi",
+          "toyotomi-hideyoshi",
+          "w-e-b-du-bois",
+          "strive-masiyiwa"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "jack-nicholson",
+            "name": "Jack Nicholson",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "John Joseph Nicholson is an American retired actor and filmmaker. Nicholson is widely regarded as one of the greatest actors of the 20th century, often playing charismatic rebels fighting against the",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Neptune City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+            "interestingFacts": []
+          },
+          {
+            "id": "hicham-el-guerrouj",
+            "name": "Hicham_El_Guerrouj",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Hicham El Guerrouj is a retired Moroccan middle-distance runner who is the current world record holder in the 1500 metres. He formerly held the world records in the 2000 metres and mile.",
+            "categories": [
+              "athlete",
+              "middle_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Berkane",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+            "interestingFacts": []
+          },
+          {
+            "id": "anne-frank",
+            "name": "Anne Frank",
+            "birthYear": 1929,
+            "deathYear": 1945,
+            "description": "Annelies Marie Frank was a German-born Jewish diarist and Holocaust victim. She gained worldwide notability posthumously for keeping a diary documenting her life in hiding during the German",
+            "categories": [
+              "writer",
+              "Holocaust",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Maingau Clinic of the Red Cross",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anne_Frank",
+            "interestingFacts": []
+          },
+          {
+            "id": "e-o-wilson",
+            "name": "E. O. Wilson",
+            "birthYear": 1929,
+            "deathYear": 2021,
+            "description": "Edward Osborne Wilson was an American biologist, naturalist, ecologist, and entomologist who developed the field of sociobiology.",
+            "categories": [
+              "biologist",
+              "entomologist",
+              "ecologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birmingham",
+            "wikipedia": "https://en.wikipedia.org/wiki/E._O._Wilson",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "anne-frank",
+            "name": "Anne Frank",
+            "birthYear": 1929,
+            "deathYear": 1945,
+            "description": "Annelies Marie Frank was a German-born Jewish diarist and Holocaust victim. She gained worldwide notability posthumously for keeping a diary documenting her life in hiding during the German",
+            "categories": [
+              "writer",
+              "Holocaust",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Maingau Clinic of the Red Cross",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anne_Frank",
+            "interestingFacts": []
+          },
+          {
+            "id": "e-o-wilson",
+            "name": "E. O. Wilson",
+            "birthYear": 1929,
+            "deathYear": 2021,
+            "description": "Edward Osborne Wilson was an American biologist, naturalist, ecologist, and entomologist who developed the field of sociobiology.",
+            "categories": [
+              "biologist",
+              "entomologist",
+              "ecologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birmingham",
+            "wikipedia": "https://en.wikipedia.org/wiki/E._O._Wilson",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 0,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 0
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 8
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 8
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 37
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 45
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 45
+          }
+        ],
+        "usedPeopleIds": [
+          "jack-nicholson",
+          "hicham-el-guerrouj",
+          "anne-frank",
+          "e-o-wilson"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-kagame",
+            "name": "Paul_Kagame",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Paul Kagame is a Rwandan politician and former military officer who has been the president of Rwanda since 2000.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Rwandan_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ruhango",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Kagame",
+            "interestingFacts": []
+          },
+          {
+            "id": "miriam-makeba",
+            "name": "Miriam_Makeba",
+            "birthYear": 1932,
+            "deathYear": 2008,
+            "description": "Zenzile Miriam Makeba, nicknamed Mama Africa, was a South African singer, songwriter, actress, and civil rights activist.",
+            "categories": [
+              "singer",
+              "activist",
+              "anti_apartheid_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1896,
+            1947
+          ],
+          [
+            2018,
+            2069
+          ],
+          [
+            1932,
+            2026
+          ],
+          [
+            1957,
+            2008
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1957,
+          2008
+        ],
+        "usedPeopleIds": [
+          "muammar-gaddafi",
+          "paul-kagame",
+          "miriam-makeba"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

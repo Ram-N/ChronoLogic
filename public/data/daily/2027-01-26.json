@@ -1,0 +1,709 @@
+{
+  "puzzle_id": "2027-01-26",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "genghis-khan",
+          "name": "Genghis Khan",
+          "birthYear": 1162,
+          "deathYear": 1227,
+          "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "Central Asia",
+          "difficulty": "easy",
+          "birthPlace": "Khentii, Mongolia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+          "interestingFacts": [
+            "About 0.5% of the world's male population may be descended from him",
+            "His empire had a postal system that could deliver messages across Asia in days"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1866,
+        "usedPeopleIds": [
+          "gertrude-bell",
+          "genghis-khan",
+          "w-e-b-du-bois",
+          "claude-debussy"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "prince-philip",
+            "name": "Prince Philip",
+            "birthYear": 1921,
+            "deathYear": 2021,
+            "description": "Prince Philip, Duke of Edinburgh, was the husband of Queen Elizabeth II and served as consort of the British monarch from her accession on 6 February 1952 until his death in 2021, making him the",
+            "categories": [
+              "royal",
+              "consort",
+              "British_Royal_Family"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Corfu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Prince_Philip_Duke_of_Edinburgh",
+            "interestingFacts": []
+          },
+          {
+            "id": "peter-the-great",
+            "name": "Peter the Great",
+            "birthYear": 1672,
+            "deathYear": 1725,
+            "description": "Peter I, better known as Peter the Great, was Tsar of all Russia from 1682 and the first Emperor of Russia from 1721 until his death in 1725.",
+            "categories": [
+              "monarch",
+              "emperor",
+              "Russian_history",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Moscow",
+            "wikipedia": "https://en.wikipedia.org/wiki/Peter_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "peter-the-great",
+            "name": "Peter the Great",
+            "birthYear": 1672,
+            "deathYear": 1725,
+            "description": "Peter I, better known as Peter the Great, was Tsar of all Russia from 1682 and the first Emperor of Russia from 1721 until his death in 1725.",
+            "categories": [
+              "monarch",
+              "emperor",
+              "Russian_history",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Moscow",
+            "wikipedia": "https://en.wikipedia.org/wiki/Peter_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          },
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "prince-philip",
+            "name": "Prince Philip",
+            "birthYear": 1921,
+            "deathYear": 2021,
+            "description": "Prince Philip, Duke of Edinburgh, was the husband of Queen Elizabeth II and served as consort of the British monarch from her accession on 6 February 1952 until his death in 2021, making him the",
+            "categories": [
+              "royal",
+              "consort",
+              "British_Royal_Family"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Corfu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Prince_Philip_Duke_of_Edinburgh",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "erwin-schrodinger",
+          "jack-london",
+          "peter-the-great",
+          "prince-philip"
+        ]
+      },
+      "correctAnswer": [
+        "peter-the-great",
+        "jack-london",
+        "erwin-schrodinger",
+        "prince-philip"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-henry-ii",
+            "name": "King Henry II",
+            "birthYear": 1133,
+            "deathYear": 1189,
+            "description": "Henry II was a French King of England from 1154 until his death in 1189. During his reign he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Mans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "denzel-washington",
+            "name": "Denzel Washington",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+            "categories": [
+              "actor",
+              "director",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Vernon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          },
+          {
+            "id": "tu-youyou",
+            "name": "Tu Youyou",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Tu Youyou is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century",
+            "categories": [
+              "chemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ningbo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tu_Youyou",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          },
+          {
+            "id": "tu-youyou",
+            "name": "Tu Youyou",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Tu Youyou is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century",
+            "categories": [
+              "chemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ningbo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tu_Youyou",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 13,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 13
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 24
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 37
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 784
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 797
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 821
+          }
+        ],
+        "usedPeopleIds": [
+          "king-henry-ii",
+          "denzel-washington",
+          "john-f-kennedy",
+          "tu-youyou"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "albert-einstein",
+          "name": "Albert Einstein",
+          "birthYear": 1879,
+          "deathYear": 1955,
+          "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+          "categories": [
+            "Scientists"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "easy",
+          "birthPlace": "Ulm, Germany",
+          "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+          "interestingFacts": [
+            "He published four groundbreaking papers in 1905, his 'miracle year'",
+            "His brain was removed and preserved after his death without his family's permission"
+          ]
+        },
+        "options": [
+          {
+            "id": "king-letsie-iii",
+            "name": "King Letsie III",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+            "categories": [
+              "king",
+              "monarch",
+              "Lesotho"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morija",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-the-great",
+            "name": "Frederick the Great",
+            "birthYear": 1712,
+            "deathYear": 1786,
+            "description": "Frederick II was the monarch of Prussia from 1740 until his death in 1786. He was the last Hohenzollern monarch titled King in Prussia, declaring himself King of Prussia after annexing Royal Prussia",
+            "categories": [
+              "king",
+              "monarch",
+              "military_leader",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berlin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "swami-vivekananda",
+              "name": "Swami Vivekananda",
+              "birthYear": 1863,
+              "deathYear": 1902,
+              "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+              "categories": [
+                "philosopher",
+                "religious_figure",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 23
+          },
+          {
+            "person": {
+              "id": "king-letsie-iii",
+              "name": "King Letsie III",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+              "categories": [
+                "king",
+                "monarch",
+                "Lesotho"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Morija",
+              "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "frederick-the-great",
+              "name": "Frederick the Great",
+              "birthYear": 1712,
+              "deathYear": 1786,
+              "description": "Frederick II was the monarch of Prussia from 1740 until his death in 1786. He was the last Hohenzollern monarch titled King in Prussia, declaring himself King of Prussia after annexing Royal Prussia",
+              "categories": [
+                "king",
+                "monarch",
+                "military_leader",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berlin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "albert-einstein",
+          "king-letsie-iii",
+          "swami-vivekananda",
+          "frederick-the-great"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "dmitri-mendeleev",
+          "name": "Dmitri Mendeleev",
+          "birthYear": 1834,
+          "deathYear": 1907,
+          "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+          "categories": [
+            "scientist",
+            "chemist",
+            "periodic_table"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Tobolsk",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "american-civil-war",
+          "name": "American Civil War",
+          "startYear": 1861,
+          "endYear": 1865,
+          "description": "War between the Union and Confederate states over slavery and states' rights",
+          "categories": [
+            "war"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 27,
+        "ageOptions": [
+          27,
+          13,
+          41,
+          42
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "dmitri-mendeleev"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

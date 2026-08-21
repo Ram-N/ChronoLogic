@@ -1,0 +1,755 @@
+{
+  "puzzle_id": "2027-06-06",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-james-i",
+            "name": "King James I",
+            "birthYear": 1566,
+            "deathYear": 1625,
+            "description": "James VI and I was King of Scotland as James VI from 24 July 1567, and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603, until his death in",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "lupita-nyong-o",
+            "name": "Lupita_Nyong'o",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mexico City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+            "interestingFacts": []
+          },
+          {
+            "id": "chanakya",
+            "name": "Chanakya",
+            "birthYear": -374,
+            "deathYear": -282,
+            "description": "Chanakya, according to legendary narratives preserved in various traditions dating from the 4th to 11th century CE, was a Brahmin who assisted the first Mauryan emperor Chandragupta in his rise to",
+            "categories": [
+              "political_philosopher",
+              "scholar",
+              "economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taxila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chanakya",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-ford",
+            "name": "Henry Ford",
+            "birthYear": 1863,
+            "deathYear": 1947,
+            "description": "Henry Ford was an American industrialist and business magnate. As the founder of the Ford Motor Company, he is credited as a pioneer in making automobiles affordable for middle-class Americans",
+            "categories": [
+              "industrialist",
+              "businessman",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Springwells Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_Ford",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "chanakya",
+            "name": "Chanakya",
+            "birthYear": -374,
+            "deathYear": -282,
+            "description": "Chanakya, according to legendary narratives preserved in various traditions dating from the 4th to 11th century CE, was a Brahmin who assisted the first Mauryan emperor Chandragupta in his rise to",
+            "categories": [
+              "political_philosopher",
+              "scholar",
+              "economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taxila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chanakya",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-i",
+            "name": "King James I",
+            "birthYear": 1566,
+            "deathYear": 1625,
+            "description": "James VI and I was King of Scotland as James VI from 24 July 1567, and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603, until his death in",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-ford",
+            "name": "Henry Ford",
+            "birthYear": 1863,
+            "deathYear": 1947,
+            "description": "Henry Ford was an American industrialist and business magnate. As the founder of the Ford Motor Company, he is credited as a pioneer in making automobiles affordable for middle-class Americans",
+            "categories": [
+              "industrialist",
+              "businessman",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Springwells Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_Ford",
+            "interestingFacts": []
+          },
+          {
+            "id": "lupita-nyong-o",
+            "name": "Lupita_Nyong'o",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mexico City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "chanakya",
+          "king-james-i",
+          "lupita-nyong-o",
+          "henry-ford"
+        ]
+      },
+      "correctAnswer": [
+        "chanakya",
+        "king-james-i",
+        "henry-ford",
+        "lupita-nyong-o"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "christopher-columbus",
+            "name": "Christopher Columbus",
+            "birthYear": 1451,
+            "deathYear": 1506,
+            "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Genoa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+            "interestingFacts": [
+              "He never set foot on mainland North America and died believing he had reached Asia",
+              "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+            ]
+          },
+          {
+            "id": "c-rajagopalachari",
+            "name": "C. Rajagopalachari",
+            "birthYear": 1878,
+            "deathYear": 1972,
+            "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+            "categories": [
+              "politician",
+              "statesman",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Thorapalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "christopher-columbus",
+          "name": "Christopher Columbus",
+          "birthYear": 1451,
+          "deathYear": 1506,
+          "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "easy",
+          "birthPlace": "Genoa, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+          "interestingFacts": [
+            "He never set foot on mainland North America and died believing he had reached Asia",
+            "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-rajagopalachari",
+            "name": "C. Rajagopalachari",
+            "birthYear": 1878,
+            "deathYear": 1972,
+            "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+            "categories": [
+              "politician",
+              "statesman",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Thorapalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1884,
+        "usedPeopleIds": [
+          "christopher-columbus",
+          "c-rajagopalachari",
+          "h-g-wells",
+          "hideki-yukawa"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "cleopatra",
+            "name": "Cleopatra VII",
+            "birthYear": -69,
+            "deathYear": -30,
+            "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "easy",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+            "interestingFacts": [
+              "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+              "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+            ]
+          },
+          {
+            "id": "king-edward-i",
+            "name": "King Edward I",
+            "birthYear": 1239,
+            "deathYear": 1307,
+            "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "nader-shah",
+            "name": "Nader Shah",
+            "birthYear": 1688,
+            "deathYear": 1747,
+            "description": "Nader Shah Afshar was the founder of the Afsharid dynasty of Iran and one of the most powerful rulers in Iranian history, ruling as the emperor of Iran (Persia) from 1736 to 1747, when he was",
+            "categories": [
+              "shah",
+              "monarch",
+              "military_leader",
+              "Persian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dastgerd",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nader_Shah",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelle-yeoh",
+            "name": "Michelle Yeoh",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Michelle Yeoh Choo Kheng Todt is a Malaysian actress. In a career spanning over four decades, she has acted in film and television productions covering a wide range of genres and received various",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ipoh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "nader-shah",
+            "name": "Nader Shah",
+            "birthYear": 1688,
+            "deathYear": 1747,
+            "description": "Nader Shah Afshar was the founder of the Afsharid dynasty of Iran and one of the most powerful rulers in Iranian history, ruling as the emperor of Iran (Persia) from 1736 to 1747, when he was",
+            "categories": [
+              "shah",
+              "monarch",
+              "military_leader",
+              "Persian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dastgerd",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nader_Shah",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelle-yeoh",
+            "name": "Michelle Yeoh",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Michelle Yeoh Choo Kheng Todt is a Malaysian actress. In a career spanning over four decades, she has acted in film and television productions covering a wide range of genres and received various",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ipoh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 274,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 274
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 449
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 723
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 1308
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 1757
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2031
+          }
+        ],
+        "usedPeopleIds": [
+          "cleopatra",
+          "king-edward-i",
+          "nader-shah",
+          "michelle-yeoh"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "johnny-depp",
+          "name": "Johnny Depp",
+          "birthYear": 1963,
+          "deathYear": null,
+          "description": "John Christopher Depp II is an American actor, musician, and filmmaker. He is the recipient of multiple accolades, including a Golden Globe Award and a Screen Actors Guild Award as well as",
+          "categories": [
+            "actor",
+            "musician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Owensboro",
+          "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Depp",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "ramesses-ii",
+            "name": "Ramesses II",
+            "birthYear": -1303,
+            "deathYear": -1213,
+            "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+            "interestingFacts": [
+              "He lived to about 90 years old, extraordinarily long for the era",
+              "He had over 100 children and built more monuments than any other pharaoh"
+            ]
+          },
+          {
+            "id": "ho-chi-minh",
+            "name": "Ho Chi Minh",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kim Liên",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+            "interestingFacts": []
+          },
+          {
+            "id": "charlize-theron",
+            "name": "Charlize_Theron",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Charlize Theron is a South African and American actress and producer. One of the world's highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Benoni",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charlize_Theron",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "charlize-theron",
+              "name": "Charlize_Theron",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Charlize Theron is a South African and American actress and producer. One of the world's highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "Academy_Award_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Benoni",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charlize_Theron",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "ho-chi-minh",
+              "name": "Ho Chi Minh",
+              "birthYear": 1890,
+              "deathYear": 1969,
+              "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kim Liên",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 73
+          },
+          {
+            "person": {
+              "id": "ramesses-ii",
+              "name": "Ramesses II",
+              "birthYear": -1303,
+              "deathYear": -1213,
+              "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Memphis, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+              "interestingFacts": [
+                "He lived to about 90 years old, extraordinarily long for the era",
+                "He had over 100 children and built more monuments than any other pharaoh"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 3266
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "charlize-theron",
+          "name": "Charlize_Theron",
+          "birthYear": 1975,
+          "deathYear": null,
+          "description": "Charlize Theron is a South African and American actress and producer. One of the world's highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to",
+          "categories": [
+            "actor",
+            "filmmaker",
+            "Academy_Award_winner"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Benoni",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charlize_Theron",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "johnny-depp",
+          "ramesses-ii",
+          "ho-chi-minh",
+          "charlize-theron"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "enrico-fermi",
+            "name": "Enrico Fermi",
+            "birthYear": 1901,
+            "deathYear": 1954,
+            "description": "Enrico Fermi was an Italian-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1838,
+            1891
+          ],
+          [
+            1901,
+            1954
+          ],
+          [
+            1964,
+            2017
+          ],
+          [
+            1882,
+            1971
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1901,
+          1954
+        ],
+        "usedPeopleIds": [
+          "meghnad-saha",
+          "igor-stravinsky",
+          "enrico-fermi"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

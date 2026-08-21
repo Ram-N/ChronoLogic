@@ -1,0 +1,854 @@
+{
+  "puzzle_id": "2026-10-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "darius-the-great",
+            "name": "Darius the Great",
+            "birthYear": -549,
+            "deathYear": -485,
+            "description": "Darius I, commonly known as Darius the Great, was the third King of Kings of the Achaemenid Empire, reigning from 522 BCE until his death in 486 BCE.",
+            "categories": [
+              "king",
+              "monarch",
+              "Achaemenid_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Darius_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar-the-great",
+            "name": "Akbar the Great",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Mughal Emperor who expanded and consolidated the Mughal Empire in India, known for religious tolerance",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Umerkot, Sindh (modern Pakistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": [
+              "Despite being one of the greatest rulers in history, he was likely dyslexic and never learned to read",
+              "He created Din-i-Ilahi, a syncretic religion combining elements of Islam, Hinduism, and Christianity"
+            ]
+          },
+          {
+            "id": "haruki-murakami",
+            "name": "Haruki Murakami",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Haruki Murakami  is a Japanese writer. His novels, essays, and short stories have been best-sellers in Japan and internationally, with his work translated into 50 languages and having sold millions",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fushimi-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "darius-the-great",
+            "name": "Darius the Great",
+            "birthYear": -549,
+            "deathYear": -485,
+            "description": "Darius I, commonly known as Darius the Great, was the third King of Kings of the Achaemenid Empire, reigning from 522 BCE until his death in 486 BCE.",
+            "categories": [
+              "king",
+              "monarch",
+              "Achaemenid_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Darius_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar-the-great",
+            "name": "Akbar the Great",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Mughal Emperor who expanded and consolidated the Mughal Empire in India, known for religious tolerance",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Umerkot, Sindh (modern Pakistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": [
+              "Despite being one of the greatest rulers in history, he was likely dyslexic and never learned to read",
+              "He created Din-i-Ilahi, a syncretic religion combining elements of Islam, Hinduism, and Christianity"
+            ]
+          },
+          {
+            "id": "haruki-murakami",
+            "name": "Haruki Murakami",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Haruki Murakami  is a Japanese writer. His novels, essays, and short stories have been best-sellers in Japan and internationally, with his work translated into 50 languages and having sold millions",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fushimi-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+            "interestingFacts": []
+          },
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "haruki-murakami",
+          "darius-the-great",
+          "recep-tayyip-erdogan",
+          "akbar-the-great"
+        ]
+      },
+      "correctAnswer": [
+        "darius-the-great",
+        "akbar-the-great",
+        "haruki-murakami",
+        "recep-tayyip-erdogan"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "kwame-nkrumah",
+              "name": "Kwame Nkrumah",
+              "birthYear": 1909,
+              "deathYear": 1972,
+              "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nkroful",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+              "interestingFacts": []
+            },
+            {
+              "id": "pierre-de-fermat",
+              "name": "Pierre de Fermat",
+              "birthYear": 1601,
+              "deathYear": 1665,
+              "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+              "categories": [
+                "mathematician",
+                "lawyer",
+                "number_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont-de-Lomagne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "oginga-odinga",
+              "name": "Oginga_Odinga",
+              "birthYear": 1911,
+              "deathYear": 1994,
+              "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bondo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+              "interestingFacts": []
+            },
+            {
+              "id": "nadia-comaneci",
+              "name": "Nadia Comăneci",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Nadia Elena Comăneci Conner is a Romanian retired gymnast. She is a five-time Olympic gold medalist, all in individual events.",
+              "categories": [
+                "athlete",
+                "gymnastics",
+                "Romanian_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Onești",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "jerry-yang",
+              "name": "Jerry Yang",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Jerry Chih-Yuan Yang is a Taiwanese-born American billionaire computer programmer, internet entrepreneur, and venture capitalist. He is the co-founder and former CEO of Yahoo! Inc.",
+              "categories": [
+                "entrepreneur",
+                "computer_scientist",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Taipei",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jerry_Yang",
+              "interestingFacts": []
+            },
+            {
+              "id": "sardar-vallabhbhai-patel",
+              "name": "Sardar Vallabhbhai Patel",
+              "birthYear": 1875,
+              "deathYear": 1950,
+              "description": "Vallabhbhai Patel, commonly known as Sardar Patel, was a Gandhian Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nadiad",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "oliver-tambo",
+              "name": "Oliver_Tambo",
+              "birthYear": 1917,
+              "deathYear": 1993,
+              "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkantolo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+              "interestingFacts": []
+            },
+            {
+              "id": "leonardo-da-vinci",
+              "name": "Leonardo da Vinci",
+              "birthYear": 1452,
+              "deathYear": 1519,
+              "description": "Renaissance polymath, painter of the Mona Lisa, engineer, anatomist, and inventor",
+              "categories": [
+                "Artists",
+                "Inventors",
+                "Scientists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Vinci, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+              "interestingFacts": [
+                "He filled over 7,000 pages of notebooks with drawings and observations",
+                "He was left-handed and wrote in mirror script"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          },
+          {
+            "id": "nadia-comaneci",
+            "name": "Nadia Comăneci",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Nadia Elena Comăneci Conner is a Romanian retired gymnast. She is a five-time Olympic gold medalist, all in individual events.",
+            "categories": [
+              "athlete",
+              "gymnastics",
+              "Romanian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Onești",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "kwame-nkrumah",
+          "pierre-de-fermat",
+          "oginga-odinga",
+          "nadia-comaneci",
+          "jerry-yang",
+          "sardar-vallabhbhai-patel",
+          "oliver-tambo",
+          "leonardo-da-vinci"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "t-e-lawrence",
+            "name": "T. E. Lawrence",
+            "birthYear": 1888,
+            "deathYear": 1935,
+            "description": "Thomas Edward Lawrence was a British Army officer, archaeologist, diplomat and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the",
+            "categories": [
+              "military_officer",
+              "archaeologist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tremadog",
+            "wikipedia": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-v",
+            "name": "King Henry V",
+            "birthYear": 1386,
+            "deathYear": 1422,
+            "description": "Henry V, also called Henry of Monmouth, was King of England, Lord of Ireland, and Duke of Aquitaine from 1413 until his death in 1422.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monmouth Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-john-paul-ii",
+            "name": "Pope John Paul II",
+            "birthYear": 1920,
+            "deathYear": 2005,
+            "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wadowice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-john-paul-ii",
+            "name": "Pope John Paul II",
+            "birthYear": 1920,
+            "deathYear": 2005,
+            "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wadowice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 19,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 19
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 32
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 51
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 502
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 534
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 553
+          }
+        ],
+        "usedPeopleIds": [
+          "t-e-lawrence",
+          "king-henry-v",
+          "hugh-masekela",
+          "pope-john-paul-ii"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "raja-ravi-varma",
+          "name": "Raja Ravi Varma",
+          "birthYear": 1848,
+          "deathYear": 1906,
+          "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+          "categories": [
+            "artist",
+            "painter"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kilimanoor",
+          "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-stephenson",
+            "name": "George Stephenson",
+            "birthYear": 1781,
+            "deathYear": 1848,
+            "description": "George Stephenson was an English civil engineer and mechanical engineer. Renowned as the \"Father of Railways\", Stephenson was considered by the Victorians as a great example of diligent application",
+            "categories": [
+              "engineer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northumberland",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Stephenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "wright-brothers",
+            "name": "Wilbur Wright",
+            "birthYear": 1867,
+            "deathYear": 1912,
+            "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Millville, Indiana, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+            "interestingFacts": [
+              "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+              "Neither brother ever married — they devoted their lives to aviation"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "wright-brothers",
+              "name": "Wilbur Wright",
+              "birthYear": 1867,
+              "deathYear": 1912,
+              "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+              "categories": [
+                "Inventors"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Millville, Indiana, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+              "interestingFacts": [
+                "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+                "Neither brother ever married — they devoted their lives to aviation"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 39
+          },
+          {
+            "person": {
+              "id": "edwin-hubble",
+              "name": "Edwin Hubble",
+              "birthYear": 1889,
+              "deathYear": 1953,
+              "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+              "categories": [
+                "astronomer",
+                "cosmologist",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marshfield",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 17
+          },
+          {
+            "person": {
+              "id": "george-stephenson",
+              "name": "George Stephenson",
+              "birthYear": 1781,
+              "deathYear": 1848,
+              "description": "George Stephenson was an English civil engineer and mechanical engineer. Renowned as the \"Father of Railways\", Stephenson was considered by the Victorians as a great example of diligent application",
+              "categories": [
+                "engineer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Northumberland",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Stephenson",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "raja-ravi-varma",
+          "edwin-hubble",
+          "george-stephenson",
+          "wright-brothers"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "amerigo-vespucci",
+            "name": "Amerigo Vespucci",
+            "birthYear": 1454,
+            "deathYear": 1512,
+            "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "amerigo-vespucci",
+            "name": "Amerigo Vespucci",
+            "birthYear": 1454,
+            "deathYear": 1512,
+            "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "satyajit-ray",
+          "paul-dirac",
+          "amerigo-vespucci",
+          "samudragupta"
+        ]
+      },
+      "correctAnswer": [
+        "samudragupta",
+        "amerigo-vespucci",
+        "paul-dirac",
+        "satyajit-ray"
+      ]
+    }
+  ]
+}

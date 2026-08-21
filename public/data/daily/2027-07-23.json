@@ -1,0 +1,741 @@
+{
+  "puzzle_id": "2027-07-23",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "murasaki-shikibu",
+            "name": "Murasaki Shikibu",
+            "birthYear": 978,
+            "deathYear": 1014,
+            "description": "Japanese novelist and lady-in-waiting at the Imperial court, author of The Tale of Genji",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+            "interestingFacts": [
+              "The Tale of Genji is often considered the world's first novel",
+              "Her real name is unknown — 'Murasaki Shikibu' is a nickname based on her novel"
+            ]
+          },
+          {
+            "id": "frantz-fanon",
+            "name": "Frantz_Fanon",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+            "categories": [
+              "writer",
+              "psychiatrist",
+              "philosopher",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fort-de-France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "murasaki-shikibu",
+          "name": "Murasaki Shikibu",
+          "birthYear": 978,
+          "deathYear": 1014,
+          "description": "Japanese novelist and lady-in-waiting at the Imperial court, author of The Tale of Genji",
+          "categories": [
+            "Writers"
+          ],
+          "region": "Japan",
+          "difficulty": "medium",
+          "birthPlace": "Kyoto, Japan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+          "interestingFacts": [
+            "The Tale of Genji is often considered the world's first novel",
+            "Her real name is unknown — 'Murasaki Shikibu' is a nickname based on her novel"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "frantz-fanon",
+            "name": "Frantz_Fanon",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+            "categories": [
+              "writer",
+              "psychiatrist",
+              "philosopher",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fort-de-France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1922,
+        "usedPeopleIds": [
+          "ronald-reagan",
+          "yuan-longping",
+          "murasaki-shikibu",
+          "frantz-fanon"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "eli-whitney",
+              "name": "Eli Whitney",
+              "birthYear": 1765,
+              "deathYear": 1825,
+              "description": "Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.",
+              "categories": [
+                "inventor",
+                "engineer",
+                "cotton_gin"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Westborough",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eli_Whitney",
+              "interestingFacts": []
+            },
+            {
+              "id": "margaret-thatcher",
+              "name": "Margaret Thatcher",
+              "birthYear": 1925,
+              "deathYear": 2013,
+              "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "stateswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Grantham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "neil-gaiman",
+              "name": "Neil Gaiman",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+              "categories": [
+                "writer",
+                "novelist",
+                "comic_book_writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Portchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+              "interestingFacts": []
+            },
+            {
+              "id": "edvard-munch",
+              "name": "Edvard Munch",
+              "birthYear": 1863,
+              "deathYear": 1944,
+              "description": "Edvard Munch was a Norwegian painter. His 1893 work The Scream has become one of the most iconic and acclaimed images in all of Western art.",
+              "categories": [
+                "painter",
+                "artist",
+                "expressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ådalsbruk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edvard_Munch",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sunil-gavaskar",
+              "name": "Sunil Gavaskar",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": " Sunil Manohar Gavaskar, is an Indian cricket commentator and former cricketer. He captained the Indian national cricket team while representing India and Mumbai from 1971 to 1987.",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+              "interestingFacts": []
+            },
+            {
+              "id": "drew-weissman",
+              "name": "Drew Weissman",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Drew Weissman is a Nobel Prize winning American physician and immunologist known for his contributions to RNA biology.\nWeissman is the inaugural Roberts Family Professor in Vaccine Research, director",
+              "categories": [
+                "immunologist",
+                "mRNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Lexington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Drew_Weissman",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-louis-xv",
+              "name": "King Louis XV",
+              "birthYear": 1710,
+              "deathYear": 1774,
+              "description": "Louis XV, known as Louis the Beloved, was King of France from 1 September 1715 until his death in 1774. He succeeded his great-grandfather Louis XIV at the age of five.",
+              "categories": [
+                "monarch",
+                "king",
+                "Bourbon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Versailles",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_XV",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-f-kennedy",
+              "name": "John F. Kennedy",
+              "birthYear": 1917,
+              "deathYear": 1963,
+              "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brookline",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "sunil-gavaskar",
+            "name": "Sunil Gavaskar",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": " Sunil Manohar Gavaskar, is an Indian cricket commentator and former cricketer. He captained the Indian national cricket team while representing India and Mumbai from 1971 to 1987.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+            "interestingFacts": []
+          },
+          {
+            "id": "drew-weissman",
+            "name": "Drew Weissman",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Drew Weissman is a Nobel Prize winning American physician and immunologist known for his contributions to RNA biology.\nWeissman is the inaugural Roberts Family Professor in Vaccine Research, director",
+            "categories": [
+              "immunologist",
+              "mRNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lexington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Drew_Weissman",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "eli-whitney",
+          "margaret-thatcher",
+          "neil-gaiman",
+          "edvard-munch",
+          "sunil-gavaskar",
+          "drew-weissman",
+          "king-louis-xv",
+          "john-f-kennedy"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "rabindranath-tagore",
+            "name": "Rabindranath Tagore",
+            "birthYear": 1861,
+            "deathYear": 1941,
+            "description": "Bengali polymath who became the first non-European to win the Nobel Prize in Literature",
+            "categories": [
+              "Writers",
+              "Musicians"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+            "interestingFacts": [
+              "He composed the national anthems of both India and Bangladesh",
+              "He renounced his knighthood after the Jallianwala Bagh massacre"
+            ]
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "didier-drogba",
+            "name": "Didier_Drogba",
+            "birthYear": 1978,
+            "deathYear": null,
+            "description": "Didier Yves Drogba Tébily is an Ivorian former professional footballer who played as a striker. He is the all-time top scorer and former captain of the Ivory Coast national team.",
+            "categories": [
+              "footballer",
+              "activist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abidjan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Didier_Drogba",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-john-paul-ii",
+            "name": "Pope John Paul II",
+            "birthYear": 1920,
+            "deathYear": 2005,
+            "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wadowice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "rabindranath-tagore",
+            "name": "Rabindranath Tagore",
+            "birthYear": 1861,
+            "deathYear": 1941,
+            "description": "Bengali polymath who became the first non-European to win the Nobel Prize in Literature",
+            "categories": [
+              "Writers",
+              "Musicians"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+            "interestingFacts": [
+              "He composed the national anthems of both India and Bangladesh",
+              "He renounced his knighthood after the Jallianwala Bagh massacre"
+            ]
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 29,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 29
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 30
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 58
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 59
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 88
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 117
+          }
+        ],
+        "usedPeopleIds": [
+          "rabindranath-tagore",
+          "khan-abdul-ghaffar-khan",
+          "didier-drogba",
+          "pope-john-paul-ii"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-simeon-ii",
+          "name": "King Simeon II",
+          "birthYear": 1937,
+          "deathYear": null,
+          "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+          "categories": [
+            "king",
+            "monarch",
+            "politician",
+            "Bulgaria"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Sofia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "shivaji",
+            "name": "Shivaji",
+            "birthYear": 1627,
+            "deathYear": 1680,
+            "description": "Shivaji I was an Indian ruler and a member of the Bhonsle dynasty. Shivaji inherited a fiefdom from his father who served as a retainer for the Sultanate of Bijapur, which later formed the genesis of",
+            "categories": [
+              "monarch",
+              "military_leader",
+              "Maratha_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shivneri Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shivaji",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          },
+          {
+            "id": "elton-john",
+            "name": "Elton John",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Elton Hercules John is a British singer, composer and pianist. An influential figure in popular culture, he is known for his flamboyant fashion, showmanship and songwriting partnership with the",
+            "categories": [
+              "singer",
+              "pianist",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinner",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "elton-john",
+              "name": "Elton John",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Sir Elton Hercules John is a British singer, composer and pianist. An influential figure in popular culture, he is known for his flamboyant fashion, showmanship and songwriting partnership with the",
+              "categories": [
+                "singer",
+                "pianist",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pinner",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 79
+          },
+          {
+            "person": {
+              "id": "shivaji",
+              "name": "Shivaji",
+              "birthYear": 1627,
+              "deathYear": 1680,
+              "description": "Shivaji I was an Indian ruler and a member of the Bhonsle dynasty. Shivaji inherited a fiefdom from his father who served as a retainer for the Sultanate of Bijapur, which later formed the genesis of",
+              "categories": [
+                "monarch",
+                "military_leader",
+                "Maratha_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shivneri Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shivaji",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "claude-debussy",
+              "name": "Claude Debussy",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+              "categories": [
+                "composer",
+                "classical_music",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saint-Germain-en-Laye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "king-simeon-ii",
+          "shivaji",
+          "claude-debussy",
+          "elton-john"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "raja-ram-mohan-roy",
+          "name": "Raja Ram Mohan Roy",
+          "birthYear": 1772,
+          "deathYear": 1833,
+          "description": "Raja Ram Mohan Roy was an Indian social reformer and writer who was one of the founders of the Brahmo Sabha in 1828, the precursor of the Brahmo Samaj, a socio-religious reform movement in the Indian",
+          "categories": [
+            "social_reformer",
+            "scholar",
+            "educator"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Radhanagore",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "haitian-revolution",
+          "name": "Haitian Revolution",
+          "startYear": 1791,
+          "endYear": 1804,
+          "description": "Successful slave revolt that established Haiti as the first free black republic",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 19,
+        "ageOptions": [
+          9,
+          34,
+          19,
+          29
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "raja-ram-mohan-roy"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

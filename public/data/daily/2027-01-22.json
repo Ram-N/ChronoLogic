@@ -1,0 +1,748 @@
+{
+  "puzzle_id": "2027-01-22",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "mary-shelley",
+            "name": "Mary Shelley",
+            "birthYear": 1797,
+            "deathYear": 1851,
+            "description": "English novelist who wrote Frankenstein at age 18, often considered the first science fiction novel",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Shelley",
+            "interestingFacts": [
+              "She wrote Frankenstein as part of a ghost story competition with Percy Shelley and Lord Byron",
+              "She kept her dead husband's heart wrapped in silk in her desk"
+            ]
+          },
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          },
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "mary-shelley",
+            "name": "Mary Shelley",
+            "birthYear": 1797,
+            "deathYear": 1851,
+            "description": "English novelist who wrote Frankenstein at age 18, often considered the first science fiction novel",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Shelley",
+            "interestingFacts": [
+              "She wrote Frankenstein as part of a ghost story competition with Percy Shelley and Lord Byron",
+              "She kept her dead husband's heart wrapped in silk in her desk"
+            ]
+          },
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          },
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mary-shelley",
+          "dorothy-hodgkin",
+          "jan-morris",
+          "gabriel-garcia-marquez"
+        ]
+      },
+      "correctAnswer": [
+        "mary-shelley",
+        "dorothy-hodgkin",
+        "jan-morris",
+        "gabriel-garcia-marquez"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "daniel-defoe",
+              "name": "Daniel Defoe",
+              "birthYear": 1660,
+              "deathYear": 1731,
+              "description": "Daniel Defoe was an English writer, journalist, merchant and spy. He is famous for his novels Robinson Crusoe (1719), Moll Flanders (1722) and Roxana: The Fortunate Mistress (1724).",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+              "interestingFacts": []
+            },
+            {
+              "id": "emperor-meiji",
+              "name": "Emperor Meiji",
+              "birthYear": 1852,
+              "deathYear": 1912,
+              "description": "Emperor Meiji was Emperor of Japan from 30 January 1867 until his death in 1912. The Meiji Restoration proclaimed the Empire of Japan in 1868, beginning the Meiji era.",
+              "categories": [
+                "emperor",
+                "statesman",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Site of the Nakayama Residence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "marie-antoinette",
+              "name": "Marie Antoinette",
+              "birthYear": 1755,
+              "deathYear": 1793,
+              "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Vienna, Austria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+              "interestingFacts": [
+                "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+                "She was executed by guillotine at age 37 during the French Revolution"
+              ]
+            },
+            {
+              "id": "lyndon-b-johnson",
+              "name": "Lyndon B. Johnson",
+              "birthYear": 1908,
+              "deathYear": 1973,
+              "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stonewall",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hugh-masekela",
+              "name": "Hugh_Masekela",
+              "birthYear": 1939,
+              "deathYear": 2018,
+              "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+              "categories": [
+                "musician",
+                "trumpeter",
+                "jazz"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Witbank",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+              "interestingFacts": []
+            },
+            {
+              "id": "h-g-wells",
+              "name": "H. G. Wells",
+              "birthYear": 1866,
+              "deathYear": 1946,
+              "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+              "categories": [
+                "writer",
+                "novelist",
+                "science_fiction"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bromley",
+              "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "bhaskara-ii",
+              "name": "Bhaskara II",
+              "birthYear": 1114,
+              "deathYear": 1185,
+              "description": "Bhāskara II, also known as Bhāskarāchārya, was an Indian polymath, mathematician, and astronomer. From verses in his main work, Siddhānta Śiromaṇi, it can be inferred that he was born in 1114 in",
+              "categories": [
+                "scientist",
+                "mathematician",
+                "astronomer"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Bidar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bhaskara_II",
+              "interestingFacts": []
+            },
+            {
+              "id": "robert-millikan",
+              "name": "Robert Millikan",
+              "birthYear": 1868,
+              "deathYear": 1953,
+              "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+              "categories": [
+                "physicist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Morrison",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "daniel-defoe",
+          "emperor-meiji",
+          "marie-antoinette",
+          "lyndon-b-johnson",
+          "hugh-masekela",
+          "h-g-wells",
+          "bhaskara-ii",
+          "robert-millikan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          },
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          },
+          {
+            "id": "montezuma-ii",
+            "name": "Montezuma II",
+            "birthYear": 1466,
+            "deathYear": 1520,
+            "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Tenochtitlan, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+            "interestingFacts": [
+              "His empire had a population of 5-6 million people",
+              "He reportedly drank 50 cups of chocolate a day from golden goblets"
+            ]
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          },
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 37,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 37
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 53
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 90
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 384
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 437
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 474
+          }
+        ],
+        "usedPeopleIds": [
+          "wangari-maathai",
+          "habib-bourguiba",
+          "montezuma-ii",
+          "robert-louis-stevenson"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "a-r-rahman",
+          "name": "A. R. Rahman",
+          "birthYear": 1966,
+          "deathYear": null,
+          "description": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly",
+          "categories": [
+            "musician",
+            "composer",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chennai",
+          "wikipedia": "https://en.wikipedia.org/wiki/A._R._Rahman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lewis-hamilton",
+            "name": "Lewis Hamilton",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+            "categories": [
+              "racing_driver",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stevenage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+            "interestingFacts": []
+          },
+          {
+            "id": "zinedine-zidane",
+            "name": "Zinedine Zidane",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "French_sport",
+              "coach"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "16th arrondissement of Marseille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-frederik-x",
+            "name": "King Frederik X",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+            "categories": [
+              "king",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rigshospitalet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederik_X",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-frederik-x",
+              "name": "King Frederik X",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+              "categories": [
+                "king",
+                "monarch",
+                "Denmark"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rigshospitalet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederik_X",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "zinedine-zidane",
+              "name": "Zinedine Zidane",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "French_sport",
+                "coach"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "16th arrondissement of Marseille",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "lewis-hamilton",
+              "name": "Lewis Hamilton",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+              "categories": [
+                "racing_driver",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stevenage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 41
+          }
+        ],
+        "usedPeopleIds": [
+          "a-r-rahman",
+          "lewis-hamilton",
+          "zinedine-zidane",
+          "king-frederik-x"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "grace-kelly",
+          "name": "Grace Kelly",
+          "birthYear": 1929,
+          "deathYear": 1982,
+          "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+          "categories": [
+            "princess",
+            "actor",
+            "royal",
+            "Monaco"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Philadelphia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "cultural-revolution",
+          "name": "Chinese Cultural Revolution",
+          "startYear": 1966,
+          "endYear": 1976,
+          "description": "Sociopolitical movement launched by Mao Zedong to enforce communism",
+          "categories": [
+            "political",
+            "revolution"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 37,
+        "ageOptions": [
+          56,
+          37,
+          18,
+          52
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "grace-kelly"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

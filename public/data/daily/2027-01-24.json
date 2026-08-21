@@ -1,0 +1,856 @@
+{
+  "puzzle_id": "2027-01-24",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "tony-blair",
+            "name": "Tony Blair",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-de-gaulle",
+            "name": "Charles de Gaulle",
+            "birthYear": 1890,
+            "deathYear": 1970,
+            "description": "Charles André Joseph Marie de Gaulle was a French general and statesman who led the Free French Forces against Nazi Germany and Vichy France in World War II and chaired the Provisional Government of",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman",
+              "French_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-hamilton",
+            "name": "Alexander Hamilton",
+            "birthYear": 1757,
+            "deathYear": 1804,
+            "description": "Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.",
+            "categories": [
+              "founding_father",
+              "politician",
+              "statesman",
+              "economist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Charlestown",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "alexander-hamilton",
+            "name": "Alexander Hamilton",
+            "birthYear": 1757,
+            "deathYear": 1804,
+            "description": "Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.",
+            "categories": [
+              "founding_father",
+              "politician",
+              "statesman",
+              "economist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Charlestown",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-de-gaulle",
+            "name": "Charles de Gaulle",
+            "birthYear": 1890,
+            "deathYear": 1970,
+            "description": "Charles André Joseph Marie de Gaulle was a French general and statesman who led the Free French Forces against Nazi Germany and Vichy France in World War II and chaired the Provisional Government of",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman",
+              "French_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "tony-blair",
+            "name": "Tony Blair",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-hamilton",
+          "tony-blair",
+          "charles-de-gaulle",
+          "mao-zedong"
+        ]
+      },
+      "correctAnswer": [
+        "alexander-hamilton",
+        "charles-de-gaulle",
+        "mao-zedong",
+        "tony-blair"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "christopher-columbus",
+              "name": "Christopher Columbus",
+              "birthYear": 1451,
+              "deathYear": 1506,
+              "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Genoa, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+              "interestingFacts": [
+                "He never set foot on mainland North America and died believing he had reached Asia",
+                "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+              ]
+            },
+            {
+              "id": "maya-angelou",
+              "name": "Maya Angelou",
+              "birthYear": 1928,
+              "deathYear": 2014,
+              "description": "Maya Angelou was an American memoirist, essayist, poet, and civil rights activist. She published seven autobiographies, three books of essays, several books of poetry, and is credited with a list of",
+              "categories": [
+                "writer",
+                "poet",
+                "activist",
+                "memoirist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "St. Louis",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maya_Angelou",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "chandragupta-maurya",
+              "name": "Chandragupta Maurya",
+              "birthYear": -340,
+              "deathYear": -298,
+              "description": "Founder of the Maurya Empire, the first empire to unify most of the Indian subcontinent",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "India",
+              "difficulty": "expert",
+              "birthPlace": "Pataliputra, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+              "interestingFacts": [
+                "He overthrew the Nanda dynasty with the help of his advisor Chanakya",
+                "According to Jain tradition, he abdicated his throne and fasted to death as a Jain monk"
+              ]
+            },
+            {
+              "id": "chien-shiung-wu",
+              "name": "Chien-Shiung Wu",
+              "birthYear": 1912,
+              "deathYear": 1997,
+              "description": "Chien-Shiung Wu was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics.",
+              "categories": [
+                "physicist",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Taicang",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "oliver-cromwell",
+              "name": "Oliver Cromwell",
+              "birthYear": 1599,
+              "deathYear": 1658,
+              "description": "Oliver Cromwell was an English statesman, farmer and soldier, widely regarded as one of the most important figures in British history.",
+              "categories": [
+                "politician",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Huntingdon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Cromwell",
+              "interestingFacts": []
+            },
+            {
+              "id": "attila-the-hun",
+              "name": "Attila the Hun",
+              "birthYear": 406,
+              "deathYear": 453,
+              "description": "Ruler of the Hunnic Empire who was one of the most feared enemies of the Western and Eastern Roman Empires",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Pannonia (modern Hungary)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Attila",
+              "interestingFacts": [
+                "He was called the 'Scourge of God' by the Romans",
+                "He reportedly died of a nosebleed on his wedding night"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "jack-kilby",
+              "name": "Jack Kilby",
+              "birthYear": 1923,
+              "deathYear": 2005,
+              "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "integrated_circuit",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jefferson City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+              "interestingFacts": []
+            },
+            {
+              "id": "hicham-el-guerrouj",
+              "name": "Hicham_El_Guerrouj",
+              "birthYear": 1974,
+              "deathYear": null,
+              "description": "Hicham El Guerrouj is a retired Moroccan middle-distance runner who is the current world record holder in the 1500 metres. He formerly held the world records in the 2000 metres and mile.",
+              "categories": [
+                "athlete",
+                "middle_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Berkane",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "jack-kilby",
+            "name": "Jack Kilby",
+            "birthYear": 1923,
+            "deathYear": 2005,
+            "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "integrated_circuit",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jefferson City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+            "interestingFacts": []
+          },
+          {
+            "id": "hicham-el-guerrouj",
+            "name": "Hicham_El_Guerrouj",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Hicham El Guerrouj is a retired Moroccan middle-distance runner who is the current world record holder in the 1500 metres. He formerly held the world records in the 2000 metres and mile.",
+            "categories": [
+              "athlete",
+              "middle_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Berkane",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "christopher-columbus",
+          "maya-angelou",
+          "chandragupta-maurya",
+          "chien-shiung-wu",
+          "oliver-cromwell",
+          "attila-the-hun",
+          "jack-kilby",
+          "hicham-el-guerrouj"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "wilfred-thesiger",
+          "name": "Wilfred Thesiger",
+          "birthYear": 1910,
+          "deathYear": 2003,
+          "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+          "categories": [
+            "explorer",
+            "traveler",
+            "writer",
+            "photographer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Addis Ababa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "joseph-lister",
+            "name": "Joseph Lister",
+            "birthYear": 1827,
+            "deathYear": 1912,
+            "description": "Joseph Lister, 1st Baron Lister was an English surgeon, medical scientist, experimental pathologist and pioneer of antiseptic surgery and preventive healthcare.",
+            "categories": [
+              "surgeon",
+              "medical_scientist",
+              "antiseptic_surgery"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Upton House, Newham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Lister",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "dante-alighieri",
+            "name": "Dante Alighieri",
+            "birthYear": 1265,
+            "deathYear": 1321,
+            "description": "Italian poet whose Divine Comedy is considered one of the greatest works of world literature",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "medium",
+            "birthPlace": "Florence, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+            "interestingFacts": [
+              "He wrote the Divine Comedy in Italian vernacular rather than Latin, helping establish the Italian language",
+              "He placed several popes in Hell in his poem"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "albert-sabin",
+              "name": "Albert Sabin",
+              "birthYear": 1906,
+              "deathYear": 1993,
+              "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+              "categories": [
+                "virologist",
+                "polio_vaccine",
+                "medical_researcher"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Białystok",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 4
+          },
+          {
+            "person": {
+              "id": "joseph-lister",
+              "name": "Joseph Lister",
+              "birthYear": 1827,
+              "deathYear": 1912,
+              "description": "Joseph Lister, 1st Baron Lister was an English surgeon, medical scientist, experimental pathologist and pioneer of antiseptic surgery and preventive healthcare.",
+              "categories": [
+                "surgeon",
+                "medical_scientist",
+                "antiseptic_surgery"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Upton House, Newham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Lister",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 83
+          },
+          {
+            "person": {
+              "id": "dante-alighieri",
+              "name": "Dante Alighieri",
+              "birthYear": 1265,
+              "deathYear": 1321,
+              "description": "Italian poet whose Divine Comedy is considered one of the greatest works of world literature",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Florence, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+              "interestingFacts": [
+                "He wrote the Divine Comedy in Italian vernacular rather than Latin, helping establish the Italian language",
+                "He placed several popes in Hell in his poem"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 645
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "albert-sabin",
+          "name": "Albert Sabin",
+          "birthYear": 1906,
+          "deathYear": 1993,
+          "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+          "categories": [
+            "virologist",
+            "polio_vaccine",
+            "medical_researcher"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Białystok",
+          "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "wilfred-thesiger",
+          "joseph-lister",
+          "albert-sabin",
+          "dante-alighieri"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "azim-premji",
+          "name": "Azim Premji",
+          "birthYear": 1945,
+          "deathYear": null,
+          "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+          "categories": [
+            "businessperson",
+            "philanthropist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "charles-dickens",
+            "name": "Charles Dickens",
+            "birthYear": 1812,
+            "deathYear": 1870,
+            "description": "Charles John Huffam Dickens was an English writer and journalist. He created some of literature's best-known fictional characters, and is regarded by many as the greatest novelist of the Victorian",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Landport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
+            "interestingFacts": []
+          },
+          {
+            "id": "hatshepsut",
+            "name": "Hatshepsut",
+            "birthYear": -1507,
+            "deathYear": -1458,
+            "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+            "interestingFacts": [
+              "She wore a false beard and male clothing in official representations",
+              "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+            ]
+          },
+          {
+            "id": "linus-torvalds",
+            "name": "Linus Torvalds",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Linux"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Helsinki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "linus-torvalds",
+              "name": "Linus Torvalds",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "Linux"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Helsinki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "charles-dickens",
+              "name": "Charles Dickens",
+              "birthYear": 1812,
+              "deathYear": 1870,
+              "description": "Charles John Huffam Dickens was an English writer and journalist. He created some of literature's best-known fictional characters, and is regarded by many as the greatest novelist of the Victorian",
+              "categories": [
+                "novelist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Landport",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "hatshepsut",
+              "name": "Hatshepsut",
+              "birthYear": -1507,
+              "deathYear": -1458,
+              "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Thebes, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+              "interestingFacts": [
+                "She wore a false beard and male clothing in official representations",
+                "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "azim-premji",
+          "charles-dickens",
+          "hatshepsut",
+          "linus-torvalds"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanislaw-ulam",
+            "name": "Stanislaw Ulam",
+            "birthYear": 1909,
+            "deathYear": 1984,
+            "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Lviv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+            "interestingFacts": []
+          },
+          {
+            "id": "leo-szilard",
+            "name": "Leo Szilard",
+            "birthYear": 1898,
+            "deathYear": 1964,
+            "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+            "interestingFacts": []
+          },
+          {
+            "id": "sheikh-mujibur-rahman",
+            "name": "Sheikh Mujibur Rahman",
+            "birthYear": 1920,
+            "deathYear": 1975,
+            "description": "Sheikh Mujibur Rahman was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tungipara Upazila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "leo-szilard",
+            "name": "Leo Szilard",
+            "birthYear": 1898,
+            "deathYear": 1964,
+            "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "sheikh-mujibur-rahman",
+            "name": "Sheikh Mujibur Rahman",
+            "birthYear": 1920,
+            "deathYear": 1975,
+            "description": "Sheikh Mujibur Rahman was a Bangladeshi politician, revolutionary, statesman, activist, and diarist who was the founding president of Bangladesh.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tungipara Upazila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sheikh_Mujibur_Rahman",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanislaw-ulam",
+            "name": "Stanislaw Ulam",
+            "birthYear": 1909,
+            "deathYear": 1984,
+            "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Lviv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "j-r-r-tolkien",
+          "stanislaw-ulam",
+          "sheikh-mujibur-rahman",
+          "leo-szilard"
+        ]
+      },
+      "correctAnswer": [
+        "leo-szilard",
+        "j-r-r-tolkien",
+        "sheikh-mujibur-rahman",
+        "stanislaw-ulam"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "puzzle_id": "2027-04-29",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "mark-rothko",
+            "name": "Mark Rothko",
+            "birthYear": 1903,
+            "deathYear": 1970,
+            "description": "Mark Rothko was a Latvian-born American abstract painter. He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from",
+            "categories": [
+              "painter",
+              "artist",
+              "abstract_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Daugavpils",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Rothko",
+            "interestingFacts": []
+          },
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "marco-polo",
+            "name": "Marco Polo",
+            "birthYear": 1254,
+            "deathYear": 1324,
+            "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "easy",
+            "birthPlace": "Venice, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+            "interestingFacts": [
+              "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+              "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+            ]
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "marco-polo",
+          "name": "Marco Polo",
+          "birthYear": 1254,
+          "deathYear": 1324,
+          "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "easy",
+          "birthPlace": "Venice, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+          "interestingFacts": [
+            "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+            "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "mark-rothko",
+            "name": "Mark Rothko",
+            "birthYear": 1903,
+            "deathYear": 1970,
+            "description": "Mark Rothko was a Latvian-born American abstract painter. He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from",
+            "categories": [
+              "painter",
+              "artist",
+              "abstract_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Daugavpils",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Rothko",
+            "interestingFacts": []
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1905,
+        "usedPeopleIds": [
+          "mark-rothko",
+          "lyndon-b-johnson",
+          "marco-polo",
+          "evelyn-waugh"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "qin-shi-huang",
+              "name": "Qin Shi Huang",
+              "birthYear": -259,
+              "deathYear": -210,
+              "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient China",
+              "difficulty": "medium",
+              "birthPlace": "Handan, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+              "interestingFacts": [
+                "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+                "He standardized weights, measures, and writing across China"
+              ]
+            },
+            {
+              "id": "king-edward-vi",
+              "name": "King Edward VI",
+              "birthYear": 1537,
+              "deathYear": 1553,
+              "description": "Edward VI was King of England and Ireland from 28 January 1547 until his death in 1553. He was crowned on 20 February 1547 at the age of nine.",
+              "categories": [
+                "monarch",
+                "king",
+                "Tudor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hampton Court Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_VI_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mirabai",
+              "name": "Mirabai",
+              "birthYear": 1498,
+              "deathYear": 1546,
+              "description": "Meera, better known as Mirabai, and venerated as Sant Meerabai, was a 16th-century Hindu mystic poet and devotee of Krishna.",
+              "categories": [
+                "poet",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Merta City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mirabai",
+              "interestingFacts": []
+            },
+            {
+              "id": "damien-hirst",
+              "name": "Damien Hirst",
+              "birthYear": 1965,
+              "deathYear": null,
+              "description": "Damien Steven Hirst is an English artist and art collector. He was one of the Young British Artists (YBAs) who dominated the art scene in the UK during the 1990s.",
+              "categories": [
+                "artist",
+                "sculptor",
+                "contemporary_art"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bristol",
+              "wikipedia": "https://en.wikipedia.org/wiki/Damien_Hirst",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ryszard-kapuscinski",
+              "name": "Ryszard Kapuscinski",
+              "birthYear": 1932,
+              "deathYear": 2007,
+              "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+              "categories": [
+                "journalist",
+                "writer",
+                "traveler",
+                "reporter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pinsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+              "interestingFacts": []
+            },
+            {
+              "id": "sri-aurobindo",
+              "name": "Sri Aurobindo",
+              "birthYear": 1872,
+              "deathYear": 1950,
+              "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+              "categories": [
+                "philosopher",
+                "writer",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sri Aurobindo Bhawan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "thomas-edison",
+              "name": "Thomas Edison",
+              "birthYear": 1847,
+              "deathYear": 1931,
+              "description": "American inventor and businessman who developed the phonograph, motion picture camera, and practical light bulb",
+              "categories": [
+                "Inventors"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Milan, Ohio, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Edison",
+              "interestingFacts": [
+                "He held 1,093 US patents, more than any other inventor",
+                "He was partially deaf for most of his life and said it helped him concentrate"
+              ]
+            },
+            {
+              "id": "kanshi-ram",
+              "name": "Kanshi Ram",
+              "birthYear": 1934,
+              "deathYear": 2006,
+              "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+              "categories": [
+                "politician",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rupnagar district",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "qin-shi-huang",
+          "king-edward-vi",
+          "mirabai",
+          "damien-hirst",
+          "ryszard-kapuscinski",
+          "sri-aurobindo",
+          "thomas-edison",
+          "kanshi-ram"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "aretha-franklin",
+            "name": "Aretha Franklin",
+            "birthYear": 1942,
+            "deathYear": 2018,
+            "description": "Aretha Louise Franklin was an American singer, songwriter and pianist. Regarded as the \"Queen of Soul\", she was twice named by Rolling Stone magazine as the greatest singer of all time.",
+            "categories": [
+              "singer",
+              "musician",
+              "civil_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Memphis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "naguib-mahfouz",
+            "name": "Naguib Mahfouz",
+            "birthYear": 1911,
+            "deathYear": 2006,
+            "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Al-Jamāliyah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+            "interestingFacts": []
+          },
+          {
+            "id": "yaa-asantewaa",
+            "name": "Yaa_Asantewaa",
+            "birthYear": 1832,
+            "deathYear": 1921,
+            "description": "Yaa Asantewaa I was the Queen Mother of Ejisu in the Ashanti Empire, now part of modern-day Ghana. She was appointed by her brother Nana Akwasi Afrane Okese, the Edwesuhene, or ruler, of Edwesu.",
+            "categories": [
+              "queen_mother",
+              "anti_colonial_leader",
+              "Ghanaian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Besease",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaa_Asantewaa",
+            "interestingFacts": []
+          },
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "naguib-mahfouz",
+            "name": "Naguib Mahfouz",
+            "birthYear": 1911,
+            "deathYear": 2006,
+            "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Al-Jamāliyah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+            "interestingFacts": []
+          },
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 10,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 10
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 31
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 41
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 69
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 79
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 110
+          }
+        ],
+        "usedPeopleIds": [
+          "aretha-franklin",
+          "naguib-mahfouz",
+          "yaa-asantewaa",
+          "hirohito"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mary-wollstonecraft",
+          "name": "Mary Wollstonecraft",
+          "birthYear": 1759,
+          "deathYear": 1797,
+          "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+          "categories": [
+            "Philosophers",
+            "Writers"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "expert",
+          "birthPlace": "London, England",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+          "interestingFacts": [
+            "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+            "Her work is considered one of the earliest works of feminist philosophy"
+          ]
+        },
+        "options": [
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-conrad",
+            "name": "Joseph Conrad",
+            "birthYear": 1857,
+            "deathYear": 1924,
+            "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+            "categories": [
+              "writer",
+              "novelist",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Terekhove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+            "interestingFacts": []
+          },
+          {
+            "id": "andre-marie-ampere",
+            "name": "André-Marie Ampère",
+            "birthYear": 1775,
+            "deathYear": 1836,
+            "description": "André-Marie Ampère was a French physicist and mathematician who was one of the founders of the science of classical electromagnetism, which he referred to as electrodynamics.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electromagnetism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lyon",
+            "wikipedia": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "andre-marie-ampere",
+              "name": "André-Marie Ampère",
+              "birthYear": 1775,
+              "deathYear": 1836,
+              "description": "André-Marie Ampère was a French physicist and mathematician who was one of the founders of the science of classical electromagnetism, which he referred to as electrodynamics.",
+              "categories": [
+                "physicist",
+                "mathematician",
+                "electromagnetism"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Lyon",
+              "wikipedia": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 16
+          },
+          {
+            "person": {
+              "id": "joseph-conrad",
+              "name": "Joseph Conrad",
+              "birthYear": 1857,
+              "deathYear": 1924,
+              "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+              "categories": [
+                "writer",
+                "novelist",
+                "sailor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Terekhove",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 98
+          },
+          {
+            "person": {
+              "id": "duchess-anastasia",
+              "name": "Duchess Anastasia",
+              "birthYear": 1901,
+              "deathYear": 1918,
+              "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+              "categories": [
+                "royal",
+                "Romanov",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Peterhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 142
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "andre-marie-ampere",
+          "name": "André-Marie Ampère",
+          "birthYear": 1775,
+          "deathYear": 1836,
+          "description": "André-Marie Ampère was a French physicist and mathematician who was one of the founders of the science of classical electromagnetism, which he referred to as electrodynamics.",
+          "categories": [
+            "physicist",
+            "mathematician",
+            "electromagnetism"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Lyon",
+          "wikipedia": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "mary-wollstonecraft",
+          "duchess-anastasia",
+          "joseph-conrad",
+          "andre-marie-ampere"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "franklin-d-roosevelt",
+          "name": "Franklin D. Roosevelt",
+          "birthYear": 1882,
+          "deathYear": 1945,
+          "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+          "categories": [
+            "president",
+            "politician",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hyde Park",
+          "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-1",
+          "name": "World War I",
+          "startYear": 1914,
+          "endYear": 1918,
+          "description": "Global conflict centered in Europe involving the Allied and Central Powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 32,
+        "ageOptions": [
+          32,
+          48,
+          47,
+          16
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "franklin-d-roosevelt"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

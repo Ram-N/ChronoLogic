@@ -1,0 +1,799 @@
+{
+  "puzzle_id": "2027-07-29",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-shelley",
+            "name": "Mary Shelley",
+            "birthYear": 1797,
+            "deathYear": 1851,
+            "description": "English novelist who wrote Frankenstein at age 18, often considered the first science fiction novel",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Shelley",
+            "interestingFacts": [
+              "She wrote Frankenstein as part of a ghost story competition with Percy Shelley and Lord Byron",
+              "She kept her dead husband's heart wrapped in silk in her desk"
+            ]
+          },
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          },
+          {
+            "id": "rafael-nadal",
+            "name": "Rafael Nadal",
+            "birthYear": 1986,
+            "deathYear": null,
+            "description": "Excmo. Sr. D. Rafael \"Rafa\" Nadal Parera, 1st Marquess of Llevant de Mallorca is a Spanish former professional tennis player. He was ranked as the world No.",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Spanish_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manacor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "mary-shelley",
+            "name": "Mary Shelley",
+            "birthYear": 1797,
+            "deathYear": 1851,
+            "description": "English novelist who wrote Frankenstein at age 18, often considered the first science fiction novel",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Shelley",
+            "interestingFacts": [
+              "She wrote Frankenstein as part of a ghost story competition with Percy Shelley and Lord Byron",
+              "She kept her dead husband's heart wrapped in silk in her desk"
+            ]
+          },
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "rafael-nadal",
+            "name": "Rafael Nadal",
+            "birthYear": 1986,
+            "deathYear": null,
+            "description": "Excmo. Sr. D. Rafael \"Rafa\" Nadal Parera, 1st Marquess of Llevant de Mallorca is a Spanish former professional tennis player. He was ranked as the world No.",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Spanish_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manacor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "bruce-lee",
+          "r-k-laxman",
+          "mary-shelley",
+          "rafael-nadal"
+        ]
+      },
+      "correctAnswer": [
+        "mary-shelley",
+        "r-k-laxman",
+        "bruce-lee",
+        "rafael-nadal"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "amerigo-vespucci",
+            "name": "Amerigo Vespucci",
+            "birthYear": 1454,
+            "deathYear": 1512,
+            "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertrand-russell",
+            "name": "Bertrand Russell",
+            "birthYear": 1872,
+            "deathYear": 1970,
+            "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+            "categories": [
+              "philosopher",
+              "logician",
+              "mathematician",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Trellech",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "amerigo-vespucci",
+          "name": "Amerigo Vespucci",
+          "birthYear": 1454,
+          "deathYear": 1512,
+          "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+          "categories": [
+            "explorer",
+            "navigator",
+            "cartographer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Florence",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "bertrand-russell",
+            "name": "Bertrand Russell",
+            "birthYear": 1872,
+            "deathYear": 1970,
+            "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+            "categories": [
+              "philosopher",
+              "logician",
+              "mathematician",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Trellech",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1889,
+        "usedPeopleIds": [
+          "hideki-yukawa",
+          "c-v-raman",
+          "amerigo-vespucci",
+          "bertrand-russell"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-harald-v",
+          "name": "King Harald V",
+          "birthYear": 1937,
+          "deathYear": null,
+          "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+          "categories": [
+            "king",
+            "monarch",
+            "Norway"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Skaugum",
+          "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-zog-i",
+            "name": "King Zog I",
+            "birthYear": 1895,
+            "deathYear": 1961,
+            "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+            "categories": [
+              "king",
+              "monarch",
+              "Albania"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burgajet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "gordon-moore",
+            "name": "Gordon Moore",
+            "birthYear": 1929,
+            "deathYear": 2023,
+            "description": "Gordon Earle Moore was an American businessman, scientist, engineer, and the co-founder and emeritus chairman of Intel Corporation.",
+            "categories": [
+              "engineer",
+              "entrepreneur",
+              "microprocessor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Moore",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "gordon-moore",
+              "name": "Gordon Moore",
+              "birthYear": 1929,
+              "deathYear": 2023,
+              "description": "Gordon Earle Moore was an American businessman, scientist, engineer, and the co-founder and emeritus chairman of Intel Corporation.",
+              "categories": [
+                "engineer",
+                "entrepreneur",
+                "microprocessor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Moore",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 8
+          },
+          {
+            "person": {
+              "id": "king-zog-i",
+              "name": "King Zog I",
+              "birthYear": 1895,
+              "deathYear": 1961,
+              "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+              "categories": [
+                "king",
+                "monarch",
+                "Albania"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burgajet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 42
+          },
+          {
+            "person": {
+              "id": "alexandra-david-neel",
+              "name": "Alexandra David-Néel",
+              "birthYear": 1868,
+              "deathYear": 1969,
+              "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+              "categories": [
+                "explorer",
+                "traveler",
+                "writer",
+                "spiritualist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Saint-Mandé",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 69
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "gordon-moore",
+          "name": "Gordon Moore",
+          "birthYear": 1929,
+          "deathYear": 2023,
+          "description": "Gordon Earle Moore was an American businessman, scientist, engineer, and the co-founder and emeritus chairman of Intel Corporation.",
+          "categories": [
+            "engineer",
+            "entrepreneur",
+            "microprocessor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "San Francisco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Moore",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "king-harald-v",
+          "king-zog-i",
+          "gordon-moore",
+          "alexandra-david-neel"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "buster-keaton",
+          "name": "Buster Keaton",
+          "birthYear": 1895,
+          "deathYear": 1966,
+          "description": "Joseph Frank \"Buster\" Keaton was an American actor, comedian and filmmaker. He is best known for his silent films, in which he performed physical comedy and inventive stunts.",
+          "categories": [
+            "actor",
+            "comedian",
+            "film_director"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Piqua",
+          "wikipedia": "https://en.wikipedia.org/wiki/Buster_Keaton",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-joyce",
+            "name": "James Joyce",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "andy-murray",
+            "name": "Andy Murray",
+            "birthYear": 1987,
+            "deathYear": null,
+            "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+            "categories": [
+              "tennis_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Glasgow",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "james-joyce",
+              "name": "James Joyce",
+              "birthYear": 1882,
+              "deathYear": 1941,
+              "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+              "categories": [
+                "writer",
+                "novelist",
+                "modernism"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Dublin",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 46
+          },
+          {
+            "person": {
+              "id": "tim-berners-lee",
+              "name": "Tim Berners-Lee",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+              "categories": [
+                "computer_scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 11
+          },
+          {
+            "person": {
+              "id": "andy-murray",
+              "name": "Andy Murray",
+              "birthYear": 1987,
+              "deathYear": null,
+              "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+              "categories": [
+                "tennis_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Glasgow",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "buster-keaton",
+          "tim-berners-lee",
+          "james-joyce",
+          "andy-murray"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "akira-kurosawa",
+            "name": "Akira Kurosawa",
+            "birthYear": 1910,
+            "deathYear": 1998,
+            "description": "Akira Kurosawa  was a Japanese filmmaker who directed 30 feature films in a career spanning six decades.",
+            "categories": [
+              "film_director",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ōi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-michel-basquiat",
+            "name": "Jean-Michel Basquiat",
+            "birthYear": 1960,
+            "deathYear": 1988,
+            "description": "Jean-Michel Basquiat was an American artist who rose to success during the 1980s as part of the Neo-expressionism movement.",
+            "categories": [
+              "painter",
+              "artist",
+              "neo_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-ii",
+            "name": "King Richard II",
+            "birthYear": 1367,
+            "deathYear": 1400,
+            "description": "Richard II, also known as Richard of Bordeaux, was King of England from 1377 until he was deposed in 1399. He was the son of Edward the Black Prince and Joan of Kent.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bordeaux",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-wollstonecraft",
+            "name": "Mary Wollstonecraft",
+            "birthYear": 1759,
+            "deathYear": 1797,
+            "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "expert",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+            "interestingFacts": [
+              "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+              "Her work is considered one of the earliest works of feminist philosophy"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-richard-ii",
+            "name": "King Richard II",
+            "birthYear": 1367,
+            "deathYear": 1400,
+            "description": "Richard II, also known as Richard of Bordeaux, was King of England from 1377 until he was deposed in 1399. He was the son of Edward the Black Prince and Joan of Kent.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bordeaux",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-wollstonecraft",
+            "name": "Mary Wollstonecraft",
+            "birthYear": 1759,
+            "deathYear": 1797,
+            "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "expert",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+            "interestingFacts": [
+              "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+              "Her work is considered one of the earliest works of feminist philosophy"
+            ]
+          },
+          {
+            "id": "jean-michel-basquiat",
+            "name": "Jean-Michel Basquiat",
+            "birthYear": 1960,
+            "deathYear": 1988,
+            "description": "Jean-Michel Basquiat was an American artist who rose to success during the 1980s as part of the Neo-expressionism movement.",
+            "categories": [
+              "painter",
+              "artist",
+              "neo_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+            "interestingFacts": []
+          },
+          {
+            "id": "akira-kurosawa",
+            "name": "Akira Kurosawa",
+            "birthYear": 1910,
+            "deathYear": 1998,
+            "description": "Akira Kurosawa  was a Japanese filmmaker who directed 30 feature films in a career spanning six decades.",
+            "categories": [
+              "film_director",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ōi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mary-wollstonecraft",
+          "jean-michel-basquiat",
+          "akira-kurosawa",
+          "king-richard-ii"
+        ]
+      },
+      "correctAnswer": [
+        "king-richard-ii",
+        "mary-wollstonecraft",
+        "jean-michel-basquiat",
+        "akira-kurosawa"
+      ]
+    }
+  ]
+}

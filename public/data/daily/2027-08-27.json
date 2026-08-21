@@ -1,0 +1,746 @@
+{
+  "puzzle_id": "2027-08-27",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-iii-of-russia",
+            "name": "Alexander III of Russia",
+            "birthYear": 1845,
+            "deathYear": 1894,
+            "description": "Alexander III was Emperor of Russia, King of Poland and Grand Duke of Finland from 13 March 1881 until his death in 1894.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Anichkov Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_III_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "elizabeth-i",
+          "name": "Elizabeth I",
+          "birthYear": 1533,
+          "deathYear": 1603,
+          "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+          "categories": [
+            "monarch",
+            "queen"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "alexander-iii-of-russia",
+            "name": "Alexander III of Russia",
+            "birthYear": 1845,
+            "deathYear": 1894,
+            "description": "Alexander III was Emperor of Russia, King of Poland and Grand Duke of Finland from 13 March 1881 until his death in 1894.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Anichkov Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_III_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1875,
+        "usedPeopleIds": [
+          "georgia-o-keeffe",
+          "elizabeth-i",
+          "alexander-iii-of-russia",
+          "mao-zedong"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "adam-smith",
+              "name": "Adam Smith",
+              "birthYear": 1723,
+              "deathYear": 1790,
+              "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+              "categories": [
+                "economist",
+                "philosopher"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kirkcaldy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+              "interestingFacts": []
+            },
+            {
+              "id": "maryam-mirzakhani",
+              "name": "Maryam Mirzakhani",
+              "birthYear": 1977,
+              "deathYear": 2017,
+              "description": "Maryam Mirzakhani was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology.",
+              "categories": [
+                "mathematician",
+                "scientist",
+                "Fields_Medalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tehran",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "jackie-robinson",
+              "name": "Jackie Robinson",
+              "birthYear": 1919,
+              "deathYear": 1972,
+              "description": "Jack Roosevelt Robinson was an American professional baseball player who was the first African American to play in Major League Baseball (MLB) in the modern era.",
+              "categories": [
+                "baseball_player",
+                "athlete",
+                "civil_rights_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cairo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Robinson",
+              "interestingFacts": []
+            },
+            {
+              "id": "al-khwarizmi",
+              "name": "Al-Khwarizmi",
+              "birthYear": 780,
+              "deathYear": 850,
+              "description": "Persian mathematician and astronomer, considered the father of algebra",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Khwarezm (modern Uzbekistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+              "interestingFacts": [
+                "The word 'algorithm' is derived from the Latin form of his name",
+                "The word 'algebra' comes from the title of his most famous book"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "nellie-bly",
+              "name": "Nellie Bly",
+              "birthYear": 1864,
+              "deathYear": 1922,
+              "description": "Elizabeth Cochrane Seaman, better known by her pen name Nellie Bly, was an American journalist who was widely known for her record-breaking trip around the world in 72 days in emulation of Jules",
+              "categories": [
+                "journalist",
+                "traveler",
+                "explorer",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burrell Township",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nellie_Bly",
+              "interestingFacts": []
+            },
+            {
+              "id": "son-heung-min",
+              "name": "Son Heung-min",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Son Heung-min is a South Korean professional footballer who plays as a left winger for Major League Soccer club Los Angeles FC and captains the South Korea national team.",
+              "categories": [
+                "footballer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chuncheon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Son_Heung-min",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mary-kom",
+              "name": "Mary Kom",
+              "birthYear": 1982,
+              "deathYear": null,
+              "description": "Mangte Chungneijang \"Mary\" Kom is an Indian Olympic boxer, politician, and former Member of Rajya Sabha.",
+              "categories": [
+                "boxer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manipur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kom",
+              "interestingFacts": []
+            },
+            {
+              "id": "m-f-husain",
+              "name": "M. F. Husain",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+              "categories": [
+                "artist",
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pandharpur",
+              "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "mary-kom",
+            "name": "Mary Kom",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "Mangte Chungneijang \"Mary\" Kom is an Indian Olympic boxer, politician, and former Member of Rajya Sabha.",
+            "categories": [
+              "boxer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manipur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kom",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-f-husain",
+            "name": "M. F. Husain",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandharpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "adam-smith",
+          "maryam-mirzakhani",
+          "jackie-robinson",
+          "al-khwarizmi",
+          "nellie-bly",
+          "son-heung-min",
+          "mary-kom",
+          "m-f-husain"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "vasco-da-gama",
+          "name": "Vasco da Gama",
+          "birthYear": 1460,
+          "deathYear": 1525,
+          "description": "Vasco da Gama was a Portuguese mariner, explorer and nobleman. His discovery of the first direct maritime route between Europe and India via the Cape of Good Hope and across the Indian Ocean from",
+          "categories": [
+            "explorer",
+            "navigator",
+            "sailor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Sines",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "stephen-hawking",
+            "name": "Stephen Hawking",
+            "birthYear": 1942,
+            "deathYear": 2018,
+            "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+            "categories": [
+              "theoretical_physicist",
+              "cosmologist",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oxford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+            "interestingFacts": []
+          },
+          {
+            "id": "amitabh-bachchan",
+            "name": "Amitabh Bachchan",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+            "interestingFacts": []
+          },
+          {
+            "id": "horatio-herbert-kitchener",
+            "name": "Horatio Herbert Kitchener",
+            "birthYear": 1850,
+            "deathYear": 1916,
+            "description": "Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener was a British Army officer and colonial administrator.",
+            "categories": [
+              "military_officer",
+              "field_marshal",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ballylongford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Kitchener,_1st_Earl_Kitchener",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "horatio-herbert-kitchener",
+              "name": "Horatio Herbert Kitchener",
+              "birthYear": 1850,
+              "deathYear": 1916,
+              "description": "Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener was a British Army officer and colonial administrator.",
+              "categories": [
+                "military_officer",
+                "field_marshal",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ballylongford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Kitchener,_1st_Earl_Kitchener",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 390
+          },
+          {
+            "person": {
+              "id": "stephen-hawking",
+              "name": "Stephen Hawking",
+              "birthYear": 1942,
+              "deathYear": 2018,
+              "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+              "categories": [
+                "theoretical_physicist",
+                "cosmologist",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oxford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 482
+          },
+          {
+            "person": {
+              "id": "amitabh-bachchan",
+              "name": "Amitabh Bachchan",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 482
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "horatio-herbert-kitchener",
+          "name": "Horatio Herbert Kitchener",
+          "birthYear": 1850,
+          "deathYear": 1916,
+          "description": "Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener was a British Army officer and colonial administrator.",
+          "categories": [
+            "military_officer",
+            "field_marshal",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Ballylongford",
+          "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Kitchener,_1st_Earl_Kitchener",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "vasco-da-gama",
+          "stephen-hawking",
+          "amitabh-bachchan",
+          "horatio-herbert-kitchener"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "simone-biles",
+            "name": "Simone Biles",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Simone Arianne Biles Owens is an American artistic gymnast. Her 11 Olympic medals and 30 World Championship medals make her the most decorated gymnast in history.",
+            "categories": [
+              "gymnast",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simone_Biles",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicolaus-copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Toruń",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 2,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 2
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 102
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 104
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 420
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 422
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 524
+          }
+        ],
+        "usedPeopleIds": [
+          "king-george-vi",
+          "simone-biles",
+          "jomo-kenyatta",
+          "nicolaus-copernicus"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "michelangelo",
+          "name": "Michelangelo",
+          "birthYear": 1475,
+          "deathYear": 1564,
+          "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+          "categories": [
+            "Artists"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "easy",
+          "birthPlace": "Caprese, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+          "interestingFacts": [
+            "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+            "He wrote a poem complaining about the neck pain from painting the ceiling"
+          ]
+        },
+        "event": {
+          "id": "scientific-revolution",
+          "name": "Scientific Revolution",
+          "startYear": 1543,
+          "endYear": 1687,
+          "description": "Period of major advances in mathematics, physics, astronomy, and biology",
+          "categories": [
+            "scientific"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 68,
+        "ageOptions": [
+          83,
+          34,
+          68,
+          102
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "michelangelo"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

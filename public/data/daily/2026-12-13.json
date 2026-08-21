@@ -1,0 +1,732 @@
+{
+  "puzzle_id": "2026-12-13",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-palin",
+            "name": "Michael Palin",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Sir Michael Edward Palin is an English actor, comedian, writer, and television presenter. He was a member of the Monty Python comedy group.",
+            "categories": [
+              "comedian",
+              "traveler",
+              "writer",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ranmoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Palin",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-ii",
+            "name": "King Henry II",
+            "birthYear": 1133,
+            "deathYear": 1189,
+            "description": "Henry II was a French King of England from 1154 until his death in 1189. During his reign he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Mans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-henry-ii",
+          "name": "King Henry II",
+          "birthYear": 1133,
+          "deathYear": 1189,
+          "description": "Henry II was a French King of England from 1154 until his death in 1189. During his reign he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called",
+          "categories": [
+            "monarch",
+            "king",
+            "Plantagenet"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Le Mans",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-palin",
+            "name": "Michael Palin",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Sir Michael Edward Palin is an English actor, comedian, writer, and television presenter. He was a member of the Monty Python comedy group.",
+            "categories": [
+              "comedian",
+              "traveler",
+              "writer",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ranmoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Palin",
+            "interestingFacts": []
+          },
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1938,
+        "usedPeopleIds": [
+          "geoffrey-hinton",
+          "r-k-laxman",
+          "michael-palin",
+          "king-henry-ii"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-peel",
+            "name": "Robert Peel",
+            "birthYear": 1788,
+            "deathYear": 1850,
+            "description": "Sir Robert Peel, 2nd Baronet, was a British Conservative statesman who twice was British Prime Minister, and simultaneously was Chancellor of the Exchequer (1834–1835).",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ramsbottom",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Peel",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "democritus",
+            "name": "Democritus",
+            "birthYear": -460,
+            "deathYear": -360,
+            "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+            "categories": [
+              "philosopher",
+              "physicist",
+              "atomic_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Miletus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-m-coetzee",
+            "name": "J._M._Coetzee",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "John Maxwell Coetzee is a South African and Australian novelist, essayist, and translator. The recipient of the 2003 Nobel Prize in Literature, Coetzee is one of the most critically acclaimed and",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cape Town",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._M._Coetzee",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "democritus",
+            "name": "Democritus",
+            "birthYear": -460,
+            "deathYear": -360,
+            "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+            "categories": [
+              "philosopher",
+              "physicist",
+              "atomic_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Miletus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-peel",
+            "name": "Robert Peel",
+            "birthYear": 1788,
+            "deathYear": 1850,
+            "description": "Sir Robert Peel, 2nd Baronet, was a British Conservative statesman who twice was British Prime Minister, and simultaneously was Chancellor of the Exchequer (1834–1835).",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ramsbottom",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Peel",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-m-coetzee",
+            "name": "J._M._Coetzee",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "John Maxwell Coetzee is a South African and Australian novelist, essayist, and translator. The recipient of the 2003 Nobel Prize in Literature, Coetzee is one of the most critically acclaimed and",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cape Town",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._M._Coetzee",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "democritus",
+          "j-m-coetzee",
+          "tim-berners-lee",
+          "robert-peel"
+        ]
+      },
+      "correctAnswer": [
+        "democritus",
+        "robert-peel",
+        "j-m-coetzee",
+        "tim-berners-lee"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "john-bardeen",
+          "name": "John Bardeen",
+          "birthYear": 1908,
+          "deathYear": 1991,
+          "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+          "categories": [
+            "physicist",
+            "electrical_engineer",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Madison",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          },
+          {
+            "id": "mikhail-gorbachev",
+            "name": "Mikhail Gorbachev",
+            "birthYear": 1931,
+            "deathYear": 2022,
+            "description": "Mikhail Sergeyevich Gorbachev was a Soviet and Russian politician who was the last leader of the Soviet Union from 1985 until the country's dissolution in 1991.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Soviet_history",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Privolnoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-francis",
+            "name": "Pope Francis",
+            "birthYear": 1936,
+            "deathYear": 2025,
+            "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Flores",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "mikhail-gorbachev",
+              "name": "Mikhail Gorbachev",
+              "birthYear": 1931,
+              "deathYear": 2022,
+              "description": "Mikhail Sergeyevich Gorbachev was a Soviet and Russian politician who was the last leader of the Soviet Union from 1985 until the country's dissolution in 1991.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Soviet_history",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Privolnoye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 60
+          },
+          {
+            "person": {
+              "id": "pope-francis",
+              "name": "Pope Francis",
+              "birthYear": 1936,
+              "deathYear": 2025,
+              "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+              "categories": [
+                "pope",
+                "religious_leader",
+                "Catholicism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Flores",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 55
+          },
+          {
+            "person": {
+              "id": "emperor-naruhito",
+              "name": "Emperor Naruhito",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Japan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hospital of the Imperial Household",
+              "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 31
+          }
+        ],
+        "usedPeopleIds": [
+          "john-bardeen",
+          "emperor-naruhito",
+          "mikhail-gorbachev",
+          "pope-francis"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ryszard-kapuscinski",
+          "name": "Ryszard Kapuscinski",
+          "birthYear": 1932,
+          "deathYear": 2007,
+          "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+          "categories": [
+            "journalist",
+            "writer",
+            "traveler",
+            "reporter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Pinsk",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "herodotus",
+            "name": "Herodotus",
+            "birthYear": -484,
+            "deathYear": -425,
+            "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+            "interestingFacts": [
+              "His Histories is the first great prose work in European literature",
+              "He traveled extensively from Egypt to Babylon to gather information for his histories"
+            ]
+          },
+          {
+            "id": "susan-b-anthony",
+            "name": "Susan B. Anthony",
+            "birthYear": 1820,
+            "deathYear": 1906,
+            "description": "Susan B. Anthony was an American social reformer and women's rights activist who played a pivotal role in the women's suffrage movement.",
+            "categories": [
+              "womens_rights_activist",
+              "abolitionist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Adams",
+            "wikipedia": "https://en.wikipedia.org/wiki/Susan_B._Anthony",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "satyajit-ray",
+              "name": "Satyajit Ray",
+              "birthYear": 1921,
+              "deathYear": 1992,
+              "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+              "categories": [
+                "filmmaker",
+                "artist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 11
+          },
+          {
+            "person": {
+              "id": "susan-b-anthony",
+              "name": "Susan B. Anthony",
+              "birthYear": 1820,
+              "deathYear": 1906,
+              "description": "Susan B. Anthony was an American social reformer and women's rights activist who played a pivotal role in the women's suffrage movement.",
+              "categories": [
+                "womens_rights_activist",
+                "abolitionist",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Adams",
+              "wikipedia": "https://en.wikipedia.org/wiki/Susan_B._Anthony",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 112
+          },
+          {
+            "person": {
+              "id": "herodotus",
+              "name": "Herodotus",
+              "birthYear": -484,
+              "deathYear": -425,
+              "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "expert",
+              "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+              "interestingFacts": [
+                "His Histories is the first great prose work in European literature",
+                "He traveled extensively from Egypt to Babylon to gather information for his histories"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 2416
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "satyajit-ray",
+          "name": "Satyajit Ray",
+          "birthYear": 1921,
+          "deathYear": 1992,
+          "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+          "categories": [
+            "filmmaker",
+            "artist",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kolkata",
+          "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "ryszard-kapuscinski",
+          "herodotus",
+          "susan-b-anthony",
+          "satyajit-ray"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "abdel-fattah-el-sisi",
+            "name": "Abdel_Fattah_el-Sisi",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Abdel Fattah Saeed Hussein Khalil el-Sisi is an Egyptian politician and retired military officer who has served as the sixth president of Egypt since 2014.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdel_Fattah_el-Sisi",
+            "interestingFacts": []
+          },
+          {
+            "id": "drew-weissman",
+            "name": "Drew Weissman",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Drew Weissman is a Nobel Prize winning American physician and immunologist known for his contributions to RNA biology.\nWeissman is the inaugural Roberts Family Professor in Vaccine Research, director",
+            "categories": [
+              "immunologist",
+              "mRNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lexington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Drew_Weissman",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1945,
+            1949
+          ],
+          [
+            1973,
+            1977
+          ],
+          [
+            1917,
+            2026
+          ],
+          [
+            1959,
+            1963
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1959,
+          1963
+        ],
+        "usedPeopleIds": [
+          "abdel-fattah-el-sisi",
+          "drew-weissman",
+          "john-f-kennedy"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

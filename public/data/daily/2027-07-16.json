@@ -1,0 +1,744 @@
+{
+  "puzzle_id": "2027-07-16",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "james-fenimore-cooper",
+              "name": "James Fenimore Cooper",
+              "birthYear": 1789,
+              "deathYear": 1851,
+              "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+              "categories": [
+                "novelist",
+                "writer",
+                "adventure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Burlington City",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+              "interestingFacts": []
+            },
+            {
+              "id": "johann-sebastian-bach",
+              "name": "Johann Sebastian Bach",
+              "birthYear": 1685,
+              "deathYear": 1750,
+              "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Eisenach",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "marco-polo",
+              "name": "Marco Polo",
+              "birthYear": 1254,
+              "deathYear": 1324,
+              "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "easy",
+              "birthPlace": "Venice, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+              "interestingFacts": [
+                "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+                "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+              ]
+            },
+            {
+              "id": "winnie-mandela",
+              "name": "Winnie_Mandela",
+              "birthYear": 1936,
+              "deathYear": 2018,
+              "description": "Nomzamo Winifred Zanyiwe Madikizela-Mandela, also known as Winnie Mandela, was a South African politician, anti-apartheid activist, and second wife of Nelson Mandela.",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bizana",
+              "wikipedia": "https://en.wikipedia.org/wiki/Winnie_Madikizela-Mandela",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "johnny-depp",
+              "name": "Johnny Depp",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "John Christopher Depp II is an American actor, musician, and filmmaker. He is the recipient of multiple accolades, including a Golden Globe Award and a Screen Actors Guild Award as well as",
+              "categories": [
+                "actor",
+                "musician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Owensboro",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Depp",
+              "interestingFacts": []
+            },
+            {
+              "id": "shohei-ohtani",
+              "name": "Shohei Ohtani",
+              "birthYear": 1994,
+              "deathYear": null,
+              "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+              "categories": [
+                "baseball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mizusawa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "emmanuel-macron",
+              "name": "Emmanuel Macron",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Emmanuel Jean-Michel Frédéric Macron is a French politician who has served as President of France since 2017. He has been a member of Renaissance since founding the party in 2016.",
+              "categories": [
+                "politician",
+                "statesman",
+                "French_politics",
+                "president"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amiens",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+              "interestingFacts": []
+            },
+            {
+              "id": "mustafa-ii",
+              "name": "Mustafa II",
+              "birthYear": 1664,
+              "deathYear": 1703,
+              "description": "Mustafa II was the ruling sultan of the Ottoman Empire from 1695 to 1703.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "Ottoman_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Edirne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_II",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "johnny-depp",
+            "name": "Johnny Depp",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "John Christopher Depp II is an American actor, musician, and filmmaker. He is the recipient of multiple accolades, including a Golden Globe Award and a Screen Actors Guild Award as well as",
+            "categories": [
+              "actor",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Owensboro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Depp",
+            "interestingFacts": []
+          },
+          {
+            "id": "shohei-ohtani",
+            "name": "Shohei Ohtani",
+            "birthYear": 1994,
+            "deathYear": null,
+            "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+            "categories": [
+              "baseball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mizusawa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "james-fenimore-cooper",
+          "johann-sebastian-bach",
+          "marco-polo",
+          "winnie-mandela",
+          "johnny-depp",
+          "shohei-ohtani",
+          "emmanuel-macron",
+          "mustafa-ii"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "louis-xiv",
+            "name": "Louis XIV",
+            "birthYear": 1638,
+            "deathYear": 1715,
+            "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed",
+            "categories": [
+              "monarch",
+              "French_history",
+              "absolute_monarchy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Château de Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIV",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-hamilton",
+            "name": "Alexander Hamilton",
+            "birthYear": 1757,
+            "deathYear": 1804,
+            "description": "Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.",
+            "categories": [
+              "founding_father",
+              "politician",
+              "statesman",
+              "economist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Charlestown",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+            "interestingFacts": []
+          },
+          {
+            "id": "meiji-emperor",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor of Japan who presided over the Meiji Restoration, transforming Japan into a modern industrial power",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": [
+              "Under his reign, Japan went from a feudal society to an industrialized world power in one generation",
+              "He composed over 100,000 poems during his lifetime"
+            ]
+          },
+          {
+            "id": "king-james-v",
+            "name": "King James V",
+            "birthYear": 1512,
+            "deathYear": 1542,
+            "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-james-v",
+            "name": "King James V",
+            "birthYear": 1512,
+            "deathYear": 1542,
+            "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-xiv",
+            "name": "Louis XIV",
+            "birthYear": 1638,
+            "deathYear": 1715,
+            "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed",
+            "categories": [
+              "monarch",
+              "French_history",
+              "absolute_monarchy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Château de Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIV",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-hamilton",
+            "name": "Alexander Hamilton",
+            "birthYear": 1757,
+            "deathYear": 1804,
+            "description": "Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.",
+            "categories": [
+              "founding_father",
+              "politician",
+              "statesman",
+              "economist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Charlestown",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+            "interestingFacts": []
+          },
+          {
+            "id": "meiji-emperor",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor of Japan who presided over the Meiji Restoration, transforming Japan into a modern industrial power",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": [
+              "Under his reign, Japan went from a feudal society to an industrialized world power in one generation",
+              "He composed over 100,000 poems during his lifetime"
+            ]
+          }
+        ],
+        "usedPeopleIds": [
+          "meiji-emperor",
+          "louis-xiv",
+          "alexander-hamilton",
+          "king-james-v"
+        ]
+      },
+      "correctAnswer": [
+        "king-james-v",
+        "louis-xiv",
+        "alexander-hamilton",
+        "meiji-emperor"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mansa-musa",
+          "name": "Mansa Musa",
+          "birthYear": 1280,
+          "deathYear": 1337,
+          "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Africa",
+          "difficulty": "medium",
+          "birthPlace": "Mali Empire, West Africa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+          "interestingFacts": [
+            "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+            "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+          ]
+        },
+        "options": [
+          {
+            "id": "linus-torvalds",
+            "name": "Linus Torvalds",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Linux"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Helsinki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+            "interestingFacts": []
+          },
+          {
+            "id": "lal-bahadur-shastri",
+            "name": "Lal Bahadur Shastri",
+            "birthYear": 1904,
+            "deathYear": 1966,
+            "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-ii",
+            "name": "King Edward II",
+            "birthYear": 1284,
+            "deathYear": 1327,
+            "description": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Caernarfon Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_II_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-edward-ii",
+              "name": "King Edward II",
+              "birthYear": 1284,
+              "deathYear": 1327,
+              "description": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
+              "categories": [
+                "monarch",
+                "king",
+                "Plantagenet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Caernarfon Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_II_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 4
+          },
+          {
+            "person": {
+              "id": "lal-bahadur-shastri",
+              "name": "Lal Bahadur Shastri",
+              "birthYear": 1904,
+              "deathYear": 1966,
+              "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 624
+          },
+          {
+            "person": {
+              "id": "linus-torvalds",
+              "name": "Linus Torvalds",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "Linux"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Helsinki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 689
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "king-edward-ii",
+          "name": "King Edward II",
+          "birthYear": 1284,
+          "deathYear": 1327,
+          "description": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
+          "categories": [
+            "monarch",
+            "king",
+            "Plantagenet"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Caernarfon Castle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Edward_II_of_England",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "mansa-musa",
+          "linus-torvalds",
+          "lal-bahadur-shastri",
+          "king-edward-ii"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "shaka-zulu",
+          "name": "Shaka Zulu",
+          "birthYear": 1787,
+          "deathYear": 1828,
+          "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "Africa",
+          "difficulty": "medium",
+          "birthPlace": "KwaZulu-Natal, South Africa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+          "interestingFacts": [
+            "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+            "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+          ]
+        },
+        "options": [
+          {
+            "id": "ibn-khaldun",
+            "name": "Ibn Khaldun",
+            "birthYear": 1332,
+            "deathYear": 1406,
+            "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tunis, Tunisia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+            "interestingFacts": [
+              "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+              "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+            ]
+          },
+          {
+            "id": "sojourner-truth",
+            "name": "Sojourner Truth",
+            "birthYear": 1797,
+            "deathYear": 1883,
+            "description": "Sojourner Truth was an American abolitionist and activist for African-American civil rights, women's rights, and alcohol temperance.",
+            "categories": [
+              "abolitionist",
+              "womens_rights_activist",
+              "orator",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hurley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sojourner_Truth",
+            "interestingFacts": []
+          },
+          {
+            "id": "mahatma-gandhi",
+            "name": "Mahatma Gandhi",
+            "birthYear": 1869,
+            "deathYear": 1948,
+            "description": "Indian lawyer and anti-colonial nationalist who led India to independence through nonviolent resistance",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Porbandar, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+            "interestingFacts": [
+              "He walked approximately 79,000 km in his lifetime — equivalent to walking around the Earth twice",
+              "He was nominated for the Nobel Peace Prize five times but never received it"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "sojourner-truth",
+              "name": "Sojourner Truth",
+              "birthYear": 1797,
+              "deathYear": 1883,
+              "description": "Sojourner Truth was an American abolitionist and activist for African-American civil rights, women's rights, and alcohol temperance.",
+              "categories": [
+                "abolitionist",
+                "womens_rights_activist",
+                "orator",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hurley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sojourner_Truth",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 31
+          },
+          {
+            "person": {
+              "id": "ibn-khaldun",
+              "name": "Ibn Khaldun",
+              "birthYear": 1332,
+              "deathYear": 1406,
+              "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Tunis, Tunisia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+              "interestingFacts": [
+                "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+                "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "mahatma-gandhi",
+              "name": "Mahatma Gandhi",
+              "birthYear": 1869,
+              "deathYear": 1948,
+              "description": "Indian lawyer and anti-colonial nationalist who led India to independence through nonviolent resistance",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Porbandar, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+              "interestingFacts": [
+                "He walked approximately 79,000 km in his lifetime — equivalent to walking around the Earth twice",
+                "He was nominated for the Nobel Peace Prize five times but never received it"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "shaka-zulu",
+          "ibn-khaldun",
+          "sojourner-truth",
+          "mahatma-gandhi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "eli-whitney",
+          "name": "Eli Whitney",
+          "birthYear": 1765,
+          "deathYear": 1825,
+          "description": "Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.",
+          "categories": [
+            "inventor",
+            "engineer",
+            "cotton_gin"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Westborough",
+          "wikipedia": "https://en.wikipedia.org/wiki/Eli_Whitney",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "napoleonic-wars",
+          "name": "Napoleonic Wars",
+          "startYear": 1803,
+          "endYear": 1815,
+          "description": "Series of conflicts involving Napoleon's French Empire against European coalitions",
+          "categories": [
+            "war"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 38,
+        "ageOptions": [
+          57,
+          53,
+          19,
+          38
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "eli-whitney"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

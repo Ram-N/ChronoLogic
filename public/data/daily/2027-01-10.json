@@ -1,0 +1,787 @@
+{
+  "puzzle_id": "2027-01-10",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "friedrich-nietzsche",
+              "name": "Friedrich Nietzsche",
+              "birthYear": 1844,
+              "deathYear": 1900,
+              "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+              "categories": [
+                "philosopher",
+                "writer",
+                "cultural_critic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Röcken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+              "interestingFacts": []
+            },
+            {
+              "id": "franklin-d-roosevelt",
+              "name": "Franklin D. Roosevelt",
+              "birthYear": 1882,
+              "deathYear": 1945,
+              "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hyde Park",
+              "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sundiata-keita",
+              "name": "Sundiata Keita",
+              "birthYear": 1217,
+              "deathYear": 1255,
+              "description": "Founder of the Mali Empire, one of the largest and wealthiest empires in African history",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Africa",
+              "difficulty": "expert",
+              "birthPlace": "Niani, Mali",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sundiata_Keita",
+              "interestingFacts": [
+                "According to legend, he was unable to walk until age 7 but became a powerful warrior",
+                "The Epic of Sundiata is one of the great oral traditions of West Africa"
+              ]
+            },
+            {
+              "id": "george-washington-carver",
+              "name": "George Washington Carver",
+              "birthYear": 1864,
+              "deathYear": 1943,
+              "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+              "categories": [
+                "scientist",
+                "botanist",
+                "inventor",
+                "educator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "United States",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sundar-pichai",
+              "name": "Sundar Pichai",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+              "categories": [
+                "businessperson",
+                "technology"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Madurai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+              "interestingFacts": []
+            },
+            {
+              "id": "herman-melville",
+              "name": "Herman Melville",
+              "birthYear": 1819,
+              "deathYear": 1891,
+              "description": "Herman Melville was an American writer of the American Renaissance period. Among his best-known works are Moby-Dick (1851), Typee (1846), a romanticized account of his experiences in Polynesia, and",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herman_Melville",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mary-kingsley",
+              "name": "Mary Kingsley",
+              "birthYear": 1862,
+              "deathYear": 1900,
+              "description": "Mary Henrietta Kingsley was an English explorer, travel writer, and ethnographic observer known for her journeys through West Africa and for her influential writings on African societies and colonial",
+              "categories": [
+                "explorer",
+                "writer",
+                "anthropologist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Islington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kingsley",
+              "interestingFacts": []
+            },
+            {
+              "id": "geoffrey-chaucer",
+              "name": "Geoffrey Chaucer",
+              "birthYear": 1343,
+              "deathYear": 1400,
+              "description": "Geoffrey Chaucer was an English poet, writer and civil servant best known for The Canterbury Tales. He has been called the 'father of English literature', or alternatively, the 'father of English",
+              "categories": [
+                "poet",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          },
+          {
+            "id": "franklin-d-roosevelt",
+            "name": "Franklin D. Roosevelt",
+            "birthYear": 1882,
+            "deathYear": 1945,
+            "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyde Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "friedrich-nietzsche",
+          "franklin-d-roosevelt",
+          "sundiata-keita",
+          "george-washington-carver",
+          "sundar-pichai",
+          "herman-melville",
+          "mary-kingsley",
+          "geoffrey-chaucer"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dennis-ritchie",
+            "name": "Dennis Ritchie",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Dennis MacAlistair Ritchie was an American computer scientist. He created, together with long-time colleague Ken Thompson, the Unix operating system, C programming language, and B programming",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Unix"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bronxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-kurzweil",
+            "name": "Ray Kurzweil",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Raymond Kurzweil is an American computer scientist, author, entrepreneur, futurist, and inventor. He is involved in fields such as optical character recognition (OCR), text-to-speech synthesis,",
+            "categories": [
+              "inventor",
+              "computer_scientist",
+              "futurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+            "interestingFacts": []
+          },
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "dennis-ritchie",
+            "name": "Dennis Ritchie",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Dennis MacAlistair Ritchie was an American computer scientist. He created, together with long-time colleague Ken Thompson, the Unix operating system, C programming language, and B programming",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Unix"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bronxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-kurzweil",
+            "name": "Ray Kurzweil",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Raymond Kurzweil is an American computer scientist, author, entrepreneur, futurist, and inventor. He is involved in fields such as optical character recognition (OCR), text-to-speech synthesis,",
+            "categories": [
+              "inventor",
+              "computer_scientist",
+              "futurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "plato",
+          "dennis-ritchie",
+          "ray-kurzweil",
+          "c-v-raman"
+        ]
+      },
+      "correctAnswer": [
+        "plato",
+        "c-v-raman",
+        "dennis-ritchie",
+        "ray-kurzweil"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "orhan-pamuk",
+            "name": "Orhan Pamuk",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Ferit Orhan Pamuk is a Turkish novelist, screenwriter, academic, and recipient of the 2006 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-jong-un",
+            "name": "Kim Jong Un",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "\n\nKim Jong Un is a North Korean politician and dictator who is currently serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il.",
+            "categories": [
+              "politician",
+              "dictator",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wonsan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-louis-xvi",
+            "name": "King Louis XVI",
+            "birthYear": 1754,
+            "deathYear": 1793,
+            "description": "Louis XVI was the last king of France before the fall of the monarchy during the French Revolution. The son of Louis, Dauphin of France, and Maria Josepha of Saxony, Louis became the new Dauphin when",
+            "categories": [
+              "monarch",
+              "king",
+              "French_Revolution"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Versailles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XVI",
+            "interestingFacts": []
+          },
+          {
+            "id": "lao-she",
+            "name": "Lao She",
+            "birthYear": 1899,
+            "deathYear": 1966,
+            "description": "Shu Qingchun, known by his pen name Lao She, was a Chinese writer of Manchu ethnicity, known for his vivid portrayal of urban life and his colorful use of the Beijing dialect, such as in the novel",
+            "categories": [
+              "Writers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lao_She",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "orhan-pamuk",
+            "name": "Orhan Pamuk",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Ferit Orhan Pamuk is a Turkish novelist, screenwriter, academic, and recipient of the 2006 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-jong-un",
+            "name": "Kim Jong Un",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "\n\nKim Jong Un is a North Korean politician and dictator who is currently serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il.",
+            "categories": [
+              "politician",
+              "dictator",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wonsan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 32,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 32
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 53
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 85
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 145
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 198
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 230
+          }
+        ],
+        "usedPeopleIds": [
+          "orhan-pamuk",
+          "kim-jong-un",
+          "king-louis-xvi",
+          "lao-she"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "denzel-washington",
+          "name": "Denzel Washington",
+          "birthYear": 1954,
+          "deathYear": null,
+          "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+          "categories": [
+            "actor",
+            "director",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mount Vernon",
+          "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "francois-mitterrand",
+            "name": "François Mitterrand",
+            "birthYear": 1916,
+            "deathYear": 1996,
+            "description": "François Maurice Adrien Marie Mitterrand was President of France from 1981 to 1995. He was the first left-wing politician to assume the presidency under the Fifth Republic, successfully remaining in",
+            "categories": [
+              "politician",
+              "statesman",
+              "French_president"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maison natale de François Mitterrand",
+            "wikipedia": "https://en.wikipedia.org/wiki/François_Mitterrand",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-hancock",
+            "name": "John Hancock",
+            "birthYear": 1737,
+            "deathYear": 1793,
+            "description": "John Hancock was an American Founding Father, merchant, statesman, and prominent Patriot of the American Revolution.",
+            "categories": [
+              "founding_father",
+              "politician",
+              "statesman",
+              "merchant"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Hancock",
+            "interestingFacts": []
+          },
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "francois-mitterrand",
+              "name": "François Mitterrand",
+              "birthYear": 1916,
+              "deathYear": 1996,
+              "description": "François Maurice Adrien Marie Mitterrand was President of France from 1981 to 1995. He was the first left-wing politician to assume the presidency under the Fifth Republic, successfully remaining in",
+              "categories": [
+                "politician",
+                "statesman",
+                "French_president"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Maison natale de François Mitterrand",
+              "wikipedia": "https://en.wikipedia.org/wiki/François_Mitterrand",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 42
+          },
+          {
+            "person": {
+              "id": "john-hancock",
+              "name": "John Hancock",
+              "birthYear": 1737,
+              "deathYear": 1793,
+              "description": "John Hancock was an American Founding Father, merchant, statesman, and prominent Patriot of the American Revolution.",
+              "categories": [
+                "founding_father",
+                "politician",
+                "statesman",
+                "merchant"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Braintree",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Hancock",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "laozi",
+              "name": "Laozi",
+              "birthYear": -601,
+              "deathYear": -531,
+              "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+              "categories": [
+                "Philosophers",
+                "Religious Leaders"
+              ],
+              "region": "Ancient China",
+              "difficulty": "medium",
+              "birthPlace": "Chu, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+              "interestingFacts": [
+                "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+                "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "denzel-washington",
+          "francois-mitterrand",
+          "john-hancock",
+          "laozi"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jackie-robinson",
+            "name": "Jackie Robinson",
+            "birthYear": 1919,
+            "deathYear": 1972,
+            "description": "Jack Roosevelt Robinson was an American professional baseball player who was the first African American to play in Major League Baseball (MLB) in the modern era.",
+            "categories": [
+              "baseball_player",
+              "athlete",
+              "civil_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Robinson",
+            "interestingFacts": []
+          },
+          {
+            "id": "gamal-abdel-nasser",
+            "name": "Gamal_Abdel_Nasser",
+            "birthYear": 1918,
+            "deathYear": 1970,
+            "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "pan_Africanist",
+              "Arab_nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bakos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+            "interestingFacts": []
+          },
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1868,
+            1914
+          ],
+          [
+            1924,
+            1970
+          ],
+          [
+            1980,
+            2026
+          ],
+          [
+            1918,
+            2018
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1924,
+          1970
+        ],
+        "usedPeopleIds": [
+          "jackie-robinson",
+          "gamal-abdel-nasser",
+          "atal-bihari-vajpayee"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

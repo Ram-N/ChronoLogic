@@ -1,0 +1,865 @@
+{
+  "puzzle_id": "2026-11-08",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "banksy",
+            "name": "Banksy",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Banksy is a pseudonymous England-based street artist, political activist, and film director. He has never publicly confirmed his identity.",
+            "categories": [
+              "street_artist",
+              "activist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Banksy",
+            "interestingFacts": []
+          },
+          {
+            "id": "reinhold-messner",
+            "name": "Reinhold Messner",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+            "interestingFacts": []
+          },
+          {
+            "id": "aamir-khan",
+            "name": "Aamir Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Aamir Hussain Khan is an Indian actor, filmmaker, and television personality who works in Hindi films. Referred to as \"Mr.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aamir_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "pythagoras",
+            "name": "Pythagoras",
+            "birthYear": -570,
+            "deathYear": -495,
+            "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Samos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+            "interestingFacts": [
+              "His followers believed that mathematics was the basis of all reality",
+              "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "pythagoras",
+          "name": "Pythagoras",
+          "birthYear": -570,
+          "deathYear": -495,
+          "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+          "categories": [
+            "Scientists",
+            "Philosophers"
+          ],
+          "region": "Ancient Greece",
+          "difficulty": "medium",
+          "birthPlace": "Samos, Greece",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+          "interestingFacts": [
+            "His followers believed that mathematics was the basis of all reality",
+            "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "reinhold-messner",
+            "name": "Reinhold Messner",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+            "interestingFacts": []
+          },
+          {
+            "id": "aamir-khan",
+            "name": "Aamir Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Aamir Hussain Khan is an Indian actor, filmmaker, and television personality who works in Hindi films. Referred to as \"Mr.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aamir_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "banksy",
+            "name": "Banksy",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Banksy is a pseudonymous England-based street artist, political activist, and film director. He has never publicly confirmed his identity.",
+            "categories": [
+              "street_artist",
+              "activist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Banksy",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1961,
+        "usedPeopleIds": [
+          "banksy",
+          "reinhold-messner",
+          "aamir-khan",
+          "pythagoras"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "king-james-ii",
+              "name": "King James II",
+              "birthYear": 1633,
+              "deathYear": 1701,
+              "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "frantz-fanon",
+              "name": "Frantz_Fanon",
+              "birthYear": 1925,
+              "deathYear": 1961,
+              "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+              "categories": [
+                "writer",
+                "psychiatrist",
+                "philosopher",
+                "revolutionary"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fort-de-France",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "patrick-leigh-fermor",
+              "name": "Patrick Leigh Fermor",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+              "categories": [
+                "writer",
+                "traveler",
+                "soldier",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+              "interestingFacts": []
+            },
+            {
+              "id": "woodrow-wilson",
+              "name": "Woodrow Wilson",
+              "birthYear": 1856,
+              "deathYear": 1924,
+              "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+              "categories": [
+                "president",
+                "politician",
+                "academic",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Staunton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "cristiano-ronaldo",
+              "name": "Cristiano Ronaldo",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Portuguese_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Funchal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "interestingFacts": []
+            },
+            {
+              "id": "edvard-munch",
+              "name": "Edvard Munch",
+              "birthYear": 1863,
+              "deathYear": 1944,
+              "description": "Edvard Munch was a Norwegian painter. His 1893 work The Scream has become one of the most iconic and acclaimed images in all of Western art.",
+              "categories": [
+                "painter",
+                "artist",
+                "expressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ådalsbruk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edvard_Munch",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "robert-burns",
+              "name": "Robert Burns",
+              "birthYear": 1759,
+              "deathYear": 1796,
+              "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+              "categories": [
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Alloway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+              "interestingFacts": []
+            },
+            {
+              "id": "tulsidas",
+              "name": "Tulsidas",
+              "birthYear": 1511,
+              "deathYear": 1623,
+              "description": "Rambola Dubey, popularly known as Goswami Tulsīdās, was a Vaishnava (Ramanandi) Hindu saint, devotee (भक्त) and poet, renowned for his devotion to the deity Rama.",
+              "categories": [
+                "poet",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rajapur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tulsidas",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "woodrow-wilson",
+            "name": "Woodrow Wilson",
+            "birthYear": 1856,
+            "deathYear": 1924,
+            "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+            "categories": [
+              "president",
+              "politician",
+              "academic",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Staunton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-james-ii",
+          "frantz-fanon",
+          "patrick-leigh-fermor",
+          "woodrow-wilson",
+          "cristiano-ronaldo",
+          "edvard-munch",
+          "robert-burns",
+          "tulsidas"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "tokugawa-ieyasu",
+            "name": "Tokugawa Ieyasu",
+            "birthYear": 1543,
+            "deathYear": 1616,
+            "description": "Founder and first shogun of the Tokugawa shogunate, which ruled Japan for over 250 years",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Okazaki, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+            "interestingFacts": [
+              "He waited patiently for decades while rivals fought, then seized power when the time was right",
+              "He died in the same year as Shakespeare and Cervantes"
+            ]
+          },
+          {
+            "id": "jack-kilby",
+            "name": "Jack Kilby",
+            "birthYear": 1923,
+            "deathYear": 2005,
+            "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "integrated_circuit",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jefferson City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-louis-xiii",
+            "name": "King Louis XIII",
+            "birthYear": 1601,
+            "deathYear": 1643,
+            "description": "Louis XIII was King of France from 1610 until his death in 1643 and King of Navarre from 1610 to 1620, when the crown of Navarre was merged with the French crown.",
+            "categories": [
+              "monarch",
+              "king",
+              "Bourbon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fontainebleau",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-priestley",
+            "name": "Joseph Priestley",
+            "birthYear": 1733,
+            "deathYear": 1804,
+            "description": "Joseph Priestley was an English chemist, Unitarian, natural philosopher, separatist theologian, grammarian, multi-subject educator and classical liberal political theorist.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birstall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "tokugawa-ieyasu",
+            "name": "Tokugawa Ieyasu",
+            "birthYear": 1543,
+            "deathYear": 1616,
+            "description": "Founder and first shogun of the Tokugawa shogunate, which ruled Japan for over 250 years",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Okazaki, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+            "interestingFacts": [
+              "He waited patiently for decades while rivals fought, then seized power when the time was right",
+              "He died in the same year as Shakespeare and Cervantes"
+            ]
+          },
+          {
+            "id": "king-louis-xiii",
+            "name": "King Louis XIII",
+            "birthYear": 1601,
+            "deathYear": 1643,
+            "description": "Louis XIII was King of France from 1610 until his death in 1643 and King of Navarre from 1610 to 1620, when the crown of Navarre was merged with the French crown.",
+            "categories": [
+              "monarch",
+              "king",
+              "Bourbon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fontainebleau",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIII",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 58,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 58
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 132
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 190
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 190
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 322
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 380
+          }
+        ],
+        "usedPeopleIds": [
+          "tokugawa-ieyasu",
+          "jack-kilby",
+          "king-louis-xiii",
+          "joseph-priestley"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "j-j-thomson",
+          "name": "J. J. Thomson",
+          "birthYear": 1856,
+          "deathYear": 1940,
+          "description": "Sir Joseph John Thomson was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction",
+          "categories": [
+            "physicist"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Cheetham Hill",
+          "wikipedia": "https://en.wikipedia.org/wiki/J._J._Thomson",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "johnny-cash",
+            "name": "Johnny Cash",
+            "birthYear": 1932,
+            "deathYear": 2003,
+            "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kingsland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyendra-nath-bose",
+            "name": "Satyendra Nath Bose",
+            "birthYear": 1894,
+            "deathYear": 1974,
+            "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+            "categories": [
+              "scientist",
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "jim-carrey",
+            "name": "Jim Carrey",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newmarket",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "satyendra-nath-bose",
+              "name": "Satyendra Nath Bose",
+              "birthYear": 1894,
+              "deathYear": 1974,
+              "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+              "categories": [
+                "scientist",
+                "physicist",
+                "mathematician"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 46
+          },
+          {
+            "person": {
+              "id": "johnny-cash",
+              "name": "Johnny Cash",
+              "birthYear": 1932,
+              "deathYear": 2003,
+              "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kingsland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 8
+          },
+          {
+            "person": {
+              "id": "jim-carrey",
+              "name": "Jim Carrey",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+              "categories": [
+                "actor",
+                "comedian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Newmarket",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "j-j-thomson",
+          "johnny-cash",
+          "satyendra-nath-bose",
+          "jim-carrey"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "antonie-van-leeuwenhoek",
+            "name": "Antonie van Leeuwenhoek",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+            "categories": [
+              "microscopist",
+              "biologist",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delft",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-twain",
+            "name": "Mark Twain",
+            "birthYear": 1835,
+            "deathYear": 1910,
+            "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Florida, Missouri, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+            "interestingFacts": [
+              "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+              "He lost most of his fortune investing in a typesetting machine that never worked"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "antonie-van-leeuwenhoek",
+            "name": "Antonie van Leeuwenhoek",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+            "categories": [
+              "microscopist",
+              "biologist",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delft",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-twain",
+            "name": "Mark Twain",
+            "birthYear": 1835,
+            "deathYear": 1910,
+            "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Florida, Missouri, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+            "interestingFacts": [
+              "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+              "He lost most of his fortune investing in a typesetting machine that never worked"
+            ]
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "genghis-khan",
+          "blaise-cendrars",
+          "antonie-van-leeuwenhoek",
+          "mark-twain"
+        ]
+      },
+      "correctAnswer": [
+        "genghis-khan",
+        "antonie-van-leeuwenhoek",
+        "mark-twain",
+        "blaise-cendrars"
+      ]
+    }
+  ]
+}

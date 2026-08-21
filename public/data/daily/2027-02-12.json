@@ -1,0 +1,722 @@
+{
+  "puzzle_id": "2027-02-12",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-pepys",
+            "name": "Samuel Pepys",
+            "birthYear": 1633,
+            "deathYear": 1703,
+            "description": "Samuel Pepys was an English writer and Tory politician. He served as an official in the Navy Board and Member of Parliament, but is now most renowned for the diary he kept for almost a decade, first",
+            "categories": [
+              "writer",
+              "diarist",
+              "naval_administrator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Pepys",
+            "interestingFacts": []
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "meryl-streep",
+            "name": "Meryl Streep",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+            "categories": [
+              "actress"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Summit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "samuel-pepys",
+          "name": "Samuel Pepys",
+          "birthYear": 1633,
+          "deathYear": 1703,
+          "description": "Samuel Pepys was an English writer and Tory politician. He served as an official in the Navy Board and Member of Parliament, but is now most renowned for the diary he kept for almost a decade, first",
+          "categories": [
+            "writer",
+            "diarist",
+            "naval_administrator"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Pepys",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "meryl-streep",
+            "name": "Meryl Streep",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+            "categories": [
+              "actress"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Summit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1934,
+        "usedPeopleIds": [
+          "bruce-springsteen",
+          "samuel-pepys",
+          "evelyn-waugh",
+          "meryl-streep"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "ben-okri",
+              "name": "Ben_Okri",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Minna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+              "interestingFacts": []
+            },
+            {
+              "id": "antonio-vivaldi",
+              "name": "Antonio Vivaldi",
+              "birthYear": 1678,
+              "deathYear": 1741,
+              "description": "Antonio Lucio Vivaldi was an Italian composer, virtuoso violinist and impresario of Baroque music. Regarded as one of the greatest Baroque composers, Vivaldi's influence during his lifetime was",
+              "categories": [
+                "composer",
+                "violinist",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Venice",
+              "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "grace-hopper",
+              "name": "Grace Hopper",
+              "birthYear": 1906,
+              "deathYear": 1992,
+              "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+              "interestingFacts": []
+            },
+            {
+              "id": "ferdowsi",
+              "name": "Ferdowsi",
+              "birthYear": 940,
+              "deathYear": 1020,
+              "description": "Abu al-Qasim Mansur bin Hasan Tosi (940–1025), better known by his pen name Ferdowsi, was a Persian poet who is notable for being the author of the Shahnameh, which is one of the world's longest epic",
+              "categories": [
+                "poet",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ferdowsi",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sushruta",
+              "name": "Sushruta",
+              "birthYear": -599,
+              "deathYear": -499,
+              "description": "Suśruta was an ancient Indian physician and surgeon, who made significant contributions to the field of plastic and cataract surgery.",
+              "categories": [
+                "physician",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Varanasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sushruta",
+              "interestingFacts": []
+            },
+            {
+              "id": "daniel-arap-moi",
+              "name": "Daniel_arap_Moi",
+              "birthYear": 1924,
+              "deathYear": 2020,
+              "description": "Daniel Toroitich arap Moi was a Kenyan politician who served as the second president of Kenya from 1978 to 2002. He is the country's longest-serving president to date.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Kenyan_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sacho",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_arap_Moi",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "meghnad-saha",
+              "name": "Meghnad Saha",
+              "birthYear": 1893,
+              "deathYear": 1956,
+              "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Dhaka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+              "interestingFacts": []
+            },
+            {
+              "id": "bal-gangadhar-tilak",
+              "name": "Bal Gangadhar Tilak",
+              "birthYear": 1856,
+              "deathYear": 1920,
+              "description": "Bal Gangadhar Tilak, was an Indian nationalist and self-rule activist in the Indian independence movement. He was one third of the Lal Bal Pal triumvirate.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ratnagiri",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "bal-gangadhar-tilak",
+            "name": "Bal Gangadhar Tilak",
+            "birthYear": 1856,
+            "deathYear": 1920,
+            "description": "Bal Gangadhar Tilak, was an Indian nationalist and self-rule activist in the Indian independence movement. He was one third of the Lal Bal Pal triumvirate.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ratnagiri",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ben-okri",
+          "antonio-vivaldi",
+          "grace-hopper",
+          "ferdowsi",
+          "sushruta",
+          "daniel-arap-moi",
+          "meghnad-saha",
+          "bal-gangadhar-tilak"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "maulana-abul-kalam-azad",
+          "name": "Maulana Abul Kalam Azad",
+          "birthYear": 1888,
+          "deathYear": 1958,
+          "description": "Abul Kalam Ghulam Muhiyuddin, better known as Maulana Azad and sometimes referred to as Abul Kalam Azad, was an Indian writer, activist of the Indian independence movement and statesman.",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "scholar"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mecca",
+          "wikipedia": "https://en.wikipedia.org/wiki/Abul_Kalam_Azad",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "whitney-houston",
+            "name": "Whitney Houston",
+            "birthYear": 1963,
+            "deathYear": 2012,
+            "description": "Whitney Elizabeth Houston was an American singer, actress, film producer, and record producer. Commonly referred to as \"the Voice\", she is one of the most awarded entertainers of all time.",
+            "categories": [
+              "singer",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Whitney_Houston",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-ii",
+            "name": "Queen Elizabeth II",
+            "birthYear": 1926,
+            "deathYear": 2022,
+            "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "17 Bruton Street, Mayfair",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "lyndon-b-johnson",
+              "name": "Lyndon B. Johnson",
+              "birthYear": 1908,
+              "deathYear": 1973,
+              "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stonewall",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "queen-elizabeth-ii",
+              "name": "Queen Elizabeth II",
+              "birthYear": 1926,
+              "deathYear": 2022,
+              "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+              "categories": [
+                "monarch",
+                "queen"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "17 Bruton Street, Mayfair",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "whitney-houston",
+              "name": "Whitney Houston",
+              "birthYear": 1963,
+              "deathYear": 2012,
+              "description": "Whitney Elizabeth Houston was an American singer, actress, film producer, and record producer. Commonly referred to as \"the Voice\", she is one of the most awarded entertainers of all time.",
+              "categories": [
+                "singer",
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Newark",
+              "wikipedia": "https://en.wikipedia.org/wiki/Whitney_Houston",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "maulana-abul-kalam-azad",
+          "lyndon-b-johnson",
+          "whitney-houston",
+          "queen-elizabeth-ii"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "agatha-christie",
+          "name": "Agatha Christie",
+          "birthYear": 1890,
+          "deathYear": 1976,
+          "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+          "categories": [
+            "novelist",
+            "playwright"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Ashfield",
+          "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "walt-whitman",
+            "name": "Walt Whitman",
+            "birthYear": 1819,
+            "deathYear": 1892,
+            "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-the-lionheart",
+            "name": "Richard the Lionheart",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jomo-kenyatta",
+              "name": "Jomo_Kenyatta",
+              "birthYear": 1893,
+              "deathYear": 1978,
+              "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gatundu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 3
+          },
+          {
+            "person": {
+              "id": "walt-whitman",
+              "name": "Walt Whitman",
+              "birthYear": 1819,
+              "deathYear": 1892,
+              "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+              "categories": [
+                "poet",
+                "writer",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Long Island",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 71
+          },
+          {
+            "person": {
+              "id": "richard-the-lionheart",
+              "name": "Richard the Lionheart",
+              "birthYear": 1157,
+              "deathYear": 1199,
+              "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 733
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "jomo-kenyatta",
+          "name": "Jomo_Kenyatta",
+          "birthYear": 1893,
+          "deathYear": 1978,
+          "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Gatundu",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "agatha-christie",
+          "walt-whitman",
+          "richard-the-lionheart",
+          "jomo-kenyatta"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "sarojini-naidu",
+          "name": "Sarojini Naidu",
+          "birthYear": 1879,
+          "deathYear": 1949,
+          "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+          "categories": [
+            "poet",
+            "politician",
+            "independence_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hyderabad",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-2",
+          "name": "World War II",
+          "startYear": 1939,
+          "endYear": 1945,
+          "description": "Global conflict between the Allies and the Axis powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 60,
+        "ageOptions": [
+          75,
+          30,
+          90,
+          60
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "sarojini-naidu"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

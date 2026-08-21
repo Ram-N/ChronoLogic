@@ -1,0 +1,695 @@
+{
+  "puzzle_id": "2027-06-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "andre-marie-ampere",
+            "name": "André-Marie Ampère",
+            "birthYear": 1775,
+            "deathYear": 1836,
+            "description": "André-Marie Ampère was a French physicist and mathematician who was one of the founders of the science of classical electromagnetism, which he referred to as electrodynamics.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electromagnetism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lyon",
+            "wikipedia": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+            "interestingFacts": []
+          },
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-cameron",
+            "name": "James Cameron",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "James Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapuskasing",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cameron",
+            "interestingFacts": []
+          },
+          {
+            "id": "ahmed-sekou-toure",
+            "name": "Ahmed_Sékou_Touré",
+            "birthYear": 1922,
+            "deathYear": 1984,
+            "description": "Ahmed Sékou Touré was a Guinean political leader and African statesman who was the first president of Guinea from 1958 until his death in 1984.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Faranah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Sékou_Touré",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "andre-marie-ampere",
+            "name": "André-Marie Ampère",
+            "birthYear": 1775,
+            "deathYear": 1836,
+            "description": "André-Marie Ampère was a French physicist and mathematician who was one of the founders of the science of classical electromagnetism, which he referred to as electrodynamics.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electromagnetism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lyon",
+            "wikipedia": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+            "interestingFacts": []
+          },
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          },
+          {
+            "id": "ahmed-sekou-toure",
+            "name": "Ahmed_Sékou_Touré",
+            "birthYear": 1922,
+            "deathYear": 1984,
+            "description": "Ahmed Sékou Touré was a Guinean political leader and African statesman who was the first president of Guinea from 1958 until his death in 1984.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Faranah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Sékou_Touré",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-cameron",
+            "name": "James Cameron",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "James Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapuskasing",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cameron",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "james-cameron",
+          "ahmed-sekou-toure",
+          "gustav-klimt",
+          "andre-marie-ampere"
+        ]
+      },
+      "correctAnswer": [
+        "andre-marie-ampere",
+        "gustav-klimt",
+        "ahmed-sekou-toure",
+        "james-cameron"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "kublai-khan",
+          "name": "Kublai Khan",
+          "birthYear": 1215,
+          "deathYear": 1294,
+          "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Central Asia",
+          "difficulty": "medium",
+          "birthPlace": "Mongolia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+          "interestingFacts": [
+            "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+            "He hosted Marco Polo at his court for 17 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1881,
+        "usedPeopleIds": [
+          "kublai-khan",
+          "georgia-o-keeffe",
+          "mao-zedong",
+          "swami-vivekananda"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "emperor-akihito",
+            "name": "Emperor Akihito",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo Imperial Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+            "interestingFacts": []
+          },
+          {
+            "id": "leymah-gbowee",
+            "name": "Leymah_Gbowee",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Leymah Roberta Gbowee is a Liberian peace activist responsible for leading a women's non-violent peace movement, Women of Liberia Mass Action for Peace that helped bring an end to the Second Liberian",
+            "categories": [
+              "activist",
+              "peace_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-kangxi",
+            "name": "Emperor Kangxi",
+            "birthYear": 1654,
+            "deathYear": 1722,
+            "description": "The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-v",
+            "name": "King James V",
+            "birthYear": 1512,
+            "deathYear": 1542,
+            "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "emperor-akihito",
+            "name": "Emperor Akihito",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo Imperial Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+            "interestingFacts": []
+          },
+          {
+            "id": "leymah-gbowee",
+            "name": "Leymah_Gbowee",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Leymah Roberta Gbowee is a Liberian peace activist responsible for leading a women's non-violent peace movement, Women of Liberia Mass Action for Peace that helped bring an end to the Second Liberian",
+            "categories": [
+              "activist",
+              "peace_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 39,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 39
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 142
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 279
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 318
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 421
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 460
+          }
+        ],
+        "usedPeopleIds": [
+          "emperor-akihito",
+          "leymah-gbowee",
+          "emperor-kangxi",
+          "king-james-v"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-carl-xvi-gustaf",
+          "name": "King Carl XVI Gustaf",
+          "birthYear": 1946,
+          "deathYear": null,
+          "description": "Carl XVI Gustaf is King of Sweden since 15 September 1973. Having reigned for 52 years, he is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
+          "categories": [
+            "king",
+            "monarch",
+            "Sweden"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Haga Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "taharqa",
+            "name": "Taharqa",
+            "birthYear": -720,
+            "deathYear": -663,
+            "description": "Taharqa, also spelled Taharka or Taharqo, was a pharaoh of the Twenty-fifth Dynasty of Egypt and qore (king) of the Kingdom of Kush from 690 to 664 BC.",
+            "categories": [
+              "king",
+              "Kush",
+              "ancient_history"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taharqa",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "geoffrey-hinton",
+              "name": "Geoffrey Hinton",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+              "categories": [
+                "computer_scientist",
+                "artificial_intelligence",
+                "deep_learning"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Wimbledon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 79
+          },
+          {
+            "person": {
+              "id": "lawrence-durrell",
+              "name": "Lawrence Durrell",
+              "birthYear": 1912,
+              "deathYear": 1990,
+              "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+              "categories": [
+                "writer",
+                "novelist",
+                "traveler",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jalandhar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 44
+          },
+          {
+            "person": {
+              "id": "taharqa",
+              "name": "Taharqa",
+              "birthYear": -720,
+              "deathYear": -663,
+              "description": "Taharqa, also spelled Taharka or Taharqo, was a pharaoh of the Twenty-fifth Dynasty of Egypt and qore (king) of the Kingdom of Kush from 690 to 664 BC.",
+              "categories": [
+                "king",
+                "Kush",
+                "ancient_history"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Taharqa",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "king-carl-xvi-gustaf",
+          "taharqa",
+          "lawrence-durrell",
+          "geoffrey-hinton"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "m-f-husain",
+          "name": "M. F. Husain",
+          "birthYear": 1915,
+          "deathYear": 2011,
+          "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+          "categories": [
+            "artist",
+            "painter"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Pandharpur",
+          "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "construction-sydney-opera",
+          "name": "Construction of the Sydney Opera House",
+          "startYear": 1959,
+          "endYear": 1973,
+          "description": "Building of the iconic performing arts center in Sydney, Australia",
+          "categories": [
+            "construction"
+          ],
+          "region": "Oceania"
+        },
+        "correctAge": 44,
+        "ageOptions": [
+          66,
+          44,
+          59,
+          22
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "m-f-husain"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

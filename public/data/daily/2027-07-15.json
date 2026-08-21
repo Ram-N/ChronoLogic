@@ -1,0 +1,701 @@
+{
+  "puzzle_id": "2027-07-15",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-picasso",
+            "name": "Pablo Picasso",
+            "birthYear": 1881,
+            "deathYear": 1973,
+            "description": "Pablo Ruiz Picasso was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist",
+            "categories": [
+              "artist",
+              "painter",
+              "sculptor",
+              "cubism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Málaga",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-chatwin",
+            "name": "Bruce Chatwin",
+            "birthYear": 1940,
+            "deathYear": 1989,
+            "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+            "categories": [
+              "writer",
+              "traveler",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sheffield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-meiji",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor Meiji was Emperor of Japan from 30 January 1867 until his death in 1912. The Meiji Restoration proclaimed the Empire of Japan in 1868, beginning the Meiji era.",
+            "categories": [
+              "emperor",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Site of the Nakayama Residence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "emperor-meiji",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor Meiji was Emperor of Japan from 30 January 1867 until his death in 1912. The Meiji Restoration proclaimed the Empire of Japan in 1868, beginning the Meiji era.",
+            "categories": [
+              "emperor",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Site of the Nakayama Residence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-picasso",
+            "name": "Pablo Picasso",
+            "birthYear": 1881,
+            "deathYear": 1973,
+            "description": "Pablo Ruiz Picasso was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist",
+            "categories": [
+              "artist",
+              "painter",
+              "sculptor",
+              "cubism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Málaga",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-chatwin",
+            "name": "Bruce Chatwin",
+            "birthYear": 1940,
+            "deathYear": 1989,
+            "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+            "categories": [
+              "writer",
+              "traveler",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sheffield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "richard-feynman",
+          "emperor-meiji",
+          "bruce-chatwin",
+          "pablo-picasso"
+        ]
+      },
+      "correctAnswer": [
+        "emperor-meiji",
+        "pablo-picasso",
+        "richard-feynman",
+        "bruce-chatwin"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          },
+          {
+            "id": "indira-gandhi",
+            "name": "Indira Gandhi",
+            "birthYear": 1917,
+            "deathYear": 1984,
+            "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+            "interestingFacts": []
+          },
+          {
+            "id": "asha-bhosle",
+            "name": "Asha Bhosle",
+            "birthYear": 1933,
+            "deathYear": 2026,
+            "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sangli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-robert-oppenheimer",
+            "name": "J. Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "Manhattan_Project"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "julius-caesar",
+          "name": "Julius Caesar",
+          "birthYear": -100,
+          "deathYear": -44,
+          "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "Ancient Rome",
+          "difficulty": "easy",
+          "birthPlace": "Rome, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+          "interestingFacts": [
+            "He was kidnapped by pirates and reportedly joked with them about his ransom",
+            "The month of July is named after him"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "j-robert-oppenheimer",
+            "name": "J. Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "Manhattan_Project"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "indira-gandhi",
+            "name": "Indira Gandhi",
+            "birthYear": 1917,
+            "deathYear": 1984,
+            "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+            "interestingFacts": []
+          },
+          {
+            "id": "asha-bhosle",
+            "name": "Asha Bhosle",
+            "birthYear": 1933,
+            "deathYear": 2026,
+            "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sangli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1918,
+        "usedPeopleIds": [
+          "julius-caesar",
+          "indira-gandhi",
+          "asha-bhosle",
+          "j-robert-oppenheimer"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ratan-tata",
+          "name": "Ratan Tata",
+          "birthYear": 1937,
+          "deathYear": 2024,
+          "description": "Ratan Naval Tata was an Indian industrialist and philanthropist. He served as the chairman of Tata Group and Tata Sons from 1991 to 2012, and he held the position of the interim chairman from October",
+          "categories": [
+            "businessperson",
+            "industrialist",
+            "philanthropist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ratan_Tata",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-edward-v",
+            "name": "King Edward V",
+            "birthYear": 1470,
+            "deathYear": 1483,
+            "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kilby",
+            "name": "Jack Kilby",
+            "birthYear": 1923,
+            "deathYear": 2005,
+            "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "integrated_circuit",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jefferson City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+            "interestingFacts": []
+          },
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jack-kilby",
+              "name": "Jack Kilby",
+              "birthYear": 1923,
+              "deathYear": 2005,
+              "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "integrated_circuit",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jefferson City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 68
+          },
+          {
+            "person": {
+              "id": "oskar-schindler",
+              "name": "Oskar Schindler",
+              "birthYear": 1908,
+              "deathYear": 1974,
+              "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+              "categories": [
+                "humanitarian",
+                "businessman",
+                "Holocaust"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Svitavy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 37
+          },
+          {
+            "person": {
+              "id": "king-edward-v",
+              "name": "King Edward V",
+              "birthYear": 1470,
+              "deathYear": 1483,
+              "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+              "categories": [
+                "monarch",
+                "king",
+                "York"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "ratan-tata",
+          "king-edward-v",
+          "jack-kilby",
+          "oskar-schindler"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "michael-jackson",
+          "name": "Michael Jackson",
+          "birthYear": 1958,
+          "deathYear": 2009,
+          "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+          "categories": [
+            "musician",
+            "singer",
+            "dancer",
+            "cultural_icon"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Gary",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          },
+          {
+            "id": "alvar-nunez-cabeza-de-vaca",
+            "name": "Álvar Núñez Cabeza de Vaca",
+            "birthYear": 1485,
+            "deathYear": 1559,
+            "description": "Álvar Núñez Cabeza de Vaca was a Spanish explorer of the New World, and one of four survivors of the 1527 Narváez expedition.",
+            "categories": [
+              "explorer",
+              "writer",
+              "conquistador"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jerez de la Frontera",
+            "wikipedia": "https://en.wikipedia.org/wiki/Álvar_Núñez_Cabeza_de_Vaca",
+            "interestingFacts": []
+          },
+          {
+            "id": "graham-greene",
+            "name": "Graham Greene",
+            "birthYear": 1904,
+            "deathYear": 1991,
+            "description": "Henry Graham Greene was an English writer and journalist regarded by many as one of the leading novelists of the 20th century.",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berkhamsted",
+            "wikipedia": "https://en.wikipedia.org/wiki/Graham_Greene",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "sally-ride",
+              "name": "Sally Ride",
+              "birthYear": 1951,
+              "deathYear": 2012,
+              "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+              "categories": [
+                "astronaut",
+                "physicist",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Los Angeles",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 7
+          },
+          {
+            "person": {
+              "id": "graham-greene",
+              "name": "Graham Greene",
+              "birthYear": 1904,
+              "deathYear": 1991,
+              "description": "Henry Graham Greene was an English writer and journalist regarded by many as one of the leading novelists of the 20th century.",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist",
+                "traveler"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berkhamsted",
+              "wikipedia": "https://en.wikipedia.org/wiki/Graham_Greene",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 54
+          },
+          {
+            "person": {
+              "id": "alvar-nunez-cabeza-de-vaca",
+              "name": "Álvar Núñez Cabeza de Vaca",
+              "birthYear": 1485,
+              "deathYear": 1559,
+              "description": "Álvar Núñez Cabeza de Vaca was a Spanish explorer of the New World, and one of four survivors of the 1527 Narváez expedition.",
+              "categories": [
+                "explorer",
+                "writer",
+                "conquistador"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jerez de la Frontera",
+              "wikipedia": "https://en.wikipedia.org/wiki/Álvar_Núñez_Cabeza_de_Vaca",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 473
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "sally-ride",
+          "name": "Sally Ride",
+          "birthYear": 1951,
+          "deathYear": 2012,
+          "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+          "categories": [
+            "astronaut",
+            "physicist",
+            "scientist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Los Angeles",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "michael-jackson",
+          "sally-ride",
+          "alvar-nunez-cabeza-de-vaca",
+          "graham-greene"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "zinedine-zidane",
+          "name": "Zinedine Zidane",
+          "birthYear": 1972,
+          "deathYear": null,
+          "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+          "categories": [
+            "athlete",
+            "footballer",
+            "French_sport",
+            "coach"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "16th arrondissement of Marseille",
+          "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "human-genome-project",
+          "name": "Human Genome Project",
+          "startYear": 1990,
+          "endYear": 2003,
+          "description": "International research project to map all human genes",
+          "categories": [
+            "scientific"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 18,
+        "ageOptions": [
+          27,
+          18,
+          33,
+          9
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "zinedine-zidane"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

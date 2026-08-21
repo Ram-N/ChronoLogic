@@ -1,0 +1,740 @@
+{
+  "puzzle_id": "2027-06-26",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "hayao-miyazaki",
+            "name": "Hayao Miyazaki",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+            "categories": [
+              "film_director",
+              "animator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bunkyō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-b-elion",
+            "name": "Gertrude B. Elion",
+            "birthYear": 1918,
+            "deathYear": 1999,
+            "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+            "categories": [
+              "biochemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-v",
+            "name": "King George V",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marlborough House",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+            "interestingFacts": []
+          },
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-george-v",
+            "name": "King George V",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marlborough House",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-b-elion",
+            "name": "Gertrude B. Elion",
+            "birthYear": 1918,
+            "deathYear": 1999,
+            "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+            "categories": [
+              "biochemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+            "interestingFacts": []
+          },
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          },
+          {
+            "id": "hayao-miyazaki",
+            "name": "Hayao Miyazaki",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+            "categories": [
+              "film_director",
+              "animator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bunkyō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-george-v",
+          "hayao-miyazaki",
+          "ryszard-kapuscinski",
+          "gertrude-b-elion"
+        ]
+      },
+      "correctAnswer": [
+        "king-george-v",
+        "gertrude-b-elion",
+        "ryszard-kapuscinski",
+        "hayao-miyazaki"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "john-adams",
+              "name": "John Adams",
+              "birthYear": 1735,
+              "deathYear": 1826,
+              "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+              "categories": [
+                "president",
+                "founding_father",
+                "politician",
+                "diplomat",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Braintree",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+              "interestingFacts": []
+            },
+            {
+              "id": "george-stephenson",
+              "name": "George Stephenson",
+              "birthYear": 1781,
+              "deathYear": 1848,
+              "description": "George Stephenson was an English civil engineer and mechanical engineer. Renowned as the \"Father of Railways\", Stephenson was considered by the Victorians as a great example of diligent application",
+              "categories": [
+                "engineer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Northumberland",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Stephenson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "alexander-ii-of-russia",
+              "name": "Alexander II of Russia",
+              "birthYear": 1818,
+              "deathYear": 1881,
+              "description": "Alexander II was Emperor of Russia, King of Poland, and Grand Duke of Finland from 2 March 1855 until his assassination on 13 March 1881.",
+              "categories": [
+                "tsar",
+                "monarch",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Small Nicholas Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_II_of_Russia",
+              "interestingFacts": []
+            },
+            {
+              "id": "katherine-johnson",
+              "name": "Katherine Johnson",
+              "birthYear": 1918,
+              "deathYear": 2020,
+              "description": "Creola Katherine Johnson was an American mathematician and human computer whose calculations of orbital mechanics as a NASA employee were critical to the success of the first and subsequent U.S.",
+              "categories": [
+                "mathematician",
+                "scientist",
+                "engineer",
+                "space_pioneer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "White Sulphur Springs",
+              "wikipedia": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "frederick-william-i-of-prussia",
+              "name": "Frederick William I of Prussia",
+              "birthYear": 1688,
+              "deathYear": 1740,
+              "description": "Frederick William I, known as the Soldier King, was King in Prussia and Elector of Brandenburg from 1713 until his death in 1740, as well as Prince of Neuchâtel.",
+              "categories": [
+                "king",
+                "monarch",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Berlin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_William_I_of_Prussia",
+              "interestingFacts": []
+            },
+            {
+              "id": "lupita-nyong-o",
+              "name": "Lupita_Nyong'o",
+              "birthYear": 1983,
+              "deathYear": null,
+              "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "Academy_Award_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mexico City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "harriet-beecher-stowe",
+              "name": "Harriet Beecher Stowe",
+              "birthYear": 1811,
+              "deathYear": 1896,
+              "description": "American author whose novel Uncle Tom's Cabin energized the abolitionist movement before the Civil War",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Litchfield, Connecticut, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Beecher_Stowe",
+              "interestingFacts": [
+                "Abraham Lincoln reportedly greeted her by saying 'So you are the little woman who wrote the book that started this great war'",
+                "Uncle Tom's Cabin was the best-selling novel of the 19th century after the Bible"
+              ]
+            },
+            {
+              "id": "oginga-odinga",
+              "name": "Oginga_Odinga",
+              "birthYear": 1911,
+              "deathYear": 1994,
+              "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bondo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "john-adams",
+            "name": "John Adams",
+            "birthYear": 1735,
+            "deathYear": 1826,
+            "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+            "categories": [
+              "president",
+              "founding_father",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-stephenson",
+            "name": "George Stephenson",
+            "birthYear": 1781,
+            "deathYear": 1848,
+            "description": "George Stephenson was an English civil engineer and mechanical engineer. Renowned as the \"Father of Railways\", Stephenson was considered by the Victorians as a great example of diligent application",
+            "categories": [
+              "engineer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northumberland",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Stephenson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "john-adams",
+          "george-stephenson",
+          "alexander-ii-of-russia",
+          "katherine-johnson",
+          "frederick-william-i-of-prussia",
+          "lupita-nyong-o",
+          "harriet-beecher-stowe",
+          "oginga-odinga"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "josephine-de-beauharnais",
+          "name": "Josephine de Beauharnais",
+          "birthYear": 1763,
+          "deathYear": 1814,
+          "description": "Joséphine Bonaparte was the first wife of Emperor Napoleon I and as such Empress of the French from 18 May 1804 until their marriage was annulled on 10 January 1810.",
+          "categories": [
+            "empress",
+            "royal",
+            "Napoleonic_Empire"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Les Trois-Îlets",
+          "wikipedia": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "ahmed-ben-bella",
+            "name": "Ahmed_Ben_Bella",
+            "birthYear": 1916,
+            "deathYear": 2012,
+            "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maghnia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-wilberforce",
+            "name": "William Wilberforce",
+            "birthYear": 1759,
+            "deathYear": 1833,
+            "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+            "categories": [
+              "politician",
+              "abolitionist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wilberforce House",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "william-wilberforce",
+              "name": "William Wilberforce",
+              "birthYear": 1759,
+              "deathYear": 1833,
+              "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+              "categories": [
+                "politician",
+                "abolitionist",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Wilberforce House",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 4
+          },
+          {
+            "person": {
+              "id": "ahmed-ben-bella",
+              "name": "Ahmed_Ben_Bella",
+              "birthYear": 1916,
+              "deathYear": 2012,
+              "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "revolutionary"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Maghnia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 153
+          },
+          {
+            "person": {
+              "id": "masayoshi-son",
+              "name": "Masayoshi Son",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "investor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tosu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 194
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "william-wilberforce",
+          "name": "William Wilberforce",
+          "birthYear": 1759,
+          "deathYear": 1833,
+          "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+          "categories": [
+            "politician",
+            "abolitionist",
+            "social_reformer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Wilberforce House",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "josephine-de-beauharnais",
+          "masayoshi-son",
+          "ahmed-ben-bella",
+          "william-wilberforce"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "birthYear": 1969,
+          "deathYear": null,
+          "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+          "categories": [
+            "athlete",
+            "Formula_One",
+            "German_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hürth",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "murasaki-shikibu",
+            "name": "Murasaki Shikibu",
+            "birthYear": 978,
+            "deathYear": 1014,
+            "description": "Japanese novelist and lady-in-waiting at the Imperial court, author of The Tale of Genji",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+            "interestingFacts": [
+              "The Tale of Genji is often considered the world's first novel",
+              "Her real name is unknown — 'Murasaki Shikibu' is a nickname based on her novel"
+            ]
+          },
+          {
+            "id": "vladimir-putin",
+            "name": "Vladimir Putin",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 2000 to 2008.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "V.F. Snegiryov Maternity Hospital No.6",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "vladimir-putin",
+              "name": "Vladimir Putin",
+              "birthYear": 1952,
+              "deathYear": null,
+              "description": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 2000 to 2008.",
+              "categories": [
+                "politician",
+                "president",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "V.F. Snegiryov Maternity Hospital No.6",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "meghnad-saha",
+              "name": "Meghnad Saha",
+              "birthYear": 1893,
+              "deathYear": 1956,
+              "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Dhaka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "murasaki-shikibu",
+              "name": "Murasaki Shikibu",
+              "birthYear": 978,
+              "deathYear": 1014,
+              "description": "Japanese novelist and lady-in-waiting at the Imperial court, author of The Tale of Genji",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Japan",
+              "difficulty": "medium",
+              "birthPlace": "Kyoto, Japan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+              "interestingFacts": [
+                "The Tale of Genji is often considered the world's first novel",
+                "Her real name is unknown — 'Murasaki Shikibu' is a nickname based on her novel"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "michael-schumacher",
+          "meghnad-saha",
+          "murasaki-shikibu",
+          "vladimir-putin"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "franklin-d-roosevelt",
+          "name": "Franklin D. Roosevelt",
+          "birthYear": 1882,
+          "deathYear": 1945,
+          "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+          "categories": [
+            "president",
+            "politician",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hyde Park",
+          "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-1",
+          "name": "World War I",
+          "startYear": 1914,
+          "endYear": 1918,
+          "description": "Global conflict centered in Europe involving the Allied and Central Powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 32,
+        "ageOptions": [
+          48,
+          47,
+          32,
+          16
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "franklin-d-roosevelt"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

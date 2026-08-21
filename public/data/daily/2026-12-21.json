@@ -1,0 +1,810 @@
+{
+  "puzzle_id": "2026-12-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "medium",
+            "birthPlace": "Toruń, Poland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": [
+              "He delayed publishing his theory for decades, and it was published just before his death",
+              "He was also a physician, mathematician, and canon of the Catholic Church"
+            ]
+          },
+          {
+            "id": "ivan-pavlov",
+            "name": "Ivan Pavlov",
+            "birthYear": 1849,
+            "deathYear": 1936,
+            "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+            "categories": [
+              "scientist",
+              "physiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ryazan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+            "interestingFacts": []
+          },
+          {
+            "id": "sachin-tendulkar",
+            "name": "Sachin Tendulkar",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Sachin Ramesh Tendulkar is an Indian former international cricketer who captained the Indian national team. Tendulkar is widely regarded as one of the greatest cricketers in the history of cricket.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-i",
+            "name": "King James I",
+            "birthYear": 1566,
+            "deathYear": 1625,
+            "description": "James VI and I was King of Scotland as James VI from 24 July 1567, and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603, until his death in",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "medium",
+            "birthPlace": "Toruń, Poland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": [
+              "He delayed publishing his theory for decades, and it was published just before his death",
+              "He was also a physician, mathematician, and canon of the Catholic Church"
+            ]
+          },
+          {
+            "id": "king-james-i",
+            "name": "King James I",
+            "birthYear": 1566,
+            "deathYear": 1625,
+            "description": "James VI and I was King of Scotland as James VI from 24 July 1567, and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603, until his death in",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "ivan-pavlov",
+            "name": "Ivan Pavlov",
+            "birthYear": 1849,
+            "deathYear": 1936,
+            "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+            "categories": [
+              "scientist",
+              "physiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ryazan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+            "interestingFacts": []
+          },
+          {
+            "id": "sachin-tendulkar",
+            "name": "Sachin Tendulkar",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Sachin Ramesh Tendulkar is an Indian former international cricketer who captained the Indian national team. Tendulkar is widely regarded as one of the greatest cricketers in the history of cricket.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-james-i",
+          "sachin-tendulkar",
+          "copernicus",
+          "ivan-pavlov"
+        ]
+      },
+      "correctAnswer": [
+        "copernicus",
+        "king-james-i",
+        "ivan-pavlov",
+        "sachin-tendulkar"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "hannibal-barca",
+            "name": "Hannibal Barca",
+            "birthYear": -247,
+            "deathYear": -183,
+            "description": "Carthaginian general who led one of the most audacious military campaigns in history, crossing the Alps with elephants",
+            "categories": [
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "medium",
+            "birthPlace": "Carthage (modern Tunisia)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+            "interestingFacts": [
+              "He crossed the Alps with war elephants, losing nearly half his army in the process",
+              "He remained undefeated on Italian soil for 15 years"
+            ]
+          },
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          },
+          {
+            "id": "haile-selassie",
+            "name": "Haile Selassie",
+            "birthYear": 1892,
+            "deathYear": 1975,
+            "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+            "categories": [
+              "emperor",
+              "politician",
+              "statesman",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ejersa Goro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "hannibal-barca",
+          "name": "Hannibal Barca",
+          "birthYear": -247,
+          "deathYear": -183,
+          "description": "Carthaginian general who led one of the most audacious military campaigns in history, crossing the Alps with elephants",
+          "categories": [
+            "Military Leaders"
+          ],
+          "region": "Ancient Rome",
+          "difficulty": "medium",
+          "birthPlace": "Carthage (modern Tunisia)",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+          "interestingFacts": [
+            "He crossed the Alps with war elephants, losing nearly half his army in the process",
+            "He remained undefeated on Italian soil for 15 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "haile-selassie",
+            "name": "Haile Selassie",
+            "birthYear": 1892,
+            "deathYear": 1975,
+            "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+            "categories": [
+              "emperor",
+              "politician",
+              "statesman",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ejersa Goro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1880,
+        "usedPeopleIds": [
+          "georgia-o-keeffe",
+          "hannibal-barca",
+          "gustav-klimt",
+          "haile-selassie"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "george-bernard-shaw",
+          "name": "George Bernard Shaw",
+          "birthYear": 1856,
+          "deathYear": 1950,
+          "description": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist.",
+          "categories": [
+            "playwright",
+            "critic"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Dublin",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          },
+          {
+            "id": "f-scott-fitzgerald",
+            "name": "F. Scott Fitzgerald",
+            "birthYear": 1896,
+            "deathYear": 1940,
+            "description": "Francis Scott Key Fitzgerald, widely known as F. Scott Fitzgerald or simply Scott Fitzgerald, was an American novelist, essayist, and short story writer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint Paul",
+            "wikipedia": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+            "interestingFacts": []
+          },
+          {
+            "id": "sor-juana-ines-de-la-cruz",
+            "name": "Sor Juana Inés de la Cruz",
+            "birthYear": 1651,
+            "deathYear": 1695,
+            "description": "Juana Inés de Asbaje y Ramírez de Santillana, better known as Sor Juana Inés de la Cruz, was a Hieronymite nun and a Novohispanic writer, philosopher, composer and poet of the Baroque period,",
+            "categories": [
+              "Writers",
+              "Musicians",
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nepantla de Sor Juana Inés de la Cruz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sor_Juana_Inés_de_la_Cruz",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "f-scott-fitzgerald",
+              "name": "F. Scott Fitzgerald",
+              "birthYear": 1896,
+              "deathYear": 1940,
+              "description": "Francis Scott Key Fitzgerald, widely known as F. Scott Fitzgerald or simply Scott Fitzgerald, was an American novelist, essayist, and short story writer.",
+              "categories": [
+                "writer",
+                "novelist",
+                "short_story_writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saint Paul",
+              "wikipedia": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 44
+          },
+          {
+            "person": {
+              "id": "swami-vivekananda",
+              "name": "Swami Vivekananda",
+              "birthYear": 1863,
+              "deathYear": 1902,
+              "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+              "categories": [
+                "philosopher",
+                "religious_figure",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 39
+          },
+          {
+            "person": {
+              "id": "sor-juana-ines-de-la-cruz",
+              "name": "Sor Juana Inés de la Cruz",
+              "birthYear": 1651,
+              "deathYear": 1695,
+              "description": "Juana Inés de Asbaje y Ramírez de Santillana, better known as Sor Juana Inés de la Cruz, was a Hieronymite nun and a Novohispanic writer, philosopher, composer and poet of the Baroque period,",
+              "categories": [
+                "Writers",
+                "Musicians",
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nepantla de Sor Juana Inés de la Cruz",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sor_Juana_Inés_de_la_Cruz",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "george-bernard-shaw",
+          "swami-vivekananda",
+          "f-scott-fitzgerald",
+          "sor-juana-ines-de-la-cruz"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "blaise-pascal",
+            "name": "Blaise Pascal",
+            "birthYear": 1623,
+            "deathYear": 1662,
+            "description": "Blaise Pascal was a French mathematician, physicist, inventor, philosopher, and Catholic writer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "philosopher",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "birth house of Blaise Pascal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Pascal",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-gosling",
+            "name": "James Gosling",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "James Arthur Gosling is a Canadian computer scientist, best known as the founder and lead designer behind the Java programming language.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Java"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Calgary",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Gosling",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmeline-pankhurst",
+            "name": "Emmeline Pankhurst",
+            "birthYear": 1858,
+            "deathYear": 1928,
+            "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+            "categories": [
+              "activist",
+              "suffragette"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+            "interestingFacts": []
+          },
+          {
+            "id": "max-planck",
+            "name": "Max Planck",
+            "birthYear": 1858,
+            "deathYear": 1947,
+            "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kiel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "emmeline-pankhurst",
+            "name": "Emmeline Pankhurst",
+            "birthYear": 1858,
+            "deathYear": 1928,
+            "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+            "categories": [
+              "activist",
+              "suffragette"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+            "interestingFacts": []
+          },
+          {
+            "id": "max-planck",
+            "name": "Max Planck",
+            "birthYear": 1858,
+            "deathYear": 1947,
+            "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kiel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 0,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 0
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 97
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 97
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 235
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 235
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 332
+          }
+        ],
+        "usedPeopleIds": [
+          "blaise-pascal",
+          "james-gosling",
+          "emmeline-pankhurst",
+          "max-planck"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "subhas-chandra-bose",
+            "name": "Subhas Chandra Bose",
+            "birthYear": 1897,
+            "deathYear": 1945,
+            "description": "Subhas Chandra Bose was an Indian anti-colonial nationalist whose defiance of British authority in India made him a hero among many Indians, but his wartime alliances with Nazi Germany and the Empire",
+            "categories": [
+              "military",
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuttack",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-hobbes",
+            "name": "Thomas Hobbes",
+            "birthYear": 1588,
+            "deathYear": 1679,
+            "description": "Thomas Hobbes was an English philosopher and political theorist, best known for his 1651 book Leviathan, in which he expounds an influential formulation of social contract theory.",
+            "categories": [
+              "philosopher",
+              "political_theorist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Westport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "thomas-hobbes",
+            "name": "Thomas Hobbes",
+            "birthYear": 1588,
+            "deathYear": 1679,
+            "description": "Thomas Hobbes was an English philosopher and political theorist, best known for his 1651 book Leviathan, in which he expounds an influential formulation of social contract theory.",
+            "categories": [
+              "philosopher",
+              "political_theorist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Westport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+            "interestingFacts": []
+          },
+          {
+            "id": "subhas-chandra-bose",
+            "name": "Subhas Chandra Bose",
+            "birthYear": 1897,
+            "deathYear": 1945,
+            "description": "Subhas Chandra Bose was an Indian anti-colonial nationalist whose defiance of British authority in India made him a hero among many Indians, but his wartime alliances with Nazi Germany and the Empire",
+            "categories": [
+              "military",
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuttack",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jan-morris",
+          "subhas-chandra-bose",
+          "thomas-hobbes",
+          "jomo-kenyatta"
+        ]
+      },
+      "correctAnswer": [
+        "thomas-hobbes",
+        "subhas-chandra-bose",
+        "jomo-kenyatta",
+        "jan-morris"
+      ]
+    }
+  ]
+}

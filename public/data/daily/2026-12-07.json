@@ -1,0 +1,778 @@
+{
+  "puzzle_id": "2026-12-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-i",
+            "name": "King Richard I",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "roald-amundsen",
+            "name": "Roald Amundsen",
+            "birthYear": 1872,
+            "deathYear": 1928,
+            "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+            "categories": [
+              "explorer",
+              "polar_explorer",
+              "navigator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Borge Municipality",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "king-richard-i",
+          "name": "King Richard I",
+          "birthYear": 1157,
+          "deathYear": 1199,
+          "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+          "categories": [
+            "monarch",
+            "king",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Beaumont Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "roald-amundsen",
+            "name": "Roald Amundsen",
+            "birthYear": 1872,
+            "deathYear": 1928,
+            "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+            "categories": [
+              "explorer",
+              "polar_explorer",
+              "navigator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Borge Municipality",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1891,
+        "usedPeopleIds": [
+          "hirohito",
+          "king-richard-i",
+          "king-sobhuza-ii",
+          "roald-amundsen"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "montezuma-ii",
+              "name": "Montezuma II",
+              "birthYear": 1466,
+              "deathYear": 1520,
+              "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Tenochtitlan, Mexico",
+              "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+              "interestingFacts": [
+                "His empire had a population of 5-6 million people",
+                "He reportedly drank 50 cups of chocolate a day from golden goblets"
+              ]
+            },
+            {
+              "id": "clement-attlee",
+              "name": "Clement Attlee",
+              "birthYear": 1883,
+              "deathYear": 1967,
+              "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Putney",
+              "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "jet-li",
+              "name": "Jet Li",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Jet Li Lianjie is a martial artist, actor, and philanthropist. With a career spanning more than forty years, he is regarded as one of the greatest Chinese film stars and one of the greatest martial",
+              "categories": [
+                "actor",
+                "martial_artist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jet_Li",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-letsie-iii",
+              "name": "King Letsie III",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+              "categories": [
+                "king",
+                "monarch",
+                "Lesotho"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Morija",
+              "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "william-blake",
+              "name": "William Blake",
+              "birthYear": 1757,
+              "deathYear": 1827,
+              "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+              "categories": [
+                "poet",
+                "artist",
+                "engraver"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+              "interestingFacts": []
+            },
+            {
+              "id": "yukio-mishima",
+              "name": "Yukio Mishima",
+              "birthYear": 1925,
+              "deathYear": 1970,
+              "description": "Kimitake Hiraoka , known by his pen name Yukio Mishima , was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that",
+              "categories": [
+                "writer",
+                "novelist",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-edward-iv",
+              "name": "King Edward IV",
+              "birthYear": 1442,
+              "deathYear": 1483,
+              "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+              "categories": [
+                "monarch",
+                "king",
+                "York"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rouen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "mark-zuckerberg",
+              "name": "Mark Zuckerberg",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "Mark Elliot Zuckerberg is an American businessman and programmer who co-founded the social media service Facebook and its parent company Meta Platforms.",
+              "categories": [
+                "entrepreneur",
+                "programmer",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "White Plains",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "jet-li",
+            "name": "Jet Li",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Jet Li Lianjie is a martial artist, actor, and philanthropist. With a career spanning more than forty years, he is regarded as one of the greatest Chinese film stars and one of the greatest martial",
+            "categories": [
+              "actor",
+              "martial_artist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jet_Li",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-letsie-iii",
+            "name": "King Letsie III",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+            "categories": [
+              "king",
+              "monarch",
+              "Lesotho"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morija",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "montezuma-ii",
+          "clement-attlee",
+          "jet-li",
+          "king-letsie-iii",
+          "william-blake",
+          "yukio-mishima",
+          "king-edward-iv",
+          "mark-zuckerberg"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "frederic-chopin",
+            "name": "Frédéric Chopin",
+            "birthYear": 1810,
+            "deathYear": 1849,
+            "description": "Frédéric François Chopin was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano.",
+            "categories": [
+              "composer",
+              "pianist",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Żelazowa Wola",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+            "interestingFacts": []
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jordan",
+            "name": "Michael Jordan",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-chatwin",
+            "name": "Bruce Chatwin",
+            "birthYear": 1940,
+            "deathYear": 1989,
+            "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+            "categories": [
+              "writer",
+              "traveler",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sheffield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jordan",
+            "name": "Michael Jordan",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 6,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 6
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 17
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 23
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 130
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 147
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 153
+          }
+        ],
+        "usedPeopleIds": [
+          "frederic-chopin",
+          "masayoshi-son",
+          "michael-jordan",
+          "bruce-chatwin"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "leopold-sedar-senghor",
+          "name": "Leopold_Sédar_Senghor",
+          "birthYear": 1906,
+          "deathYear": 2001,
+          "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+          "categories": [
+            "politician",
+            "poet",
+            "writer",
+            "intellectual"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Joal-Fadiouth",
+          "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-henry-iii",
+            "name": "King Henry III",
+            "birthYear": 1207,
+            "deathYear": 1272,
+            "description": "Henry III, also known as Henry of Winchester, was King of England, Lord of Ireland and Duke of Aquitaine from 1216 until his death in 1272.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Winchester Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-douglass",
+            "name": "Frederick Douglass",
+            "birthYear": 1818,
+            "deathYear": 1895,
+            "description": "American social reformer, abolitionist, and writer who escaped slavery and became a national leader",
+            "categories": [
+              "Political Leaders",
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Talbot County, Maryland, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+            "interestingFacts": [
+              "He taught himself to read and write, which was illegal for enslaved people",
+              "He was the most photographed American of the 19th century"
+            ]
+          },
+          {
+            "id": "princess-diana",
+            "name": "Princess Diana",
+            "birthYear": 1961,
+            "deathYear": 1997,
+            "description": "Diana, Princess of Wales, was a member of the British royal family. She was the first wife of Charles III and mother of Princes William and Harry.",
+            "categories": [
+              "British_royalty",
+              "humanitarian",
+              "public_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Park House",
+            "wikipedia": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "princess-diana",
+              "name": "Princess Diana",
+              "birthYear": 1961,
+              "deathYear": 1997,
+              "description": "Diana, Princess of Wales, was a member of the British royal family. She was the first wife of Charles III and mother of Princes William and Harry.",
+              "categories": [
+                "British_royalty",
+                "humanitarian",
+                "public_figure"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Park House",
+              "wikipedia": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "king-henry-iii",
+              "name": "King Henry III",
+              "birthYear": 1207,
+              "deathYear": 1272,
+              "description": "Henry III, also known as Henry of Winchester, was King of England, Lord of Ireland and Duke of Aquitaine from 1216 until his death in 1272.",
+              "categories": [
+                "monarch",
+                "king",
+                "Plantagenet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Winchester Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "frederick-douglass",
+              "name": "Frederick Douglass",
+              "birthYear": 1818,
+              "deathYear": 1895,
+              "description": "American social reformer, abolitionist, and writer who escaped slavery and became a national leader",
+              "categories": [
+                "Political Leaders",
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Talbot County, Maryland, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+              "interestingFacts": [
+                "He taught himself to read and write, which was illegal for enslaved people",
+                "He was the most photographed American of the 19th century"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "leopold-sedar-senghor",
+          "king-henry-iii",
+          "frederick-douglass",
+          "princess-diana"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "henrik-ibsen",
+            "name": "Henrik Ibsen",
+            "birthYear": 1828,
+            "deathYear": 1906,
+            "description": "Henrik Johan Ibsen was a Norwegian playwright. He is considered one of the world's pre-eminent writers of the 19th century and is often referred to as \"the father of modern drama\".",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stockmanngården",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henrik_Ibsen",
+            "interestingFacts": []
+          },
+          {
+            "id": "barbara-mcclintock",
+            "name": "Barbara McClintock",
+            "birthYear": 1902,
+            "deathYear": 1992,
+            "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+            "categories": [
+              "geneticist",
+              "cytogenetics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hartford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+            "interestingFacts": []
+          },
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1888,
+            1892
+          ],
+          [
+            1916,
+            1920
+          ],
+          [
+            1828,
+            1992
+          ],
+          [
+            1902,
+            1906
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1902,
+          1906
+        ],
+        "usedPeopleIds": [
+          "henrik-ibsen",
+          "barbara-mcclintock",
+          "bessie-coleman"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

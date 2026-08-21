@@ -1,0 +1,686 @@
+{
+  "puzzle_id": "2027-02-20",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandragupta-maurya",
+            "name": "Chandragupta Maurya",
+            "birthYear": -340,
+            "deathYear": -298,
+            "description": "Founder of the Maurya Empire, the first empire to unify most of the Indian subcontinent",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "expert",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+            "interestingFacts": [
+              "He overthrew the Nanda dynasty with the help of his advisor Chanakya",
+              "According to Jain tradition, he abdicated his throne and fasted to death as a Jain monk"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "chandragupta-maurya",
+            "name": "Chandragupta Maurya",
+            "birthYear": -340,
+            "deathYear": -298,
+            "description": "Founder of the Maurya Empire, the first empire to unify most of the Indian subcontinent",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "expert",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+            "interestingFacts": [
+              "He overthrew the Nanda dynasty with the help of his advisor Chanakya",
+              "According to Jain tradition, he abdicated his throne and fasted to death as a Jain monk"
+            ]
+          },
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          }
+        ],
+        "usedPeopleIds": [
+          "william-wordsworth",
+          "chandragupta-maurya",
+          "wangari-maathai",
+          "c-v-raman"
+        ]
+      },
+      "correctAnswer": [
+        "chandragupta-maurya",
+        "william-wordsworth",
+        "c-v-raman",
+        "wangari-maathai"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "saladin",
+            "name": "Saladin",
+            "birthYear": 1137,
+            "deathYear": 1193,
+            "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tikrit, Iraq",
+            "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+            "interestingFacts": [
+              "He was respected by both Muslims and Christians for his chivalry and mercy",
+              "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+            ]
+          },
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "saladin",
+          "name": "Saladin",
+          "birthYear": 1137,
+          "deathYear": 1193,
+          "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "medium",
+          "birthPlace": "Tikrit, Iraq",
+          "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+          "interestingFacts": [
+            "He was respected by both Muslims and Christians for his chivalry and mercy",
+            "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1902,
+        "usedPeopleIds": [
+          "khan-abdul-ghaffar-khan",
+          "paul-dirac",
+          "saladin",
+          "orson-welles"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "kim-jong-il",
+          "name": "Kim Jong Il",
+          "birthYear": 1941,
+          "deathYear": 2011,
+          "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+          "categories": [
+            "politician",
+            "dictator"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Vyatskoye",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "marilyn-monroe",
+            "name": "Marilyn Monroe",
+            "birthYear": 1926,
+            "deathYear": 1962,
+            "description": "Marilyn Monroe was an American actress and model. Known for playing comic \"Blonde bombshell\" characters, she became one of the most popular sex symbols of the 1950s and early 1960s, as well as an",
+            "categories": [
+              "actress",
+              "model",
+              "singer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikola-tesla",
+            "name": "Nikola Tesla",
+            "birthYear": 1856,
+            "deathYear": 1943,
+            "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Smiljan, Croatia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+            "interestingFacts": [
+              "He could visualize inventions completely in his head before building them",
+              "He held over 300 patents and died nearly penniless in a New York hotel room"
+            ]
+          },
+          {
+            "id": "mary-wollstonecraft",
+            "name": "Mary Wollstonecraft",
+            "birthYear": 1759,
+            "deathYear": 1797,
+            "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "expert",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+            "interestingFacts": [
+              "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+              "Her work is considered one of the earliest works of feminist philosophy"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "marilyn-monroe",
+              "name": "Marilyn Monroe",
+              "birthYear": 1926,
+              "deathYear": 1962,
+              "description": "Marilyn Monroe was an American actress and model. Known for playing comic \"Blonde bombshell\" characters, she became one of the most popular sex symbols of the 1950s and early 1960s, as well as an",
+              "categories": [
+                "actress",
+                "model",
+                "singer",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Los Angeles",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 21
+          },
+          {
+            "person": {
+              "id": "nikola-tesla",
+              "name": "Nikola Tesla",
+              "birthYear": 1856,
+              "deathYear": 1943,
+              "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Smiljan, Croatia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+              "interestingFacts": [
+                "He could visualize inventions completely in his head before building them",
+                "He held over 300 patents and died nearly penniless in a New York hotel room"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 2
+          },
+          {
+            "person": {
+              "id": "mary-wollstonecraft",
+              "name": "Mary Wollstonecraft",
+              "birthYear": 1759,
+              "deathYear": 1797,
+              "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "expert",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+              "interestingFacts": [
+                "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+                "Her work is considered one of the earliest works of feminist philosophy"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "kim-jong-il",
+          "marilyn-monroe",
+          "nikola-tesla",
+          "mary-wollstonecraft"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jerry-yang",
+          "name": "Jerry Yang",
+          "birthYear": 1968,
+          "deathYear": null,
+          "description": "Jerry Chih-Yuan Yang is a Taiwanese-born American billionaire computer programmer, internet entrepreneur, and venture capitalist. He is the co-founder and former CEO of Yahoo! Inc.",
+          "categories": [
+            "entrepreneur",
+            "computer_scientist",
+            "businessman"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Taipei",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jerry_Yang",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-kangxi",
+            "name": "Emperor Kangxi",
+            "birthYear": 1654,
+            "deathYear": 1722,
+            "description": "The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+            "interestingFacts": []
+          },
+          {
+            "id": "avicenna",
+            "name": "Avicenna",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world.",
+            "categories": [
+              "physician",
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Afshona",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ella-maillart",
+              "name": "Ella Maillart",
+              "birthYear": 1903,
+              "deathYear": 1997,
+              "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+              "categories": [
+                "traveler",
+                "writer",
+                "photographer",
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Plainpalais",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 29
+          },
+          {
+            "person": {
+              "id": "emperor-kangxi",
+              "name": "Emperor Kangxi",
+              "birthYear": 1654,
+              "deathYear": 1722,
+              "description": "The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Qing_dynasty"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "avicenna",
+              "name": "Avicenna",
+              "birthYear": 980,
+              "deathYear": 1037,
+              "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world.",
+              "categories": [
+                "physician",
+                "philosopher",
+                "scientist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Afshona",
+              "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "jerry-yang",
+          "ella-maillart",
+          "emperor-kangxi",
+          "avicenna"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "adam-smith",
+          "name": "Adam Smith",
+          "birthYear": 1723,
+          "deathYear": 1790,
+          "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+          "categories": [
+            "economist",
+            "philosopher"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kirkcaldy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "industrial-revolution",
+          "name": "Industrial Revolution",
+          "startYear": 1760,
+          "endYear": 1840,
+          "description": "Transition from agrarian economies to industrial manufacturing in Britain and beyond",
+          "categories": [
+            "scientific",
+            "cultural"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 37,
+        "ageOptions": [
+          37,
+          18,
+          56,
+          52
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "adam-smith"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

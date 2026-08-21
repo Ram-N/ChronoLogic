@@ -1,0 +1,675 @@
+{
+  "puzzle_id": "2026-12-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "mencius",
+            "name": "Mencius",
+            "birthYear": -371,
+            "deathYear": -288,
+            "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+            "categories": [
+              "philosopher",
+              "thinker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zhu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+            "interestingFacts": []
+          },
+          {
+            "id": "ho-chi-minh",
+            "name": "Ho Chi Minh",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kim Liên",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "mencius",
+          "name": "Mencius",
+          "birthYear": -371,
+          "deathYear": -288,
+          "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+          "categories": [
+            "philosopher",
+            "thinker",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Zhu",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "ho-chi-minh",
+            "name": "Ho Chi Minh",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kim Liên",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1884,
+        "usedPeopleIds": [
+          "mencius",
+          "ho-chi-minh",
+          "mao-zedong",
+          "gertrude-bell"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "joseph-priestley",
+            "name": "Joseph Priestley",
+            "birthYear": 1733,
+            "deathYear": 1804,
+            "description": "Joseph Priestley was an English chemist, Unitarian, natural philosopher, separatist theologian, grammarian, multi-subject educator and classical liberal political theorist.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birstall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+            "interestingFacts": []
+          },
+          {
+            "id": "canute-the-great",
+            "name": "Canute the Great",
+            "birthYear": 994,
+            "deathYear": 1035,
+            "description": "Cnut, also known as Canute and with the epithet the Great, was King of England from 1016, King of Denmark from 1018, and King of Norway from 1028 until his death in 1035.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denmark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Canute",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-franz-joseph-i",
+            "name": "Emperor Franz Joseph I",
+            "birthYear": 1830,
+            "deathYear": 1916,
+            "description": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Schönbrunn Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "serena-williams",
+            "name": "Serena Williams",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+            "categories": [
+              "tennis_player",
+              "athlete",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saginaw",
+            "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "canute-the-great",
+            "name": "Canute the Great",
+            "birthYear": 994,
+            "deathYear": 1035,
+            "description": "Cnut, also known as Canute and with the epithet the Great, was King of England from 1016, King of Denmark from 1018, and King of Norway from 1028 until his death in 1035.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denmark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Canute",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-priestley",
+            "name": "Joseph Priestley",
+            "birthYear": 1733,
+            "deathYear": 1804,
+            "description": "Joseph Priestley was an English chemist, Unitarian, natural philosopher, separatist theologian, grammarian, multi-subject educator and classical liberal political theorist.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birstall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-franz-joseph-i",
+            "name": "Emperor Franz Joseph I",
+            "birthYear": 1830,
+            "deathYear": 1916,
+            "description": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Schönbrunn Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "serena-williams",
+            "name": "Serena Williams",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+            "categories": [
+              "tennis_player",
+              "athlete",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saginaw",
+            "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "emperor-franz-joseph-i",
+          "serena-williams",
+          "joseph-priestley",
+          "canute-the-great"
+        ]
+      },
+      "correctAnswer": [
+        "canute-the-great",
+        "joseph-priestley",
+        "emperor-franz-joseph-i",
+        "serena-williams"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "salvador-dali",
+          "name": "Salvador Dali",
+          "birthYear": 1904,
+          "deathYear": 1989,
+          "description": "Salvador Domingo Felipe Jacinto Dalí i Domènech, Marquess of Dalí de Púbol, known as Salvador Dalí, was a Spanish surrealist artist renowned for his technical skill, precise draftsmanship, and the",
+          "categories": [
+            "painter",
+            "artist",
+            "surrealism"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Figueres",
+          "wikipedia": "https://en.wikipedia.org/wiki/Salvador_Dalí",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bhaskara-ii",
+            "name": "Bhaskara II",
+            "birthYear": 1114,
+            "deathYear": 1185,
+            "description": "Bhāskara II, also known as Bhāskarāchārya, was an Indian polymath, mathematician, and astronomer. From verses in his main work, Siddhānta Śiromaṇi, it can be inferred that he was born in 1114 in",
+            "categories": [
+              "scientist",
+              "mathematician",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Bidar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhaskara_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "ai-weiwei",
+            "name": "Ai Weiwei",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Ai Weiwei is a Chinese contemporary artist, documentarian and activist. Ai grew up in the far northwest of China, where he lived under harsh conditions due to his father's exile.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "activist",
+              "architect"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ai_Weiwei",
+            "interestingFacts": []
+          },
+          {
+            "id": "winston-churchill",
+            "name": "Winston Churchill",
+            "birthYear": 1874,
+            "deathYear": 1965,
+            "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+            "categories": [
+              "politician",
+              "statesman",
+              "prime_minister",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Blenheim Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "winston-churchill",
+              "name": "Winston Churchill",
+              "birthYear": 1874,
+              "deathYear": 1965,
+              "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+              "categories": [
+                "politician",
+                "statesman",
+                "prime_minister",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Blenheim Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 61
+          },
+          {
+            "person": {
+              "id": "ai-weiwei",
+              "name": "Ai Weiwei",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Ai Weiwei is a Chinese contemporary artist, documentarian and activist. Ai grew up in the far northwest of China, where he lived under harsh conditions due to his father's exile.",
+              "categories": [
+                "artist",
+                "sculptor",
+                "activist",
+                "architect"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ai_Weiwei",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "bhaskara-ii",
+              "name": "Bhaskara II",
+              "birthYear": 1114,
+              "deathYear": 1185,
+              "description": "Bhāskara II, also known as Bhāskarāchārya, was an Indian polymath, mathematician, and astronomer. From verses in his main work, Siddhānta Śiromaṇi, it can be inferred that he was born in 1114 in",
+              "categories": [
+                "scientist",
+                "mathematician",
+                "astronomer"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Bidar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bhaskara_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "salvador-dali",
+          "bhaskara-ii",
+          "ai-weiwei",
+          "winston-churchill"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jim-carrey",
+          "name": "Jim Carrey",
+          "birthYear": 1962,
+          "deathYear": null,
+          "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+          "categories": [
+            "actor",
+            "comedian"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Newmarket",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "cristiano-ronaldo",
+            "name": "Cristiano Ronaldo",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Portuguese_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Funchal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-philippe-of-belgium",
+            "name": "King Philippe of Belgium",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Philippe Léopold Louis Marie is King of the Belgians, and is the eldest child of King Albert II and Queen Paola.",
+            "categories": [
+              "king",
+              "monarch",
+              "Belgium"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Laeken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-philippe-of-belgium",
+              "name": "King Philippe of Belgium",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Philippe Léopold Louis Marie is King of the Belgians, and is the eldest child of King Albert II and Queen Paola.",
+              "categories": [
+                "king",
+                "monarch",
+                "Belgium"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Laeken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 64
+          },
+          {
+            "person": {
+              "id": "harper-lee",
+              "name": "Harper Lee",
+              "birthYear": 1926,
+              "deathYear": 2016,
+              "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monroeville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "cristiano-ronaldo",
+              "name": "Cristiano Ronaldo",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Portuguese_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Funchal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 41
+          }
+        ],
+        "usedPeopleIds": [
+          "jim-carrey",
+          "cristiano-ronaldo",
+          "king-philippe-of-belgium",
+          "harper-lee"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "pablo-neruda",
+          "name": "Pablo Neruda",
+          "birthYear": 1904,
+          "deathYear": 1973,
+          "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+          "categories": [
+            "poet",
+            "diplomat",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Parral",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "chinese-civil-war",
+          "name": "Chinese Civil War",
+          "startYear": 1927,
+          "endYear": 1949,
+          "description": "War between the Nationalists and Communists that established the People's Republic of China",
+          "categories": [
+            "war",
+            "revolution"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 23,
+        "ageOptions": [
+          38,
+          35,
+          11,
+          23
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "pablo-neruda"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

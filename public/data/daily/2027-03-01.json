@@ -1,0 +1,787 @@
+{
+  "puzzle_id": "2027-03-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "sergey-brin",
+            "name": "Sergey Brin",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Sergey Mikhailovich Brin is an American computer scientist and businessman who co-founded Google with Larry Page.",
+            "categories": [
+              "computer_scientist",
+              "entrepreneur",
+              "Google"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Moscow",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sergey_Brin",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "alexander-solzhenitsyn",
+            "name": "Alexander Solzhenitsyn",
+            "birthYear": 1918,
+            "deathYear": 2008,
+            "description": "Aleksandr Isayevich Solzhenitsyn was a Soviet and Russian author and dissident who helped to raise global awareness of political repression in the Soviet Union, especially the Gulag prison system.",
+            "categories": [
+              "writer",
+              "dissident",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kislovodsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Solzhenitsyn",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-solzhenitsyn",
+            "name": "Alexander Solzhenitsyn",
+            "birthYear": 1918,
+            "deathYear": 2008,
+            "description": "Aleksandr Isayevich Solzhenitsyn was a Soviet and Russian author and dissident who helped to raise global awareness of political repression in the Soviet Union, especially the Gulag prison system.",
+            "categories": [
+              "writer",
+              "dissident",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kislovodsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Solzhenitsyn",
+            "interestingFacts": []
+          },
+          {
+            "id": "sergey-brin",
+            "name": "Sergey Brin",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Sergey Mikhailovich Brin is an American computer scientist and businessman who co-founded Google with Larry Page.",
+            "categories": [
+              "computer_scientist",
+              "entrepreneur",
+              "Google"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Moscow",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sergey_Brin",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "sergey-brin",
+          "alexander-solzhenitsyn",
+          "patrick-leigh-fermor",
+          "nikita-khrushchev"
+        ]
+      },
+      "correctAnswer": [
+        "nikita-khrushchev",
+        "patrick-leigh-fermor",
+        "alexander-solzhenitsyn",
+        "sergey-brin"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "pol-pot",
+              "name": "Pol Pot",
+              "birthYear": 1925,
+              "deathYear": 1998,
+              "description": "Pol Pot was a Cambodian politician, revolutionary, and dictator who ruled Democratic Kampuchea from 1975 until his overthrow in 1979 during the Cambodian–Vietnamese War.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "dictator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prek Sbauv",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pol_Pot",
+              "interestingFacts": []
+            },
+            {
+              "id": "samuel-beckett",
+              "name": "Samuel Beckett",
+              "birthYear": 1906,
+              "deathYear": 1989,
+              "description": "Samuel Barclay Beckett was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life,",
+              "categories": [
+                "playwright",
+                "novelist",
+                "poet",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Foxrock",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "alexander-hamilton",
+              "name": "Alexander Hamilton",
+              "birthYear": 1757,
+              "deathYear": 1804,
+              "description": "Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.",
+              "categories": [
+                "founding_father",
+                "politician",
+                "statesman",
+                "economist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Charlestown",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+              "interestingFacts": []
+            },
+            {
+              "id": "emperor-taizong-of-tang",
+              "name": "Emperor Taizong of Tang",
+              "birthYear": 598,
+              "deathYear": 649,
+              "description": "Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Tang_dynasty",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Wugong County",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Taizong_of_Tang",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "emperor-kangxi",
+              "name": "Emperor Kangxi",
+              "birthYear": 1654,
+              "deathYear": 1722,
+              "description": "The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Qing_dynasty"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+              "interestingFacts": []
+            },
+            {
+              "id": "frank-sinatra",
+              "name": "Frank Sinatra",
+              "birthYear": 1915,
+              "deathYear": 1998,
+              "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+              "categories": [
+                "singer",
+                "actor",
+                "entertainer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hoboken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mary-wollstonecraft",
+              "name": "Mary Wollstonecraft",
+              "birthYear": 1759,
+              "deathYear": 1797,
+              "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "expert",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+              "interestingFacts": [
+                "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+                "Her work is considered one of the earliest works of feminist philosophy"
+              ]
+            },
+            {
+              "id": "richard-francis-burton",
+              "name": "Richard Francis Burton",
+              "birthYear": 1821,
+              "deathYear": 1890,
+              "description": "Sir Richard Francis Burton was a British explorer, army officer, writer and scholar. He was famed for his travels and explorations in Asia, Africa and South America, as well as his extensive",
+              "categories": [
+                "explorer",
+                "writer",
+                "translator",
+                "diplomat"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Torquay",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Francis_Burton",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "pol-pot",
+            "name": "Pol Pot",
+            "birthYear": 1925,
+            "deathYear": 1998,
+            "description": "Pol Pot was a Cambodian politician, revolutionary, and dictator who ruled Democratic Kampuchea from 1975 until his overthrow in 1979 during the Cambodian–Vietnamese War.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "dictator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prek Sbauv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pol_Pot",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-beckett",
+            "name": "Samuel Beckett",
+            "birthYear": 1906,
+            "deathYear": 1989,
+            "description": "Samuel Barclay Beckett was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life,",
+            "categories": [
+              "playwright",
+              "novelist",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Foxrock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "pol-pot",
+          "samuel-beckett",
+          "alexander-hamilton",
+          "emperor-taizong-of-tang",
+          "emperor-kangxi",
+          "frank-sinatra",
+          "mary-wollstonecraft",
+          "richard-francis-burton"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "tony-blair",
+          "name": "Tony Blair",
+          "birthYear": 1953,
+          "deathYear": null,
+          "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+          "categories": [
+            "politician",
+            "prime_minister"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Edinburgh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-william-ii",
+            "name": "King William II",
+            "birthYear": 1056,
+            "deathYear": 1100,
+            "description": "William II was King of England from 26 September 1087 until his death in 1100, with powers over Normandy and influence in Scotland. He was less successful in extending his control into Wales.",
+            "categories": [
+              "monarch",
+              "king",
+              "Norman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Normandy",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdel-fattah-el-sisi",
+            "name": "Abdel_Fattah_el-Sisi",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Abdel Fattah Saeed Hussein Khalil el-Sisi is an Egyptian politician and retired military officer who has served as the sixth president of Egypt since 2014.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdel_Fattah_el-Sisi",
+            "interestingFacts": []
+          },
+          {
+            "id": "indra-nooyi",
+            "name": "Indra Nooyi",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Indra Nooyi is an Indian-born American business executive who was the chairman and chief executive officer (CEO) of PepsiCo from 2006 to 2018.",
+            "categories": [
+              "businessperson",
+              "executive"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indra_Nooyi",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "abdel-fattah-el-sisi",
+              "name": "Abdel_Fattah_el-Sisi",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Abdel Fattah Saeed Hussein Khalil el-Sisi is an Egyptian politician and retired military officer who has served as the sixth president of Egypt since 2014.",
+              "categories": [
+                "politician",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cairo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abdel_Fattah_el-Sisi",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 72
+          },
+          {
+            "person": {
+              "id": "indra-nooyi",
+              "name": "Indra Nooyi",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Indra Nooyi is an Indian-born American business executive who was the chairman and chief executive officer (CEO) of PepsiCo from 2006 to 2018.",
+              "categories": [
+                "businessperson",
+                "executive"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Indra_Nooyi",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 71
+          },
+          {
+            "person": {
+              "id": "king-william-ii",
+              "name": "King William II",
+              "birthYear": 1056,
+              "deathYear": 1100,
+              "description": "William II was King of England from 26 September 1087 until his death in 1100, with powers over Normandy and influence in Scotland. He was less successful in extending his control into Wales.",
+              "categories": [
+                "monarch",
+                "king",
+                "Norman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Normandy",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_II_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "tony-blair",
+          "king-william-ii",
+          "abdel-fattah-el-sisi",
+          "indra-nooyi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "steve-biko",
+          "name": "Steve_Biko",
+          "birthYear": 1946,
+          "deathYear": 1977,
+          "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+          "categories": [
+            "activist",
+            "anti_apartheid_activist",
+            "political_thinker"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Tarkastad",
+          "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "andre-marie-ampere",
+            "name": "André-Marie Ampère",
+            "birthYear": 1775,
+            "deathYear": 1836,
+            "description": "André-Marie Ampère was a French physicist and mathematician who was one of the founders of the science of classical electromagnetism, which he referred to as electrodynamics.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electromagnetism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lyon",
+            "wikipedia": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+            "interestingFacts": []
+          },
+          {
+            "id": "dian-fossey",
+            "name": "Dian Fossey",
+            "birthYear": 1932,
+            "deathYear": 1985,
+            "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+            "categories": [
+              "primatologist",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+            "interestingFacts": []
+          },
+          {
+            "id": "shaka-zulu",
+            "name": "Shaka Zulu",
+            "birthYear": 1787,
+            "deathYear": 1828,
+            "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "KwaZulu-Natal, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+            "interestingFacts": [
+              "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+              "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dian-fossey",
+              "name": "Dian Fossey",
+              "birthYear": 1932,
+              "deathYear": 1985,
+              "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+              "categories": [
+                "primatologist",
+                "conservationist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 14
+          },
+          {
+            "person": {
+              "id": "shaka-zulu",
+              "name": "Shaka Zulu",
+              "birthYear": 1787,
+              "deathYear": 1828,
+              "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Africa",
+              "difficulty": "medium",
+              "birthPlace": "KwaZulu-Natal, South Africa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+              "interestingFacts": [
+                "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+                "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 159
+          },
+          {
+            "person": {
+              "id": "andre-marie-ampere",
+              "name": "André-Marie Ampère",
+              "birthYear": 1775,
+              "deathYear": 1836,
+              "description": "André-Marie Ampère was a French physicist and mathematician who was one of the founders of the science of classical electromagnetism, which he referred to as electrodynamics.",
+              "categories": [
+                "physicist",
+                "mathematician",
+                "electromagnetism"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Lyon",
+              "wikipedia": "https://en.wikipedia.org/wiki/André-Marie_Ampère",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 171
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "dian-fossey",
+          "name": "Dian Fossey",
+          "birthYear": 1932,
+          "deathYear": 1985,
+          "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+          "categories": [
+            "primatologist",
+            "conservationist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "San Francisco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "steve-biko",
+          "andre-marie-ampere",
+          "dian-fossey",
+          "shaka-zulu"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jeff-bezos",
+            "name": "Jeff Bezos",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albuquerque",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+            "interestingFacts": []
+          },
+          {
+            "id": "black-sherif",
+            "name": "Black_Sherif",
+            "birthYear": 2002,
+            "deathYear": null,
+            "description": "Mohammed Ismail Sherif, professionally known as Black Sherif and formerly Blacko, is a Ghanaian singer, rapper and fashion model.",
+            "categories": [
+              "singer",
+              "musician",
+              "hip_hop"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Konongo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Black_Sherif",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-hockney",
+            "name": "David Hockney",
+            "birthYear": 1937,
+            "deathYear": 2026,
+            "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+            "categories": [
+              "painter",
+              "photographer",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Q22905",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1937,
+            2026
+          ],
+          [
+            1968,
+            1992
+          ],
+          [
+            2036,
+            2060
+          ],
+          [
+            2002,
+            2026
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          2002,
+          2026
+        ],
+        "usedPeopleIds": [
+          "jeff-bezos",
+          "black-sherif",
+          "david-hockney"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

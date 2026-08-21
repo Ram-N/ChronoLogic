@@ -1,0 +1,779 @@
+{
+  "puzzle_id": "2027-06-02",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "david-attenborough",
+            "name": "David Attenborough",
+            "birthYear": 1926,
+            "deathYear": null,
+            "description": "Sir David Frederick Attenborough is an English broadcaster, natural historian, and writer. His presenting career began as host of Zoo Quest in 1954, and has spanned seven decades; it includes the",
+            "categories": [
+              "broadcaster",
+              "biologist",
+              "natural_historian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Isleworth",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Attenborough",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-il-sung",
+            "name": "Kim Il Sung",
+            "birthYear": 1912,
+            "deathYear": 1994,
+            "description": "Kim Il Sung was a North Korean communist revolutionary, military officer, politician, and dictator who founded the Democratic People's Republic of Korea (DPRK), also known as North Korea, in 1948,",
+            "categories": [
+              "politician",
+              "dictator",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mangyongdae District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+            "interestingFacts": []
+          },
+          {
+            "id": "frantz-fanon",
+            "name": "Frantz_Fanon",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+            "categories": [
+              "writer",
+              "psychiatrist",
+              "philosopher",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fort-de-France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+            "interestingFacts": []
+          },
+          {
+            "id": "qin-shi-huang",
+            "name": "Qin Shi Huang",
+            "birthYear": -259,
+            "deathYear": -210,
+            "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Handan, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+            "interestingFacts": [
+              "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+              "He standardized weights, measures, and writing across China"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "qin-shi-huang",
+          "name": "Qin Shi Huang",
+          "birthYear": -259,
+          "deathYear": -210,
+          "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Ancient China",
+          "difficulty": "medium",
+          "birthPlace": "Handan, China",
+          "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+          "interestingFacts": [
+            "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+            "He standardized weights, measures, and writing across China"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "kim-il-sung",
+            "name": "Kim Il Sung",
+            "birthYear": 1912,
+            "deathYear": 1994,
+            "description": "Kim Il Sung was a North Korean communist revolutionary, military officer, politician, and dictator who founded the Democratic People's Republic of Korea (DPRK), also known as North Korea, in 1948,",
+            "categories": [
+              "politician",
+              "dictator",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mangyongdae District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+            "interestingFacts": []
+          },
+          {
+            "id": "frantz-fanon",
+            "name": "Frantz_Fanon",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+            "categories": [
+              "writer",
+              "psychiatrist",
+              "philosopher",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fort-de-France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-attenborough",
+            "name": "David Attenborough",
+            "birthYear": 1926,
+            "deathYear": null,
+            "description": "Sir David Frederick Attenborough is an English broadcaster, natural historian, and writer. His presenting career began as host of Zoo Quest in 1954, and has spanned seven decades; it includes the",
+            "categories": [
+              "broadcaster",
+              "biologist",
+              "natural_historian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Isleworth",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Attenborough",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1921,
+        "usedPeopleIds": [
+          "david-attenborough",
+          "kim-il-sung",
+          "frantz-fanon",
+          "qin-shi-huang"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "plato",
+              "name": "Plato",
+              "birthYear": -428,
+              "deathYear": -348,
+              "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+              "categories": [
+                "Philosophers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Athens, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+              "interestingFacts": [
+                "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+                "The Academy he founded continued to operate for nearly 900 years"
+              ]
+            },
+            {
+              "id": "didier-drogba",
+              "name": "Didier_Drogba",
+              "birthYear": 1978,
+              "deathYear": null,
+              "description": "Didier Yves Drogba Tébily is an Ivorian former professional footballer who played as a striker. He is the all-time top scorer and former captain of the Ivory Coast national team.",
+              "categories": [
+                "footballer",
+                "activist",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Abidjan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Didier_Drogba",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "steve-jobs",
+              "name": "Steve Jobs",
+              "birthYear": 1955,
+              "deathYear": 2011,
+              "description": "Steven Paul Jobs was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Inc.",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "inventor",
+                "technology_pioneer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+              "interestingFacts": []
+            },
+            {
+              "id": "caravaggio",
+              "name": "Caravaggio",
+              "birthYear": 1571,
+              "deathYear": 1610,
+              "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+              "categories": [
+                "Artists"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Milan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "robert-de-niro",
+              "name": "Robert De Niro",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Robert Anthony De Niro is an American actor and producer. Widely regarded as one of the greatest and most influential actors of his generation, he has received various accolades, including two",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+              "interestingFacts": []
+            },
+            {
+              "id": "shinya-yamanaka",
+              "name": "Shinya Yamanaka",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+              "categories": [
+                "stem_cell_researcher",
+                "scientist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hiraoka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "rowan-atkinson",
+              "name": "Rowan Atkinson",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Rowan Sebastian Atkinson is an English actor, comedian, and writer. He first gained success on the sketch comedy show Not the Nine O'Clock News (1979–1982), before going on to play the title roles in",
+              "categories": [
+                "actor",
+                "comedian",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Consett",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rowan_Atkinson",
+              "interestingFacts": []
+            },
+            {
+              "id": "copernicus",
+              "name": "Nicolaus Copernicus",
+              "birthYear": 1473,
+              "deathYear": 1543,
+              "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "medium",
+              "birthPlace": "Toruń, Poland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+              "interestingFacts": [
+                "He delayed publishing his theory for decades, and it was published just before his death",
+                "He was also a physician, mathematician, and canon of the Catholic Church"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "robert-de-niro",
+            "name": "Robert De Niro",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Robert Anthony De Niro is an American actor and producer. Widely regarded as one of the greatest and most influential actors of his generation, he has received various accolades, including two",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+            "interestingFacts": []
+          },
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "plato",
+          "didier-drogba",
+          "steve-jobs",
+          "caravaggio",
+          "robert-de-niro",
+          "shinya-yamanaka",
+          "rowan-atkinson",
+          "copernicus"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "satyendra-nath-bose",
+          "name": "Satyendra Nath Bose",
+          "birthYear": 1894,
+          "deathYear": 1974,
+          "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+          "categories": [
+            "scientist",
+            "physicist",
+            "mathematician"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kolkata",
+          "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "haile-selassie",
+            "name": "Haile Selassie",
+            "birthYear": 1892,
+            "deathYear": 1975,
+            "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+            "categories": [
+              "emperor",
+              "politician",
+              "statesman",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ejersa Goro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+            "interestingFacts": []
+          },
+          {
+            "id": "louisa-may-alcott",
+            "name": "Louisa May Alcott",
+            "birthYear": 1832,
+            "deathYear": 1888,
+            "description": "Louisa May Alcott was an American novelist, short story writer, and poet best known for writing the novel Little Women (1868) and its sequels Good Wives (1869), Little Men (1871), and Jo's Boys",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Germantown",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louisa_May_Alcott",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "haile-selassie",
+              "name": "Haile Selassie",
+              "birthYear": 1892,
+              "deathYear": 1975,
+              "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+              "categories": [
+                "emperor",
+                "politician",
+                "statesman",
+                "Ethiopian_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ejersa Goro",
+              "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 2
+          },
+          {
+            "person": {
+              "id": "louisa-may-alcott",
+              "name": "Louisa May Alcott",
+              "birthYear": 1832,
+              "deathYear": 1888,
+              "description": "Louisa May Alcott was an American novelist, short story writer, and poet best known for writing the novel Little Women (1868) and its sequels Good Wives (1869), Little Men (1871), and Jo's Boys",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Germantown",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louisa_May_Alcott",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 62
+          },
+          {
+            "person": {
+              "id": "nicole-kidman",
+              "name": "Nicole Kidman",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Honolulu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 73
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "haile-selassie",
+          "name": "Haile Selassie",
+          "birthYear": 1892,
+          "deathYear": 1975,
+          "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+          "categories": [
+            "emperor",
+            "politician",
+            "statesman",
+            "Ethiopian_history"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Ejersa Goro",
+          "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "satyendra-nath-bose",
+          "haile-selassie",
+          "louisa-may-alcott",
+          "nicole-kidman"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "angela-merkel",
+          "name": "Angela Merkel",
+          "birthYear": 1954,
+          "deathYear": null,
+          "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+          "categories": [
+            "politician",
+            "statesman",
+            "German_history",
+            "chancellor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Elim hospital",
+          "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "linus-torvalds",
+            "name": "Linus Torvalds",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Linux"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Helsinki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+            "interestingFacts": []
+          },
+          {
+            "id": "b-r-ambedkar",
+            "name": "B. R. Ambedkar",
+            "birthYear": 1891,
+            "deathYear": 1956,
+            "description": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "lawyer",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dr. Ambedkar Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-vii",
+            "name": "King Edward VII",
+            "birthYear": 1841,
+            "deathYear": 1910,
+            "description": "Edward VII was King of the United Kingdom and the British Dominions, and Emperor of India, from 22 January 1901 until his death in 1910.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Buckingham Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VII",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "linus-torvalds",
+              "name": "Linus Torvalds",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "Linux"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Helsinki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "b-r-ambedkar",
+              "name": "B. R. Ambedkar",
+              "birthYear": 1891,
+              "deathYear": 1956,
+              "description": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent",
+              "categories": [
+                "politician",
+                "social_reformer",
+                "lawyer",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dr. Ambedkar Nagar",
+              "wikipedia": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 2
+          },
+          {
+            "person": {
+              "id": "king-edward-vii",
+              "name": "King Edward VII",
+              "birthYear": 1841,
+              "deathYear": 1910,
+              "description": "Edward VII was King of the United Kingdom and the British Dominions, and Emperor of India, from 22 January 1901 until his death in 1910.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Buckingham Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_VII",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "angela-merkel",
+          "linus-torvalds",
+          "b-r-ambedkar",
+          "king-edward-vii"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-r-r-martin",
+            "name": "George R. R. Martin",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "George Raymond Richard Martin, also known by the initials GRRM, is an American author, screenwriter, and television producer.",
+            "categories": [
+              "novelist",
+              "writer",
+              "fantasy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bayonne",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1949,
+            2026
+          ],
+          [
+            1862,
+            1939
+          ],
+          [
+            1936,
+            2026
+          ],
+          [
+            2036,
+            2113
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1949,
+          2026
+        ],
+        "usedPeopleIds": [
+          "hideki-shirakawa",
+          "bruce-springsteen",
+          "george-r-r-martin"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

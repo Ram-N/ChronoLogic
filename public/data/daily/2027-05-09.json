@@ -1,0 +1,844 @@
+{
+  "puzzle_id": "2027-05-09",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "martin-luther-king-jr",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "minister",
+              "orator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": []
+          },
+          {
+            "id": "amelia-earhart",
+            "name": "Amelia Earhart",
+            "birthYear": 1897,
+            "deathYear": 1937,
+            "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atchison, Kansas, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+            "interestingFacts": [
+              "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+              "She set numerous aviation records before her disappearance at age 39"
+            ]
+          },
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "amelia-earhart",
+            "name": "Amelia Earhart",
+            "birthYear": 1897,
+            "deathYear": 1937,
+            "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atchison, Kansas, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+            "interestingFacts": [
+              "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+              "She set numerous aviation records before her disappearance at age 39"
+            ]
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther-king-jr",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "minister",
+              "orator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "r-k-laxman",
+          "amelia-earhart",
+          "martin-luther-king-jr",
+          "paul-dirac"
+        ]
+      },
+      "correctAnswer": [
+        "amelia-earhart",
+        "paul-dirac",
+        "r-k-laxman",
+        "martin-luther-king-jr"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "mahatma-gandhi",
+              "name": "Mahatma Gandhi",
+              "birthYear": 1869,
+              "deathYear": 1948,
+              "description": "Indian lawyer and anti-colonial nationalist who led India to independence through nonviolent resistance",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Porbandar, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+              "interestingFacts": [
+                "He walked approximately 79,000 km in his lifetime — equivalent to walking around the Earth twice",
+                "He was nominated for the Nobel Peace Prize five times but never received it"
+              ]
+            },
+            {
+              "id": "albert-einstein",
+              "name": "Albert Einstein",
+              "birthYear": 1879,
+              "deathYear": 1955,
+              "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ulm, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+              "interestingFacts": [
+                "He published four groundbreaking papers in 1905, his 'miracle year'",
+                "His brain was removed and preserved after his death without his family's permission"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "fyodor-dostoevsky",
+              "name": "Fyodor Dostoevsky",
+              "birthYear": 1821,
+              "deathYear": 1881,
+              "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mariinsky Hospital for the Poor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+              "interestingFacts": []
+            },
+            {
+              "id": "andy-warhol",
+              "name": "Andy Warhol",
+              "birthYear": 1928,
+              "deathYear": 1987,
+              "description": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting,",
+              "categories": [
+                "artist",
+                "painter",
+                "filmmaker",
+                "pop_art"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pittsburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "claude-debussy",
+              "name": "Claude Debussy",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+              "categories": [
+                "composer",
+                "classical_music",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saint-Germain-en-Laye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+              "interestingFacts": []
+            },
+            {
+              "id": "serena-williams",
+              "name": "Serena Williams",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+              "categories": [
+                "tennis_player",
+                "athlete",
+                "businesswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saginaw",
+              "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "cyrus-the-great",
+              "name": "Cyrus the Great",
+              "birthYear": -600,
+              "deathYear": -530,
+              "description": "Founder of the Achaemenid Empire, the first Persian Empire, and author of the Cyrus Cylinder on human rights",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Anshan, Persia (modern Iran)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+              "interestingFacts": [
+                "The Cyrus Cylinder is sometimes considered the first declaration of human rights",
+                "He freed the Jews from Babylonian captivity, earning praise in the Hebrew Bible"
+              ]
+            },
+            {
+              "id": "orson-welles",
+              "name": "Orson Welles",
+              "birthYear": 1915,
+              "deathYear": 1985,
+              "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+              "categories": [
+                "actor",
+                "film_director",
+                "writer",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kenosha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "mahatma-gandhi",
+            "name": "Mahatma Gandhi",
+            "birthYear": 1869,
+            "deathYear": 1948,
+            "description": "Indian lawyer and anti-colonial nationalist who led India to independence through nonviolent resistance",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Porbandar, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+            "interestingFacts": [
+              "He walked approximately 79,000 km in his lifetime — equivalent to walking around the Earth twice",
+              "He was nominated for the Nobel Peace Prize five times but never received it"
+            ]
+          },
+          {
+            "id": "albert-einstein",
+            "name": "Albert Einstein",
+            "birthYear": 1879,
+            "deathYear": 1955,
+            "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ulm, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+            "interestingFacts": [
+              "He published four groundbreaking papers in 1905, his 'miracle year'",
+              "His brain was removed and preserved after his death without his family's permission"
+            ]
+          }
+        ],
+        "usedPeopleIds": [
+          "mahatma-gandhi",
+          "albert-einstein",
+          "fyodor-dostoevsky",
+          "andy-warhol",
+          "claude-debussy",
+          "serena-williams",
+          "cyrus-the-great",
+          "orson-welles"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dwight-d-eisenhower",
+          "name": "Dwight D. Eisenhower",
+          "birthYear": 1890,
+          "deathYear": 1969,
+          "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+          "categories": [
+            "president",
+            "general",
+            "military_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Denison",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          },
+          {
+            "id": "barbara-mcclintock",
+            "name": "Barbara McClintock",
+            "birthYear": 1902,
+            "deathYear": 1992,
+            "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+            "categories": [
+              "geneticist",
+              "cytogenetics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hartford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-khaldun",
+            "name": "Ibn Khaldun",
+            "birthYear": 1332,
+            "deathYear": 1406,
+            "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tunis, Tunisia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+            "interestingFacts": [
+              "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+              "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "barbara-mcclintock",
+              "name": "Barbara McClintock",
+              "birthYear": 1902,
+              "deathYear": 1992,
+              "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+              "categories": [
+                "geneticist",
+                "cytogenetics",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hartford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 67
+          },
+          {
+            "person": {
+              "id": "emperor-naruhito",
+              "name": "Emperor Naruhito",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Japan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hospital of the Imperial Household",
+              "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 9
+          },
+          {
+            "person": {
+              "id": "ibn-khaldun",
+              "name": "Ibn Khaldun",
+              "birthYear": 1332,
+              "deathYear": 1406,
+              "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Tunis, Tunisia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+              "interestingFacts": [
+                "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+                "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dwight-d-eisenhower",
+          "emperor-naruhito",
+          "barbara-mcclintock",
+          "ibn-khaldun"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nicholas-ii",
+          "name": "Nicholas II",
+          "birthYear": 1868,
+          "deathYear": 1918,
+          "description": "Nicholas II was Emperor of Russia from 1 November 1894 until his abdication in 1917. He was the last Russian monarch before the Russian Revolution and oversaw the Russian Empire's participation in",
+          "categories": [
+            "emperor",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Pushkin",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_II",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "victor-hugo",
+            "name": "Victor Hugo",
+            "birthYear": 1802,
+            "deathYear": 1885,
+            "description": "Victor-Marie Hugo, vicomte Hugo was a French Romantic author, poet, essayist, playwright, journalist, human rights activist and politician.",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet",
+              "French_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Besançon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Victor_Hugo",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-the-silent",
+            "name": "William the Silent",
+            "birthYear": 1533,
+            "deathYear": 1584,
+            "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+            "categories": [
+              "prince",
+              "monarch",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dillenburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+            "interestingFacts": []
+          },
+          {
+            "id": "mo-farah",
+            "name": "Mo Farah",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+            "categories": [
+              "long_distance_runner",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gobalka Gabiley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "victor-hugo",
+              "name": "Victor Hugo",
+              "birthYear": 1802,
+              "deathYear": 1885,
+              "description": "Victor-Marie Hugo, vicomte Hugo was a French Romantic author, poet, essayist, playwright, journalist, human rights activist and politician.",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet",
+                "French_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Besançon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Victor_Hugo",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 17
+          },
+          {
+            "person": {
+              "id": "william-the-silent",
+              "name": "William the Silent",
+              "birthYear": 1533,
+              "deathYear": 1584,
+              "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+              "categories": [
+                "prince",
+                "monarch",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Dillenburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "mo-farah",
+              "name": "Mo Farah",
+              "birthYear": 1983,
+              "deathYear": null,
+              "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+              "categories": [
+                "long_distance_runner",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gobalka Gabiley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "nicholas-ii",
+          "victor-hugo",
+          "william-the-silent",
+          "mo-farah"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "georg-ohm",
+            "name": "Georg Ohm",
+            "birthYear": 1789,
+            "deathYear": 1854,
+            "description": "Georg Simon Ohm was a German mathematician and physicist. As a school teacher, Ohm began his research with the new electrochemical cell, invented by Italian scientist Alessandro Volta.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georg_Ohm",
+            "interestingFacts": []
+          },
+          {
+            "id": "nader-shah",
+            "name": "Nader Shah",
+            "birthYear": 1688,
+            "deathYear": 1747,
+            "description": "Nader Shah Afshar was the founder of the Afsharid dynasty of Iran and one of the most powerful rulers in Iranian history, ruling as the emperor of Iran (Persia) from 1736 to 1747, when he was",
+            "categories": [
+              "shah",
+              "monarch",
+              "military_leader",
+              "Persian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dastgerd",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nader_Shah",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "donatello",
+            "name": "Donatello",
+            "birthYear": 1386,
+            "deathYear": 1466,
+            "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+            "categories": [
+              "sculptor",
+              "artist",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "donatello",
+            "name": "Donatello",
+            "birthYear": 1386,
+            "deathYear": 1466,
+            "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+            "categories": [
+              "sculptor",
+              "artist",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+            "interestingFacts": []
+          },
+          {
+            "id": "nader-shah",
+            "name": "Nader Shah",
+            "birthYear": 1688,
+            "deathYear": 1747,
+            "description": "Nader Shah Afshar was the founder of the Afsharid dynasty of Iran and one of the most powerful rulers in Iranian history, ruling as the emperor of Iran (Persia) from 1736 to 1747, when he was",
+            "categories": [
+              "shah",
+              "monarch",
+              "military_leader",
+              "Persian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dastgerd",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nader_Shah",
+            "interestingFacts": []
+          },
+          {
+            "id": "georg-ohm",
+            "name": "Georg Ohm",
+            "birthYear": 1789,
+            "deathYear": 1854,
+            "description": "Georg Simon Ohm was a German mathematician and physicist. As a school teacher, Ohm began his research with the new electrochemical cell, invented by Italian scientist Alessandro Volta.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georg_Ohm",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "donatello",
+          "georg-ohm",
+          "nader-shah",
+          "harper-lee"
+        ]
+      },
+      "correctAnswer": [
+        "donatello",
+        "nader-shah",
+        "georg-ohm",
+        "harper-lee"
+      ]
+    }
+  ]
+}

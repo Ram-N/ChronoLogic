@@ -1,0 +1,841 @@
+{
+  "puzzle_id": "2027-08-18",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "imhotep",
+            "name": "Imhotep",
+            "birthYear": -2650,
+            "deathYear": -2600,
+            "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+            "interestingFacts": [
+              "He was one of very few commoners to be deified after death",
+              "He designed the Step Pyramid of Djoser, the first monumental stone building"
+            ]
+          },
+          {
+            "id": "andrew-lloyd-webber",
+            "name": "Andrew Lloyd Webber",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Andrew Lloyd Webber, Baron Lloyd-Webber is an English composer and impresario of musical theatre. Several of his musicals have run for more than a decade both in the West End and on Broadway.",
+            "categories": [
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+            "interestingFacts": []
+          },
+          {
+            "id": "valentina-tereshkova",
+            "name": "Valentina Tereshkova",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+            "categories": [
+              "cosmonaut",
+              "space_pioneer",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bolshoye Maslennikovo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "imhotep",
+          "name": "Imhotep",
+          "birthYear": -2650,
+          "deathYear": -2600,
+          "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+          "categories": [
+            "Scientists",
+            "Inventors"
+          ],
+          "region": "Ancient Egypt",
+          "difficulty": "expert",
+          "birthPlace": "Memphis, Egypt",
+          "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+          "interestingFacts": [
+            "He was one of very few commoners to be deified after death",
+            "He designed the Step Pyramid of Djoser, the first monumental stone building"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "valentina-tereshkova",
+            "name": "Valentina Tereshkova",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+            "categories": [
+              "cosmonaut",
+              "space_pioneer",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bolshoye Maslennikovo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+            "interestingFacts": []
+          },
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "andrew-lloyd-webber",
+            "name": "Andrew Lloyd Webber",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Andrew Lloyd Webber, Baron Lloyd-Webber is an English composer and impresario of musical theatre. Several of his musicals have run for more than a decade both in the West End and on Broadway.",
+            "categories": [
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1941,
+        "usedPeopleIds": [
+          "hugh-masekela",
+          "imhotep",
+          "andrew-lloyd-webber",
+          "valentina-tereshkova"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "adam-smith",
+              "name": "Adam Smith",
+              "birthYear": 1723,
+              "deathYear": 1790,
+              "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+              "categories": [
+                "economist",
+                "philosopher"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kirkcaldy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-james-iv",
+              "name": "King James IV",
+              "birthYear": 1473,
+              "deathYear": 1513,
+              "description": "James IV was King of Scotland from 11 June 1488 until his death at the Battle of Flodden in 1513. He inherited the throne at the age of fifteen on the death of his father, James III, at the Battle of",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Holyrood Abbey",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_IV_of_Scotland",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "desmond-tutu",
+              "name": "Desmond_Tutu",
+              "birthYear": 1931,
+              "deathYear": 2021,
+              "description": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist.",
+              "categories": [
+                "cleric",
+                "anti_apartheid_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Munsieville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+              "interestingFacts": []
+            },
+            {
+              "id": "graca-machel",
+              "name": "Graça_Machel",
+              "birthYear": 1945,
+              "deathYear": null,
+              "description": "Graça Machel is a Mozambican politician and humanitarian. She is an international advocate for women's and children's rights and was made an honorary Dame Commander of the Order of the British Empire",
+              "categories": [
+                "politician",
+                "activist",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Portuguese Mozambique",
+              "wikipedia": "https://en.wikipedia.org/wiki/Graca_Machel",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "steve-jobs",
+              "name": "Steve Jobs",
+              "birthYear": 1955,
+              "deathYear": 2011,
+              "description": "Steven Paul Jobs was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Inc.",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "inventor",
+                "technology_pioneer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-william-ii",
+              "name": "King William II",
+              "birthYear": 1056,
+              "deathYear": 1100,
+              "description": "William II was King of England from 26 September 1087 until his death in 1100, with powers over Normandy and influence in Scotland. He was less successful in extending his control into Wales.",
+              "categories": [
+                "monarch",
+                "king",
+                "Norman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Normandy",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_II_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "teresa-of-avila",
+              "name": "Teresa of Ávila",
+              "birthYear": 1515,
+              "deathYear": 1582,
+              "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+              "categories": [
+                "saint",
+                "mystic",
+                "writer",
+                "Catholicism"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ávila",
+              "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+              "interestingFacts": []
+            },
+            {
+              "id": "neville-chamberlain",
+              "name": "Neville Chamberlain",
+              "birthYear": 1869,
+              "deathYear": 1940,
+              "description": "Arthur Neville Chamberlain was a British politician who served as Prime Minister of the United Kingdom from May 1937 to May 1940 and Leader of the Conservative Party from May 1937 to October 1940.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Birmingham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "desmond-tutu",
+            "name": "Desmond_Tutu",
+            "birthYear": 1931,
+            "deathYear": 2021,
+            "description": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist.",
+            "categories": [
+              "cleric",
+              "anti_apartheid_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Munsieville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+            "interestingFacts": []
+          },
+          {
+            "id": "graca-machel",
+            "name": "Graça_Machel",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Graça Machel is a Mozambican politician and humanitarian. She is an international advocate for women's and children's rights and was made an honorary Dame Commander of the Order of the British Empire",
+            "categories": [
+              "politician",
+              "activist",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portuguese Mozambique",
+            "wikipedia": "https://en.wikipedia.org/wiki/Graca_Machel",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "adam-smith",
+          "king-james-iv",
+          "desmond-tutu",
+          "graca-machel",
+          "steve-jobs",
+          "king-william-ii",
+          "teresa-of-avila",
+          "neville-chamberlain"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "charlie-chaplin",
+          "name": "Charlie Chaplin",
+          "birthYear": 1889,
+          "deathYear": 1977,
+          "description": "Sir Charles Spencer Chaplin Jr. was an English comic actor, filmmaker, singer, film editor and composer who rose to fame in the era of silent film.",
+          "categories": [
+            "actor",
+            "comedian",
+            "filmmaker",
+            "composer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Walworth",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "sappho",
+            "name": "Sappho",
+            "birthYear": -630,
+            "deathYear": -570,
+            "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Lesbos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+            "interestingFacts": [
+              "Plato called her 'the tenth Muse'",
+              "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+            ]
+          },
+          {
+            "id": "mirabai",
+            "name": "Mirabai",
+            "birthYear": 1498,
+            "deathYear": 1546,
+            "description": "Meera, better known as Mirabai, and venerated as Sant Meerabai, was a 16th-century Hindu mystic poet and devotee of Krishna.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Merta City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mirabai",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "evelyn-waugh",
+              "name": "Evelyn Waugh",
+              "birthYear": 1903,
+              "deathYear": 1966,
+              "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+              "categories": [
+                "writer",
+                "novelist",
+                "satirist",
+                "traveler"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 63
+          },
+          {
+            "person": {
+              "id": "sappho",
+              "name": "Sappho",
+              "birthYear": -630,
+              "deathYear": -570,
+              "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "expert",
+              "birthPlace": "Lesbos, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+              "interestingFacts": [
+                "Plato called her 'the tenth Muse'",
+                "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "mirabai",
+              "name": "Mirabai",
+              "birthYear": 1498,
+              "deathYear": 1546,
+              "description": "Meera, better known as Mirabai, and venerated as Sant Meerabai, was a 16th-century Hindu mystic poet and devotee of Krishna.",
+              "categories": [
+                "poet",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Merta City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mirabai",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "charlie-chaplin",
+          "evelyn-waugh",
+          "sappho",
+          "mirabai"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "m-f-husain",
+          "name": "M. F. Husain",
+          "birthYear": 1915,
+          "deathYear": 2011,
+          "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+          "categories": [
+            "artist",
+            "painter"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Pandharpur",
+          "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "rumi",
+            "name": "Rumi",
+            "birthYear": 1207,
+            "deathYear": 1273,
+            "description": "13th-century Persian poet, scholar, and Sufi mystic whose poetry is among the most widely read in the world",
+            "categories": [
+              "Writers",
+              "Religious Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Balkh (modern Afghanistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rumi",
+            "interestingFacts": [
+              "He is the best-selling poet in the United States",
+              "His followers founded the Mevlevi Order, famous for the Whirling Dervishes"
+            ]
+          },
+          {
+            "id": "wole-soyinka",
+            "name": "Wole_Soyinka",
+            "birthYear": 1934,
+            "deathYear": null,
+            "description": "Akinwande Oluwole Babatunde Soyinka is a Nigerian writer, playwright, and poet. He has written three novels, ten collections of short stories, seven poetry collections, twenty-five plays and five",
+            "categories": [
+              "writer",
+              "playwright",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogun State",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "wole-soyinka",
+              "name": "Wole_Soyinka",
+              "birthYear": 1934,
+              "deathYear": null,
+              "description": "Akinwande Oluwole Babatunde Soyinka is a Nigerian writer, playwright, and poet. He has written three novels, ten collections of short stories, seven poetry collections, twenty-five plays and five",
+              "categories": [
+                "writer",
+                "playwright",
+                "poet",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ogun State",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 77
+          },
+          {
+            "person": {
+              "id": "shah-jahan",
+              "name": "Shah Jahan",
+              "birthYear": 1592,
+              "deathYear": 1666,
+              "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Mughal_Empire",
+                "patron_of_architecture"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lahore Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "rumi",
+              "name": "Rumi",
+              "birthYear": 1207,
+              "deathYear": 1273,
+              "description": "13th-century Persian poet, scholar, and Sufi mystic whose poetry is among the most widely read in the world",
+              "categories": [
+                "Writers",
+                "Religious Leaders"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Balkh (modern Afghanistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rumi",
+              "interestingFacts": [
+                "He is the best-selling poet in the United States",
+                "His followers founded the Mevlevi Order, famous for the Whirling Dervishes"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "m-f-husain",
+          "shah-jahan",
+          "rumi",
+          "wole-soyinka"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "fela-kuti",
+            "name": "Fela_Kuti",
+            "birthYear": 1938,
+            "deathYear": 1997,
+            "description": "Fela Aníkúlápó Kútì was a Nigerian musician and political activist. He is regarded as the principal innovator of Afrobeat, a Nigerian music genre that combines West African music with American funk",
+            "categories": [
+              "musician",
+              "singer",
+              "activist",
+              "Afrobeat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+            "interestingFacts": []
+          },
+          {
+            "id": "dwight-d-eisenhower",
+            "name": "Dwight D. Eisenhower",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+            "categories": [
+              "president",
+              "general",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-graham-bell",
+            "name": "Alexander Graham Bell",
+            "birthYear": 1847,
+            "deathYear": 1922,
+            "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+            "categories": [
+              "inventor",
+              "scientist",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "henri-matisse",
+            "name": "Henri Matisse",
+            "birthYear": 1869,
+            "deathYear": 1954,
+            "description": "Henri Émile Benoît Matisse was a French visual artist, known for both his use of colour and his fluid and original draughtsmanship.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Cateau-Cambrésis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Matisse",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "alexander-graham-bell",
+            "name": "Alexander Graham Bell",
+            "birthYear": 1847,
+            "deathYear": 1922,
+            "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+            "categories": [
+              "inventor",
+              "scientist",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "henri-matisse",
+            "name": "Henri Matisse",
+            "birthYear": 1869,
+            "deathYear": 1954,
+            "description": "Henri Émile Benoît Matisse was a French visual artist, known for both his use of colour and his fluid and original draughtsmanship.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Cateau-Cambrésis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Matisse",
+            "interestingFacts": []
+          },
+          {
+            "id": "dwight-d-eisenhower",
+            "name": "Dwight D. Eisenhower",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+            "categories": [
+              "president",
+              "general",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+            "interestingFacts": []
+          },
+          {
+            "id": "fela-kuti",
+            "name": "Fela_Kuti",
+            "birthYear": 1938,
+            "deathYear": 1997,
+            "description": "Fela Aníkúlápó Kútì was a Nigerian musician and political activist. He is regarded as the principal innovator of Afrobeat, a Nigerian music genre that combines West African music with American funk",
+            "categories": [
+              "musician",
+              "singer",
+              "activist",
+              "Afrobeat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "henri-matisse",
+          "alexander-graham-bell",
+          "fela-kuti",
+          "dwight-d-eisenhower"
+        ]
+      },
+      "correctAnswer": [
+        "alexander-graham-bell",
+        "henri-matisse",
+        "dwight-d-eisenhower",
+        "fela-kuti"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "puzzle_id": "2027-06-22",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "averroes",
+            "name": "Averroes",
+            "birthYear": 1126,
+            "deathYear": 1198,
+            "description": "Ibn Rushd, Latinized as Averroes, was an Andalusian polymath and jurist who was proficient in a variety of intellectual fields, including philosophy, theology, medicine, astronomy, physics,",
+            "categories": [
+              "Scientists",
+              "Writers",
+              "Philosophers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Córdoba",
+            "wikipedia": "https://en.wikipedia.org/wiki/Averroes",
+            "interestingFacts": []
+          },
+          {
+            "id": "jonas-salk",
+            "name": "Jonas Salk",
+            "birthYear": 1914,
+            "deathYear": 1995,
+            "description": "Jonas Edward Salk was an American virologist and medical researcher who developed one of the first successful polio vaccines.",
+            "categories": [
+              "medical_researcher",
+              "scientist",
+              "physician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jonas_Salk",
+            "interestingFacts": []
+          },
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "averroes",
+          "name": "Averroes",
+          "birthYear": 1126,
+          "deathYear": 1198,
+          "description": "Ibn Rushd, Latinized as Averroes, was an Andalusian polymath and jurist who was proficient in a variety of intellectual fields, including philosophy, theology, medicine, astronomy, physics,",
+          "categories": [
+            "Scientists",
+            "Writers",
+            "Philosophers"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Córdoba",
+          "wikipedia": "https://en.wikipedia.org/wiki/Averroes",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "jonas-salk",
+            "name": "Jonas Salk",
+            "birthYear": 1914,
+            "deathYear": 1995,
+            "description": "Jonas Edward Salk was an American virologist and medical researcher who developed one of the first successful polio vaccines.",
+            "categories": [
+              "medical_researcher",
+              "scientist",
+              "physician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jonas_Salk",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1906,
+        "usedPeopleIds": [
+          "nikita-khrushchev",
+          "averroes",
+          "jonas-salk",
+          "ronald-reagan"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "brahmagupta",
+              "name": "Brahmagupta",
+              "birthYear": 598,
+              "deathYear": 670,
+              "description": "Brahmagupta was an Indian mathematician and astronomer who is credited as the first person to understand and formalize the concept of the number zero for nothing in mathematics.",
+              "categories": [
+                "scientist",
+                "mathematician",
+                "astronomer"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Bhinmal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Brahmagupta",
+              "interestingFacts": []
+            },
+            {
+              "id": "akbar",
+              "name": "Akbar",
+              "birthYear": 1542,
+              "deathYear": 1605,
+              "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+              "categories": [
+                "emperor",
+                "statesman",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Umarkot Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "xu-guangqi",
+              "name": "Xu Guangqi",
+              "birthYear": 1562,
+              "deathYear": 1633,
+              "description": "Chinese agronomist, astronomer, and mathematician who bridged Eastern and Western science",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient China",
+              "difficulty": "expert",
+              "birthPlace": "Shanghai, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Xu_Guangqi",
+              "interestingFacts": [
+                "He translated Euclid's Elements into Chinese with Jesuit missionary Matteo Ricci",
+                "His agricultural encyclopedia helped improve farming practices across China"
+              ]
+            },
+            {
+              "id": "hippocrates",
+              "name": "Hippocrates",
+              "birthYear": -459,
+              "deathYear": -369,
+              "description": "Hippocrates of Kos, also known as Hippocrates II, named after his grandfather Hippocrates I was a Greek physician and philosopher of the classical period who is considered one of the most outstanding",
+              "categories": [
+                "physician",
+                "ancient_Greece",
+                "medicine"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hippocrates",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hideki-shirakawa",
+              "name": "Hideki Shirakawa",
+              "birthYear": 1936,
+              "deathYear": null,
+              "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+              "categories": [
+                "chemist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+              "interestingFacts": []
+            },
+            {
+              "id": "strive-masiyiwa",
+              "name": "Strive_Masiyiwa",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+              "categories": [
+                "businessman",
+                "entrepreneur",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zimbabwe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "moliere",
+              "name": "Molière",
+              "birthYear": 1622,
+              "deathYear": 1673,
+              "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+              "categories": [
+                "playwright",
+                "actor",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+              "interestingFacts": []
+            },
+            {
+              "id": "lewis-hamilton",
+              "name": "Lewis Hamilton",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+              "categories": [
+                "racing_driver",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stevenage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "strive-masiyiwa",
+            "name": "Strive_Masiyiwa",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+            "categories": [
+              "businessman",
+              "entrepreneur",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zimbabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "brahmagupta",
+          "akbar",
+          "xu-guangqi",
+          "hippocrates",
+          "hideki-shirakawa",
+          "strive-masiyiwa",
+          "moliere",
+          "lewis-hamilton"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "pele",
+          "name": "Pelé",
+          "birthYear": 1940,
+          "deathYear": 2022,
+          "description": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward.",
+          "categories": [
+            "athlete",
+            "footballer",
+            "Brazilian_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Três Corações",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pelé",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "alfred-nobel",
+            "name": "Alfred Nobel",
+            "birthYear": 1833,
+            "deathYear": 1896,
+            "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+            "categories": [
+              "inventor",
+              "chemist",
+              "businessman",
+              "Nobel_Prize"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jakob and Johannes parish",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+            "interestingFacts": []
+          },
+          {
+            "id": "ram-manohar-lohia",
+            "name": "Ram Manohar Lohia",
+            "birthYear": 1910,
+            "deathYear": 1967,
+            "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+            "categories": [
+              "politician",
+              "socialist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Akbarpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+            "interestingFacts": []
+          },
+          {
+            "id": "agatha-christie",
+            "name": "Agatha Christie",
+            "birthYear": 1890,
+            "deathYear": 1976,
+            "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+            "categories": [
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ashfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "agatha-christie",
+              "name": "Agatha Christie",
+              "birthYear": 1890,
+              "deathYear": 1976,
+              "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+              "categories": [
+                "novelist",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ashfield",
+              "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "ram-manohar-lohia",
+              "name": "Ram Manohar Lohia",
+              "birthYear": 1910,
+              "deathYear": 1967,
+              "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+              "categories": [
+                "politician",
+                "socialist",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Akbarpur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 27
+          },
+          {
+            "person": {
+              "id": "alfred-nobel",
+              "name": "Alfred Nobel",
+              "birthYear": 1833,
+              "deathYear": 1896,
+              "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+              "categories": [
+                "inventor",
+                "chemist",
+                "businessman",
+                "Nobel_Prize"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jakob and Johannes parish",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "pele",
+          "alfred-nobel",
+          "ram-manohar-lohia",
+          "agatha-christie"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "asha-bhosle",
+          "name": "Asha Bhosle",
+          "birthYear": 1933,
+          "deathYear": 2026,
+          "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+          "categories": [
+            "singer",
+            "musician",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Sangli",
+          "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "chuck-berry",
+            "name": "Chuck Berry",
+            "birthYear": 1926,
+            "deathYear": 2017,
+            "description": "Charles Edward Anderson Berry was an American guitarist, singer, and songwriter who was one of the pioneers of rock and roll.",
+            "categories": [
+              "musician",
+              "singer",
+              "songwriter",
+              "rock_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St. Louis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chuck_Berry",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "homer",
+            "name": "Homer",
+            "birthYear": -900,
+            "deathYear": -800,
+            "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "epic_poetry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "chuck-berry",
+              "name": "Chuck Berry",
+              "birthYear": 1926,
+              "deathYear": 2017,
+              "description": "Charles Edward Anderson Berry was an American guitarist, singer, and songwriter who was one of the pioneers of rock and roll.",
+              "categories": [
+                "musician",
+                "singer",
+                "songwriter",
+                "rock_pioneer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "St. Louis",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chuck_Berry",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 84
+          },
+          {
+            "person": {
+              "id": "richard-iii",
+              "name": "Richard III",
+              "birthYear": 1452,
+              "deathYear": 1485,
+              "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Fotheringhay Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "homer",
+              "name": "Homer",
+              "birthYear": -900,
+              "deathYear": -800,
+              "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+              "categories": [
+                "poet",
+                "writer",
+                "epic_poetry"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+              "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "asha-bhosle",
+          "chuck-berry",
+          "richard-iii",
+          "homer"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "hidetoshi-nakata",
+            "name": "Hidetoshi Nakata",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Hidetoshi Nakata, OSSI  is a Japanese former professional footballer who played as a midfielder. Considered as one of the greatest Asian football players of all time and coming from an Asian Football",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kofu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hidetoshi_Nakata",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-bowie",
+            "name": "David Bowie",
+            "birthYear": 1947,
+            "deathYear": 2016,
+            "description": "David Robert Jones, known as David Bowie, was an English singer, songwriter and actor. Regarded as among the most influential musicians of the 20th century, he was known for his frequent reinvention",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixton",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Bowie",
+            "interestingFacts": []
+          },
+          {
+            "id": "tenzing-norgay",
+            "name": "Tenzing Norgay",
+            "birthYear": 1914,
+            "deathYear": 1986,
+            "description": "Tenzing Norgay, born Namgyal Wangdi, and also referred to as Sherpa Tenzing, was a Nepalese-Indian Sherpa mountaineer.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ü-Tsang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1958,
+            1967
+          ],
+          [
+            1996,
+            2005
+          ],
+          [
+            1977,
+            1986
+          ],
+          [
+            1914,
+            2026
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1977,
+          1986
+        ],
+        "usedPeopleIds": [
+          "hidetoshi-nakata",
+          "david-bowie",
+          "tenzing-norgay"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

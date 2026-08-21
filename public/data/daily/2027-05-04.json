@@ -1,0 +1,808 @@
+{
+  "puzzle_id": "2027-05-04",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "vikram-sarabhai",
+              "name": "Vikram Sarabhai",
+              "birthYear": 1919,
+              "deathYear": 1971,
+              "description": "Vikram Ambalal Sarabhai was an Indian physicist and astronomer who initiated space research and helped to develop nuclear power in India.",
+              "categories": [
+                "scientist",
+                "physicist",
+                "space_program"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ahmedabad",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+              "interestingFacts": []
+            },
+            {
+              "id": "erwin-schrodinger",
+              "name": "Erwin Schrödinger",
+              "birthYear": 1887,
+              "deathYear": 1961,
+              "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_mechanics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Vienna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "george-washington",
+              "name": "George Washington",
+              "birthYear": 1732,
+              "deathYear": 1799,
+              "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+              "categories": [
+                "politician",
+                "founding_father",
+                "president",
+                "general",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "George Washington Birthplace National Monument",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+              "interestingFacts": []
+            },
+            {
+              "id": "kublai-khan",
+              "name": "Kublai Khan",
+              "birthYear": 1215,
+              "deathYear": 1294,
+              "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Mongolia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+              "interestingFacts": [
+                "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+                "He hosted Marco Polo at his court for 17 years"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "robert-burns",
+              "name": "Robert Burns",
+              "birthYear": 1759,
+              "deathYear": 1796,
+              "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+              "categories": [
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Alloway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+              "interestingFacts": []
+            },
+            {
+              "id": "e-o-wilson",
+              "name": "E. O. Wilson",
+              "birthYear": 1929,
+              "deathYear": 2021,
+              "description": "Edward Osborne Wilson was an American biologist, naturalist, ecologist, and entomologist who developed the field of sociobiology.",
+              "categories": [
+                "biologist",
+                "entomologist",
+                "ecologist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Birmingham",
+              "wikipedia": "https://en.wikipedia.org/wiki/E._O._Wilson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "catherine-the-great",
+              "name": "Catherine the Great",
+              "birthYear": 1729,
+              "deathYear": 1796,
+              "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Stettin, Prussia (modern Poland)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+              "interestingFacts": [
+                "She was born a German princess and learned Russian after moving to Russia at age 15",
+                "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+              ]
+            },
+            {
+              "id": "king-george-v",
+              "name": "King George V",
+              "birthYear": 1865,
+              "deathYear": 1936,
+              "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marlborough House",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "vikram-sarabhai",
+            "name": "Vikram Sarabhai",
+            "birthYear": 1919,
+            "deathYear": 1971,
+            "description": "Vikram Ambalal Sarabhai was an Indian physicist and astronomer who initiated space research and helped to develop nuclear power in India.",
+            "categories": [
+              "scientist",
+              "physicist",
+              "space_program"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ahmedabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+            "interestingFacts": []
+          },
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "vikram-sarabhai",
+          "erwin-schrodinger",
+          "george-washington",
+          "kublai-khan",
+          "robert-burns",
+          "e-o-wilson",
+          "catherine-the-great",
+          "king-george-v"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-rama-ix",
+            "name": "King Rama IX",
+            "birthYear": 1927,
+            "deathYear": 2016,
+            "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+            "categories": [
+              "king",
+              "monarch",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Auburn Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+            "interestingFacts": []
+          },
+          {
+            "id": "gutenberg",
+            "name": "Johannes Gutenberg",
+            "birthYear": 1400,
+            "deathYear": 1468,
+            "description": "German inventor who introduced mechanical movable type printing to Europe, revolutionizing communication",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "medium",
+            "birthPlace": "Mainz, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+            "interestingFacts": [
+              "His printing press is often cited as the most important invention of the second millennium",
+              "He went bankrupt and lost his press to his investor Johann Fust before seeing its full impact"
+            ]
+          },
+          {
+            "id": "umberto-eco",
+            "name": "Umberto Eco",
+            "birthYear": 1932,
+            "deathYear": 2016,
+            "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "semiotician",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alessandria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "gutenberg",
+          "name": "Johannes Gutenberg",
+          "birthYear": 1400,
+          "deathYear": 1468,
+          "description": "German inventor who introduced mechanical movable type printing to Europe, revolutionizing communication",
+          "categories": [
+            "Inventors"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "medium",
+          "birthPlace": "Mainz, Germany",
+          "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+          "interestingFacts": [
+            "His printing press is often cited as the most important invention of the second millennium",
+            "He went bankrupt and lost his press to his investor Johann Fust before seeing its full impact"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-ix",
+            "name": "King Rama IX",
+            "birthYear": 1927,
+            "deathYear": 2016,
+            "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+            "categories": [
+              "king",
+              "monarch",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Auburn Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+            "interestingFacts": []
+          },
+          {
+            "id": "umberto-eco",
+            "name": "Umberto Eco",
+            "birthYear": 1932,
+            "deathYear": 2016,
+            "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "semiotician",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alessandria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1919,
+        "usedPeopleIds": [
+          "king-rama-ix",
+          "gutenberg",
+          "umberto-eco",
+          "katherine-blodgett"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "james-watt",
+          "name": "James Watt",
+          "birthYear": 1736,
+          "deathYear": 1819,
+          "description": "James Watt was a Scottish inventor, engineer and chemist who improved on Thomas Newcomen's 1712 Newcomen steam engine with his Watt steam engine in 1776, which was fundamental to the changes brought",
+          "categories": [
+            "inventor",
+            "mechanical_engineer",
+            "chemist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Greenock",
+          "wikipedia": "https://en.wikipedia.org/wiki/James_Watt",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "antonio-vivaldi",
+            "name": "Antonio Vivaldi",
+            "birthYear": 1678,
+            "deathYear": 1741,
+            "description": "Antonio Lucio Vivaldi was an Italian composer, virtuoso violinist and impresario of Baroque music. Regarded as one of the greatest Baroque composers, Vivaldi's influence during his lifetime was",
+            "categories": [
+              "composer",
+              "violinist",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Venice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+            "interestingFacts": []
+          },
+          {
+            "id": "marie-antoinette",
+            "name": "Marie Antoinette",
+            "birthYear": 1755,
+            "deathYear": 1793,
+            "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vienna, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+            "interestingFacts": [
+              "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+              "She was executed by guillotine at age 37 during the French Revolution"
+            ]
+          },
+          {
+            "id": "nellie-bly",
+            "name": "Nellie Bly",
+            "birthYear": 1864,
+            "deathYear": 1922,
+            "description": "Elizabeth Cochrane Seaman, better known by her pen name Nellie Bly, was an American journalist who was widely known for her record-breaking trip around the world in 72 days in emulation of Jules",
+            "categories": [
+              "journalist",
+              "traveler",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burrell Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nellie_Bly",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "marie-antoinette",
+              "name": "Marie Antoinette",
+              "birthYear": 1755,
+              "deathYear": 1793,
+              "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Vienna, Austria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+              "interestingFacts": [
+                "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+                "She was executed by guillotine at age 37 during the French Revolution"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 19
+          },
+          {
+            "person": {
+              "id": "antonio-vivaldi",
+              "name": "Antonio Vivaldi",
+              "birthYear": 1678,
+              "deathYear": 1741,
+              "description": "Antonio Lucio Vivaldi was an Italian composer, virtuoso violinist and impresario of Baroque music. Regarded as one of the greatest Baroque composers, Vivaldi's influence during his lifetime was",
+              "categories": [
+                "composer",
+                "violinist",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Venice",
+              "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 58
+          },
+          {
+            "person": {
+              "id": "nellie-bly",
+              "name": "Nellie Bly",
+              "birthYear": 1864,
+              "deathYear": 1922,
+              "description": "Elizabeth Cochrane Seaman, better known by her pen name Nellie Bly, was an American journalist who was widely known for her record-breaking trip around the world in 72 days in emulation of Jules",
+              "categories": [
+                "journalist",
+                "traveler",
+                "explorer",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burrell Township",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nellie_Bly",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 128
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "marie-antoinette",
+          "name": "Marie Antoinette",
+          "birthYear": 1755,
+          "deathYear": 1793,
+          "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "easy",
+          "birthPlace": "Vienna, Austria",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+          "interestingFacts": [
+            "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+            "She was executed by guillotine at age 37 during the French Revolution"
+          ]
+        },
+        "usedPeopleIds": [
+          "james-watt",
+          "antonio-vivaldi",
+          "marie-antoinette",
+          "nellie-bly"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "t-e-lawrence",
+            "name": "T. E. Lawrence",
+            "birthYear": 1888,
+            "deathYear": 1935,
+            "description": "Thomas Edward Lawrence was a British Army officer, archaeologist, diplomat and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the",
+            "categories": [
+              "military_officer",
+              "archaeologist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tremadog",
+            "wikipedia": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-dickens",
+            "name": "Charles Dickens",
+            "birthYear": 1812,
+            "deathYear": 1870,
+            "description": "Charles John Huffam Dickens was an English writer and journalist. He created some of literature's best-known fictional characters, and is regarded by many as the greatest novelist of the Victorian",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Landport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
+            "interestingFacts": []
+          },
+          {
+            "id": "pachacuti",
+            "name": "Pachacuti",
+            "birthYear": 1418,
+            "deathYear": 1471,
+            "description": "Inca emperor who transformed the Kingdom of Cusco into the vast Inca Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "expert",
+            "birthPlace": "Cusco, Peru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pachacuti",
+            "interestingFacts": [
+              "He is believed to have built Machu Picchu as a royal estate",
+              "He reorganized the empire into the Tawantinsuyu, the 'four regions'"
+            ]
+          },
+          {
+            "id": "charles-darwin",
+            "name": "Charles Darwin",
+            "birthYear": 1809,
+            "deathYear": 1882,
+            "description": "English naturalist who formulated the theory of evolution by natural selection",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Shrewsbury, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Darwin",
+            "interestingFacts": [
+              "He spent five years on HMS Beagle, but suffered from seasickness the entire voyage",
+              "He waited 20 years to publish his theory, afraid of the controversy it would cause"
+            ]
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "charles-dickens",
+            "name": "Charles Dickens",
+            "birthYear": 1812,
+            "deathYear": 1870,
+            "description": "Charles John Huffam Dickens was an English writer and journalist. He created some of literature's best-known fictional characters, and is regarded by many as the greatest novelist of the Victorian",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Landport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-darwin",
+            "name": "Charles Darwin",
+            "birthYear": 1809,
+            "deathYear": 1882,
+            "description": "English naturalist who formulated the theory of evolution by natural selection",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Shrewsbury, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Darwin",
+            "interestingFacts": [
+              "He spent five years on HMS Beagle, but suffered from seasickness the entire voyage",
+              "He waited 20 years to publish his theory, afraid of the controversy it would cause"
+            ]
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 76
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 79
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 391
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 394
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 470
+          }
+        ],
+        "usedPeopleIds": [
+          "t-e-lawrence",
+          "charles-dickens",
+          "pachacuti",
+          "charles-darwin"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "alfred-nobel",
+            "name": "Alfred Nobel",
+            "birthYear": 1833,
+            "deathYear": 1896,
+            "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+            "categories": [
+              "inventor",
+              "chemist",
+              "businessman",
+              "Nobel_Prize"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jakob and Johannes parish",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-jung",
+            "name": "Carl Jung",
+            "birthYear": 1875,
+            "deathYear": 1961,
+            "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+            "categories": [
+              "psychologist",
+              "psychiatrist",
+              "analytical_psychology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kesswil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+            "interestingFacts": []
+          },
+          {
+            "id": "neville-chamberlain",
+            "name": "Neville Chamberlain",
+            "birthYear": 1869,
+            "deathYear": 1940,
+            "description": "Arthur Neville Chamberlain was a British politician who served as Prime Minister of the United Kingdom from May 1937 to May 1940 and Leader of the Conservative Party from May 1937 to October 1940.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birmingham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1833,
+            1961
+          ],
+          [
+            1906,
+            1927
+          ],
+          [
+            1844,
+            1865
+          ],
+          [
+            1875,
+            1896
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1875,
+          1896
+        ],
+        "usedPeopleIds": [
+          "alfred-nobel",
+          "carl-jung",
+          "neville-chamberlain"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

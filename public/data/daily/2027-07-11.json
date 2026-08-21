@@ -1,0 +1,713 @@
+{
+  "puzzle_id": "2027-07-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-battuta",
+            "name": "Ibn Battuta",
+            "birthYear": 1304,
+            "deathYear": 1369,
+            "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tangier, Morocco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+            "interestingFacts": [
+              "He traveled more than 70,000 miles — three times farther than Marco Polo",
+              "He visited the equivalent of 44 modern countries over 29 years"
+            ]
+          },
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "ibn-battuta",
+          "name": "Ibn Battuta",
+          "birthYear": 1304,
+          "deathYear": 1369,
+          "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "medium",
+          "birthPlace": "Tangier, Morocco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+          "interestingFacts": [
+            "He traveled more than 70,000 miles — three times farther than Marco Polo",
+            "He visited the equivalent of 44 modern countries over 29 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1879,
+        "usedPeopleIds": [
+          "alexander-fleming",
+          "swami-vivekananda",
+          "ibn-battuta",
+          "bessie-coleman"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "percy-bysshe-shelley",
+              "name": "Percy Bysshe Shelley",
+              "birthYear": 1792,
+              "deathYear": 1822,
+              "description": "Percy Bysshe Shelley was an English writer who is considered one of the major English Romantic poets. A radical in his poetry as well as in his political and social views, Shelley did not achieve",
+              "categories": [
+                "poet",
+                "writer",
+                "romanticism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Horsham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Percy_Bysshe_Shelley",
+              "interestingFacts": []
+            },
+            {
+              "id": "har-gobind-khorana",
+              "name": "Har Gobind Khorana",
+              "birthYear": 1922,
+              "deathYear": 2011,
+              "description": "Har Gobind Khorana was an Indian-American biochemist. While on the faculty of the University of Wisconsin–Madison, he shared the 1968 Nobel Prize for Physiology or Medicine with Marshall W.",
+              "categories": [
+                "scientist",
+                "biochemist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Raipur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Har_Gobind_Khorana",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "tim-berners-lee",
+              "name": "Tim Berners-Lee",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+              "categories": [
+                "computer_scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+              "interestingFacts": []
+            },
+            {
+              "id": "dean-kamen",
+              "name": "Dean Kamen",
+              "birthYear": 1951,
+              "deathYear": null,
+              "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+              "categories": [
+                "inventor",
+                "engineer",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Long Island",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-hussein-of-jordan",
+              "name": "King Hussein of Jordan",
+              "birthYear": 1935,
+              "deathYear": 1999,
+              "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Jordan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amman",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-hancock",
+              "name": "John Hancock",
+              "birthYear": 1737,
+              "deathYear": 1793,
+              "description": "John Hancock was an American Founding Father, merchant, statesman, and prominent Patriot of the American Revolution.",
+              "categories": [
+                "founding_father",
+                "politician",
+                "statesman",
+                "merchant"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Braintree",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Hancock",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "quentin-tarantino",
+              "name": "Quentin Tarantino",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Quentin Jerome Tarantino is an American filmmaker, actor, and author. His films are characterized by graphic violence, extended dialogue often featuring much profanity, and references to popular",
+              "categories": [
+                "film_director",
+                "screenwriter",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Knoxville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+              "interestingFacts": []
+            },
+            {
+              "id": "ada-lovelace",
+              "name": "Ada Lovelace",
+              "birthYear": 1815,
+              "deathYear": 1852,
+              "description": "English mathematician, often regarded as the first computer programmer for her work on Babbage's Analytical Engine",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+              "interestingFacts": [
+                "She was the daughter of the poet Lord Byron, whom she never met",
+                "She envisioned that computing machines could go beyond pure calculation to create music and art"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "dean-kamen",
+            "name": "Dean Kamen",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "percy-bysshe-shelley",
+          "har-gobind-khorana",
+          "tim-berners-lee",
+          "dean-kamen",
+          "king-hussein-of-jordan",
+          "john-hancock",
+          "quentin-tarantino",
+          "ada-lovelace"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "vaclav-havel",
+          "name": "Václav Havel",
+          "birthYear": 1936,
+          "deathYear": 2011,
+          "description": "Václav Havel was a Czech statesman, author, poet, playwright, and dissident. Havel served as the last president of Czechoslovakia from 1989 until 1992, prior to the dissolution of Czechoslovakia on",
+          "categories": [
+            "politician",
+            "writer",
+            "dissident",
+            "Czech_history"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Prague",
+          "wikipedia": "https://en.wikipedia.org/wiki/Václav_Havel",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "david-hockney",
+            "name": "David Hockney",
+            "birthYear": 1937,
+            "deathYear": 2026,
+            "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+            "categories": [
+              "painter",
+              "photographer",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Q22905",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+            "interestingFacts": []
+          },
+          {
+            "id": "vijay-mallya",
+            "name": "Vijay Mallya",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+            "categories": [
+              "businessperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+            "interestingFacts": []
+          },
+          {
+            "id": "montezuma-ii",
+            "name": "Montezuma II",
+            "birthYear": 1466,
+            "deathYear": 1520,
+            "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Tenochtitlan, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+            "interestingFacts": [
+              "His empire had a population of 5-6 million people",
+              "He reportedly drank 50 cups of chocolate a day from golden goblets"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "david-hockney",
+              "name": "David Hockney",
+              "birthYear": 1937,
+              "deathYear": 2026,
+              "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+              "categories": [
+                "painter",
+                "photographer",
+                "artist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Q22905",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 74
+          },
+          {
+            "person": {
+              "id": "vijay-mallya",
+              "name": "Vijay Mallya",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+              "categories": [
+                "businessperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 56
+          },
+          {
+            "person": {
+              "id": "montezuma-ii",
+              "name": "Montezuma II",
+              "birthYear": 1466,
+              "deathYear": 1520,
+              "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Tenochtitlan, Mexico",
+              "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+              "interestingFacts": [
+                "His empire had a population of 5-6 million people",
+                "He reportedly drank 50 cups of chocolate a day from golden goblets"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "vaclav-havel",
+          "david-hockney",
+          "vijay-mallya",
+          "montezuma-ii"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "anton-chekhov",
+          "name": "Anton Chekhov",
+          "birthYear": 1860,
+          "deathYear": 1904,
+          "description": "Anton Pavlovich Chekhov was a Russian playwright and short story writer. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best",
+          "categories": [
+            "writer",
+            "playwright",
+            "Russian_literature"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Taganrog",
+          "wikipedia": "https://en.wikipedia.org/wiki/Anton_Chekhov",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-steinbeck",
+            "name": "John Steinbeck",
+            "birthYear": 1902,
+            "deathYear": 1968,
+            "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salinas",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+            "interestingFacts": []
+          },
+          {
+            "id": "kwame-nkrumah",
+            "name": "Kwame Nkrumah",
+            "birthYear": 1909,
+            "deathYear": 1972,
+            "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nkroful",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "gustav-klimt",
+              "name": "Gustav Klimt",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+              "categories": [
+                "painter",
+                "artist",
+                "symbolism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Baumgarten",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 42
+          },
+          {
+            "person": {
+              "id": "john-steinbeck",
+              "name": "John Steinbeck",
+              "birthYear": 1902,
+              "deathYear": 1968,
+              "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Salinas",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 2
+          },
+          {
+            "person": {
+              "id": "kwame-nkrumah",
+              "name": "Kwame Nkrumah",
+              "birthYear": 1909,
+              "deathYear": 1972,
+              "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nkroful",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "anton-chekhov",
+          "gustav-klimt",
+          "john-steinbeck",
+          "kwame-nkrumah"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "v-s-naipaul",
+          "name": "V. S. Naipaul",
+          "birthYear": 1932,
+          "deathYear": 2018,
+          "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+          "categories": [
+            "writer",
+            "novelist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Chaguanas",
+          "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "rwandan-genocide",
+          "name": "Rwandan Genocide",
+          "startYear": 1994,
+          "endYear": 1994,
+          "description": "Mass slaughter of Tutsi people in Rwanda by Hutu extremists",
+          "categories": [
+            "political"
+          ],
+          "region": "Africa"
+        },
+        "correctAge": 62,
+        "ageOptions": [
+          62,
+          93,
+          77,
+          31
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "v-s-naipaul"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

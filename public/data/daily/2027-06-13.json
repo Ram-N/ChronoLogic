@@ -1,0 +1,817 @@
+{
+  "puzzle_id": "2027-06-13",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-v",
+            "name": "King James V",
+            "birthYear": 1512,
+            "deathYear": 1542,
+            "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "king-james-v",
+          "name": "King James V",
+          "birthYear": 1512,
+          "deathYear": 1542,
+          "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+          "categories": [
+            "monarch",
+            "king",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Linlithgow Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1890,
+        "usedPeopleIds": [
+          "thurgood-marshall",
+          "king-james-v",
+          "alexandra-david-neel",
+          "freya-stark"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "dervla-murphy",
+            "name": "Dervla Murphy",
+            "birthYear": 1931,
+            "deathYear": 2022,
+            "description": "Dervla Murphy was an Irish touring cyclist and author of adventure travel books, writing for more than 50 years.",
+            "categories": [
+              "traveler",
+              "writer",
+              "cyclist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lismore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dervla_Murphy",
+            "interestingFacts": []
+          },
+          {
+            "id": "srinivasa-ramanujan",
+            "name": "Srinivasa Ramanujan",
+            "birthYear": 1887,
+            "deathYear": 1920,
+            "description": "Srinivasa Ramanujan Iyengar was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and",
+            "categories": [
+              "scientist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Erode",
+            "wikipedia": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther",
+            "name": "Martin Luther",
+            "birthYear": 1483,
+            "deathYear": 1546,
+            "description": "Martin Luther was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar.",
+            "categories": [
+              "theologian",
+              "religious_leader",
+              "Reformation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisleben",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther",
+            "name": "Martin Luther",
+            "birthYear": 1483,
+            "deathYear": 1546,
+            "description": "Martin Luther was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar.",
+            "categories": [
+              "theologian",
+              "religious_leader",
+              "Reformation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisleben",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther",
+            "interestingFacts": []
+          },
+          {
+            "id": "srinivasa-ramanujan",
+            "name": "Srinivasa Ramanujan",
+            "birthYear": 1887,
+            "deathYear": 1920,
+            "description": "Srinivasa Ramanujan Iyengar was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and",
+            "categories": [
+              "scientist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Erode",
+            "wikipedia": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+            "interestingFacts": []
+          },
+          {
+            "id": "dervla-murphy",
+            "name": "Dervla Murphy",
+            "birthYear": 1931,
+            "deathYear": 2022,
+            "description": "Dervla Murphy was an Irish touring cyclist and author of adventure travel books, writing for more than 50 years.",
+            "categories": [
+              "traveler",
+              "writer",
+              "cyclist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lismore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dervla_Murphy",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "vladimir-the-great",
+          "martin-luther",
+          "dervla-murphy",
+          "srinivasa-ramanujan"
+        ]
+      },
+      "correctAnswer": [
+        "vladimir-the-great",
+        "martin-luther",
+        "srinivasa-ramanujan",
+        "dervla-murphy"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "murasaki-shikibu",
+            "name": "Murasaki Shikibu",
+            "birthYear": 978,
+            "deathYear": 1014,
+            "description": "Japanese novelist and lady-in-waiting at the Imperial court, author of The Tale of Genji",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+            "interestingFacts": [
+              "The Tale of Genji is often considered the world's first novel",
+              "Her real name is unknown — 'Murasaki Shikibu' is a nickname based on her novel"
+            ]
+          },
+          {
+            "id": "frederick-forsyth",
+            "name": "Frederick Forsyth",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ashford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+            "interestingFacts": []
+          },
+          {
+            "id": "moliere",
+            "name": "Molière",
+            "birthYear": 1622,
+            "deathYear": 1673,
+            "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+            "categories": [
+              "playwright",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-forsyth",
+            "name": "Frederick Forsyth",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ashford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 133,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 133
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 183
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 316
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 644
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 827
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 960
+          }
+        ],
+        "usedPeopleIds": [
+          "mary-seacole",
+          "murasaki-shikibu",
+          "frederick-forsyth",
+          "moliere"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "stanley-kubrick",
+          "name": "Stanley Kubrick",
+          "birthYear": 1928,
+          "deathYear": 1999,
+          "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+          "categories": [
+            "film_director",
+            "screenwriter",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "The Bronx",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "harriet-beecher-stowe",
+            "name": "Harriet Beecher Stowe",
+            "birthYear": 1811,
+            "deathYear": 1896,
+            "description": "American author whose novel Uncle Tom's Cabin energized the abolitionist movement before the Civil War",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Litchfield, Connecticut, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Beecher_Stowe",
+            "interestingFacts": [
+              "Abraham Lincoln reportedly greeted her by saying 'So you are the little woman who wrote the book that started this great war'",
+              "Uncle Tom's Cabin was the best-selling novel of the 19th century after the Bible"
+            ]
+          },
+          {
+            "id": "golda-meir",
+            "name": "Golda Meir",
+            "birthYear": 1898,
+            "deathYear": 1978,
+            "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+            "interestingFacts": []
+          },
+          {
+            "id": "imam-al-ghazali",
+            "name": "Al-Ghazali",
+            "birthYear": 1058,
+            "deathYear": 1111,
+            "description": "Persian theologian and philosopher who reconciled Sufism with orthodox Islam",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tus, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Ghazali",
+            "interestingFacts": [
+              "He suffered a spiritual crisis that left him unable to speak for months",
+              "His work The Incoherence of the Philosophers challenged the authority of Aristotelian logic"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "golda-meir",
+              "name": "Golda Meir",
+              "birthYear": 1898,
+              "deathYear": 1978,
+              "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kyiv",
+              "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "harriet-beecher-stowe",
+              "name": "Harriet Beecher Stowe",
+              "birthYear": 1811,
+              "deathYear": 1896,
+              "description": "American author whose novel Uncle Tom's Cabin energized the abolitionist movement before the Civil War",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Litchfield, Connecticut, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Beecher_Stowe",
+              "interestingFacts": [
+                "Abraham Lincoln reportedly greeted her by saying 'So you are the little woman who wrote the book that started this great war'",
+                "Uncle Tom's Cabin was the best-selling novel of the 19th century after the Bible"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "imam-al-ghazali",
+              "name": "Al-Ghazali",
+              "birthYear": 1058,
+              "deathYear": 1111,
+              "description": "Persian theologian and philosopher who reconciled Sufism with orthodox Islam",
+              "categories": [
+                "Philosophers",
+                "Religious Leaders"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Tus, Persia (modern Iran)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Al-Ghazali",
+              "interestingFacts": [
+                "He suffered a spiritual crisis that left him unable to speak for months",
+                "His work The Incoherence of the Philosophers challenged the authority of Aristotelian logic"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "stanley-kubrick",
+          "harriet-beecher-stowe",
+          "golda-meir",
+          "imam-al-ghazali"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "ratan-tata",
+            "name": "Ratan Tata",
+            "birthYear": 1937,
+            "deathYear": 2024,
+            "description": "Ratan Naval Tata was an Indian industrialist and philanthropist. He served as the chairman of Tata Group and Tata Sons from 1991 to 2012, and he held the position of the interim chairman from October",
+            "categories": [
+              "businessperson",
+              "industrialist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ratan_Tata",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-franz-joseph-i",
+            "name": "Emperor Franz Joseph I",
+            "birthYear": 1830,
+            "deathYear": 1916,
+            "description": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Schönbrunn Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-franz-joseph-i",
+            "name": "Emperor Franz Joseph I",
+            "birthYear": 1830,
+            "deathYear": 1916,
+            "description": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Schönbrunn Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "ratan-tata",
+            "name": "Ratan Tata",
+            "birthYear": 1937,
+            "deathYear": 2024,
+            "description": "Ratan Naval Tata was an Indian industrialist and philanthropist. He served as the chairman of Tata Group and Tata Sons from 1991 to 2012, and he held the position of the interim chairman from October",
+            "categories": [
+              "businessperson",
+              "industrialist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ratan_Tata",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ratan-tata",
+          "emperor-franz-joseph-i",
+          "j-r-r-tolkien",
+          "shah-jahan"
+        ]
+      },
+      "correctAnswer": [
+        "shah-jahan",
+        "emperor-franz-joseph-i",
+        "j-r-r-tolkien",
+        "ratan-tata"
+      ]
+    }
+  ]
+}

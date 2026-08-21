@@ -1,0 +1,708 @@
+{
+  "puzzle_id": "2027-04-25",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "tu-youyou",
+            "name": "Tu Youyou",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Tu Youyou is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century",
+            "categories": [
+              "chemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ningbo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tu_Youyou",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-v",
+            "name": "King Rama V",
+            "birthYear": 1853,
+            "deathYear": 1910,
+            "description": "Chulalongkorn, posthumously honoured as King Chulalongkorn the Great, was the fifth king of Siam from the Chakri dynasty, titled Rama V.",
+            "categories": [
+              "king",
+              "monarch",
+              "reformer",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bangkok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chulalongkorn",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertrand-russell",
+            "name": "Bertrand Russell",
+            "birthYear": 1872,
+            "deathYear": 1970,
+            "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+            "categories": [
+              "philosopher",
+              "logician",
+              "mathematician",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Trellech",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "king-rama-v",
+            "name": "King Rama V",
+            "birthYear": 1853,
+            "deathYear": 1910,
+            "description": "Chulalongkorn, posthumously honoured as King Chulalongkorn the Great, was the fifth king of Siam from the Chakri dynasty, titled Rama V.",
+            "categories": [
+              "king",
+              "monarch",
+              "reformer",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bangkok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chulalongkorn",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertrand-russell",
+            "name": "Bertrand Russell",
+            "birthYear": 1872,
+            "deathYear": 1970,
+            "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+            "categories": [
+              "philosopher",
+              "logician",
+              "mathematician",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Trellech",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+            "interestingFacts": []
+          },
+          {
+            "id": "tu-youyou",
+            "name": "Tu Youyou",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Tu Youyou is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century",
+            "categories": [
+              "chemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ningbo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tu_Youyou",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tu-youyou",
+          "catherine-the-great",
+          "king-rama-v",
+          "bertrand-russell"
+        ]
+      },
+      "correctAnswer": [
+        "catherine-the-great",
+        "king-rama-v",
+        "bertrand-russell",
+        "tu-youyou"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "samuel-morse",
+            "name": "Samuel Morse",
+            "birthYear": 1791,
+            "deathYear": 1872,
+            "description": "Samuel Finley Breese Morse was an American inventor and painter. After establishing his reputation as a portrait painter, Morse, in his middle age, contributed to the invention of a single-wire",
+            "categories": [
+              "inventor",
+              "artist",
+              "telegraph"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Charlestown",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Morse",
+            "interestingFacts": []
+          },
+          {
+            "id": "francisco-pizarro",
+            "name": "Francisco Pizarro",
+            "birthYear": 1478,
+            "deathYear": 1541,
+            "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Trujillo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+            "interestingFacts": []
+          },
+          {
+            "id": "alfred-nobel",
+            "name": "Alfred Nobel",
+            "birthYear": 1833,
+            "deathYear": 1896,
+            "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+            "categories": [
+              "inventor",
+              "chemist",
+              "businessman",
+              "Nobel_Prize"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jakob and Johannes parish",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+            "interestingFacts": []
+          },
+          {
+            "id": "ralph-waldo-emerson",
+            "name": "Ralph Waldo Emerson",
+            "birthYear": 1803,
+            "deathYear": 1882,
+            "description": "Ralph Waldo Emerson, who went by his middle name Waldo, was an American essayist, lecturer, philosopher, minister, abolitionist, and poet who led the Transcendentalist movement of the mid-19th",
+            "categories": [
+              "writer",
+              "philosopher",
+              "essayist",
+              "transcendentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "francisco-pizarro",
+          "name": "Francisco Pizarro",
+          "birthYear": 1478,
+          "deathYear": 1541,
+          "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+          "categories": [
+            "conquistador",
+            "explorer",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Trujillo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "samuel-morse",
+            "name": "Samuel Morse",
+            "birthYear": 1791,
+            "deathYear": 1872,
+            "description": "Samuel Finley Breese Morse was an American inventor and painter. After establishing his reputation as a portrait painter, Morse, in his middle age, contributed to the invention of a single-wire",
+            "categories": [
+              "inventor",
+              "artist",
+              "telegraph"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Charlestown",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Morse",
+            "interestingFacts": []
+          },
+          {
+            "id": "ralph-waldo-emerson",
+            "name": "Ralph Waldo Emerson",
+            "birthYear": 1803,
+            "deathYear": 1882,
+            "description": "Ralph Waldo Emerson, who went by his middle name Waldo, was an American essayist, lecturer, philosopher, minister, abolitionist, and poet who led the Transcendentalist movement of the mid-19th",
+            "categories": [
+              "writer",
+              "philosopher",
+              "essayist",
+              "transcendentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
+            "interestingFacts": []
+          },
+          {
+            "id": "alfred-nobel",
+            "name": "Alfred Nobel",
+            "birthYear": 1833,
+            "deathYear": 1896,
+            "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+            "categories": [
+              "inventor",
+              "chemist",
+              "businessman",
+              "Nobel_Prize"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jakob and Johannes parish",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1809,
+        "usedPeopleIds": [
+          "samuel-morse",
+          "francisco-pizarro",
+          "alfred-nobel",
+          "ralph-waldo-emerson"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dervla-murphy",
+          "name": "Dervla Murphy",
+          "birthYear": 1931,
+          "deathYear": 2022,
+          "description": "Dervla Murphy was an Irish touring cyclist and author of adventure travel books, writing for more than 50 years.",
+          "categories": [
+            "traveler",
+            "writer",
+            "cyclist",
+            "adventurer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Lismore",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dervla_Murphy",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "george-h-w-bush",
+            "name": "George H. W. Bush",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "George Herbert Walker Bush was the 41st president of the United States, serving from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald",
+            "categories": [
+              "president",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Milton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_H._W._Bush",
+            "interestingFacts": []
+          },
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicolaus-copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Toruń",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "george-h-w-bush",
+              "name": "George H. W. Bush",
+              "birthYear": 1924,
+              "deathYear": 2018,
+              "description": "George Herbert Walker Bush was the 41st president of the United States, serving from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald",
+              "categories": [
+                "president",
+                "politician",
+                "diplomat",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Milton",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_H._W._Bush",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 87
+          },
+          {
+            "person": {
+              "id": "erwin-schrodinger",
+              "name": "Erwin Schrödinger",
+              "birthYear": 1887,
+              "deathYear": 1961,
+              "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_mechanics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Vienna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 30
+          },
+          {
+            "person": {
+              "id": "nicolaus-copernicus",
+              "name": "Nicolaus Copernicus",
+              "birthYear": 1473,
+              "deathYear": 1543,
+              "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+              "categories": [
+                "scientist",
+                "astronomer",
+                "Renaissance"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Toruń",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dervla-murphy",
+          "george-h-w-bush",
+          "erwin-schrodinger",
+          "nicolaus-copernicus"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-v",
+            "name": "King James V",
+            "birthYear": 1512,
+            "deathYear": 1542,
+            "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "edward-viii",
+            "name": "Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-wu-of-han",
+            "name": "Emperor Wu of Han",
+            "birthYear": -155,
+            "deathYear": -86,
+            "description": "Emperor Wu of Han, personal name Liu Che and courtesy name Tong, was the seventh emperor of the Han dynasty from 141 to 87 BC.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Han_dynasty",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          },
+          {
+            "id": "edward-viii",
+            "name": "Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 11,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 11
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 371
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 382
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 1667
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2038
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 2049
+          }
+        ],
+        "usedPeopleIds": [
+          "franz-kafka",
+          "king-james-v",
+          "edward-viii",
+          "emperor-wu-of-han"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "patrick-henry",
+          "name": "Patrick Henry",
+          "birthYear": 1736,
+          "deathYear": 1799,
+          "description": "Patrick Henry was an American politician, planter and orator who declared to the Second Virginia Convention (1775): \"Give me liberty or give me death!\" A Founding Father, he served as the first and",
+          "categories": [
+            "politician",
+            "orator",
+            "founding_father",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Hanover County",
+          "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Henry",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "american-revolution",
+          "name": "American Revolution",
+          "startYear": 1775,
+          "endYear": 1783,
+          "description": "Colonial revolt that led to the independence of the United States",
+          "categories": [
+            "revolution",
+            "war"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 39,
+        "ageOptions": [
+          19,
+          59,
+          39,
+          54
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "patrick-henry"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

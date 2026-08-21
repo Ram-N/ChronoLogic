@@ -1,0 +1,688 @@
+{
+  "puzzle_id": "2027-07-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuri-gagarin",
+            "name": "Yuri Gagarin",
+            "birthYear": 1934,
+            "deathYear": 1968,
+            "description": "Yuri Alekseyevich Gagarin was a Soviet pilot and cosmonaut who became the first person to journey into outer space during the first successful crewed spaceflight.",
+            "categories": [
+              "cosmonaut",
+              "pilot",
+              "space_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Klushino",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+            "interestingFacts": []
+          },
+          {
+            "id": "ramesses-ii",
+            "name": "Ramesses II",
+            "birthYear": -1303,
+            "deathYear": -1213,
+            "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+            "interestingFacts": [
+              "He lived to about 90 years old, extraordinarily long for the era",
+              "He had over 100 children and built more monuments than any other pharaoh"
+            ]
+          },
+          {
+            "id": "lee-kuan-yew",
+            "name": "Lee Kuan Yew",
+            "birthYear": 1923,
+            "deathYear": 2015,
+            "description": "Lee Kuan Yew, also known as LKY, was a Singaporean politician and barrister who served as the first prime minister of Singapore from 1959 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Singapore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lee_Kuan_Yew",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ramesses-ii",
+            "name": "Ramesses II",
+            "birthYear": -1303,
+            "deathYear": -1213,
+            "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+            "interestingFacts": [
+              "He lived to about 90 years old, extraordinarily long for the era",
+              "He had over 100 children and built more monuments than any other pharaoh"
+            ]
+          },
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "lee-kuan-yew",
+            "name": "Lee Kuan Yew",
+            "birthYear": 1923,
+            "deathYear": 2015,
+            "description": "Lee Kuan Yew, also known as LKY, was a Singaporean politician and barrister who served as the first prime minister of Singapore from 1959 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Singapore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lee_Kuan_Yew",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuri-gagarin",
+            "name": "Yuri Gagarin",
+            "birthYear": 1934,
+            "deathYear": 1968,
+            "description": "Yuri Alekseyevich Gagarin was a Soviet pilot and cosmonaut who became the first person to journey into outer space during the first successful crewed spaceflight.",
+            "categories": [
+              "cosmonaut",
+              "pilot",
+              "space_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Klushino",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "j-r-r-tolkien",
+          "yuri-gagarin",
+          "ramesses-ii",
+          "lee-kuan-yew"
+        ]
+      },
+      "correctAnswer": [
+        "ramesses-ii",
+        "j-r-r-tolkien",
+        "lee-kuan-yew",
+        "yuri-gagarin"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "raja-ravi-varma",
+            "name": "Raja Ravi Varma",
+            "birthYear": 1848,
+            "deathYear": 1906,
+            "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilimanoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-rider-haggard",
+            "name": "H. Rider Haggard",
+            "birthYear": 1856,
+            "deathYear": 1925,
+            "description": "Sir Henry Rider Haggard was an English writer of adventure fiction romances set in exotic locations, predominantly Africa, and a pioneer of the lost world literary genre.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bradenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._Rider_Haggard",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-napoleon-iii",
+            "name": "Emperor Napoleon III",
+            "birthYear": 1808,
+            "deathYear": 1873,
+            "description": "Napoleon III was the first President of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "French_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-shakespeare",
+            "name": "William Shakespeare",
+            "birthYear": 1564,
+            "deathYear": 1616,
+            "description": "English playwright and poet, widely regarded as the greatest writer in the English language",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Stratford-upon-Avon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+            "interestingFacts": [
+              "He invented over 1,700 words still used in English today",
+              "He was born and died on approximately the same date: April 23"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "william-shakespeare",
+          "name": "William Shakespeare",
+          "birthYear": 1564,
+          "deathYear": 1616,
+          "description": "English playwright and poet, widely regarded as the greatest writer in the English language",
+          "categories": [
+            "Writers"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "easy",
+          "birthPlace": "Stratford-upon-Avon, England",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+          "interestingFacts": [
+            "He invented over 1,700 words still used in English today",
+            "He was born and died on approximately the same date: April 23"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "emperor-napoleon-iii",
+            "name": "Emperor Napoleon III",
+            "birthYear": 1808,
+            "deathYear": 1873,
+            "description": "Napoleon III was the first President of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "French_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "raja-ravi-varma",
+            "name": "Raja Ravi Varma",
+            "birthYear": 1848,
+            "deathYear": 1906,
+            "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilimanoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-rider-haggard",
+            "name": "H. Rider Haggard",
+            "birthYear": 1856,
+            "deathYear": 1925,
+            "description": "Sir Henry Rider Haggard was an English writer of adventure fiction romances set in exotic locations, predominantly Africa, and a pioneer of the lost world literary genre.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bradenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._Rider_Haggard",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1837,
+        "usedPeopleIds": [
+          "raja-ravi-varma",
+          "h-rider-haggard",
+          "emperor-napoleon-iii",
+          "william-shakespeare"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "robert-de-niro",
+          "name": "Robert De Niro",
+          "birthYear": 1943,
+          "deathYear": null,
+          "description": "Robert Anthony De Niro is an American actor and producer. Widely regarded as one of the greatest and most influential actors of his generation, he has received various accolades, including two",
+          "categories": [
+            "actor",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bhikaiji-cama",
+            "name": "Bhikaiji Cama",
+            "birthYear": 1861,
+            "deathYear": 1936,
+            "description": "Bhikhaiji Rustom Cama or simply as, Madam Cama, was one of the prominent figures in the Indian independence movement.",
+            "categories": [
+              "independence_leader",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhikaiji_Cama",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-v",
+            "name": "King George V",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marlborough House",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+            "interestingFacts": []
+          },
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "achille-mbembe",
+              "name": "Achille_Mbembe",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+              "categories": [
+                "philosopher",
+                "political_theorist",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Cameroon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 14
+          },
+          {
+            "person": {
+              "id": "king-george-v",
+              "name": "King George V",
+              "birthYear": 1865,
+              "deathYear": 1936,
+              "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marlborough House",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 78
+          },
+          {
+            "person": {
+              "id": "bhikaiji-cama",
+              "name": "Bhikaiji Cama",
+              "birthYear": 1861,
+              "deathYear": 1936,
+              "description": "Bhikhaiji Rustom Cama or simply as, Madam Cama, was one of the prominent figures in the Indian independence movement.",
+              "categories": [
+                "independence_leader",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bhikaiji_Cama",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 82
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "achille-mbembe",
+          "name": "Achille_Mbembe",
+          "birthYear": 1957,
+          "deathYear": null,
+          "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+          "categories": [
+            "philosopher",
+            "political_theorist",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Cameroon",
+          "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "robert-de-niro",
+          "bhikaiji-cama",
+          "king-george-v",
+          "achille-mbembe"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dambisa-moyo",
+          "name": "Dambisa_Moyo",
+          "birthYear": 1969,
+          "deathYear": null,
+          "description": "Dambisa Felicia Moyo, Baroness Moyo is a Zambian-born economist and author, known for her analysis of macroeconomics and global affairs.",
+          "categories": [
+            "economist",
+            "author",
+            "public_intellectual"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Lusaka",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dambisa_Moyo",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jim-carrey",
+            "name": "Jim Carrey",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newmarket",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+            "interestingFacts": []
+          },
+          {
+            "id": "oda-nobunaga",
+            "name": "Oda Nobunaga",
+            "birthYear": 1534,
+            "deathYear": 1582,
+            "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+            "categories": [
+              "military_leader",
+              "daimyo",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shobata Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-iv",
+            "name": "King Henry IV",
+            "birthYear": 1367,
+            "deathYear": 1413,
+            "description": "Henry IV, also known as Henry Bolingbroke, was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Lancaster"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bolingbroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jim-carrey",
+              "name": "Jim Carrey",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+              "categories": [
+                "actor",
+                "comedian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Newmarket",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "oda-nobunaga",
+              "name": "Oda Nobunaga",
+              "birthYear": 1534,
+              "deathYear": 1582,
+              "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+              "categories": [
+                "military_leader",
+                "daimyo",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shobata Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "king-henry-iv",
+              "name": "King Henry IV",
+              "birthYear": 1367,
+              "deathYear": 1413,
+              "description": "Henry IV, also known as Henry Bolingbroke, was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine.",
+              "categories": [
+                "monarch",
+                "king",
+                "Lancaster"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bolingbroke Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dambisa-moyo",
+          "jim-carrey",
+          "oda-nobunaga",
+          "king-henry-iv"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "sardar-vallabhbhai-patel",
+          "name": "Sardar Vallabhbhai Patel",
+          "birthYear": 1875,
+          "deathYear": 1950,
+          "description": "Vallabhbhai Patel, commonly known as Sardar Patel, was a Gandhian Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Nadiad",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "great-depression",
+          "name": "The Great Depression",
+          "startYear": 1929,
+          "endYear": 1939,
+          "description": "Severe worldwide economic downturn that began with the US stock market crash",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 54,
+        "ageOptions": [
+          54,
+          69,
+          81,
+          27
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "sardar-vallabhbhai-patel"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "puzzle_id": "2026-11-17",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "christopher-columbus",
+              "name": "Christopher Columbus",
+              "birthYear": 1451,
+              "deathYear": 1506,
+              "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Genoa, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+              "interestingFacts": [
+                "He never set foot on mainland North America and died believing he had reached Asia",
+                "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+              ]
+            },
+            {
+              "id": "tim-cook",
+              "name": "Tim Cook",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Timothy Donald Cook is an American business executive who has served as the chief executive officer (CEO) of Apple since 2011.",
+              "categories": [
+                "technology_executive",
+                "engineer",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mobile",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tim_Cook",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mahatma-gandhi",
+              "name": "Mahatma Gandhi",
+              "birthYear": 1869,
+              "deathYear": 1948,
+              "description": "Indian lawyer and anti-colonial nationalist who led India to independence through nonviolent resistance",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Porbandar, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+              "interestingFacts": [
+                "He walked approximately 79,000 km in his lifetime — equivalent to walking around the Earth twice",
+                "He was nominated for the Nobel Peace Prize five times but never received it"
+              ]
+            },
+            {
+              "id": "attila-the-hun",
+              "name": "Attila the Hun",
+              "birthYear": 406,
+              "deathYear": 453,
+              "description": "Ruler of the Hunnic Empire who was one of the most feared enemies of the Western and Eastern Roman Empires",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Pannonia (modern Hungary)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Attila",
+              "interestingFacts": [
+                "He was called the 'Scourge of God' by the Romans",
+                "He reportedly died of a nosebleed on his wedding night"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "christopher-nolan",
+              "name": "Christopher Nolan",
+              "birthYear": 1970,
+              "deathYear": null,
+              "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+              "categories": [
+                "film_director",
+                "screenwriter",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+              "interestingFacts": []
+            },
+            {
+              "id": "rabindranath-tagore",
+              "name": "Rabindranath Tagore",
+              "birthYear": 1861,
+              "deathYear": 1941,
+              "description": "Bengali polymath who became the first non-European to win the Nobel Prize in Literature",
+              "categories": [
+                "Writers",
+                "Musicians"
+              ],
+              "region": "India",
+              "difficulty": "medium",
+              "birthPlace": "Kolkata, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+              "interestingFacts": [
+                "He composed the national anthems of both India and Bangladesh",
+                "He renounced his knighthood after the Jallianwala Bagh massacre"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "r-l-stevenson",
+              "name": "R. L. Stevenson",
+              "birthYear": 1850,
+              "deathYear": 1894,
+              "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+              "categories": [
+                "writer",
+                "novelist",
+                "traveler",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+              "interestingFacts": []
+            },
+            {
+              "id": "muhammad-ali-jinnah",
+              "name": "Muhammad Ali Jinnah",
+              "birthYear": 1876,
+              "deathYear": 1948,
+              "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Karachi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "r-l-stevenson",
+            "name": "R. L. Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "christopher-columbus",
+          "tim-cook",
+          "mahatma-gandhi",
+          "attila-the-hun",
+          "christopher-nolan",
+          "rabindranath-tagore",
+          "r-l-stevenson",
+          "muhammad-ali-jinnah"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "muhammad-ali",
+            "name": "Muhammad Ali",
+            "birthYear": 1942,
+            "deathYear": 2016,
+            "description": "Muhammad Ali was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time.",
+            "categories": [
+              "boxer",
+              "athlete",
+              "activist",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Louisville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "buddha",
+            "name": "Siddhartha Gautama (Buddha)",
+            "birthYear": -563,
+            "deathYear": -483,
+            "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+            "categories": [
+              "Religious Leaders",
+              "Philosophers"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Lumbini, Nepal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+            "interestingFacts": [
+              "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+              "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+            ]
+          },
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          },
+          {
+            "id": "gwanggaeto-the-great",
+            "name": "Gwanggaeto the Great",
+            "birthYear": 374,
+            "deathYear": 413,
+            "description": "Gwanggaeto the Great was the nineteenth monarch of Goguryeo. His full posthumous name means \"Entombed in Gukgangsang, Broad Expander of Domain, Peacemaker, Supreme King\", sometimes abbreviated to",
+            "categories": [
+              "king",
+              "monarch",
+              "military_leader",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Gungnae",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "buddha",
+            "name": "Siddhartha Gautama (Buddha)",
+            "birthYear": -563,
+            "deathYear": -483,
+            "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+            "categories": [
+              "Religious Leaders",
+              "Philosophers"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Lumbini, Nepal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+            "interestingFacts": [
+              "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+              "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+            ]
+          },
+          {
+            "id": "gwanggaeto-the-great",
+            "name": "Gwanggaeto the Great",
+            "birthYear": 374,
+            "deathYear": 413,
+            "description": "Gwanggaeto the Great was the nineteenth monarch of Goguryeo. His full posthumous name means \"Entombed in Gukgangsang, Broad Expander of Domain, Peacemaker, Supreme King\", sometimes abbreviated to",
+            "categories": [
+              "king",
+              "monarch",
+              "military_leader",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Gungnae",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali",
+            "name": "Muhammad Ali",
+            "birthYear": 1942,
+            "deathYear": 2016,
+            "description": "Muhammad Ali was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time.",
+            "categories": [
+              "boxer",
+              "athlete",
+              "activist",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Louisville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "gwanggaeto-the-great",
+          "buddha",
+          "dorothy-vaughan",
+          "muhammad-ali"
+        ]
+      },
+      "correctAnswer": [
+        "buddha",
+        "gwanggaeto-the-great",
+        "dorothy-vaughan",
+        "muhammad-ali"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "amelia-earhart",
+          "name": "Amelia Earhart",
+          "birthYear": 1897,
+          "deathYear": 1937,
+          "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Americas",
+          "difficulty": "easy",
+          "birthPlace": "Atchison, Kansas, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+          "interestingFacts": [
+            "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+            "She set numerous aviation records before her disappearance at age 39"
+          ]
+        },
+        "options": [
+          {
+            "id": "meryl-streep",
+            "name": "Meryl Streep",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+            "categories": [
+              "actress"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Summit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          },
+          {
+            "id": "tipu-sultan",
+            "name": "Tipu Sultan",
+            "birthYear": 1751,
+            "deathYear": 1799,
+            "description": "Tipu Sultan, commonly referred to as Sher-e-Mysore, was the Sultan of Mysore from 1782 until his death in 1799. He was a pioneer of rocket artillery.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "military_leader",
+              "Mysore"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Devanahalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tipu_Sultan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "freya-stark",
+              "name": "Freya Stark",
+              "birthYear": 1893,
+              "deathYear": 1993,
+              "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+              "categories": [
+                "explorer",
+                "traveler",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 40
+          },
+          {
+            "person": {
+              "id": "meryl-streep",
+              "name": "Meryl Streep",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+              "categories": [
+                "actress"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Summit",
+              "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "tipu-sultan",
+              "name": "Tipu Sultan",
+              "birthYear": 1751,
+              "deathYear": 1799,
+              "description": "Tipu Sultan, commonly referred to as Sher-e-Mysore, was the Sultan of Mysore from 1782 until his death in 1799. He was a pioneer of rocket artillery.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "military_leader",
+                "Mysore"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Devanahalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tipu_Sultan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "amelia-earhart",
+          "meryl-streep",
+          "freya-stark",
+          "tipu-sultan"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "walter-sisulu",
+            "name": "Walter_Sisulu",
+            "birthYear": 1912,
+            "deathYear": 2003,
+            "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Transkei",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+            "interestingFacts": []
+          },
+          {
+            "id": "mohammed-rafi",
+            "name": "Mohammed Rafi",
+            "birthYear": 1924,
+            "deathYear": 1980,
+            "description": "Mohammed Rafi was an Indian playback singer. He is considered to have been one of the greatest and most influential singers of the Indian subcontinent.",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kotla Sultan Singh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_Rafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "bismillah-khan",
+            "name": "Bismillah Khan",
+            "birthYear": 1916,
+            "deathYear": 2006,
+            "description": "Ustad Bismillah Khan, often referred to by the title Ustad, was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument.",
+            "categories": [
+              "musician",
+              "shehnai_player"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dumraon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandre-dumas",
+            "name": "Alexandre Dumas",
+            "birthYear": 1802,
+            "deathYear": 1870,
+            "description": "Alexandre Dumas, also known as Alexandre Dumas père, was a French novelist and playwright.",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Villers-Cotterêts",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandre_Dumas",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "walter-sisulu",
+            "name": "Walter_Sisulu",
+            "birthYear": 1912,
+            "deathYear": 2003,
+            "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Transkei",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+            "interestingFacts": []
+          },
+          {
+            "id": "bismillah-khan",
+            "name": "Bismillah Khan",
+            "birthYear": 1916,
+            "deathYear": 2006,
+            "description": "Ustad Bismillah Khan, often referred to by the title Ustad, was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument.",
+            "categories": [
+              "musician",
+              "shehnai_player"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dumraon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 4,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 4
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 8
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 12
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 110
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 114
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 122
+          }
+        ],
+        "usedPeopleIds": [
+          "walter-sisulu",
+          "mohammed-rafi",
+          "bismillah-khan",
+          "alexandre-dumas"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "vladimir-lenin",
+          "name": "Vladimir Lenin",
+          "birthYear": 1870,
+          "deathYear": 1924,
+          "description": "Vladimir Ilyich Ulyanov, better known as Vladimir Lenin, was a Russian revolutionary, politician, and political theorist.",
+          "categories": [
+            "politician",
+            "revolutionary",
+            "communism",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Ulyanovsk",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-1",
+          "name": "World War I",
+          "startYear": 1914,
+          "endYear": 1918,
+          "description": "Global conflict centered in Europe involving the Allied and Central Powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 44,
+        "ageOptions": [
+          44,
+          59,
+          22,
+          66
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "vladimir-lenin"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

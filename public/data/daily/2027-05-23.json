@@ -1,0 +1,745 @@
+{
+  "puzzle_id": "2027-05-23",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "herodotus",
+              "name": "Herodotus",
+              "birthYear": -484,
+              "deathYear": -425,
+              "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "expert",
+              "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+              "interestingFacts": [
+                "His Histories is the first great prose work in European literature",
+                "He traveled extensively from Egypt to Babylon to gather information for his histories"
+              ]
+            },
+            {
+              "id": "blaise-cendrars",
+              "name": "Blaise Cendrars",
+              "birthYear": 1887,
+              "deathYear": 1961,
+              "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+              "categories": [
+                "writer",
+                "poet",
+                "traveler",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "La Chaux-de-Fonds",
+              "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "henry-david-thoreau",
+              "name": "Henry David Thoreau",
+              "birthYear": 1817,
+              "deathYear": 1862,
+              "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+              "categories": [
+                "writer",
+                "philosopher",
+                "naturalist",
+                "transcendentalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Concord",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+              "interestingFacts": []
+            },
+            {
+              "id": "hypatia",
+              "name": "Hypatia",
+              "birthYear": 360,
+              "deathYear": 415,
+              "description": "Alexandrian mathematician, astronomer, and philosopher, one of the first notable women in mathematics",
+              "categories": [
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "expert",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hypatia",
+              "interestingFacts": [
+                "She was murdered by a Christian mob, possibly for her pagan philosophical views",
+                "She edited Ptolemy's Almagest and Euclid's Elements"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "p-t-usha",
+              "name": "P. T. Usha",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Pilavullakandi Thekkeparambil Usha is an Indian sports administrator, parliamentarian and retired track and field athlete.",
+              "categories": [
+                "athlete",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Payyoli",
+              "wikipedia": "https://en.wikipedia.org/wiki/P._T._Usha",
+              "interestingFacts": []
+            },
+            {
+              "id": "michelangelo",
+              "name": "Michelangelo",
+              "birthYear": 1475,
+              "deathYear": 1564,
+              "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Caprese, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+              "interestingFacts": [
+                "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+                "He wrote a poem complaining about the neck pain from painting the ceiling"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "nelson-mandela",
+              "name": "Nelson Mandela",
+              "birthYear": 1918,
+              "deathYear": 2013,
+              "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+              "categories": [
+                "Political Leaders",
+                "Rulers"
+              ],
+              "region": "Africa",
+              "difficulty": "easy",
+              "birthPlace": "Mvezo, South Africa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+              "interestingFacts": [
+                "He spent 27 years in prison before becoming South Africa's first Black president",
+                "He was originally sentenced to life imprisonment on charges of sabotage"
+              ]
+            },
+            {
+              "id": "lady-gaga",
+              "name": "Lady Gaga",
+              "birthYear": 1986,
+              "deathYear": null,
+              "description": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lenox Hill Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lady_Gaga",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          },
+          {
+            "id": "lady-gaga",
+            "name": "Lady Gaga",
+            "birthYear": 1986,
+            "deathYear": null,
+            "description": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lenox Hill Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lady_Gaga",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "herodotus",
+          "blaise-cendrars",
+          "henry-david-thoreau",
+          "hypatia",
+          "p-t-usha",
+          "michelangelo",
+          "nelson-mandela",
+          "lady-gaga"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "donatello",
+            "name": "Donatello",
+            "birthYear": 1386,
+            "deathYear": 1466,
+            "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+            "categories": [
+              "sculptor",
+              "artist",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "empress-eugenie",
+            "name": "Empress Eugénie",
+            "birthYear": 1826,
+            "deathYear": 1920,
+            "description": "Eugénie de Montijo was the Empress of the French from her marriage to Napoleon III on 30 January 1853 until he was overthrown on 4 September 1870.",
+            "categories": [
+              "empress",
+              "royal",
+              "French_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Granada",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eugénie_de_Montijo",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "donatello",
+          "name": "Donatello",
+          "birthYear": 1386,
+          "deathYear": 1466,
+          "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+          "categories": [
+            "sculptor",
+            "artist",
+            "renaissance"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Florence",
+          "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "empress-eugenie",
+            "name": "Empress Eugénie",
+            "birthYear": 1826,
+            "deathYear": 1920,
+            "description": "Eugénie de Montijo was the Empress of the French from her marriage to Napoleon III on 30 January 1853 until he was overthrown on 4 September 1870.",
+            "categories": [
+              "empress",
+              "royal",
+              "French_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Granada",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eugénie_de_Montijo",
+            "interestingFacts": []
+          },
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1825,
+        "usedPeopleIds": [
+          "donatello",
+          "mary-seacole",
+          "menelik-ii",
+          "empress-eugenie"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "indira-gandhi",
+          "name": "Indira Gandhi",
+          "birthYear": 1917,
+          "deathYear": 1984,
+          "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+          "categories": [
+            "politician",
+            "prime_minister"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Prayagraj",
+          "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bahadur-shah-zafar",
+            "name": "Bahadur Shah Zafar",
+            "birthYear": 1775,
+            "deathYear": 1862,
+            "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "poet",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-faisal-of-saudi-arabia",
+              "name": "King Faisal of Saudi Arabia",
+              "birthYear": 1906,
+              "deathYear": 1975,
+              "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Saudi_Arabia"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Riyadh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "bahadur-shah-zafar",
+              "name": "Bahadur Shah Zafar",
+              "birthYear": 1775,
+              "deathYear": 1862,
+              "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "poet",
+                "Mughal_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Delhi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "richard-iii",
+              "name": "Richard III",
+              "birthYear": 1452,
+              "deathYear": 1485,
+              "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Fotheringhay Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "indira-gandhi",
+          "bahadur-shah-zafar",
+          "richard-iii",
+          "king-faisal-of-saudi-arabia"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          },
+          {
+            "id": "aurangzeb",
+            "name": "Aurangzeb",
+            "birthYear": 1618,
+            "deathYear": 1707,
+            "description": "Alamgir I, commonly known by the title Aurangzeb, was the sixth Mughal emperor, reigning from 1658 until his death in 1707.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dahod",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aurangzeb",
+            "interestingFacts": []
+          },
+          {
+            "id": "hayao-miyazaki",
+            "name": "Hayao Miyazaki",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+            "categories": [
+              "film_director",
+              "animator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bunkyō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-scorsese",
+            "name": "Martin Scorsese",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Martin Charles Scorsese is an American filmmaker. One of the major figures of the New Hollywood era, he is widely considered one of the greatest and most influential directors in the history of",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Scorsese",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "hayao-miyazaki",
+            "name": "Hayao Miyazaki",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+            "categories": [
+              "film_director",
+              "animator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bunkyō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-scorsese",
+            "name": "Martin Scorsese",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Martin Charles Scorsese is an American filmmaker. One of the major figures of the New Hollywood era, he is widely considered one of the greatest and most influential directors in the history of",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Scorsese",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 1,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 25
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 26
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 323
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 324
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 349
+          }
+        ],
+        "usedPeopleIds": [
+          "nicole-kidman",
+          "aurangzeb",
+          "hayao-miyazaki",
+          "martin-scorsese"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "alexander-graham-bell",
+          "name": "Alexander Graham Bell",
+          "birthYear": 1847,
+          "deathYear": 1922,
+          "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+          "categories": [
+            "inventor",
+            "scientist",
+            "engineer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Edinburgh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-1",
+          "name": "World War I",
+          "startYear": 1914,
+          "endYear": 1918,
+          "description": "Global conflict centered in Europe involving the Allied and Central Powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 67,
+        "ageOptions": [
+          101,
+          82,
+          67,
+          33
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "alexander-graham-bell"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

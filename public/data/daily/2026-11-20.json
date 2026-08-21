@@ -1,0 +1,837 @@
+{
+  "puzzle_id": "2026-11-20",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "tulsidas",
+            "name": "Tulsidas",
+            "birthYear": 1511,
+            "deathYear": 1623,
+            "description": "Rambola Dubey, popularly known as Goswami Tulsīdās, was a Vaishnava (Ramanandi) Hindu saint, devotee (भक्त) and poet, renowned for his devotion to the deity Rama.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rajapur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tulsidas",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "galileo-galilei",
+            "name": "Galileo Galilei",
+            "birthYear": 1564,
+            "deathYear": 1642,
+            "description": "Italian astronomer and physicist, called the father of modern observational astronomy",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Pisa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+            "interestingFacts": [
+              "He was placed under house arrest for supporting the heliocentric model of the solar system",
+              "He discovered four of Jupiter's moons, now called the Galilean moons"
+            ]
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "tulsidas",
+            "name": "Tulsidas",
+            "birthYear": 1511,
+            "deathYear": 1623,
+            "description": "Rambola Dubey, popularly known as Goswami Tulsīdās, was a Vaishnava (Ramanandi) Hindu saint, devotee (भक्त) and poet, renowned for his devotion to the deity Rama.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rajapur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tulsidas",
+            "interestingFacts": []
+          },
+          {
+            "id": "galileo-galilei",
+            "name": "Galileo Galilei",
+            "birthYear": 1564,
+            "deathYear": 1642,
+            "description": "Italian astronomer and physicist, called the father of modern observational astronomy",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Pisa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+            "interestingFacts": [
+              "He was placed under house arrest for supporting the heliocentric model of the solar system",
+              "He discovered four of Jupiter's moons, now called the Galilean moons"
+            ]
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tulsidas",
+          "ella-maillart",
+          "galileo-galilei",
+          "pablo-neruda"
+        ]
+      },
+      "correctAnswer": [
+        "tulsidas",
+        "galileo-galilei",
+        "ella-maillart",
+        "pablo-neruda"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "jimmy-carter",
+              "name": "Jimmy Carter",
+              "birthYear": 1924,
+              "deathYear": 2024,
+              "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+              "categories": [
+                "president",
+                "politician",
+                "humanitarian",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lillian G. Carter Nursing Center",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+              "interestingFacts": []
+            },
+            {
+              "id": "benjamin-harrison",
+              "name": "Benjamin Harrison",
+              "birthYear": 1833,
+              "deathYear": 1901,
+              "description": "Benjamin Harrison was the 23rd president of the United States, serving from 1889 to 1893. He was a member of the Harrison family of Virginia—a grandson of the ninth president, William Henry Harrison,",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "North Bend",
+              "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Harrison",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "stanley-kubrick",
+              "name": "Stanley Kubrick",
+              "birthYear": 1928,
+              "deathYear": 1999,
+              "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+              "categories": [
+                "film_director",
+                "screenwriter",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "The Bronx",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+              "interestingFacts": []
+            },
+            {
+              "id": "yoko-ono",
+              "name": "Yoko Ono",
+              "birthYear": 1933,
+              "deathYear": null,
+              "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+              "categories": [
+                "artist",
+                "musician",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "claude-monet",
+              "name": "Claude Monet",
+              "birthYear": 1840,
+              "deathYear": 1926,
+              "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+              "categories": [
+                "painter",
+                "artist",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+              "interestingFacts": []
+            },
+            {
+              "id": "sean-connery",
+              "name": "Sean Connery",
+              "birthYear": 1930,
+              "deathYear": 2020,
+              "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fountainbridge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "pachacuti",
+              "name": "Pachacuti",
+              "birthYear": 1418,
+              "deathYear": 1471,
+              "description": "Inca emperor who transformed the Kingdom of Cusco into the vast Inca Empire",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Americas",
+              "difficulty": "expert",
+              "birthPlace": "Cusco, Peru",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pachacuti",
+              "interestingFacts": [
+                "He is believed to have built Machu Picchu as a royal estate",
+                "He reorganized the empire into the Tawantinsuyu, the 'four regions'"
+              ]
+            },
+            {
+              "id": "julius-malema",
+              "name": "Julius_Malema",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Julius Sello Malema is a South African politician. He is the founder and leader of the Economic Freedom Fighters (EFF), a communist and black nationalist political party since 2013.",
+              "categories": [
+                "politician",
+                "activist",
+                "South_African_politics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Seshego",
+              "wikipedia": "https://en.wikipedia.org/wiki/Julius_Malema",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "stanley-kubrick",
+            "name": "Stanley Kubrick",
+            "birthYear": 1928,
+            "deathYear": 1999,
+            "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "The Bronx",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+            "interestingFacts": []
+          },
+          {
+            "id": "yoko-ono",
+            "name": "Yoko Ono",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+            "categories": [
+              "artist",
+              "musician",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jimmy-carter",
+          "benjamin-harrison",
+          "stanley-kubrick",
+          "yoko-ono",
+          "claude-monet",
+          "sean-connery",
+          "pachacuti",
+          "julius-malema"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "emmanuelle-charpentier",
+          "name": "Emmanuelle Charpentier",
+          "birthYear": 1968,
+          "deathYear": null,
+          "description": "Emmanuelle Marie Charpentier is a French professor and researcher in microbiology, genetics, and biochemistry.",
+          "categories": [
+            "microbiologist",
+            "geneticist",
+            "CRISPR",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Juvisy-sur-Orge",
+          "wikipedia": "https://en.wikipedia.org/wiki/Emmanuelle_Charpentier",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "henry-morton-stanley",
+            "name": "Henry Morton Stanley",
+            "birthYear": 1841,
+            "deathYear": 1904,
+            "description": "Sir Henry Morton Stanley was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and",
+            "categories": [
+              "explorer",
+              "journalist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Denbigh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+            "interestingFacts": []
+          },
+          {
+            "id": "eddie-murphy",
+            "name": "Eddie Murphy",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Edward Regan Murphy is an American comedian, actor, and singer. He is widely recognized as one of the most influential Black artists in the entertainment industry, and one of the greatest comedians",
+            "categories": [
+              "comedian",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eddie_Murphy",
+            "interestingFacts": []
+          },
+          {
+            "id": "hannibal",
+            "name": "Hannibal",
+            "birthYear": -246,
+            "deathYear": -182,
+            "description": "Hannibal was a Carthaginian general and statesman who commanded the forces of Carthage in their battle against the Roman Republic during the Second Punic War.",
+            "categories": [
+              "military_leader",
+              "Carthage",
+              "ancient_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Carthage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "eddie-murphy",
+              "name": "Eddie Murphy",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Edward Regan Murphy is an American comedian, actor, and singer. He is widely recognized as one of the most influential Black artists in the entertainment industry, and one of the greatest comedians",
+              "categories": [
+                "comedian",
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brooklyn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eddie_Murphy",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "henry-morton-stanley",
+              "name": "Henry Morton Stanley",
+              "birthYear": 1841,
+              "deathYear": 1904,
+              "description": "Sir Henry Morton Stanley was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and",
+              "categories": [
+                "explorer",
+                "journalist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Denbigh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "hannibal",
+              "name": "Hannibal",
+              "birthYear": -246,
+              "deathYear": -182,
+              "description": "Hannibal was a Carthaginian general and statesman who commanded the forces of Carthage in their battle against the Roman Republic during the Second Punic War.",
+              "categories": [
+                "military_leader",
+                "Carthage",
+                "ancient_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Carthage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "emmanuelle-charpentier",
+          "henry-morton-stanley",
+          "eddie-murphy",
+          "hannibal"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "harriet-beecher-stowe",
+          "name": "Harriet Beecher Stowe",
+          "birthYear": 1811,
+          "deathYear": 1896,
+          "description": "American author whose novel Uncle Tom's Cabin energized the abolitionist movement before the Civil War",
+          "categories": [
+            "Writers"
+          ],
+          "region": "Americas",
+          "difficulty": "medium",
+          "birthPlace": "Litchfield, Connecticut, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Beecher_Stowe",
+          "interestingFacts": [
+            "Abraham Lincoln reportedly greeted her by saying 'So you are the little woman who wrote the book that started this great war'",
+            "Uncle Tom's Cabin was the best-selling novel of the 19th century after the Bible"
+          ]
+        },
+        "options": [
+          {
+            "id": "b-r-ambedkar",
+            "name": "B. R. Ambedkar",
+            "birthYear": 1891,
+            "deathYear": 1956,
+            "description": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "lawyer",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dr. Ambedkar Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "gregor-mendel",
+            "name": "Gregor Mendel",
+            "birthYear": 1822,
+            "deathYear": 1884,
+            "description": "Gregor Johann Mendel was an Austrian biologist, meteorologist, mathematician, Augustinian friar and abbot of St. Thomas' Abbey in Brno (Brünn), Margraviate of Moravia.",
+            "categories": [
+              "geneticist",
+              "biologist",
+              "genetics"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hynčice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jules-verne",
+              "name": "Jules Verne",
+              "birthYear": 1828,
+              "deathYear": 1905,
+              "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+              "categories": [
+                "writer",
+                "novelist",
+                "science_fiction"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nantes",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 68
+          },
+          {
+            "person": {
+              "id": "gregor-mendel",
+              "name": "Gregor Mendel",
+              "birthYear": 1822,
+              "deathYear": 1884,
+              "description": "Gregor Johann Mendel was an Austrian biologist, meteorologist, mathematician, Augustinian friar and abbot of St. Thomas' Abbey in Brno (Brünn), Margraviate of Moravia.",
+              "categories": [
+                "geneticist",
+                "biologist",
+                "genetics"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hynčice",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 62
+          },
+          {
+            "person": {
+              "id": "b-r-ambedkar",
+              "name": "B. R. Ambedkar",
+              "birthYear": 1891,
+              "deathYear": 1956,
+              "description": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent",
+              "categories": [
+                "politician",
+                "social_reformer",
+                "lawyer",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dr. Ambedkar Nagar",
+              "wikipedia": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 5
+          }
+        ],
+        "usedPeopleIds": [
+          "harriet-beecher-stowe",
+          "b-r-ambedkar",
+          "gregor-mendel",
+          "jules-verne"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "abdul-qadeer-khan",
+            "name": "Abdul Qadeer Khan",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Abdul Qadeer Khan was a Pakistani nuclear physicist and metallurgical engineer. He is colloquially known as the \"father of Pakistan's atomic weapons program\".",
+            "categories": [
+              "scientist",
+              "nuclear_engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bhopal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "mustafa-ii",
+            "name": "Mustafa II",
+            "birthYear": 1664,
+            "deathYear": 1703,
+            "description": "Mustafa II was the ruling sultan of the Ottoman Empire from 1695 to 1703.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edirne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "antonio-vivaldi",
+            "name": "Antonio Vivaldi",
+            "birthYear": 1678,
+            "deathYear": 1741,
+            "description": "Antonio Lucio Vivaldi was an Italian composer, virtuoso violinist and impresario of Baroque music. Regarded as one of the greatest Baroque composers, Vivaldi's influence during his lifetime was",
+            "categories": [
+              "composer",
+              "violinist",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Venice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+            "interestingFacts": []
+          },
+          {
+            "id": "christopher-columbus",
+            "name": "Christopher Columbus",
+            "birthYear": 1451,
+            "deathYear": 1506,
+            "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Genoa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+            "interestingFacts": [
+              "He never set foot on mainland North America and died believing he had reached Asia",
+              "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "christopher-columbus",
+            "name": "Christopher Columbus",
+            "birthYear": 1451,
+            "deathYear": 1506,
+            "description": "Genoese navigator who completed four voyages across the Atlantic Ocean for Spain",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Genoa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+            "interestingFacts": [
+              "He never set foot on mainland North America and died believing he had reached Asia",
+              "He made four voyages to the Americas but was eventually arrested and returned to Spain in chains"
+            ]
+          },
+          {
+            "id": "mustafa-ii",
+            "name": "Mustafa II",
+            "birthYear": 1664,
+            "deathYear": 1703,
+            "description": "Mustafa II was the ruling sultan of the Ottoman Empire from 1695 to 1703.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edirne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "antonio-vivaldi",
+            "name": "Antonio Vivaldi",
+            "birthYear": 1678,
+            "deathYear": 1741,
+            "description": "Antonio Lucio Vivaldi was an Italian composer, virtuoso violinist and impresario of Baroque music. Regarded as one of the greatest Baroque composers, Vivaldi's influence during his lifetime was",
+            "categories": [
+              "composer",
+              "violinist",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Venice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-qadeer-khan",
+            "name": "Abdul Qadeer Khan",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Abdul Qadeer Khan was a Pakistani nuclear physicist and metallurgical engineer. He is colloquially known as the \"father of Pakistan's atomic weapons program\".",
+            "categories": [
+              "scientist",
+              "nuclear_engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bhopal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "antonio-vivaldi",
+          "mustafa-ii",
+          "christopher-columbus",
+          "abdul-qadeer-khan"
+        ]
+      },
+      "correctAnswer": [
+        "christopher-columbus",
+        "mustafa-ii",
+        "antonio-vivaldi",
+        "abdul-qadeer-khan"
+      ]
+    }
+  ]
+}

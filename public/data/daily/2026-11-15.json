@@ -1,0 +1,731 @@
+{
+  "puzzle_id": "2026-11-15",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "f-scott-fitzgerald",
+            "name": "F. Scott Fitzgerald",
+            "birthYear": 1896,
+            "deathYear": 1940,
+            "description": "Francis Scott Key Fitzgerald, widely known as F. Scott Fitzgerald or simply Scott Fitzgerald, was an American novelist, essayist, and short story writer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint Paul",
+            "wikipedia": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+            "interestingFacts": []
+          },
+          {
+            "id": "anton-chekhov",
+            "name": "Anton Chekhov",
+            "birthYear": 1860,
+            "deathYear": 1904,
+            "description": "Anton Pavlovich Chekhov was a Russian playwright and short story writer. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best",
+            "categories": [
+              "writer",
+              "playwright",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Taganrog",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anton_Chekhov",
+            "interestingFacts": []
+          },
+          {
+            "id": "geoffrey-chaucer",
+            "name": "Geoffrey Chaucer",
+            "birthYear": 1343,
+            "deathYear": 1400,
+            "description": "Geoffrey Chaucer was an English poet, writer and civil servant best known for The Canterbury Tales. He has been called the 'father of English literature', or alternatively, the 'father of English",
+            "categories": [
+              "poet",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-kingsley",
+            "name": "Mary Kingsley",
+            "birthYear": 1862,
+            "deathYear": 1900,
+            "description": "Mary Henrietta Kingsley was an English explorer, travel writer, and ethnographic observer known for her journeys through West Africa and for her influential writings on African societies and colonial",
+            "categories": [
+              "explorer",
+              "writer",
+              "anthropologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Islington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kingsley",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "geoffrey-chaucer",
+          "name": "Geoffrey Chaucer",
+          "birthYear": 1343,
+          "deathYear": 1400,
+          "description": "Geoffrey Chaucer was an English poet, writer and civil servant best known for The Canterbury Tales. He has been called the 'father of English literature', or alternatively, the 'father of English",
+          "categories": [
+            "poet",
+            "author"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "anton-chekhov",
+            "name": "Anton Chekhov",
+            "birthYear": 1860,
+            "deathYear": 1904,
+            "description": "Anton Pavlovich Chekhov was a Russian playwright and short story writer. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best",
+            "categories": [
+              "writer",
+              "playwright",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Taganrog",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anton_Chekhov",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-kingsley",
+            "name": "Mary Kingsley",
+            "birthYear": 1862,
+            "deathYear": 1900,
+            "description": "Mary Henrietta Kingsley was an English explorer, travel writer, and ethnographic observer known for her journeys through West Africa and for her influential writings on African societies and colonial",
+            "categories": [
+              "explorer",
+              "writer",
+              "anthropologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Islington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kingsley",
+            "interestingFacts": []
+          },
+          {
+            "id": "f-scott-fitzgerald",
+            "name": "F. Scott Fitzgerald",
+            "birthYear": 1896,
+            "deathYear": 1940,
+            "description": "Francis Scott Key Fitzgerald, widely known as F. Scott Fitzgerald or simply Scott Fitzgerald, was an American novelist, essayist, and short story writer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint Paul",
+            "wikipedia": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1873,
+        "usedPeopleIds": [
+          "f-scott-fitzgerald",
+          "anton-chekhov",
+          "geoffrey-chaucer",
+          "mary-kingsley"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "mother-teresa",
+              "name": "Mother Teresa",
+              "birthYear": 1910,
+              "deathYear": 1997,
+              "description": "Anjezë Gonxhe Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa of Calcutta, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
+              "categories": [
+                "humanitarian",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Skopje",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mother_Teresa",
+              "interestingFacts": []
+            },
+            {
+              "id": "david-beckham",
+              "name": "David Beckham",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+              "categories": [
+                "footballer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "horatio-herbert-kitchener",
+              "name": "Horatio Herbert Kitchener",
+              "birthYear": 1850,
+              "deathYear": 1916,
+              "description": "Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener was a British Army officer and colonial administrator.",
+              "categories": [
+                "military_officer",
+                "field_marshal",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ballylongford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Kitchener,_1st_Earl_Kitchener",
+              "interestingFacts": []
+            },
+            {
+              "id": "kapil-dev",
+              "name": "Kapil Dev",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Kapildev Ramlal Nikhanj is an Indian former cricket team captain. Regarded as one of the greatest all-rounders in the history of cricket, he was a fast-medium bowler and a hard-hitting middle-order",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chandigarh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kapil_Dev",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mahatma-gandhi",
+              "name": "Mahatma Gandhi",
+              "birthYear": 1869,
+              "deathYear": 1948,
+              "description": "Indian lawyer and anti-colonial nationalist who led India to independence through nonviolent resistance",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Porbandar, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+              "interestingFacts": [
+                "He walked approximately 79,000 km in his lifetime — equivalent to walking around the Earth twice",
+                "He was nominated for the Nobel Peace Prize five times but never received it"
+              ]
+            },
+            {
+              "id": "sadio-mane",
+              "name": "Sadio_Mané",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Sadio Mané is a Senegalese professional footballer who plays as a left winger for Saudi Pro League club Al-Nassr.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Senegal"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bambali",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sadio_Mané",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "shinya-yamanaka",
+              "name": "Shinya Yamanaka",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+              "categories": [
+                "stem_cell_researcher",
+                "scientist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hiraoka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+              "interestingFacts": []
+            },
+            {
+              "id": "emmeline-pankhurst",
+              "name": "Emmeline Pankhurst",
+              "birthYear": 1858,
+              "deathYear": 1928,
+              "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+              "categories": [
+                "activist",
+                "suffragette"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "mother-teresa",
+            "name": "Mother Teresa",
+            "birthYear": 1910,
+            "deathYear": 1997,
+            "description": "Anjezë Gonxhe Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa of Calcutta, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
+            "categories": [
+              "humanitarian",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skopje",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mother_Teresa",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-beckham",
+            "name": "David Beckham",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mother-teresa",
+          "david-beckham",
+          "horatio-herbert-kitchener",
+          "kapil-dev",
+          "mahatma-gandhi",
+          "sadio-mane",
+          "shinya-yamanaka",
+          "emmeline-pankhurst"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "aung-san-suu-kyi",
+          "name": "Aung San Suu Kyi",
+          "birthYear": 1945,
+          "deathYear": null,
+          "description": "Aung San Suu Kyi is a Burmese politician, diplomat and author who served as State Counsellor of Myanmar and Union Minister of Foreign Affairs from 2016 to 2021.",
+          "categories": [
+            "politician",
+            "activist",
+            "democracy_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Yangon",
+          "wikipedia": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "osman-i",
+            "name": "Osman I",
+            "birthYear": 1258,
+            "deathYear": 1326,
+            "description": "Osman I or Osman Ghazi was the eponymous founder of the Ottoman Empire. While initially a small Turkoman principality during Osman's lifetime, his beylik transformed into a vast empire in the",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire",
+              "founder"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Söğüt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Osman_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-charles",
+            "name": "Ray Charles",
+            "birthYear": 1930,
+            "deathYear": 2004,
+            "description": "Ray Charles Robinson was an American singer, songwriter, and pianist. He is regarded as one of the most influential musicians of the 20th century and was often referred to by contemporaries as \"The",
+            "categories": [
+              "singer",
+              "pianist",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Charles",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-vi",
+            "name": "George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ray-charles",
+              "name": "Ray Charles",
+              "birthYear": 1930,
+              "deathYear": 2004,
+              "description": "Ray Charles Robinson was an American singer, songwriter, and pianist. He is regarded as one of the most influential musicians of the 20th century and was often referred to by contemporaries as \"The",
+              "categories": [
+                "singer",
+                "pianist",
+                "songwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Albany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ray_Charles",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 59
+          },
+          {
+            "person": {
+              "id": "george-vi",
+              "name": "George VI",
+              "birthYear": 1895,
+              "deathYear": 1952,
+              "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "York Cottage",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 7
+          },
+          {
+            "person": {
+              "id": "osman-i",
+              "name": "Osman I",
+              "birthYear": 1258,
+              "deathYear": 1326,
+              "description": "Osman I or Osman Ghazi was the eponymous founder of the Ottoman Empire. While initially a small Turkoman principality during Osman's lifetime, his beylik transformed into a vast empire in the",
+              "categories": [
+                "sultan",
+                "monarch",
+                "Ottoman_Empire",
+                "founder"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Söğüt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Osman_I",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "aung-san-suu-kyi",
+          "osman-i",
+          "ray-charles",
+          "george-vi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "david-livingstone",
+            "name": "David Livingstone",
+            "birthYear": 1813,
+            "deathYear": 1873,
+            "description": " David Livingstone was a Scottish doctor, Congregationalist, pioneer Christian missionary with the London Missionary Society, and an explorer in Africa.",
+            "categories": [
+              "explorer",
+              "missionary"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Blantyre",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Livingstone",
+            "interestingFacts": []
+          },
+          {
+            "id": "saint-augustine",
+            "name": "Saint Augustine",
+            "birthYear": 354,
+            "deathYear": 430,
+            "description": "Augustine of Hippo, also well-known as St. Augustine, or Saint Augustine, was a Christian theologian and philosopher from Thagaste, Numidia Cirtensis and the Bishop of Hippo Regius.",
+            "categories": [
+              "theologian",
+              "philosopher",
+              "Christianity"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Thagaste",
+            "wikipedia": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-salman-of-saudi-arabia",
+            "name": "King Salman of Saudi Arabia",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "Salman bin Abdulaziz Al Saud is King of Saudi Arabia, having reigned since 2015. He is a son of King Abdulaziz, the founder of Saudi Arabia, and a member of the House of Saud.\nSalman is the",
+            "categories": [
+              "king",
+              "monarch",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "toni-morrison",
+            "name": "Toni Morrison",
+            "birthYear": 1931,
+            "deathYear": 2019,
+            "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+            "categories": [
+              "writer",
+              "novelist",
+              "editor",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lorain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "king-salman-of-saudi-arabia",
+            "name": "King Salman of Saudi Arabia",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "Salman bin Abdulaziz Al Saud is King of Saudi Arabia, having reigned since 2015. He is a son of King Abdulaziz, the founder of Saudi Arabia, and a member of the House of Saud.\nSalman is the",
+            "categories": [
+              "king",
+              "monarch",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "toni-morrison",
+            "name": "Toni Morrison",
+            "birthYear": 1931,
+            "deathYear": 2019,
+            "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+            "categories": [
+              "writer",
+              "novelist",
+              "editor",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lorain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 4,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 4
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 118
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 122
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 1459
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 1577
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 1581
+          }
+        ],
+        "usedPeopleIds": [
+          "david-livingstone",
+          "saint-augustine",
+          "king-salman-of-saudi-arabia",
+          "toni-morrison"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "copernicus",
+          "name": "Nicolaus Copernicus",
+          "birthYear": 1473,
+          "deathYear": 1543,
+          "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+          "categories": [
+            "Scientists"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "medium",
+          "birthPlace": "Toruń, Poland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+          "interestingFacts": [
+            "He delayed publishing his theory for decades, and it was published just before his death",
+            "He was also a physician, mathematician, and canon of the Catholic Church"
+          ]
+        },
+        "event": {
+          "id": "age-of-exploration",
+          "name": "Age of Exploration",
+          "startYear": 1492,
+          "endYear": 1600,
+          "description": "European exploration and colonization of the Americas, Africa, and Asia",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 19,
+        "ageOptions": [
+          9,
+          29,
+          19,
+          34
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "copernicus"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

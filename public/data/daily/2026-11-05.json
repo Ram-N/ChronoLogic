@@ -1,0 +1,760 @@
+{
+  "puzzle_id": "2026-11-05",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "azim-premji",
+            "name": "Azim Premji",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+            "categories": [
+              "businessperson",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+            "interestingFacts": []
+          },
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "raj-kapoor",
+            "name": "Raj Kapoor",
+            "birthYear": 1924,
+            "deathYear": 1988,
+            "description": "Ranbir Raj Kapoor, popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peshawar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+            "interestingFacts": []
+          },
+          {
+            "id": "jennifer-doudna",
+            "name": "Jennifer Doudna",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+            "categories": [
+              "biochemist",
+              "geneticist",
+              "CRISPR",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "tomiris",
+          "name": "Tomyris",
+          "birthYear": -570,
+          "deathYear": -520,
+          "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "Central Asia",
+          "difficulty": "expert",
+          "birthPlace": "Central Asia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+          "interestingFacts": [
+            "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+            "She is one of the earliest known female military leaders in history"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "raj-kapoor",
+            "name": "Raj Kapoor",
+            "birthYear": 1924,
+            "deathYear": 1988,
+            "description": "Ranbir Raj Kapoor, popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peshawar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+            "interestingFacts": []
+          },
+          {
+            "id": "azim-premji",
+            "name": "Azim Premji",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+            "categories": [
+              "businessperson",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+            "interestingFacts": []
+          },
+          {
+            "id": "jennifer-doudna",
+            "name": "Jennifer Doudna",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+            "categories": [
+              "biochemist",
+              "geneticist",
+              "CRISPR",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1944,
+        "usedPeopleIds": [
+          "azim-premji",
+          "tomiris",
+          "raj-kapoor",
+          "jennifer-doudna"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "king-louis-ix",
+              "name": "King Louis IX",
+              "birthYear": 1214,
+              "deathYear": 1270,
+              "description": "Louis IX, also known as Saint Louis, was King of France from 1226 until his death in 1270. He is widely recognized as the most distinguished of the Direct Capetians, is the sole king of France to be",
+              "categories": [
+                "monarch",
+                "king",
+                "saint",
+                "crusader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Poissy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_IX_of_France",
+              "interestingFacts": []
+            },
+            {
+              "id": "maria-montessori",
+              "name": "Maria Montessori",
+              "birthYear": 1870,
+              "deathYear": 1952,
+              "description": "Maria Tecla Artemisia Montessori was an Italian physician and educator best known for her philosophy of education and her writing on scientific pedagogy.",
+              "categories": [
+                "educator",
+                "physician",
+                "education_reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chiaravalle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maria_Montessori",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "elton-john",
+              "name": "Elton John",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Sir Elton Hercules John is a British singer, composer and pianist. An influential figure in popular culture, he is known for his flamboyant fashion, showmanship and songwriting partnership with the",
+              "categories": [
+                "singer",
+                "pianist",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pinner",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
+              "interestingFacts": []
+            },
+            {
+              "id": "benito-mussolini",
+              "name": "Benito Mussolini",
+              "birthYear": 1883,
+              "deathYear": 1945,
+              "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+              "categories": [
+                "politician",
+                "dictator",
+                "fascism",
+                "Italian_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Predappio",
+              "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "michael-jordan",
+              "name": "Michael Jordan",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+              "categories": [
+                "basketball_player",
+                "athlete",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brooklyn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+              "interestingFacts": []
+            },
+            {
+              "id": "adele",
+              "name": "Adele",
+              "birthYear": 1988,
+              "deathYear": null,
+              "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+              "categories": [
+                "singer",
+                "songwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tottenham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "demis-hassabis",
+              "name": "Demis Hassabis",
+              "birthYear": 1976,
+              "deathYear": null,
+              "description": "Sir Demis Hassabis is a British artificial intelligence (AI) researcher and entrepreneur. He is the chairman and co-founder of Google DeepMind and the chief scientist of Alphabet, as well as the",
+              "categories": [
+                "computer_scientist",
+                "artificial_intelligence",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+              "interestingFacts": []
+            },
+            {
+              "id": "amrita-sher-gil",
+              "name": "Amrita Sher-Gil",
+              "birthYear": 1913,
+              "deathYear": 1941,
+              "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+              "categories": [
+                "artist",
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Budapest",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "michael-jordan",
+            "name": "Michael Jordan",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+            "interestingFacts": []
+          },
+          {
+            "id": "adele",
+            "name": "Adele",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tottenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-louis-ix",
+          "maria-montessori",
+          "elton-john",
+          "benito-mussolini",
+          "michael-jordan",
+          "adele",
+          "demis-hassabis",
+          "amrita-sher-gil"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 5,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 5
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 45
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 48
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 50
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 53
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 98
+          }
+        ],
+        "usedPeopleIds": [
+          "abdul-hamid-ii",
+          "king-george-vi",
+          "khan-abdul-ghaffar-khan",
+          "queen-margrethe-ii"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ronald-reagan",
+          "name": "Ronald Reagan",
+          "birthYear": 1911,
+          "deathYear": 2004,
+          "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+          "categories": [
+            "president",
+            "politician",
+            "actor",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Birthplace of Ronald Reagan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "rembrandt",
+            "name": "Rembrandt van Rijn",
+            "birthYear": 1606,
+            "deathYear": 1669,
+            "description": "Dutch Golden Age painter and printmaker, considered one of the greatest visual artists in history",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Leiden, Netherlands",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rembrandt",
+            "interestingFacts": [
+              "He painted over 90 self-portraits throughout his career",
+              "He went bankrupt despite being the most famous painter in the Netherlands"
+            ]
+          },
+          {
+            "id": "john-bardeen",
+            "name": "John Bardeen",
+            "birthYear": 1908,
+            "deathYear": 1991,
+            "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+            "categories": [
+              "physicist",
+              "electrical_engineer",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madison",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+            "interestingFacts": []
+          },
+          {
+            "id": "sappho",
+            "name": "Sappho",
+            "birthYear": -630,
+            "deathYear": -570,
+            "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Lesbos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+            "interestingFacts": [
+              "Plato called her 'the tenth Muse'",
+              "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "john-bardeen",
+              "name": "John Bardeen",
+              "birthYear": 1908,
+              "deathYear": 1991,
+              "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+              "categories": [
+                "physicist",
+                "electrical_engineer",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madison",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 3
+          },
+          {
+            "person": {
+              "id": "rembrandt",
+              "name": "Rembrandt van Rijn",
+              "birthYear": 1606,
+              "deathYear": 1669,
+              "description": "Dutch Golden Age painter and printmaker, considered one of the greatest visual artists in history",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Leiden, Netherlands",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rembrandt",
+              "interestingFacts": [
+                "He painted over 90 self-portraits throughout his career",
+                "He went bankrupt despite being the most famous painter in the Netherlands"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 305
+          },
+          {
+            "person": {
+              "id": "sappho",
+              "name": "Sappho",
+              "birthYear": -630,
+              "deathYear": -570,
+              "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "expert",
+              "birthPlace": "Lesbos, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+              "interestingFacts": [
+                "Plato called her 'the tenth Muse'",
+                "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 2541
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "john-bardeen",
+          "name": "John Bardeen",
+          "birthYear": 1908,
+          "deathYear": 1991,
+          "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+          "categories": [
+            "physicist",
+            "electrical_engineer",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Madison",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "ronald-reagan",
+          "rembrandt",
+          "john-bardeen",
+          "sappho"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "george-eliot",
+          "name": "George Eliot",
+          "birthYear": 1819,
+          "deathYear": 1880,
+          "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+          "categories": [
+            "novelist",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Nuneaton",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "meiji-restoration",
+          "name": "Meiji Restoration",
+          "startYear": 1868,
+          "endYear": 1912,
+          "description": "Modernization of Japan under Emperor Meiji, transforming it into an industrial power",
+          "categories": [
+            "political",
+            "revolution"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 49,
+        "ageOptions": [
+          24,
+          64,
+          74,
+          49
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "george-eliot"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

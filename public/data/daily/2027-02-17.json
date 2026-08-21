@@ -1,0 +1,800 @@
+{
+  "puzzle_id": "2027-02-17",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "stanley-kubrick",
+            "name": "Stanley Kubrick",
+            "birthYear": 1928,
+            "deathYear": 1999,
+            "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "The Bronx",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          },
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "vladimir-the-great",
+          "name": "Vladimir the Great",
+          "birthYear": 956,
+          "deathYear": 1015,
+          "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+          "categories": [
+            "prince",
+            "monarch",
+            "Christianization"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanley-kubrick",
+            "name": "Stanley Kubrick",
+            "birthYear": 1928,
+            "deathYear": 1999,
+            "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "The Bronx",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1899,
+        "usedPeopleIds": [
+          "stanley-kubrick",
+          "blaise-cendrars",
+          "virginia-woolf",
+          "vladimir-the-great"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "robert-hooke",
+              "name": "Robert Hooke",
+              "birthYear": 1635,
+              "deathYear": 1703,
+              "description": "Robert Hooke was an English polymath who was active as a physicist, astronomer, geologist, meteorologist, and architect.",
+              "categories": [
+                "scientist",
+                "inventor",
+                "physicist",
+                "microscopist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Freshwater",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Hooke",
+              "interestingFacts": []
+            },
+            {
+              "id": "otto-hahn",
+              "name": "Otto Hahn",
+              "birthYear": 1879,
+              "deathYear": 1968,
+              "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+              "categories": [
+                "chemist",
+                "nuclear_chemistry",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Frankfurt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mo-farah",
+              "name": "Mo Farah",
+              "birthYear": 1983,
+              "deathYear": null,
+              "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+              "categories": [
+                "long_distance_runner",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gobalka Gabiley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+              "interestingFacts": []
+            },
+            {
+              "id": "richard-nixon",
+              "name": "Richard Nixon",
+              "birthYear": 1913,
+              "deathYear": 1994,
+              "description": "Richard Milhous Nixon was the 37th president of the United States, serving from 1969 until his resignation in 1974.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Yorba Linda",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Nixon",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ahmed-ben-bella",
+              "name": "Ahmed_Ben_Bella",
+              "birthYear": 1916,
+              "deathYear": 2012,
+              "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "revolutionary"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Maghnia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+              "interestingFacts": []
+            },
+            {
+              "id": "matsuo-basho",
+              "name": "Matsuo Basho",
+              "birthYear": 1644,
+              "deathYear": 1694,
+              "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+              "categories": [
+                "poet",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bashō's birth house",
+              "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "golda-meir",
+              "name": "Golda Meir",
+              "birthYear": 1898,
+              "deathYear": 1978,
+              "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kyiv",
+              "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+              "interestingFacts": []
+            },
+            {
+              "id": "george-gordon-byron",
+              "name": "George Gordon Byron",
+              "birthYear": 1788,
+              "deathYear": 1824,
+              "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+              "categories": [
+                "poet",
+                "writer",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "City of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Gordon_Byron",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "mo-farah",
+            "name": "Mo Farah",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+            "categories": [
+              "long_distance_runner",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gobalka Gabiley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-nixon",
+            "name": "Richard Nixon",
+            "birthYear": 1913,
+            "deathYear": 1994,
+            "description": "Richard Milhous Nixon was the 37th president of the United States, serving from 1969 until his resignation in 1974.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yorba Linda",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Nixon",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "robert-hooke",
+          "otto-hahn",
+          "mo-farah",
+          "richard-nixon",
+          "ahmed-ben-bella",
+          "matsuo-basho",
+          "golda-meir",
+          "george-gordon-byron"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "tirunesh-dibaba",
+            "name": "Tirunesh_Dibaba",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Tirunesh Dibaba is an Ethiopian long-distance runner athlete who competes in long-distance track events and international road races.",
+            "categories": [
+              "athlete",
+              "long_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bekoji",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tirunesh_Dibaba",
+            "interestingFacts": []
+          },
+          {
+            "id": "tony-elumelu",
+            "name": "Tony_Elumelu",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Anthony Onyemaechi Elumelu is a Nigerian economist, entrepreneur, investor, banker and philanthropist.",
+            "categories": [
+              "businessman",
+              "entrepreneur",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tony_Elumelu",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          }
+        ],
+        "birthGap": 6,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 6
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 17
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 23
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 39
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 45
+          }
+        ],
+        "usedPeopleIds": [
+          "tirunesh-dibaba",
+          "tony-elumelu",
+          "george-w-bush",
+          "wangari-maathai"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "yuan-longping",
+          "name": "Yuan Longping",
+          "birthYear": 1930,
+          "deathYear": 2021,
+          "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+          "categories": [
+            "agronomist",
+            "scientist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Peking Union Medical College Hospital",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-k-prahalad",
+            "name": "C. K. Prahalad",
+            "birthYear": 1941,
+            "deathYear": 2010,
+            "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+            "categories": [
+              "businessperson",
+              "scholar",
+              "management"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Coimbatore",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+            "interestingFacts": []
+          },
+          {
+            "id": "hernán-cortés",
+            "name": "Hernán Cortés",
+            "birthYear": 1485,
+            "deathYear": 1547,
+            "description": "Spanish conquistador who led the expedition that caused the fall of the Aztec Empire",
+            "categories": [
+              "Explorers",
+              "Military Leaders"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "medium",
+            "birthPlace": "Medellín, Spain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+            "interestingFacts": [
+              "He conquered the Aztec Empire with fewer than 600 soldiers, aided by indigenous allies and disease",
+              "He scuttled his own ships to prevent his men from retreating"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "c-k-prahalad",
+              "name": "C. K. Prahalad",
+              "birthYear": 1941,
+              "deathYear": 2010,
+              "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+              "categories": [
+                "businessperson",
+                "scholar",
+                "management"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Coimbatore",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 11
+          },
+          {
+            "person": {
+              "id": "sun-yat-sen",
+              "name": "Sun Yat-sen",
+              "birthYear": 1866,
+              "deathYear": 1925,
+              "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+              "categories": [
+                "revolutionary",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cuiheng",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 64
+          },
+          {
+            "person": {
+              "id": "hernán-cortés",
+              "name": "Hernán Cortés",
+              "birthYear": 1485,
+              "deathYear": 1547,
+              "description": "Spanish conquistador who led the expedition that caused the fall of the Aztec Empire",
+              "categories": [
+                "Explorers",
+                "Military Leaders"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "medium",
+              "birthPlace": "Medellín, Spain",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+              "interestingFacts": [
+                "He conquered the Aztec Empire with fewer than 600 soldiers, aided by indigenous allies and disease",
+                "He scuttled his own ships to prevent his men from retreating"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 445
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "c-k-prahalad",
+          "name": "C. K. Prahalad",
+          "birthYear": 1941,
+          "deathYear": 2010,
+          "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+          "categories": [
+            "businessperson",
+            "scholar",
+            "management"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Coimbatore",
+          "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "yuan-longping",
+          "sun-yat-sen",
+          "c-k-prahalad",
+          "hernán-cortés"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "christopher-nolan",
+            "name": "Christopher Nolan",
+            "birthYear": 1970,
+            "deathYear": null,
+            "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+            "interestingFacts": []
+          },
+          {
+            "id": "bob-marley",
+            "name": "Bob Marley",
+            "birthYear": 1945,
+            "deathYear": 1981,
+            "description": "Robert Nesta Marley was a Jamaican reggae singer, songwriter, and guitarist. Considered one of the pioneers of the genre, he was renowned for his distinctive vocal and songwriting style.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "reggae",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nine Mile",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Marley",
+            "interestingFacts": []
+          },
+          {
+            "id": "fei-fei-li",
+            "name": "Fei-Fei Li",
+            "birthYear": 1976,
+            "deathYear": null,
+            "description": "Fei-Fei Li is a Chinese-born American computer scientist best known for establishing ImageNet, the dataset that enabled rapid advances in computer vision in the 2010s.",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1991,
+            1996
+          ],
+          [
+            1976,
+            1981
+          ],
+          [
+            1945,
+            2026
+          ],
+          [
+            1961,
+            1966
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1976,
+          1981
+        ],
+        "usedPeopleIds": [
+          "christopher-nolan",
+          "bob-marley",
+          "fei-fei-li"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

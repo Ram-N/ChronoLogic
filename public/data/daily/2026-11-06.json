@@ -1,0 +1,779 @@
+{
+  "puzzle_id": "2026-11-06",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          },
+          {
+            "id": "gerald-durrell",
+            "name": "Gerald Durrell",
+            "birthYear": 1925,
+            "deathYear": 1995,
+            "description": "Gerald Malcolm Durrell was a British naturalist, writer, zookeeper, conservationist, and television presenter.",
+            "categories": [
+              "writer",
+              "naturalist",
+              "explorer",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamshedpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "harald-hardrada",
+            "name": "Harald Hardrada",
+            "birthYear": 1015,
+            "deathYear": 1066,
+            "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ringerike",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "harald-hardrada",
+          "name": "Harald Hardrada",
+          "birthYear": 1015,
+          "deathYear": 1066,
+          "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+          "categories": [
+            "king",
+            "monarch",
+            "Viking",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Ringerike",
+          "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          },
+          {
+            "id": "gerald-durrell",
+            "name": "Gerald Durrell",
+            "birthYear": 1925,
+            "deathYear": 1995,
+            "description": "Gerald Malcolm Durrell was a British naturalist, writer, zookeeper, conservationist, and television presenter.",
+            "categories": [
+              "writer",
+              "naturalist",
+              "explorer",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamshedpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Durrell",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1912,
+        "usedPeopleIds": [
+          "oskar-schindler",
+          "gerald-durrell",
+          "nnamdi-azikiwe",
+          "harald-hardrada"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "amitabh-bachchan",
+              "name": "Amitabh Bachchan",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+              "interestingFacts": []
+            },
+            {
+              "id": "meghnad-saha",
+              "name": "Meghnad Saha",
+              "birthYear": 1893,
+              "deathYear": 1956,
+              "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Dhaka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "james-madison",
+              "name": "James Madison",
+              "birthYear": 1751,
+              "deathYear": 1836,
+              "description": "James Madison was a Founding Father and the fourth president of the United States from 1809 to 1817. Before his presidency, Madison was a statesman and diplomat.",
+              "categories": [
+                "president",
+                "founding_father",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Port Conway",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Madison",
+              "interestingFacts": []
+            },
+            {
+              "id": "frank-sinatra",
+              "name": "Frank Sinatra",
+              "birthYear": 1915,
+              "deathYear": 1998,
+              "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+              "categories": [
+                "singer",
+                "actor",
+                "entertainer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hoboken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-henry-iv",
+              "name": "King Henry IV",
+              "birthYear": 1367,
+              "deathYear": 1413,
+              "description": "Henry IV, also known as Henry Bolingbroke, was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine.",
+              "categories": [
+                "monarch",
+                "king",
+                "Lancaster"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bolingbroke Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "woodrow-wilson",
+              "name": "Woodrow Wilson",
+              "birthYear": 1856,
+              "deathYear": 1924,
+              "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+              "categories": [
+                "president",
+                "politician",
+                "academic",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Staunton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "nadia-comaneci",
+              "name": "Nadia Comăneci",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Nadia Elena Comăneci Conner is a Romanian retired gymnast. She is a five-time Olympic gold medalist, all in individual events.",
+              "categories": [
+                "athlete",
+                "gymnastics",
+                "Romanian_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Onești",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+              "interestingFacts": []
+            },
+            {
+              "id": "richard-the-lionheart",
+              "name": "Richard the Lionheart",
+              "birthYear": 1157,
+              "deathYear": 1199,
+              "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "amitabh-bachchan",
+            "name": "Amitabh Bachchan",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+            "interestingFacts": []
+          },
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "amitabh-bachchan",
+          "meghnad-saha",
+          "james-madison",
+          "frank-sinatra",
+          "king-henry-iv",
+          "woodrow-wilson",
+          "nadia-comaneci",
+          "richard-the-lionheart"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "malcolm-x",
+          "name": "Malcolm X",
+          "birthYear": 1925,
+          "deathYear": 1965,
+          "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+          "categories": [
+            "civil_rights_leader",
+            "activist",
+            "orator",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Omaha",
+          "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jacob-zuma",
+            "name": "Jacob_Zuma",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+            "categories": [
+              "politician",
+              "statesman",
+              "South_African_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkandla",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-qin-shi-huang",
+            "name": "Emperor Qin Shi Huang",
+            "birthYear": -258,
+            "deathYear": -209,
+            "description": "Qin Shi Huang was the founder of the Qin dynasty and the first emperor of China. He invented the title huángdì rather than reuse the existing title for \"king\" ; the new title was used by monarchs in",
+            "categories": [
+              "emperor",
+              "monarch",
+              "China",
+              "unifier"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Handan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jacob-zuma",
+              "name": "Jacob_Zuma",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+              "categories": [
+                "politician",
+                "statesman",
+                "South_African_politics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkandla",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 17
+          },
+          {
+            "person": {
+              "id": "joseph-stalin",
+              "name": "Joseph Stalin",
+              "birthYear": 1878,
+              "deathYear": 1953,
+              "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+              "categories": [
+                "politician",
+                "dictator",
+                "communism",
+                "Soviet_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gori",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 47
+          },
+          {
+            "person": {
+              "id": "emperor-qin-shi-huang",
+              "name": "Emperor Qin Shi Huang",
+              "birthYear": -258,
+              "deathYear": -209,
+              "description": "Qin Shi Huang was the founder of the Qin dynasty and the first emperor of China. He invented the title huángdì rather than reuse the existing title for \"king\" ; the new title was used by monarchs in",
+              "categories": [
+                "emperor",
+                "monarch",
+                "China",
+                "unifier"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Handan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 2183
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "jacob-zuma",
+          "name": "Jacob_Zuma",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+          "categories": [
+            "politician",
+            "statesman",
+            "South_African_politics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Nkandla",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "malcolm-x",
+          "jacob-zuma",
+          "joseph-stalin",
+          "emperor-qin-shi-huang"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "hideki-shirakawa",
+          "name": "Hideki Shirakawa",
+          "birthYear": 1936,
+          "deathYear": null,
+          "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+          "categories": [
+            "chemist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Tokyo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          },
+          {
+            "id": "jet-li",
+            "name": "Jet Li",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Jet Li Lianjie is a martial artist, actor, and philanthropist. With a career spanning more than forty years, he is regarded as one of the greatest Chinese film stars and one of the greatest martial",
+            "categories": [
+              "actor",
+              "martial_artist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jet_Li",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "francis-crick",
+              "name": "Francis Crick",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+              "categories": [
+                "biologist",
+                "biophysicist",
+                "neuroscientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Northampton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 68
+          },
+          {
+            "person": {
+              "id": "jet-li",
+              "name": "Jet Li",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Jet Li Lianjie is a martial artist, actor, and philanthropist. With a career spanning more than forty years, he is regarded as one of the greatest Chinese film stars and one of the greatest martial",
+              "categories": [
+                "actor",
+                "martial_artist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jet_Li",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 63
+          },
+          {
+            "person": {
+              "id": "j-r-r-tolkien",
+              "name": "J. R. R. Tolkien",
+              "birthYear": 1892,
+              "deathYear": 1973,
+              "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+              "categories": [
+                "novelist",
+                "philologist",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bloemfontein",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 37
+          }
+        ],
+        "usedPeopleIds": [
+          "hideki-shirakawa",
+          "francis-crick",
+          "jet-li",
+          "j-r-r-tolkien"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "johnny-cash",
+            "name": "Johnny Cash",
+            "birthYear": 1932,
+            "deathYear": 2003,
+            "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kingsland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+            "interestingFacts": []
+          },
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-f-husain",
+            "name": "M. F. Husain",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandharpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            2013,
+            2074
+          ],
+          [
+            1942,
+            2003
+          ],
+          [
+            1915,
+            2011
+          ],
+          [
+            1871,
+            1932
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1942,
+          2003
+        ],
+        "usedPeopleIds": [
+          "johnny-cash",
+          "muammar-gaddafi",
+          "m-f-husain"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

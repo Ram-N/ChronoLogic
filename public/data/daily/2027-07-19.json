@@ -1,0 +1,856 @@
+{
+  "puzzle_id": "2027-07-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "duke-ellington",
+            "name": "Duke Ellington",
+            "birthYear": 1899,
+            "deathYear": 1974,
+            "description": "Edward Kennedy \"Duke\" Ellington was an American jazz pianist, composer, and leader of his eponymous jazz orchestra from 1924 through the rest of his life. Music critic Ralph J.",
+            "categories": [
+              "jazz_musician",
+              "composer",
+              "bandleader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Duke_Ellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-ii",
+            "name": "Queen Mary II",
+            "birthYear": 1662,
+            "deathYear": 1695,
+            "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "St James's Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "naguib-mahfouz",
+            "name": "Naguib Mahfouz",
+            "birthYear": 1911,
+            "deathYear": 2006,
+            "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Al-Jamāliyah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+            "interestingFacts": []
+          },
+          {
+            "id": "rudyard-kipling",
+            "name": "Rudyard Kipling",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+            "categories": [
+              "writer",
+              "poet",
+              "journalist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "queen-mary-ii",
+          "name": "Queen Mary II",
+          "birthYear": 1662,
+          "deathYear": 1695,
+          "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+          "categories": [
+            "monarch",
+            "queen",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "St James's Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "rudyard-kipling",
+            "name": "Rudyard Kipling",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+            "categories": [
+              "writer",
+              "poet",
+              "journalist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+            "interestingFacts": []
+          },
+          {
+            "id": "duke-ellington",
+            "name": "Duke Ellington",
+            "birthYear": 1899,
+            "deathYear": 1974,
+            "description": "Edward Kennedy \"Duke\" Ellington was an American jazz pianist, composer, and leader of his eponymous jazz orchestra from 1924 through the rest of his life. Music critic Ralph J.",
+            "categories": [
+              "jazz_musician",
+              "composer",
+              "bandleader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Duke_Ellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "naguib-mahfouz",
+            "name": "Naguib Mahfouz",
+            "birthYear": 1911,
+            "deathYear": 2006,
+            "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Al-Jamāliyah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1892,
+        "usedPeopleIds": [
+          "duke-ellington",
+          "queen-mary-ii",
+          "naguib-mahfouz",
+          "rudyard-kipling"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "edward-i",
+              "name": "Edward I",
+              "birthYear": 1239,
+              "deathYear": 1307,
+              "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Palace of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "s-chandrasekhar",
+              "name": "S. Chandrasekhar",
+              "birthYear": 1910,
+              "deathYear": 1995,
+              "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Lahore",
+              "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ronald-reagan",
+              "name": "Ronald Reagan",
+              "birthYear": 1911,
+              "deathYear": 2004,
+              "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+              "categories": [
+                "president",
+                "politician",
+                "actor",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Birthplace of Ronald Reagan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+              "interestingFacts": []
+            },
+            {
+              "id": "david-lloyd-george",
+              "name": "David Lloyd George",
+              "birthYear": 1863,
+              "deathYear": 1945,
+              "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hatshepsut",
+              "name": "Hatshepsut",
+              "birthYear": -1507,
+              "deathYear": -1458,
+              "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Thebes, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+              "interestingFacts": [
+                "She wore a false beard and male clothing in official representations",
+                "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+              ]
+            },
+            {
+              "id": "jackson-pollock",
+              "name": "Jackson Pollock",
+              "birthYear": 1912,
+              "deathYear": 1956,
+              "description": "Paul Jackson Pollock was an American painter. A major figure in the abstract expressionist movement, he was widely noticed for his \"drip technique\" of pouring or splashing liquid household paint onto",
+              "categories": [
+                "painter",
+                "artist",
+                "abstract_expressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cody",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jackson_Pollock",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "muhammad-ali-jinnah",
+              "name": "Muhammad Ali Jinnah",
+              "birthYear": 1876,
+              "deathYear": 1948,
+              "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Karachi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+              "interestingFacts": []
+            },
+            {
+              "id": "askia-the-great",
+              "name": "Askia_the_Great",
+              "birthYear": 1443,
+              "deathYear": 1538,
+              "description": "Askia Muhammad Ture I (1443–1538), born Muhammad ibn Abi Bakr al-Turi or Muhammad Ture, was the first ruler of the Askia dynasty of the Songhai Empire, reigning from 1493 to 1528.",
+              "categories": [
+                "king",
+                "Songhai_Empire",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Timbuktu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Askia_Mohammad_I",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-lloyd-george",
+            "name": "David Lloyd George",
+            "birthYear": 1863,
+            "deathYear": 1945,
+            "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "edward-i",
+          "s-chandrasekhar",
+          "ronald-reagan",
+          "david-lloyd-george",
+          "hatshepsut",
+          "jackson-pollock",
+          "muhammad-ali-jinnah",
+          "askia-the-great"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "salvador-dali",
+            "name": "Salvador Dali",
+            "birthYear": 1904,
+            "deathYear": 1989,
+            "description": "Salvador Domingo Felipe Jacinto Dalí i Domènech, Marquess of Dalí de Púbol, known as Salvador Dalí, was a Spanish surrealist artist renowned for his technical skill, precise draftsmanship, and the",
+            "categories": [
+              "painter",
+              "artist",
+              "surrealism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Figueres",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salvador_Dalí",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-weah",
+            "name": "George_Weah",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "George Manneh Oppong Weah is a Liberian politician and former professional footballer who served as the 25th president of Liberia from 2018 to 2024.",
+            "categories": [
+              "politician",
+              "footballer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Weah",
+            "interestingFacts": []
+          },
+          {
+            "id": "salman-rushdie",
+            "name": "Salman Rushdie",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Ahmed Salman Rushdie is an Indian-born British and American novelist. His work often combines magical realism with historical fiction and primarily deals with connections, disruptions, and",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_Rushdie",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-juan-carlos-i",
+            "name": "King Juan Carlos I",
+            "birthYear": 1938,
+            "deathYear": null,
+            "description": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
+            "categories": [
+              "king",
+              "monarch",
+              "Spain",
+              "democratization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "salman-rushdie",
+            "name": "Salman Rushdie",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Ahmed Salman Rushdie is an Indian-born British and American novelist. His work often combines magical realism with historical fiction and primarily deals with connections, disruptions, and",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_Rushdie",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-juan-carlos-i",
+            "name": "King Juan Carlos I",
+            "birthYear": 1938,
+            "deathYear": null,
+            "description": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
+            "categories": [
+              "king",
+              "monarch",
+              "Spain",
+              "democratization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 9,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 9
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 19
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 28
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 34
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 43
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 62
+          }
+        ],
+        "usedPeopleIds": [
+          "salvador-dali",
+          "george-weah",
+          "salman-rushdie",
+          "king-juan-carlos-i"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bhikaiji-cama",
+          "name": "Bhikaiji Cama",
+          "birthYear": 1861,
+          "deathYear": 1936,
+          "description": "Bhikhaiji Rustom Cama or simply as, Madam Cama, was one of the prominent figures in the Indian independence movement.",
+          "categories": [
+            "independence_leader",
+            "activist"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhikaiji_Cama",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "oprah-winfrey",
+            "name": "Oprah Winfrey",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Oprah Gail Winfrey is an American talk show host, television producer, actress, author, and media proprietor.",
+            "categories": [
+              "television_personality",
+              "producer",
+              "actress",
+              "businesswoman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kosciusko",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-khaldun",
+            "name": "Ibn Khaldun",
+            "birthYear": 1332,
+            "deathYear": 1406,
+            "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tunis, Tunisia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+            "interestingFacts": [
+              "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+              "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+            ]
+          },
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "robert-mugabe",
+              "name": "Robert_Mugabe",
+              "birthYear": 1924,
+              "deathYear": 2019,
+              "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kutama",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 12
+          },
+          {
+            "person": {
+              "id": "oprah-winfrey",
+              "name": "Oprah Winfrey",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Oprah Gail Winfrey is an American talk show host, television producer, actress, author, and media proprietor.",
+              "categories": [
+                "television_personality",
+                "producer",
+                "actress",
+                "businesswoman",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kosciusko",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "ibn-khaldun",
+              "name": "Ibn Khaldun",
+              "birthYear": 1332,
+              "deathYear": 1406,
+              "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Tunis, Tunisia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+              "interestingFacts": [
+                "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+                "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "bhikaiji-cama",
+          "oprah-winfrey",
+          "ibn-khaldun",
+          "robert-mugabe"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "frederic-chopin",
+            "name": "Frédéric Chopin",
+            "birthYear": 1810,
+            "deathYear": 1849,
+            "description": "Frédéric François Chopin was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano.",
+            "categories": [
+              "composer",
+              "pianist",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Żelazowa Wola",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+            "interestingFacts": []
+          },
+          {
+            "id": "hippocrates",
+            "name": "Hippocrates",
+            "birthYear": -459,
+            "deathYear": -369,
+            "description": "Hippocrates of Kos, also known as Hippocrates II, named after his grandfather Hippocrates I was a Greek physician and philosopher of the classical period who is considered one of the most outstanding",
+            "categories": [
+              "physician",
+              "ancient_Greece",
+              "medicine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hippocrates",
+            "interestingFacts": []
+          },
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "hippocrates",
+            "name": "Hippocrates",
+            "birthYear": -459,
+            "deathYear": -369,
+            "description": "Hippocrates of Kos, also known as Hippocrates II, named after his grandfather Hippocrates I was a Greek physician and philosopher of the classical period who is considered one of the most outstanding",
+            "categories": [
+              "physician",
+              "ancient_Greece",
+              "medicine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hippocrates",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederic-chopin",
+            "name": "Frédéric Chopin",
+            "birthYear": 1810,
+            "deathYear": 1849,
+            "description": "Frédéric François Chopin was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano.",
+            "categories": [
+              "composer",
+              "pianist",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Żelazowa Wola",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+            "interestingFacts": []
+          },
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "frederic-chopin",
+          "duchess-anastasia",
+          "hippocrates",
+          "erwin-schrodinger"
+        ]
+      },
+      "correctAnswer": [
+        "hippocrates",
+        "frederic-chopin",
+        "duchess-anastasia",
+        "erwin-schrodinger"
+      ]
+    }
+  ]
+}

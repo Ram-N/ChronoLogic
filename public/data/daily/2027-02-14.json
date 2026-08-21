@@ -1,0 +1,714 @@
+{
+  "puzzle_id": "2027-02-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jack-nicholson",
+            "name": "Jack Nicholson",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "John Joseph Nicholson is an American retired actor and filmmaker. Nicholson is widely regarded as one of the greatest actors of the 20th century, often playing charismatic rebels fighting against the",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Neptune City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+            "interestingFacts": []
+          },
+          {
+            "id": "edmund-hillary",
+            "name": "Edmund Hillary",
+            "birthYear": 1919,
+            "deathYear": 2008,
+            "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "humanitarian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Auckland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-i",
+            "name": "King George I",
+            "birthYear": 1660,
+            "deathYear": 1727,
+            "description": "George I was King of Great Britain and Ireland from 1 August 1714 and ruler of the Electorate of Hanover within the Holy Roman Empire from 23 January 1698 until his death in 1727.",
+            "categories": [
+              "monarch",
+              "king",
+              "Hanover"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-george-i",
+          "name": "King George I",
+          "birthYear": 1660,
+          "deathYear": 1727,
+          "description": "George I was King of Great Britain and Ireland from 1 August 1714 and ruler of the Electorate of Hanover within the Holy Roman Empire from 23 January 1698 until his death in 1727.",
+          "categories": [
+            "monarch",
+            "king",
+            "Hanover"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Hanover",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "edmund-hillary",
+            "name": "Edmund Hillary",
+            "birthYear": 1919,
+            "deathYear": 2008,
+            "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "humanitarian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Auckland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-nicholson",
+            "name": "Jack Nicholson",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "John Joseph Nicholson is an American retired actor and filmmaker. Nicholson is widely regarded as one of the greatest actors of the 20th century, often playing charismatic rebels fighting against the",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Neptune City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1924,
+        "usedPeopleIds": [
+          "jack-nicholson",
+          "edmund-hillary",
+          "arthur-miller",
+          "king-george-i"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "alan-turing",
+            "name": "Alan Turing",
+            "birthYear": 1912,
+            "deathYear": 1954,
+            "description": "English mathematician and computer scientist, widely considered the father of theoretical computer science",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alan_Turing",
+            "interestingFacts": [
+              "He cracked the Enigma code during WWII, helping shorten the war significantly",
+              "He was chemically castrated for being homosexual and died of cyanide poisoning at 41"
+            ]
+          },
+          {
+            "id": "pope-john-paul-ii",
+            "name": "Pope John Paul II",
+            "birthYear": 1920,
+            "deathYear": 2005,
+            "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wadowice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "letsile-tebogo",
+            "name": "Letsile_Tebogo",
+            "birthYear": 2003,
+            "deathYear": null,
+            "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+            "categories": [
+              "athlete",
+              "sprinter",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kanye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+            "interestingFacts": []
+          },
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          },
+          {
+            "id": "alan-turing",
+            "name": "Alan Turing",
+            "birthYear": 1912,
+            "deathYear": 1954,
+            "description": "English mathematician and computer scientist, widely considered the father of theoretical computer science",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alan_Turing",
+            "interestingFacts": [
+              "He cracked the Enigma code during WWII, helping shorten the war significantly",
+              "He was chemically castrated for being homosexual and died of cyanide poisoning at 41"
+            ]
+          },
+          {
+            "id": "pope-john-paul-ii",
+            "name": "Pope John Paul II",
+            "birthYear": 1920,
+            "deathYear": 2005,
+            "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wadowice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "letsile-tebogo",
+            "name": "Letsile_Tebogo",
+            "birthYear": 2003,
+            "deathYear": null,
+            "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+            "categories": [
+              "athlete",
+              "sprinter",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kanye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alan-turing",
+          "oginga-odinga",
+          "pope-john-paul-ii",
+          "letsile-tebogo"
+        ]
+      },
+      "correctAnswer": [
+        "oginga-odinga",
+        "alan-turing",
+        "pope-john-paul-ii",
+        "letsile-tebogo"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nursultan-nazarbayev",
+          "name": "Nursultan Nazarbayev",
+          "birthYear": 1940,
+          "deathYear": null,
+          "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+          "categories": [
+            "politician",
+            "president",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Shamalgan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "josephine-de-beauharnais",
+            "name": "Josephine de Beauharnais",
+            "birthYear": 1763,
+            "deathYear": 1814,
+            "description": "Joséphine Bonaparte was the first wife of Emperor Napoleon I and as such Empress of the French from 18 May 1804 until their marriage was annulled on 10 January 1810.",
+            "categories": [
+              "empress",
+              "royal",
+              "Napoleonic_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Les Trois-Îlets",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+            "interestingFacts": []
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-bardeen",
+            "name": "John Bardeen",
+            "birthYear": 1908,
+            "deathYear": 1991,
+            "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+            "categories": [
+              "physicist",
+              "electrical_engineer",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madison",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "olusegun-obasanjo",
+              "name": "Olusegun_Obasanjo",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+              "categories": [
+                "politician",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Abeokuta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 86
+          },
+          {
+            "person": {
+              "id": "john-bardeen",
+              "name": "John Bardeen",
+              "birthYear": 1908,
+              "deathYear": 1991,
+              "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+              "categories": [
+                "physicist",
+                "electrical_engineer",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madison",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 51
+          },
+          {
+            "person": {
+              "id": "josephine-de-beauharnais",
+              "name": "Josephine de Beauharnais",
+              "birthYear": 1763,
+              "deathYear": 1814,
+              "description": "Joséphine Bonaparte was the first wife of Emperor Napoleon I and as such Empress of the French from 18 May 1804 until their marriage was annulled on 10 January 1810.",
+              "categories": [
+                "empress",
+                "royal",
+                "Napoleonic_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Les Trois-Îlets",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "nursultan-nazarbayev",
+          "josephine-de-beauharnais",
+          "olusegun-obasanjo",
+          "john-bardeen"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "charlie-chaplin",
+          "name": "Charlie Chaplin",
+          "birthYear": 1889,
+          "deathYear": 1977,
+          "description": "Sir Charles Spencer Chaplin Jr. was an English comic actor, filmmaker, singer, film editor and composer who rose to fame in the era of silent film.",
+          "categories": [
+            "actor",
+            "comedian",
+            "filmmaker",
+            "composer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Walworth",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bhagat-singh",
+            "name": "Bhagat Singh",
+            "birthYear": 1907,
+            "deathYear": 1931,
+            "description": "Bhagat Singh was an Indian anti-colonial revolutionary who participated in the mistaken murder of a junior British police officer in December 1928 in what was intended to be retaliation for the death",
+            "categories": [
+              "revolutionary",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "British Raj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+            "interestingFacts": []
+          },
+          {
+            "id": "ferdinand-magellan",
+            "name": "Ferdinand Magellan",
+            "birthYear": 1480,
+            "deathYear": 1521,
+            "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "expedition_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ponte da Barca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+            "interestingFacts": []
+          },
+          {
+            "id": "humayun",
+            "name": "Humayun",
+            "birthYear": 1508,
+            "deathYear": 1556,
+            "description": "Nasir al-Din Muhammad, commonly known by his regnal name Humayun, was the second Mughal emperor, who ruled much of what is now eastern Afghanistan, Bangladesh, Northern India, and Pakistan from 1530",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Humayun",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bhagat-singh",
+              "name": "Bhagat Singh",
+              "birthYear": 1907,
+              "deathYear": 1931,
+              "description": "Bhagat Singh was an Indian anti-colonial revolutionary who participated in the mistaken murder of a junior British police officer in December 1928 in what was intended to be retaliation for the death",
+              "categories": [
+                "revolutionary",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "British Raj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 24
+          },
+          {
+            "person": {
+              "id": "ferdinand-magellan",
+              "name": "Ferdinand Magellan",
+              "birthYear": 1480,
+              "deathYear": 1521,
+              "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "expedition_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ponte da Barca",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "humayun",
+              "name": "Humayun",
+              "birthYear": 1508,
+              "deathYear": 1556,
+              "description": "Nasir al-Din Muhammad, commonly known by his regnal name Humayun, was the second Mughal emperor, who ruled much of what is now eastern Afghanistan, Bangladesh, Northern India, and Pakistan from 1530",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Mughal_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kabul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Humayun",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "charlie-chaplin",
+          "bhagat-singh",
+          "ferdinand-magellan",
+          "humayun"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "viswanathan-anand",
+            "name": "Viswanathan Anand",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+            "categories": [
+              "chess_player",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1917,
+            1959
+          ],
+          [
+            1969,
+            2011
+          ],
+          [
+            1915,
+            2026
+          ],
+          [
+            2021,
+            2063
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1969,
+          2011
+        ],
+        "usedPeopleIds": [
+          "viswanathan-anand",
+          "patrick-leigh-fermor",
+          "bill-bryson"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "puzzle_id": "2027-06-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          },
+          {
+            "id": "venkatraman-radhakrishnan",
+            "name": "Venkatraman Radhakrishnan",
+            "birthYear": 1929,
+            "deathYear": 2011,
+            "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "plato",
+          "name": "Plato",
+          "birthYear": -428,
+          "deathYear": -348,
+          "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+          "categories": [
+            "Philosophers"
+          ],
+          "region": "Ancient Greece",
+          "difficulty": "easy",
+          "birthPlace": "Athens, Greece",
+          "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+          "interestingFacts": [
+            "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+            "The Academy he founded continued to operate for nearly 900 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "venkatraman-radhakrishnan",
+            "name": "Venkatraman Radhakrishnan",
+            "birthYear": 1929,
+            "deathYear": 2011,
+            "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+            "interestingFacts": []
+          },
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1939,
+        "usedPeopleIds": [
+          "freddie-mercury",
+          "muammar-gaddafi",
+          "plato",
+          "venkatraman-radhakrishnan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "letsile-tebogo",
+            "name": "Letsile_Tebogo",
+            "birthYear": 2003,
+            "deathYear": null,
+            "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+            "categories": [
+              "athlete",
+              "sprinter",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kanye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-forsyth",
+            "name": "Frederick Forsyth",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ashford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+            "interestingFacts": []
+          },
+          {
+            "id": "kazuo-ishiguro",
+            "name": "Kazuo Ishiguro",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagasaki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-philip-ii",
+            "name": "King Philip II",
+            "birthYear": 1527,
+            "deathYear": 1598,
+            "description": "Philip II, sometimes known in Spain as Philip the Prudent, was King of Spain from 1556, King of Portugal from 1580, and King of Naples and Sicily from 1554 until his death in 1598.",
+            "categories": [
+              "monarch",
+              "king",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palacio de Pimentel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Philip_II_of_Spain",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-philip-ii",
+            "name": "King Philip II",
+            "birthYear": 1527,
+            "deathYear": 1598,
+            "description": "Philip II, sometimes known in Spain as Philip the Prudent, was King of Spain from 1556, King of Portugal from 1580, and King of Naples and Sicily from 1554 until his death in 1598.",
+            "categories": [
+              "monarch",
+              "king",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palacio de Pimentel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Philip_II_of_Spain",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-forsyth",
+            "name": "Frederick Forsyth",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ashford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+            "interestingFacts": []
+          },
+          {
+            "id": "kazuo-ishiguro",
+            "name": "Kazuo Ishiguro",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagasaki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+            "interestingFacts": []
+          },
+          {
+            "id": "letsile-tebogo",
+            "name": "Letsile_Tebogo",
+            "birthYear": 2003,
+            "deathYear": null,
+            "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+            "categories": [
+              "athlete",
+              "sprinter",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kanye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "frederick-forsyth",
+          "letsile-tebogo",
+          "king-philip-ii",
+          "kazuo-ishiguro"
+        ]
+      },
+      "correctAnswer": [
+        "king-philip-ii",
+        "frederick-forsyth",
+        "kazuo-ishiguro",
+        "letsile-tebogo"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "valentina-tereshkova",
+          "name": "Valentina Tereshkova",
+          "birthYear": 1937,
+          "deathYear": null,
+          "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+          "categories": [
+            "cosmonaut",
+            "space_pioneer",
+            "politician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bolshoye Maslennikovo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "johnny-cash",
+            "name": "Johnny Cash",
+            "birthYear": 1932,
+            "deathYear": 2003,
+            "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kingsland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-vii",
+            "name": "Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-fenimore-cooper",
+            "name": "James Fenimore Cooper",
+            "birthYear": 1789,
+            "deathYear": 1851,
+            "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Burlington City",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "johnny-cash",
+              "name": "Johnny Cash",
+              "birthYear": 1932,
+              "deathYear": 2003,
+              "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kingsland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "james-fenimore-cooper",
+              "name": "James Fenimore Cooper",
+              "birthYear": 1789,
+              "deathYear": 1851,
+              "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+              "categories": [
+                "novelist",
+                "writer",
+                "adventure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Burlington City",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 148
+          },
+          {
+            "person": {
+              "id": "henry-vii",
+              "name": "Henry VII",
+              "birthYear": 1457,
+              "deathYear": 1509,
+              "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pembroke Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 480
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "johnny-cash",
+          "name": "Johnny Cash",
+          "birthYear": 1932,
+          "deathYear": 2003,
+          "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+          "categories": [
+            "singer",
+            "songwriter",
+            "musician",
+            "actor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kingsland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "valentina-tereshkova",
+          "johnny-cash",
+          "henry-vii",
+          "james-fenimore-cooper"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "suleiman-the-magnificent",
+            "name": "Suleiman the Magnificent",
+            "birthYear": 1494,
+            "deathYear": 1566,
+            "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Trabzon, Turkey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+            "interestingFacts": [
+              "He personally led 13 major military campaigns",
+              "He was also known as 'The Lawgiver' for his extensive legal reforms"
+            ]
+          },
+          {
+            "id": "stevie-wonder",
+            "name": "Stevie Wonder",
+            "birthYear": 1950,
+            "deathYear": null,
+            "description": "Stevland Hardaway Morris, known professionally as Stevie Wonder, is an American singer-songwriter, musician, and record producer.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saginaw",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stevie_Wonder",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          },
+          {
+            "id": "sojourner-truth",
+            "name": "Sojourner Truth",
+            "birthYear": 1797,
+            "deathYear": 1883,
+            "description": "Sojourner Truth was an American abolitionist and activist for African-American civil rights, women's rights, and alcohol temperance.",
+            "categories": [
+              "abolitionist",
+              "womens_rights_activist",
+              "orator",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hurley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sojourner_Truth",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "stevie-wonder",
+            "name": "Stevie Wonder",
+            "birthYear": 1950,
+            "deathYear": null,
+            "description": "Stevland Hardaway Morris, known professionally as Stevie Wonder, is an American singer-songwriter, musician, and record producer.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saginaw",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stevie_Wonder",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 8,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 8
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 153
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 161
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 303
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 456
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 464
+          }
+        ],
+        "usedPeopleIds": [
+          "suleiman-the-magnificent",
+          "stevie-wonder",
+          "michael-jackson",
+          "sojourner-truth"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-eliot",
+            "name": "George Eliot",
+            "birthYear": 1819,
+            "deathYear": 1880,
+            "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nuneaton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-i",
+            "name": "King Richard I",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "avicenna",
+            "name": "Avicenna",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world.",
+            "categories": [
+              "physician",
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Afshona",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "avicenna",
+            "name": "Avicenna",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world.",
+            "categories": [
+              "physician",
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Afshona",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-i",
+            "name": "King Richard I",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-eliot",
+            "name": "George Eliot",
+            "birthYear": 1819,
+            "deathYear": 1880,
+            "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nuneaton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "patrick-leigh-fermor",
+          "king-richard-i",
+          "george-eliot",
+          "avicenna"
+        ]
+      },
+      "correctAnswer": [
+        "avicenna",
+        "king-richard-i",
+        "george-eliot",
+        "patrick-leigh-fermor"
+      ]
+    }
+  ]
+}

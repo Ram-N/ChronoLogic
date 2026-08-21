@@ -1,0 +1,785 @@
+{
+  "puzzle_id": "2027-01-08",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "salif-keita",
+            "name": "Salif_Keita",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Salif Keïta is a Malian singer-songwriter, referred to as the \"Golden Voice of Africa\". He is a member of the Keita royal family of Mali.",
+            "categories": [
+              "singer",
+              "musician",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Djoliba",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salif_Keita",
+            "interestingFacts": []
+          },
+          {
+            "id": "boris-johnson",
+            "name": "Boris Johnson",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-charles-ii",
+            "name": "King Charles II",
+            "birthYear": 1630,
+            "deathYear": 1685,
+            "description": "Charles II was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart",
+              "Restoration"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St James's Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_II_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-charles-ii",
+          "name": "King Charles II",
+          "birthYear": 1630,
+          "deathYear": 1685,
+          "description": "Charles II was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.",
+          "categories": [
+            "monarch",
+            "king",
+            "Stuart",
+            "Restoration"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "St James's Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charles_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          },
+          {
+            "id": "salif-keita",
+            "name": "Salif_Keita",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Salif Keïta is a Malian singer-songwriter, referred to as the \"Golden Voice of Africa\". He is a member of the Keita royal family of Mali.",
+            "categories": [
+              "singer",
+              "musician",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Djoliba",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salif_Keita",
+            "interestingFacts": []
+          },
+          {
+            "id": "boris-johnson",
+            "name": "Boris Johnson",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1945,
+        "usedPeopleIds": [
+          "salif-keita",
+          "boris-johnson",
+          "satyajit-ray",
+          "king-charles-ii"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "copernicus",
+              "name": "Nicolaus Copernicus",
+              "birthYear": 1473,
+              "deathYear": 1543,
+              "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "medium",
+              "birthPlace": "Toruń, Poland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+              "interestingFacts": [
+                "He delayed publishing his theory for decades, and it was published just before his death",
+                "He was also a physician, mathematician, and canon of the Catholic Church"
+              ]
+            },
+            {
+              "id": "richard-francis-burton",
+              "name": "Richard Francis Burton",
+              "birthYear": 1821,
+              "deathYear": 1890,
+              "description": "Sir Richard Francis Burton was a British explorer, army officer, writer and scholar. He was famed for his travels and explorations in Asia, Africa and South America, as well as his extensive",
+              "categories": [
+                "explorer",
+                "writer",
+                "translator",
+                "diplomat"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Torquay",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Francis_Burton",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "habib-bourguiba",
+              "name": "Habib_Bourguiba",
+              "birthYear": 1903,
+              "deathYear": 2000,
+              "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Monastir",
+              "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+              "interestingFacts": []
+            },
+            {
+              "id": "atal-bihari-vajpayee",
+              "name": "Atal Bihari Vajpayee",
+              "birthYear": 1924,
+              "deathYear": 2018,
+              "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gwalior",
+              "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "samori-ture",
+              "name": "Samori_Ture",
+              "birthYear": 1830,
+              "deathYear": 1900,
+              "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+              "categories": [
+                "military_leader",
+                "anti_colonial_leader",
+                "West_African_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manyambaladugu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+              "interestingFacts": []
+            },
+            {
+              "id": "carl-linnaeus",
+              "name": "Carl Linnaeus",
+              "birthYear": 1707,
+              "deathYear": 1778,
+              "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+              "categories": [
+                "botanist",
+                "zoologist",
+                "taxonomy"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Råshult",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sitting-bull",
+              "name": "Sitting Bull",
+              "birthYear": 1831,
+              "deathYear": 1890,
+              "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+              "categories": [
+                "Political Leaders",
+                "Military Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Grand River, South Dakota, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+              "interestingFacts": [
+                "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+                "He briefly performed in Buffalo Bill's Wild West show"
+              ]
+            },
+            {
+              "id": "david-cameron",
+              "name": "David Cameron",
+              "birthYear": 1966,
+              "deathYear": null,
+              "description": "David William Donald Cameron, Baron Cameron of Chipping Norton, is a British politician who served as Prime Minister of the United Kingdom from 2010 to 2016.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marylebone",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Cameron",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          },
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "copernicus",
+          "richard-francis-burton",
+          "habib-bourguiba",
+          "atal-bihari-vajpayee",
+          "samori-ture",
+          "carl-linnaeus",
+          "sitting-bull",
+          "david-cameron"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "khan-abdul-ghaffar-khan",
+          "name": "Khan Abdul Ghaffar Khan",
+          "birthYear": 1890,
+          "deathYear": 1988,
+          "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+          "categories": [
+            "independence_leader",
+            "social_reformer"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Hashtnagar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "vladimir-putin",
+            "name": "Vladimir Putin",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 2000 to 2008.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "V.F. Snegiryov Maternity Hospital No.6",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "yukio-mishima",
+            "name": "Yukio Mishima",
+            "birthYear": 1925,
+            "deathYear": 1970,
+            "description": "Kimitake Hiraoka , known by his pen name Yukio Mishima , was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that",
+            "categories": [
+              "writer",
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "chandrasekhara-venkata-raman",
+              "name": "Chandrasekhara Venkata Raman",
+              "birthYear": 1888,
+              "deathYear": 1970,
+              "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+              "categories": [
+                "physicist",
+                "optics",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tiruchirappalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 80
+          },
+          {
+            "person": {
+              "id": "yukio-mishima",
+              "name": "Yukio Mishima",
+              "birthYear": 1925,
+              "deathYear": 1970,
+              "description": "Kimitake Hiraoka , known by his pen name Yukio Mishima , was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that",
+              "categories": [
+                "writer",
+                "novelist",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 45
+          },
+          {
+            "person": {
+              "id": "vladimir-putin",
+              "name": "Vladimir Putin",
+              "birthYear": 1952,
+              "deathYear": null,
+              "description": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 2000 to 2008.",
+              "categories": [
+                "politician",
+                "president",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "V.F. Snegiryov Maternity Hospital No.6",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 36
+          }
+        ],
+        "usedPeopleIds": [
+          "khan-abdul-ghaffar-khan",
+          "vladimir-putin",
+          "chandrasekhara-venkata-raman",
+          "yukio-mishima"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "emperor-akihito",
+          "name": "Emperor Akihito",
+          "birthYear": 1933,
+          "deathYear": null,
+          "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+          "categories": [
+            "emperor",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Tokyo Imperial Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "emperor-taizong-of-tang",
+            "name": "Emperor Taizong of Tang",
+            "birthYear": 598,
+            "deathYear": 649,
+            "description": "Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Tang_dynasty",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wugong County",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Taizong_of_Tang",
+            "interestingFacts": []
+          },
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther-king",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+            "categories": [
+              "Political Leaders",
+              "Religious Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta, Georgia, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": [
+              "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+              "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "martin-luther-king",
+              "name": "Martin Luther King Jr.",
+              "birthYear": 1929,
+              "deathYear": 1968,
+              "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+              "categories": [
+                "Political Leaders",
+                "Religious Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Atlanta, Georgia, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+              "interestingFacts": [
+                "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+                "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 4
+          },
+          {
+            "person": {
+              "id": "sun-yat-sen",
+              "name": "Sun Yat-sen",
+              "birthYear": 1866,
+              "deathYear": 1925,
+              "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+              "categories": [
+                "revolutionary",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cuiheng",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 67
+          },
+          {
+            "person": {
+              "id": "emperor-taizong-of-tang",
+              "name": "Emperor Taizong of Tang",
+              "birthYear": 598,
+              "deathYear": 649,
+              "description": "Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Tang_dynasty",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Wugong County",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Taizong_of_Tang",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 1335
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "martin-luther-king",
+          "name": "Martin Luther King Jr.",
+          "birthYear": 1929,
+          "deathYear": 1968,
+          "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+          "categories": [
+            "Political Leaders",
+            "Religious Leaders"
+          ],
+          "region": "Americas",
+          "difficulty": "easy",
+          "birthPlace": "Atlanta, Georgia, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+          "interestingFacts": [
+            "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+            "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+          ]
+        },
+        "usedPeopleIds": [
+          "emperor-akihito",
+          "emperor-taizong-of-tang",
+          "sun-yat-sen",
+          "martin-luther-king"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-francis",
+            "name": "Pope Francis",
+            "birthYear": 1936,
+            "deathYear": 2025,
+            "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Flores",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali",
+            "name": "Muhammad Ali",
+            "birthYear": 1942,
+            "deathYear": 2016,
+            "description": "Muhammad Ali was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time.",
+            "categories": [
+              "boxer",
+              "athlete",
+              "activist",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Louisville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1901,
+            1932
+          ],
+          [
+            1908,
+            2025
+          ],
+          [
+            1942,
+            1973
+          ],
+          [
+            1983,
+            2014
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1942,
+          1973
+        ],
+        "usedPeopleIds": [
+          "lyndon-b-johnson",
+          "pope-francis",
+          "muhammad-ali"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

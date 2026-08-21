@@ -1,0 +1,787 @@
+{
+  "puzzle_id": "2027-07-12",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "stephen-hawking",
+              "name": "Stephen Hawking",
+              "birthYear": 1942,
+              "deathYear": 2018,
+              "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+              "categories": [
+                "theoretical_physicist",
+                "cosmologist",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oxford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+              "interestingFacts": []
+            },
+            {
+              "id": "antonie-van-leeuwenhoek",
+              "name": "Antonie van Leeuwenhoek",
+              "birthYear": 1632,
+              "deathYear": 1723,
+              "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+              "categories": [
+                "microscopist",
+                "biologist",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Delft",
+              "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "henry-viii",
+              "name": "Henry VIII",
+              "birthYear": 1491,
+              "deathYear": 1547,
+              "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palace of Placentia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+              "interestingFacts": []
+            },
+            {
+              "id": "edward-jenner",
+              "name": "Edward Jenner",
+              "birthYear": 1749,
+              "deathYear": 1823,
+              "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+              "categories": [
+                "physician",
+                "vaccination",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berkeley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "wilbur-smith",
+              "name": "Wilbur Smith",
+              "birthYear": 1933,
+              "deathYear": 2021,
+              "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+              "categories": [
+                "writer",
+                "novelist",
+                "adventure_fiction"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kabwe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+              "interestingFacts": []
+            },
+            {
+              "id": "sigmund-freud",
+              "name": "Sigmund Freud",
+              "birthYear": 1856,
+              "deathYear": 1939,
+              "description": "Sigmund Freud was an Austrian neurologist and the founder of psychoanalysis, a clinical method for evaluating and treating pathologies arising from conflicts in the psyche through dialogue between",
+              "categories": [
+                "psychologist",
+                "neurologist",
+                "psychoanalysis"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Příbor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "kenzaburo-oe",
+              "name": "Kenzaburo Oe",
+              "birthYear": 1935,
+              "deathYear": 2023,
+              "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+              "categories": [
+                "writer",
+                "novelist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ōse",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+              "interestingFacts": []
+            },
+            {
+              "id": "daniel-defoe",
+              "name": "Daniel Defoe",
+              "birthYear": 1660,
+              "deathYear": 1731,
+              "description": "Daniel Defoe was an English writer, journalist, merchant and spy. He is famous for his novels Robinson Crusoe (1719), Moll Flanders (1722) and Roxana: The Fortunate Mistress (1724).",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "sigmund-freud",
+            "name": "Sigmund Freud",
+            "birthYear": 1856,
+            "deathYear": 1939,
+            "description": "Sigmund Freud was an Austrian neurologist and the founder of psychoanalysis, a clinical method for evaluating and treating pathologies arising from conflicts in the psyche through dialogue between",
+            "categories": [
+              "psychologist",
+              "neurologist",
+              "psychoanalysis"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Příbor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "stephen-hawking",
+          "antonie-van-leeuwenhoek",
+          "henry-viii",
+          "edward-jenner",
+          "wilbur-smith",
+          "sigmund-freud",
+          "kenzaburo-oe",
+          "daniel-defoe"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "john-adams",
+            "name": "John Adams",
+            "birthYear": 1735,
+            "deathYear": 1826,
+            "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+            "categories": [
+              "president",
+              "founding_father",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+            "interestingFacts": []
+          },
+          {
+            "id": "johann-sebastian-bach",
+            "name": "Johann Sebastian Bach",
+            "birthYear": 1685,
+            "deathYear": 1750,
+            "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisenach",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "johann-sebastian-bach",
+            "name": "Johann Sebastian Bach",
+            "birthYear": 1685,
+            "deathYear": 1750,
+            "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisenach",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-adams",
+            "name": "John Adams",
+            "birthYear": 1735,
+            "deathYear": 1826,
+            "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+            "categories": [
+              "president",
+              "founding_father",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "johann-sebastian-bach",
+          "gabriel-garcia-marquez",
+          "john-adams",
+          "alexander-the-great"
+        ]
+      },
+      "correctAnswer": [
+        "alexander-the-great",
+        "johann-sebastian-bach",
+        "john-adams",
+        "gabriel-garcia-marquez"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "yann-lecun",
+          "name": "Yann LeCun",
+          "birthYear": 1960,
+          "deathYear": null,
+          "description": "Yann André Le Cun is a French-American computer scientist working in the fields of artificial intelligence, machine learning, computer vision, robotics and image compression. He is the Jacob T.",
+          "categories": [
+            "computer_scientist",
+            "artificial_intelligence",
+            "deep_learning"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Soisy-sous-Montmorency",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yann_LeCun",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jesse-owens",
+            "name": "Jesse Owens",
+            "birthYear": 1913,
+            "deathYear": 1980,
+            "description": "James Cleveland \"Jesse\" Owens was an American track and field athlete who made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus",
+            "categories": [
+              "track_and_field_athlete",
+              "athlete",
+              "civil_rights_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oakville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-dyson",
+            "name": "James Dyson",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cromer",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-h-w-bush",
+            "name": "George H. W. Bush",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "George Herbert Walker Bush was the 41st president of the United States, serving from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald",
+            "categories": [
+              "president",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Milton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_H._W._Bush",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "james-dyson",
+              "name": "James Dyson",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+              "categories": [
+                "inventor",
+                "engineer",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Cromer",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 66
+          },
+          {
+            "person": {
+              "id": "george-h-w-bush",
+              "name": "George H. W. Bush",
+              "birthYear": 1924,
+              "deathYear": 2018,
+              "description": "George Herbert Walker Bush was the 41st president of the United States, serving from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald",
+              "categories": [
+                "president",
+                "politician",
+                "diplomat",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Milton",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_H._W._Bush",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "jesse-owens",
+              "name": "Jesse Owens",
+              "birthYear": 1913,
+              "deathYear": 1980,
+              "description": "James Cleveland \"Jesse\" Owens was an American track and field athlete who made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus",
+              "categories": [
+                "track_and_field_athlete",
+                "athlete",
+                "civil_rights_figure"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oakville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 20
+          }
+        ],
+        "usedPeopleIds": [
+          "yann-lecun",
+          "jesse-owens",
+          "james-dyson",
+          "george-h-w-bush"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "maurice-wilkins",
+          "name": "Maurice Wilkins",
+          "birthYear": 1916,
+          "deathYear": 2004,
+          "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+          "categories": [
+            "molecular_biologist",
+            "DNA",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Pongaroa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "albert-luthuli",
+            "name": "Albert_Luthuli",
+            "birthYear": 1898,
+            "deathYear": 1967,
+            "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bulawayo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-abdullah-ii",
+            "name": "King Abdullah II",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Abdullah II is the King of Jordan, having ascended the throne on 7 February 1999. He is a member of the Hashemites, who have been the reigning royal family of Jordan since 1921, and is traditionally",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Jordan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amman",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdullah_II_of_Jordan",
+            "interestingFacts": []
+          },
+          {
+            "id": "washington-irving",
+            "name": "Washington Irving",
+            "birthYear": 1783,
+            "deathYear": 1859,
+            "description": "Washington Irving was an American short-story writer, essayist, biographer, historian, and diplomat of the early 19th century.",
+            "categories": [
+              "writer",
+              "historian",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Washington_Irving",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "albert-luthuli",
+              "name": "Albert_Luthuli",
+              "birthYear": 1898,
+              "deathYear": 1967,
+              "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bulawayo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 18
+          },
+          {
+            "person": {
+              "id": "king-abdullah-ii",
+              "name": "King Abdullah II",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "Abdullah II is the King of Jordan, having ascended the throne on 7 February 1999. He is a member of the Hashemites, who have been the reigning royal family of Jordan since 1921, and is traditionally",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Jordan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amman",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abdullah_II_of_Jordan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 46
+          },
+          {
+            "person": {
+              "id": "washington-irving",
+              "name": "Washington Irving",
+              "birthYear": 1783,
+              "deathYear": 1859,
+              "description": "Washington Irving was an American short-story writer, essayist, biographer, historian, and diplomat of the early 19th century.",
+              "categories": [
+                "writer",
+                "historian",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Washington_Irving",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 133
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "albert-luthuli",
+          "name": "Albert_Luthuli",
+          "birthYear": 1898,
+          "deathYear": 1967,
+          "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+          "categories": [
+            "politician",
+            "anti_apartheid_activist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Bulawayo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "maurice-wilkins",
+          "albert-luthuli",
+          "king-abdullah-ii",
+          "washington-irving"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1882,
+            1993
+          ],
+          [
+            1951,
+            1985
+          ],
+          [
+            1907,
+            1941
+          ],
+          [
+            1863,
+            1897
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1907,
+          1941
+        ],
+        "usedPeopleIds": [
+          "hideki-yukawa",
+          "virginia-woolf",
+          "freya-stark"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

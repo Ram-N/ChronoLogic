@@ -1,0 +1,873 @@
+{
+  "puzzle_id": "2027-07-08",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "charaka",
+              "name": "Charaka",
+              "birthYear": 50,
+              "deathYear": null,
+              "description": "Charaka was one of the principal contributors to Ayurveda, a system of medicine and lifestyle developed in ancient India.",
+              "categories": [
+                "physician",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charaka",
+              "interestingFacts": []
+            },
+            {
+              "id": "claude-monet",
+              "name": "Claude Monet",
+              "birthYear": 1840,
+              "deathYear": 1926,
+              "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+              "categories": [
+                "painter",
+                "artist",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "leonhard-euler",
+              "name": "Leonhard Euler",
+              "birthYear": 1707,
+              "deathYear": 1783,
+              "description": "Leonhard Euler was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer.",
+              "categories": [
+                "mathematician",
+                "physicist",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Basel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+              "interestingFacts": []
+            },
+            {
+              "id": "swami-vivekananda",
+              "name": "Swami Vivekananda",
+              "birthYear": 1863,
+              "deathYear": 1902,
+              "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+              "categories": [
+                "philosopher",
+                "religious_figure",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "empress-maria-theresa",
+              "name": "Empress Maria Theresa",
+              "birthYear": 1717,
+              "deathYear": 1780,
+              "description": "Maria Theresa was the ruler of the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right.",
+              "categories": [
+                "empress",
+                "monarch",
+                "Habsburg"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hofburg Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maria_Theresa",
+              "interestingFacts": []
+            },
+            {
+              "id": "aruna-asaf-ali",
+              "name": "Aruna Asaf Ali",
+              "birthYear": 1909,
+              "deathYear": 1996,
+              "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+              "categories": [
+                "independence_leader",
+                "politician"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Kalka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mary-shelley",
+              "name": "Mary Shelley",
+              "birthYear": 1797,
+              "deathYear": 1851,
+              "description": "English novelist who wrote Frankenstein at age 18, often considered the first science fiction novel",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Shelley",
+              "interestingFacts": [
+                "She wrote Frankenstein as part of a ghost story competition with Percy Shelley and Lord Byron",
+                "She kept her dead husband's heart wrapped in silk in her desk"
+              ]
+            },
+            {
+              "id": "narendra-modi",
+              "name": "Narendra Modi",
+              "birthYear": 1950,
+              "deathYear": null,
+              "description": "Narendra Damodardas Modi is an Indian politician who has served as the prime minister of India since 26 May 2014.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Vadnagar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Narendra_Modi",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "charaka",
+            "name": "Charaka",
+            "birthYear": 50,
+            "deathYear": null,
+            "description": "Charaka was one of the principal contributors to Ayurveda, a system of medicine and lifestyle developed in ancient India.",
+            "categories": [
+              "physician",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-monet",
+            "name": "Claude Monet",
+            "birthYear": 1840,
+            "deathYear": 1926,
+            "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+            "categories": [
+              "painter",
+              "artist",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "charaka",
+          "claude-monet",
+          "leonhard-euler",
+          "swami-vivekananda",
+          "empress-maria-theresa",
+          "aruna-asaf-ali",
+          "mary-shelley",
+          "narendra-modi"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-vi",
+            "name": "King Edward VI",
+            "birthYear": 1537,
+            "deathYear": 1553,
+            "description": "Edward VI was King of England and Ireland from 28 January 1547 until his death in 1553. He was crowned on 20 February 1547 at the age of nine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hampton Court Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VI_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanislaw-ulam",
+            "name": "Stanislaw Ulam",
+            "birthYear": 1909,
+            "deathYear": 1984,
+            "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Lviv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+            "interestingFacts": []
+          },
+          {
+            "id": "enrico-fermi",
+            "name": "Enrico Fermi",
+            "birthYear": 1901,
+            "deathYear": 1954,
+            "description": "Enrico Fermi was an Italian-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "king-edward-vi",
+          "name": "King Edward VI",
+          "birthYear": 1537,
+          "deathYear": 1553,
+          "description": "Edward VI was King of England and Ireland from 28 January 1547 until his death in 1553. He was crowned on 20 February 1547 at the age of nine.",
+          "categories": [
+            "monarch",
+            "king",
+            "Tudor"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Hampton Court Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Edward_VI_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "enrico-fermi",
+            "name": "Enrico Fermi",
+            "birthYear": 1901,
+            "deathYear": 1954,
+            "description": "Enrico Fermi was an Italian-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanislaw-ulam",
+            "name": "Stanislaw Ulam",
+            "birthYear": 1909,
+            "deathYear": 1984,
+            "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Lviv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1907,
+        "usedPeopleIds": [
+          "dorothy-vaughan",
+          "king-edward-vi",
+          "stanislaw-ulam",
+          "enrico-fermi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "c-v-raman",
+          "name": "C. V. Raman",
+          "birthYear": 1888,
+          "deathYear": 1970,
+          "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+          "categories": [
+            "scientist",
+            "physicist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Tiruchirappalli",
+          "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-schumacher",
+            "name": "Michael Schumacher",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+            "categories": [
+              "athlete",
+              "Formula_One",
+              "German_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hürth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "mao-zedong",
+              "name": "Mao Zedong",
+              "birthYear": 1893,
+              "deathYear": 1976,
+              "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shaoshan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "michael-schumacher",
+              "name": "Michael Schumacher",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+              "categories": [
+                "athlete",
+                "Formula_One",
+                "German_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hürth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 81
+          },
+          {
+            "person": {
+              "id": "plato",
+              "name": "Plato",
+              "birthYear": -428,
+              "deathYear": -348,
+              "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+              "categories": [
+                "Philosophers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Athens, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+              "interestingFacts": [
+                "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+                "The Academy he founded continued to operate for nearly 900 years"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 2316
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "mao-zedong",
+          "name": "Mao Zedong",
+          "birthYear": 1893,
+          "deathYear": 1976,
+          "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+          "categories": [
+            "politician",
+            "revolutionary",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shaoshan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "c-v-raman",
+          "plato",
+          "mao-zedong",
+          "michael-schumacher"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "grace-kelly",
+            "name": "Grace Kelly",
+            "birthYear": 1929,
+            "deathYear": 1982,
+            "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+            "categories": [
+              "princess",
+              "actor",
+              "royal",
+              "Monaco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-raleigh",
+            "name": "Walter Raleigh",
+            "birthYear": 1552,
+            "deathYear": 1618,
+            "description": "Sir Walter Raleigh was an English statesman, soldier, writer and explorer. One of the most notable figures of the Elizabethan era, he played a leading part in English colonisation of North America,",
+            "categories": [
+              "explorer",
+              "writer",
+              "poet",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hayes Barton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Raleigh",
+            "interestingFacts": []
+          },
+          {
+            "id": "sun-tzu",
+            "name": "Sun Tzu",
+            "birthYear": -544,
+            "deathYear": -496,
+            "description": "Chinese military strategist and philosopher, author of The Art of War",
+            "categories": [
+              "Military Leaders",
+              "Philosophers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Qi, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Tzu",
+            "interestingFacts": [
+              "The Art of War is still studied at military academies and business schools worldwide",
+              "Some historians debate whether he was a single real person or a composite figure"
+            ]
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "grace-kelly",
+            "name": "Grace Kelly",
+            "birthYear": 1929,
+            "deathYear": 1982,
+            "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+            "categories": [
+              "princess",
+              "actor",
+              "royal",
+              "Monaco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 23,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 23
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 354
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 377
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 2096
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 2450
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 2473
+          }
+        ],
+        "usedPeopleIds": [
+          "grace-kelly",
+          "walter-raleigh",
+          "sun-tzu",
+          "king-faisal-of-saudi-arabia"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "georg-ohm",
+            "name": "Georg Ohm",
+            "birthYear": 1789,
+            "deathYear": 1854,
+            "description": "Georg Simon Ohm was a German mathematician and physicist. As a school teacher, Ohm began his research with the new electrochemical cell, invented by Italian scientist Alessandro Volta.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georg_Ohm",
+            "interestingFacts": []
+          },
+          {
+            "id": "kenzaburo-oe",
+            "name": "Kenzaburo Oe",
+            "birthYear": 1935,
+            "deathYear": 2023,
+            "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ōse",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+            "interestingFacts": []
+          },
+          {
+            "id": "confucius",
+            "name": "Confucius",
+            "birthYear": -551,
+            "deathYear": -479,
+            "description": "Chinese philosopher and politician whose teachings profoundly influenced East Asian culture and philosophy",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "easy",
+            "birthPlace": "Qufu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Confucius",
+            "interestingFacts": [
+              "His philosophy emphasizing personal morality and social harmony still shapes Chinese society today",
+              "He edited and compiled the Five Classics of ancient Chinese literature"
+            ]
+          },
+          {
+            "id": "empress-elisabeth-of-austria",
+            "name": "Empress Elisabeth of Austria",
+            "birthYear": 1837,
+            "deathYear": 1898,
+            "description": "Elisabeth, nicknamed Sisi, was Empress of Austria and Queen of Hungary from her marriage to Franz Joseph I on 24 April 1854 until her assassination in 1898.",
+            "categories": [
+              "empress",
+              "royal",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Munich",
+            "wikipedia": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "confucius",
+            "name": "Confucius",
+            "birthYear": -551,
+            "deathYear": -479,
+            "description": "Chinese philosopher and politician whose teachings profoundly influenced East Asian culture and philosophy",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "easy",
+            "birthPlace": "Qufu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Confucius",
+            "interestingFacts": [
+              "His philosophy emphasizing personal morality and social harmony still shapes Chinese society today",
+              "He edited and compiled the Five Classics of ancient Chinese literature"
+            ]
+          },
+          {
+            "id": "georg-ohm",
+            "name": "Georg Ohm",
+            "birthYear": 1789,
+            "deathYear": 1854,
+            "description": "Georg Simon Ohm was a German mathematician and physicist. As a school teacher, Ohm began his research with the new electrochemical cell, invented by Italian scientist Alessandro Volta.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georg_Ohm",
+            "interestingFacts": []
+          },
+          {
+            "id": "empress-elisabeth-of-austria",
+            "name": "Empress Elisabeth of Austria",
+            "birthYear": 1837,
+            "deathYear": 1898,
+            "description": "Elisabeth, nicknamed Sisi, was Empress of Austria and Queen of Hungary from her marriage to Franz Joseph I on 24 April 1854 until her assassination in 1898.",
+            "categories": [
+              "empress",
+              "royal",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Munich",
+            "wikipedia": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "kenzaburo-oe",
+            "name": "Kenzaburo Oe",
+            "birthYear": 1935,
+            "deathYear": 2023,
+            "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ōse",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "georg-ohm",
+          "kenzaburo-oe",
+          "empress-elisabeth-of-austria",
+          "confucius"
+        ]
+      },
+      "correctAnswer": [
+        "confucius",
+        "georg-ohm",
+        "empress-elisabeth-of-austria",
+        "kenzaburo-oe"
+      ]
+    }
+  ]
+}

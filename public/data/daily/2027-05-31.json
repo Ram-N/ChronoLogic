@@ -1,0 +1,810 @@
+{
+  "puzzle_id": "2027-05-31",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "kwame-nkrumah",
+            "name": "Kwame Nkrumah",
+            "birthYear": 1909,
+            "deathYear": 1972,
+            "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nkroful",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+            "interestingFacts": []
+          },
+          {
+            "id": "caravaggio",
+            "name": "Caravaggio",
+            "birthYear": 1571,
+            "deathYear": 1610,
+            "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+            "categories": [
+              "Artists"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Milan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "caravaggio",
+          "name": "Caravaggio",
+          "birthYear": 1571,
+          "deathYear": 1610,
+          "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+          "categories": [
+            "Artists"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Milan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "kwame-nkrumah",
+            "name": "Kwame Nkrumah",
+            "birthYear": 1909,
+            "deathYear": 1972,
+            "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nkroful",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1893,
+        "usedPeopleIds": [
+          "robert-millikan",
+          "louis-armstrong",
+          "kwame-nkrumah",
+          "caravaggio"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dev-anand",
+            "name": "Dev Anand",
+            "birthYear": 1923,
+            "deathYear": 2011,
+            "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shakargarh Tehsil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+            "interestingFacts": []
+          },
+          {
+            "id": "ravi-shankar",
+            "name": "Ravi Shankar",
+            "birthYear": 1920,
+            "deathYear": 2012,
+            "description": "Pandit Ravi Shankar was an Indian sitarist and composer. A sitar virtuoso, he became the world's best-known exponent of Indian classical music in the second half of the 20th century, and influenced",
+            "categories": [
+              "musician",
+              "sitarist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+            "interestingFacts": []
+          },
+          {
+            "id": "eliud-kipchoge",
+            "name": "Eliud_Kipchoge",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Eliud Kipchoge is a Kenyan long-distance runner who competes in the marathon and formerly specialized in the 5000 metres.",
+            "categories": [
+              "athlete",
+              "long_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapsisiywa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+            "interestingFacts": []
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "ravi-shankar",
+            "name": "Ravi Shankar",
+            "birthYear": 1920,
+            "deathYear": 2012,
+            "description": "Pandit Ravi Shankar was an Indian sitarist and composer. A sitar virtuoso, he became the world's best-known exponent of Indian classical music in the second half of the 20th century, and influenced",
+            "categories": [
+              "musician",
+              "sitarist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+            "interestingFacts": []
+          },
+          {
+            "id": "dev-anand",
+            "name": "Dev Anand",
+            "birthYear": 1923,
+            "deathYear": 2011,
+            "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shakargarh Tehsil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+            "interestingFacts": []
+          },
+          {
+            "id": "eliud-kipchoge",
+            "name": "Eliud_Kipchoge",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Eliud Kipchoge is a Kenyan long-distance runner who competes in the marathon and formerly specialized in the 5000 metres.",
+            "categories": [
+              "athlete",
+              "long_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapsisiywa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "dev-anand",
+          "evelyn-waugh",
+          "eliud-kipchoge",
+          "ravi-shankar"
+        ]
+      },
+      "correctAnswer": [
+        "evelyn-waugh",
+        "ravi-shankar",
+        "dev-anand",
+        "eliud-kipchoge"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "bill-clinton",
+            "name": "Bill Clinton",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "William Jefferson Clinton is an American former politician and lawyer who served as the 42nd president of the United States from 1993 to 2001.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hope",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Clinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "taylor-swift",
+            "name": "Taylor Swift",
+            "birthYear": 1989,
+            "deathYear": null,
+            "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "producer",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "West Reading",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-cabot",
+            "name": "John Cabot",
+            "birthYear": 1450,
+            "deathYear": 1498,
+            "description": "John Cabot was an Italian navigator and explorer. His 1497 voyage to the coast of North America under the commission of Henry VII, King of England is the earliest known European exploration of",
+            "categories": [
+              "explorer",
+              "navigator",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Gaeta",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Cabot",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertolt-brecht",
+            "name": "Bertolt Brecht",
+            "birthYear": 1898,
+            "deathYear": 1956,
+            "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+            "categories": [
+              "playwright",
+              "poet",
+              "theater_director"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Augsburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "bill-clinton",
+            "name": "Bill Clinton",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "William Jefferson Clinton is an American former politician and lawyer who served as the 42nd president of the United States from 1993 to 2001.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hope",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Clinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "taylor-swift",
+            "name": "Taylor Swift",
+            "birthYear": 1989,
+            "deathYear": null,
+            "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "producer",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "West Reading",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 43,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 43
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 48
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 91
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 448
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 496
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 539
+          }
+        ],
+        "usedPeopleIds": [
+          "bill-clinton",
+          "taylor-swift",
+          "john-cabot",
+          "bertolt-brecht"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "john-keats",
+          "name": "John Keats",
+          "birthYear": 1795,
+          "deathYear": 1821,
+          "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+          "categories": [
+            "poet",
+            "writer",
+            "romanticism"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "mohamed-salah",
+            "name": "Mohamed_Salah",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+            "categories": [
+              "footballer",
+              "athlete",
+              "Egypt"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagrig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+            "interestingFacts": []
+          },
+          {
+            "id": "franklin-d-roosevelt",
+            "name": "Franklin D. Roosevelt",
+            "birthYear": 1882,
+            "deathYear": 1945,
+            "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyde Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "immanuel-kant",
+            "name": "Immanuel Kant",
+            "birthYear": 1724,
+            "deathYear": 1804,
+            "description": "Immanuel Kant was a German philosopher. Born in Königsberg in the Kingdom of Prussia, he is considered one of the central thinkers of the Enlightenment.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "Enlightenment"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Königsberg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "immanuel-kant",
+              "name": "Immanuel Kant",
+              "birthYear": 1724,
+              "deathYear": 1804,
+              "description": "Immanuel Kant was a German philosopher. Born in Königsberg in the Kingdom of Prussia, he is considered one of the central thinkers of the Enlightenment.",
+              "categories": [
+                "philosopher",
+                "writer",
+                "Enlightenment"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Königsberg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 9
+          },
+          {
+            "person": {
+              "id": "mohamed-salah",
+              "name": "Mohamed_Salah",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Egypt"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nagrig",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "franklin-d-roosevelt",
+              "name": "Franklin D. Roosevelt",
+              "birthYear": 1882,
+              "deathYear": 1945,
+              "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hyde Park",
+              "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "john-keats",
+          "mohamed-salah",
+          "franklin-d-roosevelt",
+          "immanuel-kant"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "saladin",
+            "name": "Saladin",
+            "birthYear": 1137,
+            "deathYear": 1193,
+            "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tikrit, Iraq",
+            "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+            "interestingFacts": [
+              "He was respected by both Muslims and Christians for his chivalry and mercy",
+              "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+            ]
+          },
+          {
+            "id": "v-s-naipaul",
+            "name": "V. S. Naipaul",
+            "birthYear": 1932,
+            "deathYear": 2018,
+            "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chaguanas",
+            "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-i-of-scotland",
+            "name": "Queen Mary I of Scotland",
+            "birthYear": 1542,
+            "deathYear": 1587,
+            "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "e-o-wilson",
+            "name": "E. O. Wilson",
+            "birthYear": 1929,
+            "deathYear": 2021,
+            "description": "Edward Osborne Wilson was an American biologist, naturalist, ecologist, and entomologist who developed the field of sociobiology.",
+            "categories": [
+              "biologist",
+              "entomologist",
+              "ecologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birmingham",
+            "wikipedia": "https://en.wikipedia.org/wiki/E._O._Wilson",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "saladin",
+            "name": "Saladin",
+            "birthYear": 1137,
+            "deathYear": 1193,
+            "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tikrit, Iraq",
+            "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+            "interestingFacts": [
+              "He was respected by both Muslims and Christians for his chivalry and mercy",
+              "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+            ]
+          },
+          {
+            "id": "queen-mary-i-of-scotland",
+            "name": "Queen Mary I of Scotland",
+            "birthYear": 1542,
+            "deathYear": 1587,
+            "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "v-s-naipaul",
+            "name": "V. S. Naipaul",
+            "birthYear": 1932,
+            "deathYear": 2018,
+            "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chaguanas",
+            "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+            "interestingFacts": []
+          },
+          {
+            "id": "e-o-wilson",
+            "name": "E. O. Wilson",
+            "birthYear": 1929,
+            "deathYear": 2021,
+            "description": "Edward Osborne Wilson was an American biologist, naturalist, ecologist, and entomologist who developed the field of sociobiology.",
+            "categories": [
+              "biologist",
+              "entomologist",
+              "ecologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birmingham",
+            "wikipedia": "https://en.wikipedia.org/wiki/E._O._Wilson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "e-o-wilson",
+          "v-s-naipaul",
+          "queen-mary-i-of-scotland",
+          "saladin"
+        ]
+      },
+      "correctAnswer": [
+        "saladin",
+        "queen-mary-i-of-scotland",
+        "v-s-naipaul",
+        "e-o-wilson"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "puzzle_id": "2027-05-22",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "trevor-noah",
+            "name": "Trevor_Noah",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Trevor Noah is a South African comedian, writer, producer, political commentator, actor, and television host.",
+            "categories": [
+              "comedian",
+              "television_host",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Trevor_Noah",
+            "interestingFacts": []
+          },
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-paul-sartre",
+            "name": "Jean-Paul Sartre",
+            "birthYear": 1905,
+            "deathYear": 1980,
+            "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "existentialism",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-paul-sartre",
+            "name": "Jean-Paul Sartre",
+            "birthYear": 1905,
+            "deathYear": 1980,
+            "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "existentialism",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          },
+          {
+            "id": "trevor-noah",
+            "name": "Trevor_Noah",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Trevor Noah is a South African comedian, writer, producer, political commentator, actor, and television host.",
+            "categories": [
+              "comedian",
+              "television_host",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Trevor_Noah",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "shah-jahan",
+          "trevor-noah",
+          "jean-paul-sartre",
+          "john-f-kennedy"
+        ]
+      },
+      "correctAnswer": [
+        "shah-jahan",
+        "jean-paul-sartre",
+        "john-f-kennedy",
+        "trevor-noah"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "king-william-i",
+              "name": "King William I",
+              "birthYear": 1028,
+              "deathYear": 1087,
+              "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+              "categories": [
+                "monarch",
+                "king",
+                "conqueror"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Falaise",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+              "interestingFacts": []
+            },
+            {
+              "id": "alfred-nobel",
+              "name": "Alfred Nobel",
+              "birthYear": 1833,
+              "deathYear": 1896,
+              "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+              "categories": [
+                "inventor",
+                "chemist",
+                "businessman",
+                "Nobel_Prize"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jakob and Johannes parish",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "tycho-brahe",
+              "name": "Tycho Brahe",
+              "birthYear": 1546,
+              "deathYear": 1601,
+              "description": "Tycho Brahe, generally called Tycho for short, was a Danish astronomer known for his comprehensive and unprecedentedly accurate astronomical observations which helped to turn astronomy into the first",
+              "categories": [
+                "Scientists",
+                "Writers"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Knutstorp Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+              "interestingFacts": []
+            },
+            {
+              "id": "yukio-mishima",
+              "name": "Yukio Mishima",
+              "birthYear": 1925,
+              "deathYear": 1970,
+              "description": "Kimitake Hiraoka , known by his pen name Yukio Mishima , was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that",
+              "categories": [
+                "writer",
+                "novelist",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "claude-shannon",
+              "name": "Claude Shannon",
+              "birthYear": 1916,
+              "deathYear": 2001,
+              "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "information_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Petoskey",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-juan-carlos-i",
+              "name": "King Juan Carlos I",
+              "birthYear": 1938,
+              "deathYear": null,
+              "description": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
+              "categories": [
+                "king",
+                "monarch",
+                "Spain",
+                "democratization"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rome",
+              "wikipedia": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "bessie-head",
+              "name": "Bessie_Head",
+              "birthYear": 1937,
+              "deathYear": 1986,
+              "description": "Bessie Amelia Emery Head was a South African writer who, though born in South Africa, is usually considered Botswana's most influential writer.",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pietermaritzburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Head",
+              "interestingFacts": []
+            },
+            {
+              "id": "george-stephenson",
+              "name": "George Stephenson",
+              "birthYear": 1781,
+              "deathYear": 1848,
+              "description": "George Stephenson was an English civil engineer and mechanical engineer. Renowned as the \"Father of Railways\", Stephenson was considered by the Victorians as a great example of diligent application",
+              "categories": [
+                "engineer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Northumberland",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Stephenson",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-juan-carlos-i",
+            "name": "King Juan Carlos I",
+            "birthYear": 1938,
+            "deathYear": null,
+            "description": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
+            "categories": [
+              "king",
+              "monarch",
+              "Spain",
+              "democratization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-william-i",
+          "alfred-nobel",
+          "tycho-brahe",
+          "yukio-mishima",
+          "claude-shannon",
+          "king-juan-carlos-i",
+          "bessie-head",
+          "george-stephenson"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alexander-ii-of-russia",
+          "name": "Alexander II of Russia",
+          "birthYear": 1818,
+          "deathYear": 1881,
+          "description": "Alexander II was Emperor of Russia, King of Poland, and Grand Duke of Finland from 2 March 1855 until his assassination on 13 March 1881.",
+          "categories": [
+            "tsar",
+            "monarch",
+            "reformer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Small Nicholas Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexander_II_of_Russia",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "ernest-rutherford",
+            "name": "Ernest Rutherford",
+            "birthYear": 1871,
+            "deathYear": 1937,
+            "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+            "categories": [
+              "physicist",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Spring Grove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+            "interestingFacts": []
+          },
+          {
+            "id": "jiddu-krishnamurti",
+            "name": "Jiddu Krishnamurti",
+            "birthYear": 1895,
+            "deathYear": 1986,
+            "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+            "categories": [
+              "philosopher",
+              "spiritual_teacher",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madanapalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-louis-xiv",
+            "name": "King Louis XIV",
+            "birthYear": 1638,
+            "deathYear": 1715,
+            "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed",
+            "categories": [
+              "monarch",
+              "king",
+              "absolutist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Château de Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIV",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ernest-rutherford",
+              "name": "Ernest Rutherford",
+              "birthYear": 1871,
+              "deathYear": 1937,
+              "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+              "categories": [
+                "physicist",
+                "chemist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Spring Grove",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 10
+          },
+          {
+            "person": {
+              "id": "jiddu-krishnamurti",
+              "name": "Jiddu Krishnamurti",
+              "birthYear": 1895,
+              "deathYear": 1986,
+              "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+              "categories": [
+                "philosopher",
+                "spiritual_teacher",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madanapalle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "king-louis-xiv",
+              "name": "King Louis XIV",
+              "birthYear": 1638,
+              "deathYear": 1715,
+              "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed",
+              "categories": [
+                "monarch",
+                "king",
+                "absolutist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Château de Saint-Germain-en-Laye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIV",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-ii-of-russia",
+          "ernest-rutherford",
+          "jiddu-krishnamurti",
+          "king-louis-xiv"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "ramesses-ii",
+            "name": "Ramesses II",
+            "birthYear": -1303,
+            "deathYear": -1213,
+            "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+            "interestingFacts": [
+              "He lived to about 90 years old, extraordinarily long for the era",
+              "He had over 100 children and built more monuments than any other pharaoh"
+            ]
+          },
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-frederik-x",
+            "name": "King Frederik X",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+            "categories": [
+              "king",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rigshospitalet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederik_X",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 14,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 14
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 126
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 140
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 3131
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 3145
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 3271
+          }
+        ],
+        "usedPeopleIds": [
+          "jules-verne",
+          "ramesses-ii",
+          "abdul-hamid-ii",
+          "king-frederik-x"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-watson",
+            "name": "James Watson",
+            "birthYear": 1928,
+            "deathYear": 2025,
+            "description": "James Dewey Watson was an American molecular biologist, geneticist, and zoologist. In 1953, he and Francis Crick co-authored an academic paper in Nature proposing the double helix structure of the",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Watson",
+            "interestingFacts": []
+          },
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1893,
+            1918
+          ],
+          [
+            1928,
+            1953
+          ],
+          [
+            1878,
+            2025
+          ],
+          [
+            1963,
+            1988
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1928,
+          1953
+        ],
+        "usedPeopleIds": [
+          "joseph-stalin",
+          "james-watson",
+          "habib-bourguiba"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

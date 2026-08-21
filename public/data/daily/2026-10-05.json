@@ -1,0 +1,741 @@
+{
+  "puzzle_id": "2026-10-05",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-shockley",
+            "name": "William Shockley",
+            "birthYear": 1910,
+            "deathYear": 1989,
+            "description": "William Bradford Shockley was an American physicist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shockley",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-d-salinger",
+            "name": "J. D. Salinger",
+            "birthYear": 1919,
+            "deathYear": 2010,
+            "description": "Jerome David Salinger was an American author best known for his 1951 novel The Catcher in the Rye. Salinger published several short stories in Story magazine in 1940, before serving in World War II.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._D._Salinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "harald-hardrada",
+            "name": "Harald Hardrada",
+            "birthYear": 1015,
+            "deathYear": 1066,
+            "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ringerike",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "harald-hardrada",
+          "name": "Harald Hardrada",
+          "birthYear": 1015,
+          "deathYear": 1066,
+          "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+          "categories": [
+            "king",
+            "monarch",
+            "Viking",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Ringerike",
+          "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "william-shockley",
+            "name": "William Shockley",
+            "birthYear": 1910,
+            "deathYear": 1989,
+            "description": "William Bradford Shockley was an American physicist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shockley",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-d-salinger",
+            "name": "J. D. Salinger",
+            "birthYear": 1919,
+            "deathYear": 2010,
+            "description": "Jerome David Salinger was an American author best known for his 1951 novel The Catcher in the Rye. Salinger published several short stories in Story magazine in 1940, before serving in World War II.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._D._Salinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1921,
+        "usedPeopleIds": [
+          "jane-goodall",
+          "william-shockley",
+          "j-d-salinger",
+          "harald-hardrada"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-edward-v",
+            "name": "King Edward V",
+            "birthYear": 1470,
+            "deathYear": 1483,
+            "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "raj-kapoor",
+            "name": "Raj Kapoor",
+            "birthYear": 1924,
+            "deathYear": 1988,
+            "description": "Ranbir Raj Kapoor, popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peshawar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+            "interestingFacts": []
+          },
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-edward-v",
+            "name": "King Edward V",
+            "birthYear": 1470,
+            "deathYear": 1483,
+            "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "raj-kapoor",
+            "name": "Raj Kapoor",
+            "birthYear": 1924,
+            "deathYear": 1988,
+            "description": "Ranbir Raj Kapoor, popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peshawar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+            "interestingFacts": []
+          },
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "sri-aurobindo",
+          "raj-kapoor",
+          "sally-ride",
+          "king-edward-v"
+        ]
+      },
+      "correctAnswer": [
+        "king-edward-v",
+        "sri-aurobindo",
+        "raj-kapoor",
+        "sally-ride"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "rosalind-franklin",
+          "name": "Rosalind Franklin",
+          "birthYear": 1920,
+          "deathYear": 1958,
+          "description": "Rosalind Elsie Franklin was an English chemist and X-ray crystallographer. Her work was central to the understanding of the molecular structures of DNA, RNA, viruses, coal, and graphite.",
+          "categories": [
+            "chemist",
+            "x_ray_crystallographer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Notting Hill",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sundar-pichai",
+            "name": "Sundar Pichai",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+            "categories": [
+              "businessperson",
+              "technology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Madurai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+            "interestingFacts": []
+          },
+          {
+            "id": "ada-lovelace",
+            "name": "Ada Lovelace",
+            "birthYear": 1815,
+            "deathYear": 1852,
+            "description": "English mathematician, often regarded as the first computer programmer for her work on Babbage's Analytical Engine",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+            "interestingFacts": [
+              "She was the daughter of the poet Lord Byron, whom she never met",
+              "She envisioned that computing machines could go beyond pure calculation to create music and art"
+            ]
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "olusegun-obasanjo",
+              "name": "Olusegun_Obasanjo",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+              "categories": [
+                "politician",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Abeokuta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 17
+          },
+          {
+            "person": {
+              "id": "sundar-pichai",
+              "name": "Sundar Pichai",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+              "categories": [
+                "businessperson",
+                "technology"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Madurai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 52
+          },
+          {
+            "person": {
+              "id": "ada-lovelace",
+              "name": "Ada Lovelace",
+              "birthYear": 1815,
+              "deathYear": 1852,
+              "description": "English mathematician, often regarded as the first computer programmer for her work on Babbage's Analytical Engine",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+              "interestingFacts": [
+                "She was the daughter of the poet Lord Byron, whom she never met",
+                "She envisioned that computing machines could go beyond pure calculation to create music and art"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 105
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "olusegun-obasanjo",
+          "name": "Olusegun_Obasanjo",
+          "birthYear": 1937,
+          "deathYear": null,
+          "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+          "categories": [
+            "politician",
+            "military_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Abeokuta",
+          "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "rosalind-franklin",
+          "sundar-pichai",
+          "ada-lovelace",
+          "olusegun-obasanjo"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "gordon-moore",
+          "name": "Gordon Moore",
+          "birthYear": 1929,
+          "deathYear": 2023,
+          "description": "Gordon Earle Moore was an American businessman, scientist, engineer, and the co-founder and emeritus chairman of Intel Corporation.",
+          "categories": [
+            "engineer",
+            "entrepreneur",
+            "microprocessor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "San Francisco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Moore",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          },
+          {
+            "id": "leif-erikson",
+            "name": "Leif Erikson",
+            "birthYear": 970,
+            "deathYear": 1020,
+            "description": "Norse explorer generally considered the first European to reach North America, about 500 years before Columbus",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "medium",
+            "birthPlace": "Iceland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leif_Erikson",
+            "interestingFacts": [
+              "He established a settlement at Vinland, in modern-day Newfoundland, Canada",
+              "His father was Erik the Red, who founded the first Norse settlement in Greenland"
+            ]
+          },
+          {
+            "id": "askia-the-great",
+            "name": "Askia_the_Great",
+            "birthYear": 1443,
+            "deathYear": 1538,
+            "description": "Askia Muhammad Ture I (1443–1538), born Muhammad ibn Abi Bakr al-Turi or Muhammad Ture, was the first ruler of the Askia dynasty of the Songhai Empire, reigning from 1493 to 1528.",
+            "categories": [
+              "king",
+              "Songhai_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Timbuktu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Askia_Mohammad_I",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "oginga-odinga",
+              "name": "Oginga_Odinga",
+              "birthYear": 1911,
+              "deathYear": 1994,
+              "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bondo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 65
+          },
+          {
+            "person": {
+              "id": "leif-erikson",
+              "name": "Leif Erikson",
+              "birthYear": 970,
+              "deathYear": 1020,
+              "description": "Norse explorer generally considered the first European to reach North America, about 500 years before Columbus",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Iceland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leif_Erikson",
+              "interestingFacts": [
+                "He established a settlement at Vinland, in modern-day Newfoundland, Canada",
+                "His father was Erik the Red, who founded the first Norse settlement in Greenland"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "askia-the-great",
+              "name": "Askia_the_Great",
+              "birthYear": 1443,
+              "deathYear": 1538,
+              "description": "Askia Muhammad Ture I (1443–1538), born Muhammad ibn Abi Bakr al-Turi or Muhammad Ture, was the first ruler of the Askia dynasty of the Songhai Empire, reigning from 1493 to 1528.",
+              "categories": [
+                "king",
+                "Songhai_Empire",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Timbuktu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Askia_Mohammad_I",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "gordon-moore",
+          "oginga-odinga",
+          "leif-erikson",
+          "askia-the-great"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "dennis-ritchie",
+            "name": "Dennis Ritchie",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Dennis MacAlistair Ritchie was an American computer scientist. He created, together with long-time colleague Ken Thompson, the Unix operating system, C programming language, and B programming",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Unix"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bronxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+            "interestingFacts": []
+          },
+          {
+            "id": "barack-obama",
+            "name": "Barack Obama",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Barack Hussein Obama II is an American former politician who served as the 44th president of the United States from 2009 to 2017.",
+            "categories": [
+              "president",
+              "politician",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapiolani Medical Center for Women and Children",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barack_Obama",
+            "interestingFacts": []
+          },
+          {
+            "id": "deng-xiaoping",
+            "name": "Deng Xiaoping",
+            "birthYear": 1904,
+            "deathYear": 1997,
+            "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+            "categories": [
+              "politician",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Guang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1961,
+            1997
+          ],
+          [
+            1915,
+            1951
+          ],
+          [
+            2007,
+            2043
+          ],
+          [
+            1904,
+            2026
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1961,
+          1997
+        ],
+        "usedPeopleIds": [
+          "dennis-ritchie",
+          "barack-obama",
+          "deng-xiaoping"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "puzzle_id": "2026-10-16",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "omar-khayyam",
+            "name": "Omar Khayyam",
+            "birthYear": 1048,
+            "deathYear": 1131,
+            "description": "Persian mathematician, astronomer, and poet, author of the Rubáiyát",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Nishapur, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+            "interestingFacts": [
+              "He reformed the Persian calendar to be more accurate than the Gregorian calendar",
+              "He solved cubic equations geometrically centuries before European mathematicians"
+            ]
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-graham-bell",
+            "name": "Alexander Graham Bell",
+            "birthYear": 1847,
+            "deathYear": 1922,
+            "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+            "categories": [
+              "inventor",
+              "scientist",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "omar-khayyam",
+          "name": "Omar Khayyam",
+          "birthYear": 1048,
+          "deathYear": 1131,
+          "description": "Persian mathematician, astronomer, and poet, author of the Rubáiyát",
+          "categories": [
+            "Scientists",
+            "Writers"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "expert",
+          "birthPlace": "Nishapur, Persia (modern Iran)",
+          "wikipedia": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+          "interestingFacts": [
+            "He reformed the Persian calendar to be more accurate than the Gregorian calendar",
+            "He solved cubic equations geometrically centuries before European mathematicians"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "alexander-graham-bell",
+            "name": "Alexander Graham Bell",
+            "birthYear": 1847,
+            "deathYear": 1922,
+            "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+            "categories": [
+              "inventor",
+              "scientist",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1856,
+        "usedPeopleIds": [
+          "omar-khayyam",
+          "george-washington-carver",
+          "booker-t-washington",
+          "alexander-graham-bell"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "giuseppe-verdi",
+              "name": "Giuseppe Verdi",
+              "birthYear": 1813,
+              "deathYear": 1901,
+              "description": "Giuseppe Fortunino Francesco Verdi was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving",
+              "categories": [
+                "composer",
+                "opera"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Le Roncole",
+              "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+              "interestingFacts": []
+            },
+            {
+              "id": "moliere",
+              "name": "Molière",
+              "birthYear": 1622,
+              "deathYear": 1673,
+              "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+              "categories": [
+                "playwright",
+                "actor",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "eleanor-roosevelt",
+              "name": "Eleanor Roosevelt",
+              "birthYear": 1884,
+              "deathYear": 1962,
+              "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+              "categories": [
+                "activist",
+                "diplomat",
+                "writer",
+                "first_lady",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+              "interestingFacts": []
+            },
+            {
+              "id": "ben-okri",
+              "name": "Ben_Okri",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Minna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "wolfgang-amadeus-mozart",
+              "name": "Wolfgang Amadeus Mozart",
+              "birthYear": 1756,
+              "deathYear": 1791,
+              "description": "Wolfgang Amadeus Mozart was a Classical composer and musician. He completed more than 800 works in his life—including outstanding examples of most of the genres of his time: symphonies, concertos,",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Salzburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+              "interestingFacts": []
+            },
+            {
+              "id": "rainer-maria-rilke",
+              "name": "Rainer Maria Rilke",
+              "birthYear": 1875,
+              "deathYear": 1926,
+              "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+              "categories": [
+                "poet",
+                "writer",
+                "German_literature"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Prague",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "tiger-woods",
+              "name": "Tiger Woods",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Eldrick Tont \"Tiger\" Woods is an American professional golfer. He is widely regarded as one of the greatest golfers of all time and as one of the most famous athletes in modern history.",
+              "categories": [
+                "golfer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cypress",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-philip-ii",
+              "name": "King Philip II",
+              "birthYear": 1527,
+              "deathYear": 1598,
+              "description": "Philip II, sometimes known in Spain as Philip the Prudent, was King of Spain from 1556, King of Portugal from 1580, and King of Naples and Sicily from 1554 until his death in 1598.",
+              "categories": [
+                "monarch",
+                "king",
+                "Spanish_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palacio de Pimentel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Philip_II_of_Spain",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "eleanor-roosevelt",
+            "name": "Eleanor Roosevelt",
+            "birthYear": 1884,
+            "deathYear": 1962,
+            "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+            "categories": [
+              "activist",
+              "diplomat",
+              "writer",
+              "first_lady",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "ben-okri",
+            "name": "Ben_Okri",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Minna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "giuseppe-verdi",
+          "moliere",
+          "eleanor-roosevelt",
+          "ben-okri",
+          "wolfgang-amadeus-mozart",
+          "rainer-maria-rilke",
+          "tiger-woods",
+          "king-philip-ii"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "xi-jinping",
+          "name": "Xi Jinping",
+          "birthYear": 1953,
+          "deathYear": null,
+          "description": "Xi Jinping is a Chinese politician who is the paramount leader of China. He has served as the general secretary of the Chinese Communist Party (CCP) and chairman of the Party Central Military",
+          "categories": [
+            "politician",
+            "statesman",
+            "president"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Beijing",
+          "wikipedia": "https://en.wikipedia.org/wiki/Xi_Jinping",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-morton-stanley",
+            "name": "Henry Morton Stanley",
+            "birthYear": 1841,
+            "deathYear": 1904,
+            "description": "Sir Henry Morton Stanley was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and",
+            "categories": [
+              "explorer",
+              "journalist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Denbigh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+            "interestingFacts": []
+          },
+          {
+            "id": "archimedes",
+            "name": "Archimedes",
+            "birthYear": -287,
+            "deathYear": -212,
+            "description": "Greek mathematician, physicist, and engineer who made fundamental contributions to mathematics and invented war machines",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Syracuse, Sicily",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archimedes",
+            "interestingFacts": [
+              "He reportedly shouted 'Eureka!' after discovering the principle of buoyancy in his bath",
+              "His war machines defended Syracuse against the Romans for two years"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "lyndon-b-johnson",
+              "name": "Lyndon B. Johnson",
+              "birthYear": 1908,
+              "deathYear": 1973,
+              "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stonewall",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 20
+          },
+          {
+            "person": {
+              "id": "henry-morton-stanley",
+              "name": "Henry Morton Stanley",
+              "birthYear": 1841,
+              "deathYear": 1904,
+              "description": "Sir Henry Morton Stanley was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and",
+              "categories": [
+                "explorer",
+                "journalist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Denbigh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "archimedes",
+              "name": "Archimedes",
+              "birthYear": -287,
+              "deathYear": -212,
+              "description": "Greek mathematician, physicist, and engineer who made fundamental contributions to mathematics and invented war machines",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Syracuse, Sicily",
+              "wikipedia": "https://en.wikipedia.org/wiki/Archimedes",
+              "interestingFacts": [
+                "He reportedly shouted 'Eureka!' after discovering the principle of buoyancy in his bath",
+                "His war machines defended Syracuse against the Romans for two years"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "xi-jinping",
+          "lyndon-b-johnson",
+          "henry-morton-stanley",
+          "archimedes"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "fyodor-dostoevsky",
+            "name": "Fyodor Dostoevsky",
+            "birthYear": 1821,
+            "deathYear": 1881,
+            "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mariinsky Hospital for the Poor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "marco-polo",
+            "name": "Marco Polo",
+            "birthYear": 1254,
+            "deathYear": 1324,
+            "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "easy",
+            "birthPlace": "Venice, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+            "interestingFacts": [
+              "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+              "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+            ]
+          },
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "fyodor-dostoevsky",
+            "name": "Fyodor Dostoevsky",
+            "birthYear": 1821,
+            "deathYear": 1881,
+            "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mariinsky Hospital for the Poor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 16,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 16
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 47
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 63
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 551
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 567
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 614
+          }
+        ],
+        "usedPeopleIds": [
+          "fyodor-dostoevsky",
+          "mary-seacole",
+          "marco-polo",
+          "gertrude-bell"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "annie-besant",
+            "name": "Annie Besant",
+            "birthYear": 1847,
+            "deathYear": 1933,
+            "description": "Annie Besant was an English socialist, theosophist, freemason, women's rights and activist, educationist, involved in women's rights, Home Rule, and Indian nationalism.",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clapham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "babur",
+            "name": "Babur",
+            "birthYear": 1483,
+            "deathYear": 1530,
+            "description": "Founder of the Mughal Empire in the Indian subcontinent, descendant of both Genghis Khan and Timur",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "India",
+            "difficulty": "expert",
+            "birthPlace": "Andijan, Fergana Valley (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Babur",
+            "interestingFacts": [
+              "He wrote a famous autobiography, the Baburnama, which is considered a masterpiece of autobiography",
+              "He descended from Genghis Khan on his mother's side and Timur on his father's side"
+            ]
+          },
+          {
+            "id": "emperor-napoleon-iii",
+            "name": "Emperor Napoleon III",
+            "birthYear": 1808,
+            "deathYear": 1873,
+            "description": "Napoleon III was the first President of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "French_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon_III",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "babur",
+            "name": "Babur",
+            "birthYear": 1483,
+            "deathYear": 1530,
+            "description": "Founder of the Mughal Empire in the Indian subcontinent, descendant of both Genghis Khan and Timur",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "India",
+            "difficulty": "expert",
+            "birthPlace": "Andijan, Fergana Valley (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Babur",
+            "interestingFacts": [
+              "He wrote a famous autobiography, the Baburnama, which is considered a masterpiece of autobiography",
+              "He descended from Genghis Khan on his mother's side and Timur on his father's side"
+            ]
+          },
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-napoleon-iii",
+            "name": "Emperor Napoleon III",
+            "birthYear": 1808,
+            "deathYear": 1873,
+            "description": "Napoleon III was the first President of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "French_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "annie-besant",
+            "name": "Annie Besant",
+            "birthYear": 1847,
+            "deathYear": 1933,
+            "description": "Annie Besant was an English socialist, theosophist, freemason, women's rights and activist, educationist, involved in women's rights, Home Rule, and Indian nationalism.",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clapham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "babur",
+          "william-wordsworth",
+          "emperor-napoleon-iii",
+          "annie-besant"
+        ]
+      },
+      "correctAnswer": [
+        "babur",
+        "william-wordsworth",
+        "emperor-napoleon-iii",
+        "annie-besant"
+      ]
+    }
+  ]
+}

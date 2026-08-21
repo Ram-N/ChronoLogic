@@ -1,0 +1,739 @@
+{
+  "puzzle_id": "2026-10-23",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-charles-i",
+            "name": "King Charles I",
+            "birthYear": 1600,
+            "deathYear": 1649,
+            "description": "Charles I was King of England, Scotland, and Ireland from 27 March 1625 until his execution in 1649.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart",
+              "English_Civil_War"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dunfermline Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "king-charles-i",
+          "name": "King Charles I",
+          "birthYear": 1600,
+          "deathYear": 1649,
+          "description": "Charles I was King of England, Scotland, and Ireland from 27 March 1625 until his execution in 1649.",
+          "categories": [
+            "monarch",
+            "king",
+            "Stuart",
+            "English_Civil_War"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Dunfermline Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1851,
+        "usedPeopleIds": [
+          "robert-falcon-scott",
+          "jules-verne",
+          "king-charles-i",
+          "booker-t-washington"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "king-james-i",
+              "name": "King James I",
+              "birthYear": 1566,
+              "deathYear": 1625,
+              "description": "James VI and I was King of Scotland as James VI from 24 July 1567, and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603, until his death in",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I",
+              "interestingFacts": []
+            },
+            {
+              "id": "stanley-kubrick",
+              "name": "Stanley Kubrick",
+              "birthYear": 1928,
+              "deathYear": 1999,
+              "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+              "categories": [
+                "film_director",
+                "screenwriter",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "The Bronx",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "paul-kagame",
+              "name": "Paul_Kagame",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Paul Kagame is a Rwandan politician and former military officer who has been the president of Rwanda since 2000.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Rwandan_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ruhango",
+              "wikipedia": "https://en.wikipedia.org/wiki/Paul_Kagame",
+              "interestingFacts": []
+            },
+            {
+              "id": "h-rider-haggard",
+              "name": "H. Rider Haggard",
+              "birthYear": 1856,
+              "deathYear": 1925,
+              "description": "Sir Henry Rider Haggard was an English writer of adventure fiction romances set in exotic locations, predominantly Africa, and a pioneer of the lost world literary genre.",
+              "categories": [
+                "writer",
+                "novelist",
+                "adventure_fiction",
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bradenham",
+              "wikipedia": "https://en.wikipedia.org/wiki/H._Rider_Haggard",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "werner-heisenberg",
+              "name": "Werner Heisenberg",
+              "birthYear": 1901,
+              "deathYear": 1976,
+              "description": "Werner Karl Heisenberg was a German theoretical physicist, one of the main pioneers of the theory of quantum mechanics and a principal scientist in the German nuclear program during World War II.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_mechanics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Würzburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+              "interestingFacts": []
+            },
+            {
+              "id": "chandrasekhara-venkata-raman",
+              "name": "Chandrasekhara Venkata Raman",
+              "birthYear": 1888,
+              "deathYear": 1970,
+              "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+              "categories": [
+                "physicist",
+                "optics",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tiruchirappalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ernest-shackleton",
+              "name": "Ernest Shackleton",
+              "birthYear": 1874,
+              "deathYear": 1922,
+              "description": "Sir Ernest Henry Shackleton was an Anglo-Irish Antarctic explorer who led three British expeditions to the Antarctic.",
+              "categories": [
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kilkea Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-louis-xiii",
+              "name": "King Louis XIII",
+              "birthYear": 1601,
+              "deathYear": 1643,
+              "description": "Louis XIII was King of France from 1610 until his death in 1643 and King of Navarre from 1610 to 1620, when the crown of Navarre was merged with the French crown.",
+              "categories": [
+                "monarch",
+                "king",
+                "Bourbon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fontainebleau",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIII",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "werner-heisenberg",
+            "name": "Werner Heisenberg",
+            "birthYear": 1901,
+            "deathYear": 1976,
+            "description": "Werner Karl Heisenberg was a German theoretical physicist, one of the main pioneers of the theory of quantum mechanics and a principal scientist in the German nuclear program during World War II.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Würzburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-james-i",
+          "stanley-kubrick",
+          "paul-kagame",
+          "h-rider-haggard",
+          "werner-heisenberg",
+          "chandrasekhara-venkata-raman",
+          "ernest-shackleton",
+          "king-louis-xiii"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "eddie-murphy",
+            "name": "Eddie Murphy",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Edward Regan Murphy is an American comedian, actor, and singer. He is widely recognized as one of the most influential Black artists in the entertainment industry, and one of the greatest comedians",
+            "categories": [
+              "comedian",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eddie_Murphy",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-m-coetzee",
+            "name": "J._M._Coetzee",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "John Maxwell Coetzee is a South African and Australian novelist, essayist, and translator. The recipient of the 2003 Nobel Prize in Literature, Coetzee is one of the most critically acclaimed and",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cape Town",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._M._Coetzee",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "eddie-murphy",
+            "name": "Eddie Murphy",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Edward Regan Murphy is an American comedian, actor, and singer. He is widely recognized as one of the most influential Black artists in the entertainment industry, and one of the greatest comedians",
+            "categories": [
+              "comedian",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eddie_Murphy",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 1,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 1
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 14
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 20
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 21
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 34
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 35
+          }
+        ],
+        "usedPeopleIds": [
+          "eddie-murphy",
+          "emperor-naruhito",
+          "j-m-coetzee",
+          "abdus-salam"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "niels-bohr",
+          "name": "Niels Bohr",
+          "birthYear": 1885,
+          "deathYear": 1962,
+          "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+          "categories": [
+            "scientist",
+            "physicist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Copenhagen",
+          "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "adele",
+            "name": "Adele",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tottenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kilby",
+            "name": "Jack Kilby",
+            "birthYear": 1923,
+            "deathYear": 2005,
+            "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "integrated_circuit",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jefferson City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+            "interestingFacts": []
+          },
+          {
+            "id": "copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "medium",
+            "birthPlace": "Toruń, Poland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": [
+              "He delayed publishing his theory for decades, and it was published just before his death",
+              "He was also a physician, mathematician, and canon of the Catholic Church"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jack-kilby",
+              "name": "Jack Kilby",
+              "birthYear": 1923,
+              "deathYear": 2005,
+              "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "integrated_circuit",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jefferson City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 39
+          },
+          {
+            "person": {
+              "id": "adele",
+              "name": "Adele",
+              "birthYear": 1988,
+              "deathYear": null,
+              "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+              "categories": [
+                "singer",
+                "songwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tottenham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "copernicus",
+              "name": "Nicolaus Copernicus",
+              "birthYear": 1473,
+              "deathYear": 1543,
+              "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "medium",
+              "birthPlace": "Toruń, Poland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+              "interestingFacts": [
+                "He delayed publishing his theory for decades, and it was published just before his death",
+                "He was also a physician, mathematician, and canon of the Catholic Church"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "niels-bohr",
+          "adele",
+          "jack-kilby",
+          "copernicus"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "hugh-masekela",
+          "name": "Hugh_Masekela",
+          "birthYear": 1939,
+          "deathYear": 2018,
+          "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+          "categories": [
+            "musician",
+            "trumpeter",
+            "jazz"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Witbank",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "iraq-war",
+          "name": "Iraq War",
+          "startYear": 2003,
+          "endYear": 2011,
+          "description": "US-led invasion and occupation of Iraq",
+          "categories": [
+            "war"
+          ],
+          "region": "Middle East"
+        },
+        "correctAge": 64,
+        "ageOptions": [
+          96,
+          32,
+          64,
+          79
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "hugh-masekela"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

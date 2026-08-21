@@ -1,0 +1,721 @@
+{
+  "puzzle_id": "2027-07-06",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jet-li",
+            "name": "Jet Li",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Jet Li Lianjie is a martial artist, actor, and philanthropist. With a career spanning more than forty years, he is regarded as one of the greatest Chinese film stars and one of the greatest martial",
+            "categories": [
+              "actor",
+              "martial_artist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jet_Li",
+            "interestingFacts": []
+          },
+          {
+            "id": "elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "lebron-james",
+            "name": "LeBron James",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "LeBron Raymone James Sr. is an American professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA).",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akron",
+            "wikipedia": "https://en.wikipedia.org/wiki/LeBron_James",
+            "interestingFacts": []
+          },
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          },
+          {
+            "id": "elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "jet-li",
+            "name": "Jet Li",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Jet Li Lianjie is a martial artist, actor, and philanthropist. With a career spanning more than forty years, he is regarded as one of the greatest Chinese film stars and one of the greatest martial",
+            "categories": [
+              "actor",
+              "martial_artist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jet_Li",
+            "interestingFacts": []
+          },
+          {
+            "id": "lebron-james",
+            "name": "LeBron James",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "LeBron Raymone James Sr. is an American professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA).",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akron",
+            "wikipedia": "https://en.wikipedia.org/wiki/LeBron_James",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "lebron-james",
+          "kublai-khan",
+          "jet-li",
+          "elizabeth-i"
+        ]
+      },
+      "correctAnswer": [
+        "kublai-khan",
+        "elizabeth-i",
+        "jet-li",
+        "lebron-james"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "otto-hahn",
+            "name": "Otto Hahn",
+            "birthYear": 1879,
+            "deathYear": 1968,
+            "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+            "categories": [
+              "chemist",
+              "nuclear_chemistry",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+            "interestingFacts": []
+          },
+          {
+            "id": "galileo-galilei",
+            "name": "Galileo Galilei",
+            "birthYear": 1564,
+            "deathYear": 1642,
+            "description": "Italian astronomer and physicist, called the father of modern observational astronomy",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Pisa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+            "interestingFacts": [
+              "He was placed under house arrest for supporting the heliocentric model of the solar system",
+              "He discovered four of Jupiter's moons, now called the Galilean moons"
+            ]
+          },
+          {
+            "id": "hedy-lamarr",
+            "name": "Hedy Lamarr",
+            "birthYear": 1914,
+            "deathYear": 2000,
+            "description": "Hedy Lamarr was an Austrian and American actress and inventor. Regarded as a successful film star, she also co-invented a radio guidance system during World War II.",
+            "categories": [
+              "inventor",
+              "actor",
+              "wireless_communication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-luthuli",
+            "name": "Albert_Luthuli",
+            "birthYear": 1898,
+            "deathYear": 1967,
+            "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bulawayo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "galileo-galilei",
+          "name": "Galileo Galilei",
+          "birthYear": 1564,
+          "deathYear": 1642,
+          "description": "Italian astronomer and physicist, called the father of modern observational astronomy",
+          "categories": [
+            "Scientists",
+            "Inventors"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "easy",
+          "birthPlace": "Pisa, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+          "interestingFacts": [
+            "He was placed under house arrest for supporting the heliocentric model of the solar system",
+            "He discovered four of Jupiter's moons, now called the Galilean moons"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "otto-hahn",
+            "name": "Otto Hahn",
+            "birthYear": 1879,
+            "deathYear": 1968,
+            "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+            "categories": [
+              "chemist",
+              "nuclear_chemistry",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-luthuli",
+            "name": "Albert_Luthuli",
+            "birthYear": 1898,
+            "deathYear": 1967,
+            "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bulawayo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+            "interestingFacts": []
+          },
+          {
+            "id": "hedy-lamarr",
+            "name": "Hedy Lamarr",
+            "birthYear": 1914,
+            "deathYear": 2000,
+            "description": "Hedy Lamarr was an Austrian and American actress and inventor. Regarded as a successful film star, she also co-invented a radio guidance system during World War II.",
+            "categories": [
+              "inventor",
+              "actor",
+              "wireless_communication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1897,
+        "usedPeopleIds": [
+          "otto-hahn",
+          "galileo-galilei",
+          "hedy-lamarr",
+          "albert-luthuli"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "anthony-bourdain",
+          "name": "Anthony Bourdain",
+          "birthYear": 1956,
+          "deathYear": 2018,
+          "description": "Anthony Michael Bourdain was an American celebrity chef, author, and travel documentarian. He starred in programs focusing on the exploration of international culture, cuisine, and the human",
+          "categories": [
+            "writer",
+            "chef",
+            "traveler",
+            "television_presenter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "william-wilberforce",
+            "name": "William Wilberforce",
+            "birthYear": 1759,
+            "deathYear": 1833,
+            "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+            "categories": [
+              "politician",
+              "abolitionist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wilberforce House",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-brattain",
+            "name": "Walter Brattain",
+            "birthYear": 1902,
+            "deathYear": 1987,
+            "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Xiamen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "richard-feynman",
+              "name": "Richard Feynman",
+              "birthYear": 1918,
+              "deathYear": 1988,
+              "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+              "categories": [
+                "physicist",
+                "scientist",
+                "academic",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Far Rockaway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "walter-brattain",
+              "name": "Walter Brattain",
+              "birthYear": 1902,
+              "deathYear": 1987,
+              "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+              "categories": [
+                "physicist",
+                "inventor",
+                "transistor",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Xiamen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 31
+          },
+          {
+            "person": {
+              "id": "william-wilberforce",
+              "name": "William Wilberforce",
+              "birthYear": 1759,
+              "deathYear": 1833,
+              "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+              "categories": [
+                "politician",
+                "abolitionist",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Wilberforce House",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "anthony-bourdain",
+          "william-wilberforce",
+          "richard-feynman",
+          "walter-brattain"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "stephen-colbert",
+          "name": "Stephen Colbert",
+          "birthYear": 1964,
+          "deathYear": null,
+          "description": "Stephen Tyrone Colbert is an American comedian, writer, producer, political commentator, actor, and television host.",
+          "categories": [
+            "comedian",
+            "television_host",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Washington, D.C.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Colbert",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "will-smith",
+            "name": "Will Smith",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+            "categories": [
+              "actor",
+              "musician",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "linus-torvalds",
+            "name": "Linus Torvalds",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Linux"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Helsinki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-k-prahalad",
+            "name": "C. K. Prahalad",
+            "birthYear": 1941,
+            "deathYear": 2010,
+            "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+            "categories": [
+              "businessperson",
+              "scholar",
+              "management"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Coimbatore",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "will-smith",
+              "name": "Will Smith",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+              "categories": [
+                "actor",
+                "musician",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Philadelphia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "linus-torvalds",
+              "name": "Linus Torvalds",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "Linux"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Helsinki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "c-k-prahalad",
+              "name": "C. K. Prahalad",
+              "birthYear": 1941,
+              "deathYear": 2010,
+              "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+              "categories": [
+                "businessperson",
+                "scholar",
+                "management"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Coimbatore",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 46
+          }
+        ],
+        "usedPeopleIds": [
+          "stephen-colbert",
+          "will-smith",
+          "linus-torvalds",
+          "c-k-prahalad"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "salvador-dali",
+            "name": "Salvador Dali",
+            "birthYear": 1904,
+            "deathYear": 1989,
+            "description": "Salvador Domingo Felipe Jacinto Dalí i Domènech, Marquess of Dalí de Púbol, known as Salvador Dalí, was a Spanish surrealist artist renowned for his technical skill, precise draftsmanship, and the",
+            "categories": [
+              "painter",
+              "artist",
+              "surrealism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Figueres",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salvador_Dalí",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-steinbeck",
+            "name": "John Steinbeck",
+            "birthYear": 1902,
+            "deathYear": 1968,
+            "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salinas",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+            "interestingFacts": []
+          },
+          {
+            "id": "andrew-lloyd-webber",
+            "name": "Andrew Lloyd Webber",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Andrew Lloyd Webber, Baron Lloyd-Webber is an English composer and impresario of musical theatre. Several of his musicals have run for more than a decade both in the West End and on Broadway.",
+            "categories": [
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1918,
+            1938
+          ],
+          [
+            1948,
+            1968
+          ],
+          [
+            1978,
+            1998
+          ],
+          [
+            1902,
+            2026
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1948,
+          1968
+        ],
+        "usedPeopleIds": [
+          "salvador-dali",
+          "john-steinbeck",
+          "andrew-lloyd-webber"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "puzzle_id": "2026-11-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-oppenheimer",
+            "name": "Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "military_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-ix",
+            "name": "King Rama IX",
+            "birthYear": 1927,
+            "deathYear": 2016,
+            "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+            "categories": [
+              "king",
+              "monarch",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Auburn Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-locke",
+            "name": "John Locke",
+            "birthYear": 1632,
+            "deathYear": 1704,
+            "description": "John Locke was an English philosopher and physician, widely regarded as one of the most influential of the Enlightenment thinkers and commonly known as the \"father of liberalism\".",
+            "categories": [
+              "philosopher",
+              "physician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Locke",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "john-locke",
+          "name": "John Locke",
+          "birthYear": 1632,
+          "deathYear": 1704,
+          "description": "John Locke was an English philosopher and physician, widely regarded as one of the most influential of the Enlightenment thinkers and commonly known as the \"father of liberalism\".",
+          "categories": [
+            "philosopher",
+            "physician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Wrington",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Locke",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "robert-oppenheimer",
+            "name": "Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "military_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-ix",
+            "name": "King Rama IX",
+            "birthYear": 1927,
+            "deathYear": 2016,
+            "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+            "categories": [
+              "king",
+              "monarch",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Auburn Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1915,
+        "usedPeopleIds": [
+          "robert-oppenheimer",
+          "king-rama-ix",
+          "arthur-miller",
+          "john-locke"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "chimamanda-ngozi-adichie",
+            "name": "Chimamanda_Ngozi_Adichie",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Enugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+            "interestingFacts": []
+          },
+          {
+            "id": "margaret-thatcher",
+            "name": "Margaret Thatcher",
+            "birthYear": 1925,
+            "deathYear": 2013,
+            "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "stateswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Grantham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+            "interestingFacts": []
+          },
+          {
+            "id": "dean-kamen",
+            "name": "Dean Kamen",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-jefferson",
+            "name": "Thomas Jefferson",
+            "birthYear": 1743,
+            "deathYear": 1826,
+            "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801.",
+            "categories": [
+              "president",
+              "politician",
+              "founding_father",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shadwell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "thomas-jefferson",
+            "name": "Thomas Jefferson",
+            "birthYear": 1743,
+            "deathYear": 1826,
+            "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801.",
+            "categories": [
+              "president",
+              "politician",
+              "founding_father",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shadwell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+            "interestingFacts": []
+          },
+          {
+            "id": "margaret-thatcher",
+            "name": "Margaret Thatcher",
+            "birthYear": 1925,
+            "deathYear": 2013,
+            "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "stateswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Grantham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+            "interestingFacts": []
+          },
+          {
+            "id": "dean-kamen",
+            "name": "Dean Kamen",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+            "interestingFacts": []
+          },
+          {
+            "id": "chimamanda-ngozi-adichie",
+            "name": "Chimamanda_Ngozi_Adichie",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Enugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "margaret-thatcher",
+          "dean-kamen",
+          "thomas-jefferson",
+          "chimamanda-ngozi-adichie"
+        ]
+      },
+      "correctAnswer": [
+        "thomas-jefferson",
+        "margaret-thatcher",
+        "dean-kamen",
+        "chimamanda-ngozi-adichie"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "paul-kagame",
+          "name": "Paul_Kagame",
+          "birthYear": 1957,
+          "deathYear": null,
+          "description": "Paul Kagame is a Rwandan politician and former military officer who has been the president of Rwanda since 2000.",
+          "categories": [
+            "politician",
+            "statesman",
+            "Rwandan_history"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Ruhango",
+          "wikipedia": "https://en.wikipedia.org/wiki/Paul_Kagame",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "michael-schumacher",
+            "name": "Michael Schumacher",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+            "categories": [
+              "athlete",
+              "Formula_One",
+              "German_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hürth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandragupta-maurya",
+            "name": "Chandragupta Maurya",
+            "birthYear": -340,
+            "deathYear": -298,
+            "description": "Founder of the Maurya Empire, the first empire to unify most of the Indian subcontinent",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "expert",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+            "interestingFacts": [
+              "He overthrew the Nanda dynasty with the help of his advisor Chanakya",
+              "According to Jain tradition, he abdicated his throne and fasted to death as a Jain monk"
+            ]
+          },
+          {
+            "id": "bertrand-russell",
+            "name": "Bertrand Russell",
+            "birthYear": 1872,
+            "deathYear": 1970,
+            "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+            "categories": [
+              "philosopher",
+              "logician",
+              "mathematician",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Trellech",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "michael-schumacher",
+              "name": "Michael Schumacher",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+              "categories": [
+                "athlete",
+                "Formula_One",
+                "German_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hürth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "bertrand-russell",
+              "name": "Bertrand Russell",
+              "birthYear": 1872,
+              "deathYear": 1970,
+              "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+              "categories": [
+                "philosopher",
+                "logician",
+                "mathematician",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Trellech",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 85
+          },
+          {
+            "person": {
+              "id": "chandragupta-maurya",
+              "name": "Chandragupta Maurya",
+              "birthYear": -340,
+              "deathYear": -298,
+              "description": "Founder of the Maurya Empire, the first empire to unify most of the Indian subcontinent",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "India",
+              "difficulty": "expert",
+              "birthPlace": "Pataliputra, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+              "interestingFacts": [
+                "He overthrew the Nanda dynasty with the help of his advisor Chanakya",
+                "According to Jain tradition, he abdicated his throne and fasted to death as a Jain monk"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 2297
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "birthYear": 1969,
+          "deathYear": null,
+          "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+          "categories": [
+            "athlete",
+            "Formula_One",
+            "German_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hürth",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "paul-kagame",
+          "michael-schumacher",
+          "chandragupta-maurya",
+          "bertrand-russell"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "amartya-sen",
+            "name": "Amartya Sen",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Amartya Kumar Sen is an Indian economist and philosopher. Sen has taught and worked in England and the United States since 1972.",
+            "categories": [
+              "economist",
+              "philosopher",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Santiniketan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amartya_Sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "tiger-woods",
+            "name": "Tiger Woods",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Eldrick Tont \"Tiger\" Woods is an American professional golfer. He is widely regarded as one of the greatest golfers of all time and as one of the most famous athletes in modern history.",
+            "categories": [
+              "golfer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cypress",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods",
+            "interestingFacts": []
+          },
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "amartya-sen",
+            "name": "Amartya Sen",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Amartya Kumar Sen is an Indian economist and philosopher. Sen has taught and worked in England and the United States since 1972.",
+            "categories": [
+              "economist",
+              "philosopher",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Santiniketan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amartya_Sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 11,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 11
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 31
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 42
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 83
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 94
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 125
+          }
+        ],
+        "usedPeopleIds": [
+          "amartya-sen",
+          "robert-louis-stevenson",
+          "tiger-woods",
+          "buchi-emecheta"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "colin-powell",
+          "name": "Colin Powell",
+          "birthYear": 1937,
+          "deathYear": 2021,
+          "description": "Colin Luther Powell was an American U.S. Army general, diplomat, and statesman who served as the 65th United States secretary of state from 2001 to 2005, being the first Black American to hold the",
+          "categories": [
+            "general",
+            "diplomat",
+            "statesman",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Colin_Powell",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "iraq-war",
+          "name": "Iraq War",
+          "startYear": 2003,
+          "endYear": 2011,
+          "description": "US-led invasion and occupation of Iraq",
+          "categories": [
+            "war"
+          ],
+          "region": "Middle East"
+        },
+        "correctAge": 66,
+        "ageOptions": [
+          99,
+          81,
+          66,
+          33
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "colin-powell"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

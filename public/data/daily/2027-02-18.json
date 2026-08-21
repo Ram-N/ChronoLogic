@@ -1,0 +1,730 @@
+{
+  "puzzle_id": "2027-02-18",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robin-williams",
+            "name": "Robin Williams",
+            "birthYear": 1951,
+            "deathYear": 2014,
+            "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "anthony-bourdain",
+            "name": "Anthony Bourdain",
+            "birthYear": 1956,
+            "deathYear": 2018,
+            "description": "Anthony Michael Bourdain was an American celebrity chef, author, and travel documentarian. He starred in programs focusing on the exploration of international culture, cuisine, and the human",
+            "categories": [
+              "writer",
+              "chef",
+              "traveler",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+            "interestingFacts": []
+          },
+          {
+            "id": "qin-shi-huang",
+            "name": "Qin Shi Huang",
+            "birthYear": -259,
+            "deathYear": -210,
+            "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Handan, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+            "interestingFacts": [
+              "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+              "He standardized weights, measures, and writing across China"
+            ]
+          },
+          {
+            "id": "terence-tao",
+            "name": "Terence Tao",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Adelaide",
+            "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "qin-shi-huang",
+          "name": "Qin Shi Huang",
+          "birthYear": -259,
+          "deathYear": -210,
+          "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Ancient China",
+          "difficulty": "medium",
+          "birthPlace": "Handan, China",
+          "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+          "interestingFacts": [
+            "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+            "He standardized weights, measures, and writing across China"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "robin-williams",
+            "name": "Robin Williams",
+            "birthYear": 1951,
+            "deathYear": 2014,
+            "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "anthony-bourdain",
+            "name": "Anthony Bourdain",
+            "birthYear": 1956,
+            "deathYear": 2018,
+            "description": "Anthony Michael Bourdain was an American celebrity chef, author, and travel documentarian. He starred in programs focusing on the exploration of international culture, cuisine, and the human",
+            "categories": [
+              "writer",
+              "chef",
+              "traveler",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+            "interestingFacts": []
+          },
+          {
+            "id": "terence-tao",
+            "name": "Terence Tao",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Adelaide",
+            "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1961,
+        "usedPeopleIds": [
+          "robin-williams",
+          "anthony-bourdain",
+          "qin-shi-huang",
+          "terence-tao"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "mozart",
+            "name": "Wolfgang Amadeus Mozart",
+            "birthYear": 1756,
+            "deathYear": 1791,
+            "description": "Austrian composer who produced over 800 works in his short life, influencing Western classical music profoundly",
+            "categories": [
+              "Musicians"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Salzburg, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+            "interestingFacts": [
+              "He composed his first piece at age 5 and his first symphony at age 8",
+              "He died at 35 and was buried in a common grave — its exact location is unknown"
+            ]
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-vii",
+            "name": "Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "henry-vii",
+            "name": "Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "mozart",
+            "name": "Wolfgang Amadeus Mozart",
+            "birthYear": 1756,
+            "deathYear": 1791,
+            "description": "Austrian composer who produced over 800 works in his short life, influencing Western classical music profoundly",
+            "categories": [
+              "Musicians"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Salzburg, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+            "interestingFacts": [
+              "He composed his first piece at age 5 and his first symphony at age 8",
+              "He died at 35 and was buried in a common grave — its exact location is unknown"
+            ]
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "patrice-lumumba",
+          "tomiris",
+          "mozart",
+          "henry-vii"
+        ]
+      },
+      "correctAnswer": [
+        "tomiris",
+        "henry-vii",
+        "mozart",
+        "patrice-lumumba"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "david-beckham",
+          "name": "David Beckham",
+          "birthYear": 1975,
+          "deathYear": null,
+          "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+          "categories": [
+            "footballer",
+            "athlete"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jack-ma",
+            "name": "Jack Ma",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Ma Yun, also known as Jack Ma, is a Chinese businessman and philanthropist. He is the founder of the Jack Ma Foundation, and co-founder of Alibaba Group and Yunfeng Capital.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "technology_executive"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hangzhou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Ma",
+            "interestingFacts": []
+          },
+          {
+            "id": "montezuma-ii",
+            "name": "Montezuma II",
+            "birthYear": 1466,
+            "deathYear": 1520,
+            "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Tenochtitlan, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+            "interestingFacts": [
+              "His empire had a population of 5-6 million people",
+              "He reportedly drank 50 cups of chocolate a day from golden goblets"
+            ]
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jack-ma",
+              "name": "Jack Ma",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Ma Yun, also known as Jack Ma, is a Chinese businessman and philanthropist. He is the founder of the Jack Ma Foundation, and co-founder of Alibaba Group and Yunfeng Capital.",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "technology_executive"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hangzhou",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Ma",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 51
+          },
+          {
+            "person": {
+              "id": "patrick-leigh-fermor",
+              "name": "Patrick Leigh Fermor",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+              "categories": [
+                "writer",
+                "traveler",
+                "soldier",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "montezuma-ii",
+              "name": "Montezuma II",
+              "birthYear": 1466,
+              "deathYear": 1520,
+              "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Tenochtitlan, Mexico",
+              "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+              "interestingFacts": [
+                "His empire had a population of 5-6 million people",
+                "He reportedly drank 50 cups of chocolate a day from golden goblets"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "david-beckham",
+          "jack-ma",
+          "montezuma-ii",
+          "patrick-leigh-fermor"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-constantine-ii",
+          "name": "King Constantine II",
+          "birthYear": 1940,
+          "deathYear": 2023,
+          "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+          "categories": [
+            "king",
+            "monarch",
+            "Greece"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Psychiko palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lech-waesa",
+            "name": "Lech Wałęsa",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+            "categories": [
+              "politician",
+              "activist",
+              "labor_leader",
+              "Poland"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Popowo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+            "interestingFacts": []
+          },
+          {
+            "id": "cyrus-the-great",
+            "name": "Cyrus the Great",
+            "birthYear": -600,
+            "deathYear": -530,
+            "description": "Founder of the Achaemenid Empire, the first Persian Empire, and author of the Cyrus Cylinder on human rights",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Anshan, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+            "interestingFacts": [
+              "The Cyrus Cylinder is sometimes considered the first declaration of human rights",
+              "He freed the Jews from Babylonian captivity, earning praise in the Hebrew Bible"
+            ]
+          },
+          {
+            "id": "volodymyr-zelenskyy",
+            "name": "Volodymyr Zelenskyy",
+            "birthYear": 1978,
+            "deathYear": null,
+            "description": "Volodymyr Oleksandrovych Zelenskyy is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "wartime_leader",
+              "Ukraine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kryvyi Rih",
+            "wikipedia": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "lech-waesa",
+              "name": "Lech Wałęsa",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+              "categories": [
+                "politician",
+                "activist",
+                "labor_leader",
+                "Poland"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Popowo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 80
+          },
+          {
+            "person": {
+              "id": "volodymyr-zelenskyy",
+              "name": "Volodymyr Zelenskyy",
+              "birthYear": 1978,
+              "deathYear": null,
+              "description": "Volodymyr Oleksandrovych Zelenskyy is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019.",
+              "categories": [
+                "politician",
+                "president",
+                "wartime_leader",
+                "Ukraine"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kryvyi Rih",
+              "wikipedia": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 45
+          },
+          {
+            "person": {
+              "id": "cyrus-the-great",
+              "name": "Cyrus the Great",
+              "birthYear": -600,
+              "deathYear": -530,
+              "description": "Founder of the Achaemenid Empire, the first Persian Empire, and author of the Cyrus Cylinder on human rights",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Anshan, Persia (modern Iran)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+              "interestingFacts": [
+                "The Cyrus Cylinder is sometimes considered the first declaration of human rights",
+                "He freed the Jews from Babylonian captivity, earning praise in the Hebrew Bible"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "king-constantine-ii",
+          "lech-waesa",
+          "cyrus-the-great",
+          "volodymyr-zelenskyy"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          },
+          {
+            "id": "lao-she",
+            "name": "Lao She",
+            "birthYear": 1899,
+            "deathYear": 1966,
+            "description": "Shu Qingchun, known by his pen name Lao She, was a Chinese writer of Manchu ethnicity, known for his vivid portrayal of urban life and his colorful use of the Beijing dialect, such as in the novel",
+            "categories": [
+              "Writers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lao_She",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1976,
+            2019
+          ],
+          [
+            1923,
+            1966
+          ],
+          [
+            1893,
+            2014
+          ],
+          [
+            1870,
+            1913
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1923,
+          1966
+        ],
+        "usedPeopleIds": [
+          "jomo-kenyatta",
+          "stephanie-kwolek",
+          "lao-she"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

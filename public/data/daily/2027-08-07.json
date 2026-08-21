@@ -1,0 +1,784 @@
+{
+  "puzzle_id": "2027-08-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "c-s-lewis",
+              "name": "C. S. Lewis",
+              "birthYear": 1898,
+              "deathYear": 1963,
+              "description": "Clive Staples Lewis was a British author, literary scholar and Anglican lay theologian. He held academic positions in English literature at both Magdalen College, Oxford (1925–1954), and Magdalene",
+              "categories": [
+                "novelist",
+                "academic",
+                "theologian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Belfast",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._S._Lewis",
+              "interestingFacts": []
+            },
+            {
+              "id": "imhotep",
+              "name": "Imhotep",
+              "birthYear": -2650,
+              "deathYear": -2600,
+              "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "expert",
+              "birthPlace": "Memphis, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+              "interestingFacts": [
+                "He was one of very few commoners to be deified after death",
+                "He designed the Step Pyramid of Djoser, the first monumental stone building"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "bertolt-brecht",
+              "name": "Bertolt Brecht",
+              "birthYear": 1898,
+              "deathYear": 1956,
+              "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+              "categories": [
+                "playwright",
+                "poet",
+                "theater_director"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Augsburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+              "interestingFacts": []
+            },
+            {
+              "id": "hildegard-of-bingen",
+              "name": "Hildegard of Bingen",
+              "birthYear": 1098,
+              "deathYear": 1179,
+              "description": "German Benedictine abbess, writer, composer, philosopher, and mystic",
+              "categories": [
+                "Religious Leaders",
+                "Musicians",
+                "Scientists"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "expert",
+              "birthPlace": "Bermersheim, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+              "interestingFacts": [
+                "She composed over 70 musical works, more than most medieval composers",
+                "She wrote medical and scientific texts describing the use of herbs and natural remedies"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "benjamin-disraeli",
+              "name": "Benjamin Disraeli",
+              "birthYear": 1804,
+              "deathYear": 1881,
+              "description": "Benjamin Disraeli, 1st Earl of Beaconsfield, was a British statesman, Conservative politician and writer who twice served as Prime Minister of the United Kingdom.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Disraeli",
+              "interestingFacts": []
+            },
+            {
+              "id": "ernest-shackleton",
+              "name": "Ernest Shackleton",
+              "birthYear": 1874,
+              "deathYear": 1922,
+              "description": "Sir Ernest Henry Shackleton was an Anglo-Irish Antarctic explorer who led three British expeditions to the Antarctic.",
+              "categories": [
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kilkea Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "homer",
+              "name": "Homer",
+              "birthYear": -900,
+              "deathYear": -800,
+              "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+              "categories": [
+                "poet",
+                "writer",
+                "epic_poetry"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+              "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+              "interestingFacts": []
+            },
+            {
+              "id": "jean-michel-basquiat",
+              "name": "Jean-Michel Basquiat",
+              "birthYear": 1960,
+              "deathYear": 1988,
+              "description": "Jean-Michel Basquiat was an American artist who rose to success during the 1980s as part of the Neo-expressionism movement.",
+              "categories": [
+                "painter",
+                "artist",
+                "neo_expressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brooklyn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "benjamin-disraeli",
+            "name": "Benjamin Disraeli",
+            "birthYear": 1804,
+            "deathYear": 1881,
+            "description": "Benjamin Disraeli, 1st Earl of Beaconsfield, was a British statesman, Conservative politician and writer who twice served as Prime Minister of the United Kingdom.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Disraeli",
+            "interestingFacts": []
+          },
+          {
+            "id": "ernest-shackleton",
+            "name": "Ernest Shackleton",
+            "birthYear": 1874,
+            "deathYear": 1922,
+            "description": "Sir Ernest Henry Shackleton was an Anglo-Irish Antarctic explorer who led three British expeditions to the Antarctic.",
+            "categories": [
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilkea Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "c-s-lewis",
+          "imhotep",
+          "bertolt-brecht",
+          "hildegard-of-bingen",
+          "benjamin-disraeli",
+          "ernest-shackleton",
+          "homer",
+          "jean-michel-basquiat"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "khalil-gibran",
+            "name": "Khalil Gibran",
+            "birthYear": 1883,
+            "deathYear": 1931,
+            "description": "Jubrān Khalīl Jubrān, usually referred to in English as Kahlil Gibran, was a Lebanese-American writer, poet and visual artist.",
+            "categories": [
+              "writer",
+              "poet",
+              "artist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bsharri",
+            "wikipedia": "https://en.wikipedia.org/wiki/Khalil_Gibran",
+            "interestingFacts": []
+          },
+          {
+            "id": "aung-san",
+            "name": "Aung San",
+            "birthYear": 1915,
+            "deathYear": 1947,
+            "description": "Aung San was a Burmese politician, independence activist and revolutionary. He was instrumental in Myanmar's struggle for independence from British rule, but he was assassinated just six months",
+            "categories": [
+              "independence_leader",
+              "politician",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Natmauk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San",
+            "interestingFacts": []
+          },
+          {
+            "id": "osman-i",
+            "name": "Osman I",
+            "birthYear": 1258,
+            "deathYear": 1326,
+            "description": "Osman I or Osman Ghazi was the eponymous founder of the Ottoman Empire. While initially a small Turkoman principality during Osman's lifetime, his beylik transformed into a vast empire in the",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire",
+              "founder"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Söğüt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Osman_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "osman-i",
+          "name": "Osman I",
+          "birthYear": 1258,
+          "deathYear": 1326,
+          "description": "Osman I or Osman Ghazi was the eponymous founder of the Ottoman Empire. While initially a small Turkoman principality during Osman's lifetime, his beylik transformed into a vast empire in the",
+          "categories": [
+            "sultan",
+            "monarch",
+            "Ottoman_Empire",
+            "founder"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Söğüt",
+          "wikipedia": "https://en.wikipedia.org/wiki/Osman_I",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "khalil-gibran",
+            "name": "Khalil Gibran",
+            "birthYear": 1883,
+            "deathYear": 1931,
+            "description": "Jubrān Khalīl Jubrān, usually referred to in English as Kahlil Gibran, was a Lebanese-American writer, poet and visual artist.",
+            "categories": [
+              "writer",
+              "poet",
+              "artist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bsharri",
+            "wikipedia": "https://en.wikipedia.org/wiki/Khalil_Gibran",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          },
+          {
+            "id": "aung-san",
+            "name": "Aung San",
+            "birthYear": 1915,
+            "deathYear": 1947,
+            "description": "Aung San was a Burmese politician, independence activist and revolutionary. He was instrumental in Myanmar's struggle for independence from British rule, but he was assassinated just six months",
+            "categories": [
+              "independence_leader",
+              "politician",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Natmauk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1899,
+        "usedPeopleIds": [
+          "khalil-gibran",
+          "aung-san",
+          "osman-i",
+          "katherine-blodgett"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "shah-rukh-khan",
+          "name": "Shah Rukh Khan",
+          "birthYear": 1965,
+          "deathYear": null,
+          "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+          "categories": [
+            "actor",
+            "film",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "New Delhi",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "agatha-christie",
+            "name": "Agatha Christie",
+            "birthYear": 1890,
+            "deathYear": 1976,
+            "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+            "categories": [
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ashfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          },
+          {
+            "id": "johann-sebastian-bach",
+            "name": "Johann Sebastian Bach",
+            "birthYear": 1685,
+            "deathYear": 1750,
+            "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisenach",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bill-bryson",
+              "name": "Bill Bryson",
+              "birthYear": 1951,
+              "deathYear": null,
+              "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+              "categories": [
+                "writer",
+                "traveler",
+                "humorist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Des Moines",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 14
+          },
+          {
+            "person": {
+              "id": "agatha-christie",
+              "name": "Agatha Christie",
+              "birthYear": 1890,
+              "deathYear": 1976,
+              "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+              "categories": [
+                "novelist",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ashfield",
+              "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 75
+          },
+          {
+            "person": {
+              "id": "johann-sebastian-bach",
+              "name": "Johann Sebastian Bach",
+              "birthYear": 1685,
+              "deathYear": 1750,
+              "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Eisenach",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 280
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "bill-bryson",
+          "name": "Bill Bryson",
+          "birthYear": 1951,
+          "deathYear": null,
+          "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+          "categories": [
+            "writer",
+            "traveler",
+            "humorist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Des Moines",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "shah-rukh-khan",
+          "agatha-christie",
+          "bill-bryson",
+          "johann-sebastian-bach"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ruth-bader-ginsburg",
+          "name": "Ruth Bader Ginsburg",
+          "birthYear": 1933,
+          "deathYear": 2020,
+          "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+          "categories": [
+            "judge",
+            "lawyer",
+            "jurist",
+            "womens_rights_activist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Brooklyn",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          },
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "christopher-nolan",
+            "name": "Christopher Nolan",
+            "birthYear": 1970,
+            "deathYear": null,
+            "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "christopher-nolan",
+              "name": "Christopher Nolan",
+              "birthYear": 1970,
+              "deathYear": null,
+              "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+              "categories": [
+                "film_director",
+                "screenwriter",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "michelangelo",
+              "name": "Michelangelo",
+              "birthYear": 1475,
+              "deathYear": 1564,
+              "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Caprese, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+              "interestingFacts": [
+                "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+                "He wrote a poem complaining about the neck pain from painting the ceiling"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "alexander-the-great",
+              "name": "Alexander the Great",
+              "birthYear": -356,
+              "deathYear": -323,
+              "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Pella, Macedon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+              "interestingFacts": [
+                "He never lost a single battle in 15 years of conquest",
+                "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "ruth-bader-ginsburg",
+          "michelangelo",
+          "alexander-the-great",
+          "christopher-nolan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          },
+          {
+            "id": "kazuo-ishiguro",
+            "name": "Kazuo Ishiguro",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagasaki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-hussein-of-jordan",
+            "name": "King Hussein of Jordan",
+            "birthYear": 1935,
+            "deathYear": 1999,
+            "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Jordan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amman",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1935,
+            2026
+          ],
+          [
+            1899,
+            1944
+          ],
+          [
+            1954,
+            1999
+          ],
+          [
+            2009,
+            2054
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1954,
+          1999
+        ],
+        "usedPeopleIds": [
+          "recep-tayyip-erdogan",
+          "kazuo-ishiguro",
+          "king-hussein-of-jordan"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

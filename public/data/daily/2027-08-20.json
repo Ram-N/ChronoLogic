@@ -1,0 +1,766 @@
+{
+  "puzzle_id": "2027-08-20",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "morarji-desai",
+            "name": "Morarji Desai",
+            "birthYear": 1896,
+            "deathYear": 1995,
+            "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Valsad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "deng-xiaoping",
+            "name": "Deng Xiaoping",
+            "birthYear": 1904,
+            "deathYear": 1997,
+            "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+            "categories": [
+              "politician",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Guang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-ii",
+            "name": "King Richard II",
+            "birthYear": 1367,
+            "deathYear": 1400,
+            "description": "Richard II, also known as Richard of Bordeaux, was King of England from 1377 until he was deposed in 1399. He was the son of Edward the Black Prince and Joan of Kent.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bordeaux",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-richard-ii",
+          "name": "King Richard II",
+          "birthYear": 1367,
+          "deathYear": 1400,
+          "description": "Richard II, also known as Richard of Bordeaux, was King of England from 1377 until he was deposed in 1399. He was the son of Edward the Black Prince and Joan of Kent.",
+          "categories": [
+            "monarch",
+            "king",
+            "Plantagenet"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Bordeaux",
+          "wikipedia": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "morarji-desai",
+            "name": "Morarji Desai",
+            "birthYear": 1896,
+            "deathYear": 1995,
+            "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Valsad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+            "interestingFacts": []
+          },
+          {
+            "id": "deng-xiaoping",
+            "name": "Deng Xiaoping",
+            "birthYear": 1904,
+            "deathYear": 1997,
+            "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+            "categories": [
+              "politician",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Guang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1898,
+        "usedPeopleIds": [
+          "morarji-desai",
+          "nikita-khrushchev",
+          "deng-xiaoping",
+          "king-richard-ii"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "andy-murray",
+              "name": "Andy Murray",
+              "birthYear": 1987,
+              "deathYear": null,
+              "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+              "categories": [
+                "tennis_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Glasgow",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+              "interestingFacts": []
+            },
+            {
+              "id": "grace-kelly",
+              "name": "Grace Kelly",
+              "birthYear": 1929,
+              "deathYear": 1982,
+              "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+              "categories": [
+                "princess",
+                "actor",
+                "royal",
+                "Monaco"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Philadelphia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "david-bowie",
+              "name": "David Bowie",
+              "birthYear": 1947,
+              "deathYear": 2016,
+              "description": "David Robert Jones, known as David Bowie, was an English singer, songwriter and actor. Regarded as among the most influential musicians of the 20th century, he was known for his frequent reinvention",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brixton",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Bowie",
+              "interestingFacts": []
+            },
+            {
+              "id": "roy-lichtenstein",
+              "name": "Roy Lichtenstein",
+              "birthYear": 1923,
+              "deathYear": 1997,
+              "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+              "categories": [
+                "painter",
+                "artist",
+                "pop_art"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hildegard-of-bingen",
+              "name": "Hildegard of Bingen",
+              "birthYear": 1098,
+              "deathYear": 1179,
+              "description": "German Benedictine abbess, writer, composer, philosopher, and mystic",
+              "categories": [
+                "Religious Leaders",
+                "Musicians",
+                "Scientists"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "expert",
+              "birthPlace": "Bermersheim, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+              "interestingFacts": [
+                "She composed over 70 musical works, more than most medieval composers",
+                "She wrote medical and scientific texts describing the use of herbs and natural remedies"
+              ]
+            },
+            {
+              "id": "kwame-nkrumah",
+              "name": "Kwame Nkrumah",
+              "birthYear": 1909,
+              "deathYear": 1972,
+              "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nkroful",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "eleanor-roosevelt",
+              "name": "Eleanor Roosevelt",
+              "birthYear": 1884,
+              "deathYear": 1962,
+              "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+              "categories": [
+                "activist",
+                "diplomat",
+                "writer",
+                "first_lady",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+              "interestingFacts": []
+            },
+            {
+              "id": "sadio-mane",
+              "name": "Sadio_Mané",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Sadio Mané is a Senegalese professional footballer who plays as a left winger for Saudi Pro League club Al-Nassr.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Senegal"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bambali",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sadio_Mané",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "david-bowie",
+            "name": "David Bowie",
+            "birthYear": 1947,
+            "deathYear": 2016,
+            "description": "David Robert Jones, known as David Bowie, was an English singer, songwriter and actor. Regarded as among the most influential musicians of the 20th century, he was known for his frequent reinvention",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixton",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Bowie",
+            "interestingFacts": []
+          },
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "andy-murray",
+          "grace-kelly",
+          "david-bowie",
+          "roy-lichtenstein",
+          "hildegard-of-bingen",
+          "kwame-nkrumah",
+          "eleanor-roosevelt",
+          "sadio-mane"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "amartya-sen",
+          "name": "Amartya Sen",
+          "birthYear": 1933,
+          "deathYear": null,
+          "description": "Amartya Kumar Sen is an Indian economist and philosopher. Sen has taught and worked in England and the United States since 1972.",
+          "categories": [
+            "economist",
+            "philosopher",
+            "scholar"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Santiniketan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amartya_Sen",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "hidetoshi-nakata",
+            "name": "Hidetoshi Nakata",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Hidetoshi Nakata, OSSI  is a Japanese former professional footballer who played as a midfielder. Considered as one of the greatest Asian football players of all time and coming from an Asian Football",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kofu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hidetoshi_Nakata",
+            "interestingFacts": []
+          },
+          {
+            "id": "ho-chi-minh",
+            "name": "Ho Chi Minh",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kim Liên",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+            "interestingFacts": []
+          },
+          {
+            "id": "oliver-tambo",
+            "name": "Oliver_Tambo",
+            "birthYear": 1917,
+            "deathYear": 1993,
+            "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkantolo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "oliver-tambo",
+              "name": "Oliver_Tambo",
+              "birthYear": 1917,
+              "deathYear": 1993,
+              "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkantolo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 60
+          },
+          {
+            "person": {
+              "id": "hidetoshi-nakata",
+              "name": "Hidetoshi Nakata",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Hidetoshi Nakata, OSSI  is a Japanese former professional footballer who played as a midfielder. Considered as one of the greatest Asian football players of all time and coming from an Asian Football",
+              "categories": [
+                "footballer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kofu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hidetoshi_Nakata",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 49
+          },
+          {
+            "person": {
+              "id": "ho-chi-minh",
+              "name": "Ho Chi Minh",
+              "birthYear": 1890,
+              "deathYear": 1969,
+              "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kim Liên",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 36
+          }
+        ],
+        "usedPeopleIds": [
+          "amartya-sen",
+          "hidetoshi-nakata",
+          "ho-chi-minh",
+          "oliver-tambo"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "linus-torvalds",
+          "name": "Linus Torvalds",
+          "birthYear": 1969,
+          "deathYear": null,
+          "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+          "categories": [
+            "computer_scientist",
+            "programmer",
+            "Linux"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Helsinki",
+          "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "keith-haring",
+            "name": "Keith Haring",
+            "birthYear": 1958,
+            "deathYear": 1990,
+            "description": "Keith Allen Haring was an American artist and activist. His bold, graphic imagery has \"become a widely recognized visual language\".",
+            "categories": [
+              "artist",
+              "painter",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Reading",
+            "wikipedia": "https://en.wikipedia.org/wiki/Keith_Haring",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-wu-of-han",
+            "name": "Emperor Wu of Han",
+            "birthYear": -155,
+            "deathYear": -86,
+            "description": "Emperor Wu of Han, personal name Liu Che and courtesy name Tong, was the seventh emperor of the Han dynasty from 141 to 87 BC.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Han_dynasty",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-i",
+            "name": "King Edward I",
+            "birthYear": 1239,
+            "deathYear": 1307,
+            "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "keith-haring",
+              "name": "Keith Haring",
+              "birthYear": 1958,
+              "deathYear": 1990,
+              "description": "Keith Allen Haring was an American artist and activist. His bold, graphic imagery has \"become a widely recognized visual language\".",
+              "categories": [
+                "artist",
+                "painter",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Reading",
+              "wikipedia": "https://en.wikipedia.org/wiki/Keith_Haring",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 21
+          },
+          {
+            "person": {
+              "id": "emperor-wu-of-han",
+              "name": "Emperor Wu of Han",
+              "birthYear": -155,
+              "deathYear": -86,
+              "description": "Emperor Wu of Han, personal name Liu Che and courtesy name Tong, was the seventh emperor of the Han dynasty from 141 to 87 BC.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Han_dynasty",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Chang'an",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "king-edward-i",
+              "name": "King Edward I",
+              "birthYear": 1239,
+              "deathYear": 1307,
+              "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palace of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "linus-torvalds",
+          "keith-haring",
+          "emperor-wu-of-han",
+          "king-edward-i"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          },
+          {
+            "id": "tom-brady",
+            "name": "Tom Brady",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Thomas Edward Patrick Brady Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 23 seasons.",
+            "categories": [
+              "football_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Mateo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brady",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1991,
+            1995
+          ],
+          [
+            1977,
+            1981
+          ],
+          [
+            1963,
+            1967
+          ],
+          [
+            1907,
+            2026
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1977,
+          1981
+        ],
+        "usedPeopleIds": [
+          "nelson-mandela",
+          "tom-brady",
+          "hideki-yukawa"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

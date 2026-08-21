@@ -1,0 +1,698 @@
+{
+  "puzzle_id": "2027-01-27",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "ivan-the-terrible",
+            "name": "Ivan the Terrible",
+            "birthYear": 1530,
+            "deathYear": 1584,
+            "description": "Ivan IV Vasilyevich, commonly known as Ivan the Terrible, was Grand Prince of Moscow and all Russia from 1533 to 1547, and the first Tsar and Grand Prince of all Russia from 1547 until his death in",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolomenskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
+            "interestingFacts": []
+          },
+          {
+            "id": "francisco-pizarro",
+            "name": "Francisco Pizarro",
+            "birthYear": 1478,
+            "deathYear": 1541,
+            "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Trujillo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+            "interestingFacts": []
+          },
+          {
+            "id": "isambard-kingdom-brunel",
+            "name": "Isambard Kingdom Brunel",
+            "birthYear": 1806,
+            "deathYear": 1859,
+            "description": "Isambard Kingdom Brunel was an English civil and marine engineer considered \"one of the greatest figures of the Industrial Revolution\", \"perhaps the most eminent Victorian engineer\", and one whose",
+            "categories": [
+              "civil_engineer",
+              "mechanical_engineer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portsmouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-ranavalona-i",
+            "name": "Queen Ranavalona I",
+            "birthYear": 1788,
+            "deathYear": 1861,
+            "description": "Ranavalona I, also known as Ramavo or Ranavalo-Manjaka I or Ranavalona reniny, was the sovereign of the Kingdom of Madagascar from 1828 to 1861.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Madagascar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ambatomanoina",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ranavalona_I",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "francisco-pizarro",
+            "name": "Francisco Pizarro",
+            "birthYear": 1478,
+            "deathYear": 1541,
+            "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Trujillo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+            "interestingFacts": []
+          },
+          {
+            "id": "ivan-the-terrible",
+            "name": "Ivan the Terrible",
+            "birthYear": 1530,
+            "deathYear": 1584,
+            "description": "Ivan IV Vasilyevich, commonly known as Ivan the Terrible, was Grand Prince of Moscow and all Russia from 1533 to 1547, and the first Tsar and Grand Prince of all Russia from 1547 until his death in",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolomenskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-ranavalona-i",
+            "name": "Queen Ranavalona I",
+            "birthYear": 1788,
+            "deathYear": 1861,
+            "description": "Ranavalona I, also known as Ramavo or Ranavalo-Manjaka I or Ranavalona reniny, was the sovereign of the Kingdom of Madagascar from 1828 to 1861.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Madagascar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ambatomanoina",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ranavalona_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "isambard-kingdom-brunel",
+            "name": "Isambard Kingdom Brunel",
+            "birthYear": 1806,
+            "deathYear": 1859,
+            "description": "Isambard Kingdom Brunel was an English civil and marine engineer considered \"one of the greatest figures of the Industrial Revolution\", \"perhaps the most eminent Victorian engineer\", and one whose",
+            "categories": [
+              "civil_engineer",
+              "mechanical_engineer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portsmouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ivan-the-terrible",
+          "isambard-kingdom-brunel",
+          "francisco-pizarro",
+          "queen-ranavalona-i"
+        ]
+      },
+      "correctAnswer": [
+        "francisco-pizarro",
+        "ivan-the-terrible",
+        "queen-ranavalona-i",
+        "isambard-kingdom-brunel"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "rainer-maria-rilke",
+            "name": "Rainer Maria Rilke",
+            "birthYear": 1875,
+            "deathYear": 1926,
+            "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+            "categories": [
+              "poet",
+              "writer",
+              "German_literature"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+            "interestingFacts": []
+          },
+          {
+            "id": "annie-besant",
+            "name": "Annie Besant",
+            "birthYear": 1847,
+            "deathYear": 1933,
+            "description": "Annie Besant was an English socialist, theosophist, freemason, women's rights and activist, educationist, involved in women's rights, Home Rule, and Indian nationalism.",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clapham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "vladimir-the-great",
+          "name": "Vladimir the Great",
+          "birthYear": 956,
+          "deathYear": 1015,
+          "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+          "categories": [
+            "prince",
+            "monarch",
+            "Christianization"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "annie-besant",
+            "name": "Annie Besant",
+            "birthYear": 1847,
+            "deathYear": 1933,
+            "description": "Annie Besant was an English socialist, theosophist, freemason, women's rights and activist, educationist, involved in women's rights, Home Rule, and Indian nationalism.",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clapham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+            "interestingFacts": []
+          },
+          {
+            "id": "rainer-maria-rilke",
+            "name": "Rainer Maria Rilke",
+            "birthYear": 1875,
+            "deathYear": 1926,
+            "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+            "categories": [
+              "poet",
+              "writer",
+              "German_literature"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1872,
+        "usedPeopleIds": [
+          "king-edward-viii",
+          "vladimir-the-great",
+          "rainer-maria-rilke",
+          "annie-besant"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "reinhold-messner",
+          "name": "Reinhold Messner",
+          "birthYear": 1944,
+          "deathYear": null,
+          "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+          "categories": [
+            "mountaineer",
+            "explorer",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Brixen",
+          "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "frederick-the-great",
+            "name": "Frederick the Great",
+            "birthYear": 1712,
+            "deathYear": 1786,
+            "description": "Frederick II was the monarch of Prussia from 1740 until his death in 1786. He was the last Hohenzollern monarch titled King in Prussia, declaring himself King of Prussia after annexing Royal Prussia",
+            "categories": [
+              "king",
+              "monarch",
+              "military_leader",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berlin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-schumacher",
+            "name": "Michael Schumacher",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+            "categories": [
+              "athlete",
+              "Formula_One",
+              "German_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hürth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-kagame",
+            "name": "Paul_Kagame",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Paul Kagame is a Rwandan politician and former military officer who has been the president of Rwanda since 2000.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Rwandan_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ruhango",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Kagame",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "paul-kagame",
+              "name": "Paul_Kagame",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Paul Kagame is a Rwandan politician and former military officer who has been the president of Rwanda since 2000.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Rwandan_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ruhango",
+              "wikipedia": "https://en.wikipedia.org/wiki/Paul_Kagame",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 69
+          },
+          {
+            "person": {
+              "id": "michael-schumacher",
+              "name": "Michael Schumacher",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+              "categories": [
+                "athlete",
+                "Formula_One",
+                "German_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hürth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "frederick-the-great",
+              "name": "Frederick the Great",
+              "birthYear": 1712,
+              "deathYear": 1786,
+              "description": "Frederick II was the monarch of Prussia from 1740 until his death in 1786. He was the last Hohenzollern monarch titled King in Prussia, declaring himself King of Prussia after annexing Royal Prussia",
+              "categories": [
+                "king",
+                "monarch",
+                "military_leader",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berlin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "reinhold-messner",
+          "frederick-the-great",
+          "michael-schumacher",
+          "paul-kagame"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "benjamin-franklin",
+            "name": "Benjamin Franklin",
+            "birthYear": 1706,
+            "deathYear": 1790,
+            "description": "Benjamin Franklin was an American polymath who was one of the Founding Fathers of the United States; a drafter and signer of the Declaration of Independence; and the first postmaster general.",
+            "categories": [
+              "founding_father",
+              "scientist",
+              "inventor",
+              "writer",
+              "politician",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertolt-brecht",
+            "name": "Bertolt Brecht",
+            "birthYear": 1898,
+            "deathYear": 1956,
+            "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+            "categories": [
+              "playwright",
+              "poet",
+              "theater_director"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Augsburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "swami-vivekananda",
+            "name": "Swami Vivekananda",
+            "birthYear": 1863,
+            "deathYear": 1902,
+            "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+            "categories": [
+              "philosopher",
+              "religious_figure",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertolt-brecht",
+            "name": "Bertolt Brecht",
+            "birthYear": 1898,
+            "deathYear": 1956,
+            "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+            "categories": [
+              "playwright",
+              "poet",
+              "theater_director"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Augsburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 35,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 35
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 56
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 91
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 157
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 192
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 248
+          }
+        ],
+        "usedPeopleIds": [
+          "benjamin-franklin",
+          "swami-vivekananda",
+          "jackie-chan",
+          "bertolt-brecht"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "buster-keaton",
+          "name": "Buster Keaton",
+          "birthYear": 1895,
+          "deathYear": 1966,
+          "description": "Joseph Frank \"Buster\" Keaton was an American actor, comedian and filmmaker. He is best known for his silent films, in which he performed physical comedy and inventive stunts.",
+          "categories": [
+            "actor",
+            "comedian",
+            "film_director"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Piqua",
+          "wikipedia": "https://en.wikipedia.org/wiki/Buster_Keaton",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "indian-independence",
+          "name": "Indian Independence Movement",
+          "startYear": 1920,
+          "endYear": 1947,
+          "description": "Movement led by Gandhi and others that achieved Indian independence from British rule",
+          "categories": [
+            "revolution",
+            "political"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 25,
+        "ageOptions": [
+          40,
+          38,
+          25,
+          12
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "buster-keaton"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

@@ -1,0 +1,875 @@
+{
+  "puzzle_id": "2027-02-24",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "ivan-pavlov",
+            "name": "Ivan Pavlov",
+            "birthYear": 1849,
+            "deathYear": 1936,
+            "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+            "categories": [
+              "scientist",
+              "physiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ryazan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+            "interestingFacts": []
+          },
+          {
+            "id": "rainer-maria-rilke",
+            "name": "Rainer Maria Rilke",
+            "birthYear": 1875,
+            "deathYear": 1926,
+            "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+            "categories": [
+              "poet",
+              "writer",
+              "German_literature"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-isabella-i",
+            "name": "Queen Isabella I",
+            "birthYear": 1451,
+            "deathYear": 1504,
+            "description": "Isabella I, also known as Isabella the Catholic, was Queen of Castile and León from 1474 until her death in 1504.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monasterio de Nuestra Señora de Gracia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "queen-isabella-i",
+            "name": "Queen Isabella I",
+            "birthYear": 1451,
+            "deathYear": 1504,
+            "description": "Isabella I, also known as Isabella the Catholic, was Queen of Castile and León from 1474 until her death in 1504.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monasterio de Nuestra Señora de Gracia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile",
+            "interestingFacts": []
+          },
+          {
+            "id": "ivan-pavlov",
+            "name": "Ivan Pavlov",
+            "birthYear": 1849,
+            "deathYear": 1936,
+            "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+            "categories": [
+              "scientist",
+              "physiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ryazan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+            "interestingFacts": []
+          },
+          {
+            "id": "rainer-maria-rilke",
+            "name": "Rainer Maria Rilke",
+            "birthYear": 1875,
+            "deathYear": 1926,
+            "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+            "categories": [
+              "poet",
+              "writer",
+              "German_literature"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "queen-isabella-i",
+          "rainer-maria-rilke",
+          "nicole-kidman",
+          "ivan-pavlov"
+        ]
+      },
+      "correctAnswer": [
+        "queen-isabella-i",
+        "ivan-pavlov",
+        "rainer-maria-rilke",
+        "nicole-kidman"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "anthony-bourdain",
+              "name": "Anthony Bourdain",
+              "birthYear": 1956,
+              "deathYear": 2018,
+              "description": "Anthony Michael Bourdain was an American celebrity chef, author, and travel documentarian. He starred in programs focusing on the exploration of international culture, cuisine, and the human",
+              "categories": [
+                "writer",
+                "chef",
+                "traveler",
+                "television_presenter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+              "interestingFacts": []
+            },
+            {
+              "id": "colin-powell",
+              "name": "Colin Powell",
+              "birthYear": 1937,
+              "deathYear": 2021,
+              "description": "Colin Luther Powell was an American U.S. Army general, diplomat, and statesman who served as the 65th United States secretary of state from 2001 to 2005, being the first Black American to hold the",
+              "categories": [
+                "general",
+                "diplomat",
+                "statesman",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Colin_Powell",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "yayoi-kusama",
+              "name": "Yayoi Kusama",
+              "birthYear": 1929,
+              "deathYear": null,
+              "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+              "categories": [
+                "artist",
+                "sculptor",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Matsumoto",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+              "interestingFacts": []
+            },
+            {
+              "id": "duchess-anastasia",
+              "name": "Duchess Anastasia",
+              "birthYear": 1901,
+              "deathYear": 1918,
+              "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+              "categories": [
+                "royal",
+                "Romanov",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Peterhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "daniel-craig",
+              "name": "Daniel Craig",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Daniel Wroughton Craig is an English actor. He gained international fame by playing the fictional secret agent James Bond in the films Casino Royale (2006), Quantum of Solace (2008), Skyfall (2012),",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Craig",
+              "interestingFacts": []
+            },
+            {
+              "id": "amrita-sher-gil",
+              "name": "Amrita Sher-Gil",
+              "birthYear": 1913,
+              "deathYear": 1941,
+              "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+              "categories": [
+                "artist",
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Budapest",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "henry-morton-stanley",
+              "name": "Henry Morton Stanley",
+              "birthYear": 1841,
+              "deathYear": 1904,
+              "description": "Sir Henry Morton Stanley was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and",
+              "categories": [
+                "explorer",
+                "journalist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Denbigh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+              "interestingFacts": []
+            },
+            {
+              "id": "stephen-hawking",
+              "name": "Stephen Hawking",
+              "birthYear": 1942,
+              "deathYear": 2018,
+              "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+              "categories": [
+                "theoretical_physicist",
+                "cosmologist",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oxford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "anthony-bourdain",
+            "name": "Anthony Bourdain",
+            "birthYear": 1956,
+            "deathYear": 2018,
+            "description": "Anthony Michael Bourdain was an American celebrity chef, author, and travel documentarian. He starred in programs focusing on the exploration of international culture, cuisine, and the human",
+            "categories": [
+              "writer",
+              "chef",
+              "traveler",
+              "television_presenter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+            "interestingFacts": []
+          },
+          {
+            "id": "colin-powell",
+            "name": "Colin Powell",
+            "birthYear": 1937,
+            "deathYear": 2021,
+            "description": "Colin Luther Powell was an American U.S. Army general, diplomat, and statesman who served as the 65th United States secretary of state from 2001 to 2005, being the first Black American to hold the",
+            "categories": [
+              "general",
+              "diplomat",
+              "statesman",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Colin_Powell",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "anthony-bourdain",
+          "colin-powell",
+          "yayoi-kusama",
+          "duchess-anastasia",
+          "daniel-craig",
+          "amrita-sher-gil",
+          "henry-morton-stanley",
+          "stephen-hawking"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "emperor-naruhito",
+          "name": "Emperor Naruhito",
+          "birthYear": 1960,
+          "deathYear": null,
+          "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Japan"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hospital of the Imperial Household",
+          "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "aristotle",
+            "name": "Aristotle",
+            "birthYear": -384,
+            "deathYear": -322,
+            "description": "Greek philosopher and polymath, student of Plato and tutor of Alexander the Great",
+            "categories": [
+              "Philosophers",
+              "Scientists"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Stagira, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aristotle",
+            "interestingFacts": [
+              "He wrote on nearly every subject available at the time, from physics to poetry",
+              "His works influenced Islamic and European thought for nearly two millennia"
+            ]
+          },
+          {
+            "id": "terence-tao",
+            "name": "Terence Tao",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Adelaide",
+            "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+            "interestingFacts": []
+          },
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "terence-tao",
+              "name": "Terence Tao",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+              "categories": [
+                "mathematician",
+                "scientist",
+                "Fields_Medalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Adelaide",
+              "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 15
+          },
+          {
+            "person": {
+              "id": "kublai-khan",
+              "name": "Kublai Khan",
+              "birthYear": 1215,
+              "deathYear": 1294,
+              "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Mongolia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+              "interestingFacts": [
+                "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+                "He hosted Marco Polo at his court for 17 years"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 745
+          },
+          {
+            "person": {
+              "id": "aristotle",
+              "name": "Aristotle",
+              "birthYear": -384,
+              "deathYear": -322,
+              "description": "Greek philosopher and polymath, student of Plato and tutor of Alexander the Great",
+              "categories": [
+                "Philosophers",
+                "Scientists"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Stagira, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aristotle",
+              "interestingFacts": [
+                "He wrote on nearly every subject available at the time, from physics to poetry",
+                "His works influenced Islamic and European thought for nearly two millennia"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 2344
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "terence-tao",
+          "name": "Terence Tao",
+          "birthYear": 1975,
+          "deathYear": null,
+          "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+          "categories": [
+            "mathematician",
+            "scientist",
+            "Fields_Medalist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Adelaide",
+          "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "emperor-naruhito",
+          "aristotle",
+          "terence-tao",
+          "kublai-khan"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "vladimir-putin",
+            "name": "Vladimir Putin",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 2000 to 2008.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "V.F. Snegiryov Maternity Hospital No.6",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+            "interestingFacts": []
+          },
+          {
+            "id": "rudolf-clausius",
+            "name": "Rudolf Clausius",
+            "birthYear": 1822,
+            "deathYear": 1888,
+            "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "mathematics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Koszalin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-v",
+            "name": "King Henry V",
+            "birthYear": 1386,
+            "deathYear": 1422,
+            "description": "Henry V, also called Henry of Monmouth, was King of England, Lord of Ireland, and Duke of Aquitaine from 1413 until his death in 1422.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monmouth Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "archduke-franz-ferdinand",
+            "name": "Archduke Franz Ferdinand",
+            "birthYear": 1863,
+            "deathYear": 1914,
+            "description": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.",
+            "categories": [
+              "royalty",
+              "Austrian_history",
+              "World_War_I"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Graz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "rudolf-clausius",
+            "name": "Rudolf Clausius",
+            "birthYear": 1822,
+            "deathYear": 1888,
+            "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "mathematics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Koszalin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+            "interestingFacts": []
+          },
+          {
+            "id": "archduke-franz-ferdinand",
+            "name": "Archduke Franz Ferdinand",
+            "birthYear": 1863,
+            "deathYear": 1914,
+            "description": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.",
+            "categories": [
+              "royalty",
+              "Austrian_history",
+              "World_War_I"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Graz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 41,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 41
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 89
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 130
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 436
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 477
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 566
+          }
+        ],
+        "usedPeopleIds": [
+          "vladimir-putin",
+          "rudolf-clausius",
+          "king-henry-v",
+          "archduke-franz-ferdinand"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "caravaggio",
+            "name": "Caravaggio",
+            "birthYear": 1571,
+            "deathYear": 1610,
+            "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+            "categories": [
+              "Artists"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Milan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          },
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "ruth-bader-ginsburg",
+            "name": "Ruth Bader Ginsburg",
+            "birthYear": 1933,
+            "deathYear": 2020,
+            "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+            "categories": [
+              "judge",
+              "lawyer",
+              "jurist",
+              "womens_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "caravaggio",
+            "name": "Caravaggio",
+            "birthYear": 1571,
+            "deathYear": 1610,
+            "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+            "categories": [
+              "Artists"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Milan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+            "interestingFacts": []
+          },
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          },
+          {
+            "id": "ruth-bader-ginsburg",
+            "name": "Ruth Bader Ginsburg",
+            "birthYear": 1933,
+            "deathYear": 2020,
+            "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+            "categories": [
+              "judge",
+              "lawyer",
+              "jurist",
+              "womens_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "caravaggio",
+          "ruth-bader-ginsburg",
+          "rene-descartes",
+          "miles-davis"
+        ]
+      },
+      "correctAnswer": [
+        "caravaggio",
+        "rene-descartes",
+        "miles-davis",
+        "ruth-bader-ginsburg"
+      ]
+    }
+  ]
+}

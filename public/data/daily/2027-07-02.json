@@ -1,0 +1,811 @@
+{
+  "puzzle_id": "2027-07-02",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "leonhard-euler",
+            "name": "Leonhard Euler",
+            "birthYear": 1707,
+            "deathYear": 1783,
+            "description": "Leonhard Euler was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Basel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+            "interestingFacts": []
+          },
+          {
+            "id": "marlon-brando",
+            "name": "Marlon Brando",
+            "birthYear": 1924,
+            "deathYear": 2004,
+            "description": "Marlon Brando Jr. was an American actor. Widely regarded as one of the greatest and most influential performers in the history of cinema, he received numerous accolades, including two Academy Awards,",
+            "categories": [
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marlon_Brando",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-beckett",
+            "name": "Samuel Beckett",
+            "birthYear": 1906,
+            "deathYear": 1989,
+            "description": "Samuel Barclay Beckett was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life,",
+            "categories": [
+              "playwright",
+              "novelist",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Foxrock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "leonhard-euler",
+            "name": "Leonhard Euler",
+            "birthYear": 1707,
+            "deathYear": 1783,
+            "description": "Leonhard Euler was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Basel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-beckett",
+            "name": "Samuel Beckett",
+            "birthYear": 1906,
+            "deathYear": 1989,
+            "description": "Samuel Barclay Beckett was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life,",
+            "categories": [
+              "playwright",
+              "novelist",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Foxrock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+            "interestingFacts": []
+          },
+          {
+            "id": "marlon-brando",
+            "name": "Marlon Brando",
+            "birthYear": 1924,
+            "deathYear": 2004,
+            "description": "Marlon Brando Jr. was an American actor. Widely regarded as one of the greatest and most influential performers in the history of cinema, he received numerous accolades, including two Academy Awards,",
+            "categories": [
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marlon_Brando",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "samuel-beckett",
+          "marlon-brando",
+          "queen-margrethe-ii",
+          "leonhard-euler"
+        ]
+      },
+      "correctAnswer": [
+        "leonhard-euler",
+        "samuel-beckett",
+        "marlon-brando",
+        "queen-margrethe-ii"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "duke-ellington",
+            "name": "Duke Ellington",
+            "birthYear": 1899,
+            "deathYear": 1974,
+            "description": "Edward Kennedy \"Duke\" Ellington was an American jazz pianist, composer, and leader of his eponymous jazz orchestra from 1924 through the rest of his life. Music critic Ralph J.",
+            "categories": [
+              "jazz_musician",
+              "composer",
+              "bandleader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Duke_Ellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "alfred-the-great",
+            "name": "Alfred the Great",
+            "birthYear": 849,
+            "deathYear": 899,
+            "description": "Alfred the Great was King of the West Saxons from 871 to 886, and King of the Anglo-Saxons from 886 until his death in 899.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wantage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alfred_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "joe-biden",
+            "name": "Joe Biden",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Joseph Robinette Biden Jr. is an American former politician who was the 46th president of the United States from 2021 to 2025.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Scranton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joe_Biden",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "alfred-the-great",
+          "name": "Alfred the Great",
+          "birthYear": 849,
+          "deathYear": 899,
+          "description": "Alfred the Great was King of the West Saxons from 871 to 886, and King of the Anglo-Saxons from 886 until his death in 899.",
+          "categories": [
+            "monarch",
+            "king"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Wantage",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alfred_the_Great",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "duke-ellington",
+            "name": "Duke Ellington",
+            "birthYear": 1899,
+            "deathYear": 1974,
+            "description": "Edward Kennedy \"Duke\" Ellington was an American jazz pianist, composer, and leader of his eponymous jazz orchestra from 1924 through the rest of his life. Music critic Ralph J.",
+            "categories": [
+              "jazz_musician",
+              "composer",
+              "bandleader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Duke_Ellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "joe-biden",
+            "name": "Joe Biden",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Joseph Robinette Biden Jr. is an American former politician who was the 46th president of the United States from 2021 to 2025.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Scranton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joe_Biden",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1926,
+        "usedPeopleIds": [
+          "duke-ellington",
+          "alfred-the-great",
+          "olusegun-obasanjo",
+          "joe-biden"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "katherine-blodgett",
+          "name": "Katherine Blodgett",
+          "birthYear": 1898,
+          "deathYear": 1979,
+          "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+          "categories": [
+            "physicist",
+            "inventor",
+            "chemist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Schenectady",
+          "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lupita-nyong-o",
+            "name": "Lupita_Nyong'o",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mexico City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-adams",
+            "name": "John Adams",
+            "birthYear": 1735,
+            "deathYear": 1826,
+            "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+            "categories": [
+              "president",
+              "founding_father",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+            "interestingFacts": []
+          },
+          {
+            "id": "bahadur-shah-zafar",
+            "name": "Bahadur Shah Zafar",
+            "birthYear": 1775,
+            "deathYear": 1862,
+            "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "poet",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "lupita-nyong-o",
+              "name": "Lupita_Nyong'o",
+              "birthYear": 1983,
+              "deathYear": null,
+              "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "Academy_Award_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mexico City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 85
+          },
+          {
+            "person": {
+              "id": "bahadur-shah-zafar",
+              "name": "Bahadur Shah Zafar",
+              "birthYear": 1775,
+              "deathYear": 1862,
+              "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "poet",
+                "Mughal_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Delhi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 123
+          },
+          {
+            "person": {
+              "id": "john-adams",
+              "name": "John Adams",
+              "birthYear": 1735,
+              "deathYear": 1826,
+              "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+              "categories": [
+                "president",
+                "founding_father",
+                "politician",
+                "diplomat",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Braintree",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 163
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "lupita-nyong-o",
+          "name": "Lupita_Nyong'o",
+          "birthYear": 1983,
+          "deathYear": null,
+          "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+          "categories": [
+            "actor",
+            "filmmaker",
+            "Academy_Award_winner"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mexico City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "katherine-blodgett",
+          "lupita-nyong-o",
+          "john-adams",
+          "bahadur-shah-zafar"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "j-r-r-tolkien",
+          "name": "J. R. R. Tolkien",
+          "birthYear": 1892,
+          "deathYear": 1973,
+          "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+          "categories": [
+            "novelist",
+            "philologist",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bloemfontein",
+          "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ella-maillart",
+              "name": "Ella Maillart",
+              "birthYear": 1903,
+              "deathYear": 1997,
+              "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+              "categories": [
+                "traveler",
+                "writer",
+                "photographer",
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Plainpalais",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 70
+          },
+          {
+            "person": {
+              "id": "roy-lichtenstein",
+              "name": "Roy Lichtenstein",
+              "birthYear": 1923,
+              "deathYear": 1997,
+              "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+              "categories": [
+                "painter",
+                "artist",
+                "pop_art"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "bessie-coleman",
+              "name": "Bessie Coleman",
+              "birthYear": 1892,
+              "deathYear": 1926,
+              "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+              "categories": [
+                "aviator",
+                "explorer",
+                "pioneer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 34
+          }
+        ],
+        "usedPeopleIds": [
+          "j-r-r-tolkien",
+          "roy-lichtenstein",
+          "ella-maillart",
+          "bessie-coleman"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "ruth-bader-ginsburg",
+            "name": "Ruth Bader Ginsburg",
+            "birthYear": 1933,
+            "deathYear": 2020,
+            "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+            "categories": [
+              "judge",
+              "lawyer",
+              "jurist",
+              "womens_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-livingstone",
+            "name": "David Livingstone",
+            "birthYear": 1813,
+            "deathYear": 1873,
+            "description": " David Livingstone was a Scottish doctor, Congregationalist, pioneer Christian missionary with the London Missionary Society, and an explorer in Africa.",
+            "categories": [
+              "explorer",
+              "missionary"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Blantyre",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Livingstone",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-koch",
+            "name": "Robert Koch",
+            "birthYear": 1843,
+            "deathYear": 1910,
+            "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+            "categories": [
+              "scientist",
+              "physician",
+              "microbiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clausthal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-kelly",
+            "name": "Grace Kelly",
+            "birthYear": 1929,
+            "deathYear": 1982,
+            "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+            "categories": [
+              "princess",
+              "actor",
+              "royal",
+              "Monaco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "david-livingstone",
+            "name": "David Livingstone",
+            "birthYear": 1813,
+            "deathYear": 1873,
+            "description": " David Livingstone was a Scottish doctor, Congregationalist, pioneer Christian missionary with the London Missionary Society, and an explorer in Africa.",
+            "categories": [
+              "explorer",
+              "missionary"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Blantyre",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Livingstone",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-koch",
+            "name": "Robert Koch",
+            "birthYear": 1843,
+            "deathYear": 1910,
+            "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+            "categories": [
+              "scientist",
+              "physician",
+              "microbiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clausthal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-kelly",
+            "name": "Grace Kelly",
+            "birthYear": 1929,
+            "deathYear": 1982,
+            "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+            "categories": [
+              "princess",
+              "actor",
+              "royal",
+              "Monaco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+            "interestingFacts": []
+          },
+          {
+            "id": "ruth-bader-ginsburg",
+            "name": "Ruth Bader Ginsburg",
+            "birthYear": 1933,
+            "deathYear": 2020,
+            "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+            "categories": [
+              "judge",
+              "lawyer",
+              "jurist",
+              "womens_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "david-livingstone",
+          "ruth-bader-ginsburg",
+          "grace-kelly",
+          "robert-koch"
+        ]
+      },
+      "correctAnswer": [
+        "david-livingstone",
+        "robert-koch",
+        "grace-kelly",
+        "ruth-bader-ginsburg"
+      ]
+    }
+  ]
+}

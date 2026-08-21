@@ -1,0 +1,699 @@
+{
+  "puzzle_id": "2027-01-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "winston-churchill",
+            "name": "Winston Churchill",
+            "birthYear": 1874,
+            "deathYear": 1965,
+            "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+            "categories": [
+              "politician",
+              "statesman",
+              "prime_minister",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Blenheim Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+            "interestingFacts": []
+          },
+          {
+            "id": "woodrow-wilson",
+            "name": "Woodrow Wilson",
+            "birthYear": 1856,
+            "deathYear": 1924,
+            "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+            "categories": [
+              "president",
+              "politician",
+              "academic",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Staunton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-bernard-shaw",
+            "name": "George Bernard Shaw",
+            "birthYear": 1856,
+            "deathYear": 1950,
+            "description": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist.",
+            "categories": [
+              "playwright",
+              "critic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+            "interestingFacts": []
+          },
+          {
+            "id": "archimedes",
+            "name": "Archimedes",
+            "birthYear": -287,
+            "deathYear": -212,
+            "description": "Greek mathematician, physicist, and engineer who made fundamental contributions to mathematics and invented war machines",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Syracuse, Sicily",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archimedes",
+            "interestingFacts": [
+              "He reportedly shouted 'Eureka!' after discovering the principle of buoyancy in his bath",
+              "His war machines defended Syracuse against the Romans for two years"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "archimedes",
+          "name": "Archimedes",
+          "birthYear": -287,
+          "deathYear": -212,
+          "description": "Greek mathematician, physicist, and engineer who made fundamental contributions to mathematics and invented war machines",
+          "categories": [
+            "Scientists",
+            "Inventors"
+          ],
+          "region": "Ancient Greece",
+          "difficulty": "medium",
+          "birthPlace": "Syracuse, Sicily",
+          "wikipedia": "https://en.wikipedia.org/wiki/Archimedes",
+          "interestingFacts": [
+            "He reportedly shouted 'Eureka!' after discovering the principle of buoyancy in his bath",
+            "His war machines defended Syracuse against the Romans for two years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "george-bernard-shaw",
+            "name": "George Bernard Shaw",
+            "birthYear": 1856,
+            "deathYear": 1950,
+            "description": "George Bernard Shaw, known at his insistence as Bernard Shaw, was an Irish playwright, critic, polemicist and political activist.",
+            "categories": [
+              "playwright",
+              "critic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Bernard_Shaw",
+            "interestingFacts": []
+          },
+          {
+            "id": "woodrow-wilson",
+            "name": "Woodrow Wilson",
+            "birthYear": 1856,
+            "deathYear": 1924,
+            "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+            "categories": [
+              "president",
+              "politician",
+              "academic",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Staunton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+            "interestingFacts": []
+          },
+          {
+            "id": "winston-churchill",
+            "name": "Winston Churchill",
+            "birthYear": 1874,
+            "deathYear": 1965,
+            "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+            "categories": [
+              "politician",
+              "statesman",
+              "prime_minister",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Blenheim Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1862,
+        "usedPeopleIds": [
+          "winston-churchill",
+          "woodrow-wilson",
+          "george-bernard-shaw",
+          "archimedes"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "edward-i",
+            "name": "Edward I",
+            "birthYear": 1239,
+            "deathYear": 1307,
+            "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Palace of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "benjamin-franklin",
+            "name": "Benjamin Franklin",
+            "birthYear": 1706,
+            "deathYear": 1790,
+            "description": "Benjamin Franklin was an American polymath who was one of the Founding Fathers of the United States; a drafter and signer of the Declaration of Independence; and the first postmaster general.",
+            "categories": [
+              "founding_father",
+              "scientist",
+              "inventor",
+              "writer",
+              "politician",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "edward-i",
+            "name": "Edward I",
+            "birthYear": 1239,
+            "deathYear": 1307,
+            "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Palace of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "benjamin-franklin",
+            "name": "Benjamin Franklin",
+            "birthYear": 1706,
+            "deathYear": 1790,
+            "description": "Benjamin Franklin was an American polymath who was one of the Founding Fathers of the United States; a drafter and signer of the Declaration of Independence; and the first postmaster general.",
+            "categories": [
+              "founding_father",
+              "scientist",
+              "inventor",
+              "writer",
+              "politician",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "benjamin-franklin",
+          "edward-i",
+          "george-orwell",
+          "robert-millikan"
+        ]
+      },
+      "correctAnswer": [
+        "edward-i",
+        "benjamin-franklin",
+        "robert-millikan",
+        "george-orwell"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "robin-williams",
+          "name": "Robin Williams",
+          "birthYear": 1951,
+          "deathYear": 2014,
+          "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+          "categories": [
+            "actor",
+            "comedian"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chicago",
+          "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "henri-matisse",
+            "name": "Henri Matisse",
+            "birthYear": 1869,
+            "deathYear": 1954,
+            "description": "Henri Émile Benoît Matisse was a French visual artist, known for both his use of colour and his fluid and original draughtsmanship.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Cateau-Cambrésis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Matisse",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          },
+          {
+            "id": "matsuo-basho",
+            "name": "Matsuo Basho",
+            "birthYear": 1644,
+            "deathYear": 1694,
+            "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+            "categories": [
+              "poet",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bashō's birth house",
+            "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nicole-kidman",
+              "name": "Nicole Kidman",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Honolulu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 47
+          },
+          {
+            "person": {
+              "id": "henri-matisse",
+              "name": "Henri Matisse",
+              "birthYear": 1869,
+              "deathYear": 1954,
+              "description": "Henri Émile Benoît Matisse was a French visual artist, known for both his use of colour and his fluid and original draughtsmanship.",
+              "categories": [
+                "painter",
+                "artist",
+                "modernism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Le Cateau-Cambrésis",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henri_Matisse",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 3
+          },
+          {
+            "person": {
+              "id": "matsuo-basho",
+              "name": "Matsuo Basho",
+              "birthYear": 1644,
+              "deathYear": 1694,
+              "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+              "categories": [
+                "poet",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bashō's birth house",
+              "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "robin-williams",
+          "henri-matisse",
+          "nicole-kidman",
+          "matsuo-basho"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "nicolaus-copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Toruń",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": []
+          },
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 34,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 34
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 450
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 484
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 1573
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 2023
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 2057
+          }
+        ],
+        "usedPeopleIds": [
+          "nicolaus-copernicus",
+          "achille-mbembe",
+          "stephanie-kwolek",
+          "julius-caesar"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "har-gobind-khorana",
+          "name": "Har Gobind Khorana",
+          "birthYear": 1922,
+          "deathYear": 2011,
+          "description": "Har Gobind Khorana was an Indian-American biochemist. While on the faculty of the University of Wisconsin–Madison, he shared the 1968 Nobel Prize for Physiology or Medicine with Marshall W.",
+          "categories": [
+            "scientist",
+            "biochemist"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Raipur",
+          "wikipedia": "https://en.wikipedia.org/wiki/Har_Gobind_Khorana",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "apartheid-end",
+          "name": "End of Apartheid",
+          "startYear": 1990,
+          "endYear": 1994,
+          "description": "Dismantling of the apartheid system in South Africa, culminating in democratic elections",
+          "categories": [
+            "political",
+            "revolution"
+          ],
+          "region": "Africa"
+        },
+        "correctAge": 68,
+        "ageOptions": [
+          68,
+          34,
+          102,
+          83
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "har-gobind-khorana"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

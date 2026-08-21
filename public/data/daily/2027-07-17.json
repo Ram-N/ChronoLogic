@@ -1,0 +1,819 @@
+{
+  "puzzle_id": "2027-07-17",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          },
+          {
+            "id": "hatshepsut",
+            "name": "Hatshepsut",
+            "birthYear": -1507,
+            "deathYear": -1458,
+            "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+            "interestingFacts": [
+              "She wore a false beard and male clothing in official representations",
+              "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+            ]
+          },
+          {
+            "id": "ravi-shankar",
+            "name": "Ravi Shankar",
+            "birthYear": 1920,
+            "deathYear": 2012,
+            "description": "Pandit Ravi Shankar was an Indian sitarist and composer. A sitar virtuoso, he became the world's best-known exponent of Indian classical music in the second half of the 20th century, and influenced",
+            "categories": [
+              "musician",
+              "sitarist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanislaw-ulam",
+            "name": "Stanislaw Ulam",
+            "birthYear": 1909,
+            "deathYear": 1984,
+            "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Lviv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "hatshepsut",
+          "name": "Hatshepsut",
+          "birthYear": -1507,
+          "deathYear": -1458,
+          "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Ancient Egypt",
+          "difficulty": "medium",
+          "birthPlace": "Thebes, Egypt",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+          "interestingFacts": [
+            "She wore a false beard and male clothing in official representations",
+            "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanislaw-ulam",
+            "name": "Stanislaw Ulam",
+            "birthYear": 1909,
+            "deathYear": 1984,
+            "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Lviv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+            "interestingFacts": []
+          },
+          {
+            "id": "ravi-shankar",
+            "name": "Ravi Shankar",
+            "birthYear": 1920,
+            "deathYear": 2012,
+            "description": "Pandit Ravi Shankar was an Indian sitarist and composer. A sitar virtuoso, he became the world's best-known exponent of Indian classical music in the second half of the 20th century, and influenced",
+            "categories": [
+              "musician",
+              "sitarist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1904,
+        "usedPeopleIds": [
+          "clement-attlee",
+          "hatshepsut",
+          "ravi-shankar",
+          "stanislaw-ulam"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "james-cameron",
+            "name": "James Cameron",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "James Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapuskasing",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cameron",
+            "interestingFacts": []
+          },
+          {
+            "id": "dalai-lama",
+            "name": "Dalai Lama",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "The 14th Dalai Lama is the current Dalai Lama, the highest spiritual leader and head of Tibetan Buddhism.",
+            "categories": [
+              "religious_leader",
+              "activist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Taktser",
+            "wikipedia": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "dalai-lama",
+            "name": "Dalai Lama",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "The 14th Dalai Lama is the current Dalai Lama, the highest spiritual leader and head of Tibetan Buddhism.",
+            "categories": [
+              "religious_leader",
+              "activist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Taktser",
+            "wikipedia": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-cameron",
+            "name": "James Cameron",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "James Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapuskasing",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cameron",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-edward-viii",
+          "james-cameron",
+          "bill-bryson",
+          "dalai-lama"
+        ]
+      },
+      "correctAnswer": [
+        "king-edward-viii",
+        "dalai-lama",
+        "bill-bryson",
+        "james-cameron"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mary-kingsley",
+          "name": "Mary Kingsley",
+          "birthYear": 1862,
+          "deathYear": 1900,
+          "description": "Mary Henrietta Kingsley was an English explorer, travel writer, and ethnographic observer known for her journeys through West Africa and for her influential writings on African societies and colonial",
+          "categories": [
+            "explorer",
+            "writer",
+            "anthropologist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Islington",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kingsley",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          },
+          {
+            "id": "zheng-he",
+            "name": "Zheng He",
+            "birthYear": 1371,
+            "deathYear": 1433,
+            "description": "Chinese mariner and explorer who commanded seven major expeditions across the Indian Ocean",
+            "categories": [
+              "Explorers",
+              "Military Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Kunming, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zheng_He",
+            "interestingFacts": [
+              "His treasure ships were reportedly 400 feet long — five times larger than Columbus's vessels",
+              "He traveled as far as East Africa decades before European explorers reached Asia by sea"
+            ]
+          },
+          {
+            "id": "robert-baden-powell",
+            "name": "Robert Baden-Powell",
+            "birthYear": 1857,
+            "deathYear": 1941,
+            "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+            "categories": [
+              "soldier",
+              "adventurer",
+              "writer",
+              "founder_of_scouting"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paddington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "robert-baden-powell",
+              "name": "Robert Baden-Powell",
+              "birthYear": 1857,
+              "deathYear": 1941,
+              "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+              "categories": [
+                "soldier",
+                "adventurer",
+                "writer",
+                "founder_of_scouting"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paddington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 38
+          },
+          {
+            "person": {
+              "id": "queen-margrethe-ii",
+              "name": "Queen Margrethe II",
+              "birthYear": 1940,
+              "deathYear": null,
+              "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+              "categories": [
+                "queen",
+                "monarch",
+                "Denmark"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Copenhagen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "zheng-he",
+              "name": "Zheng He",
+              "birthYear": 1371,
+              "deathYear": 1433,
+              "description": "Chinese mariner and explorer who commanded seven major expeditions across the Indian Ocean",
+              "categories": [
+                "Explorers",
+                "Military Leaders"
+              ],
+              "region": "Ancient China",
+              "difficulty": "medium",
+              "birthPlace": "Kunming, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zheng_He",
+              "interestingFacts": [
+                "His treasure ships were reportedly 400 feet long — five times larger than Columbus's vessels",
+                "He traveled as far as East Africa decades before European explorers reached Asia by sea"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "mary-kingsley",
+          "queen-margrethe-ii",
+          "zheng-he",
+          "robert-baden-powell"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "joan-of-arc",
+            "name": "Joan of Arc",
+            "birthYear": 1412,
+            "deathYear": 1431,
+            "description": "French peasant girl who led the French army to several victories during the Hundred Years' War",
+            "categories": [
+              "Military Leaders",
+              "Religious Leaders"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "easy",
+            "birthPlace": "Domrémy, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+            "interestingFacts": [
+              "She was only 17 when she led the French army and was burned at the stake at 19",
+              "She was canonized as a saint by the Catholic Church nearly 500 years after her death"
+            ]
+          },
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "horatio-herbert-kitchener",
+            "name": "Horatio Herbert Kitchener",
+            "birthYear": 1850,
+            "deathYear": 1916,
+            "description": "Field Marshal Horatio Herbert Kitchener, 1st Earl Kitchener was a British Army officer and colonial administrator.",
+            "categories": [
+              "military_officer",
+              "field_marshal",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ballylongford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Kitchener,_1st_Earl_Kitchener",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-johnson",
+            "name": "Samuel Johnson",
+            "birthYear": 1709,
+            "deathYear": 1784,
+            "description": "Samuel Johnson, often called Dr Johnson, was an English writer and polymath who made lasting contributions as a poet, playwright, essayist, moralist, literary critic, sermonist, biographer, editor,",
+            "categories": [
+              "writer",
+              "lexicographer",
+              "poet",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lichfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Johnson",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "joan-of-arc",
+            "name": "Joan of Arc",
+            "birthYear": 1412,
+            "deathYear": 1431,
+            "description": "French peasant girl who led the French army to several victories during the Hundred Years' War",
+            "categories": [
+              "Military Leaders",
+              "Religious Leaders"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "easy",
+            "birthPlace": "Domrémy, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+            "interestingFacts": [
+              "She was only 17 when she led the French army and was burned at the stake at 19",
+              "She was canonized as a saint by the Catholic Church nearly 500 years after her death"
+            ]
+          },
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 15,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 15
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 141
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 297
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 312
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 438
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 453
+          }
+        ],
+        "usedPeopleIds": [
+          "joan-of-arc",
+          "king-sejong-the-great",
+          "horatio-herbert-kitchener",
+          "samuel-johnson"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "william-shockley",
+            "name": "William Shockley",
+            "birthYear": 1910,
+            "deathYear": 1989,
+            "description": "William Bradford Shockley was an American physicist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shockley",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-ii",
+            "name": "Queen Elizabeth II",
+            "birthYear": 1926,
+            "deathYear": 2022,
+            "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "17 Bruton Street, Mayfair",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "miriam-makeba",
+            "name": "Miriam_Makeba",
+            "birthYear": 1932,
+            "deathYear": 2008,
+            "description": "Zenzile Miriam Makeba, nicknamed Mama Africa, was a South African singer, songwriter, actress, and civil rights activist.",
+            "categories": [
+              "singer",
+              "activist",
+              "anti_apartheid_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+            "interestingFacts": []
+          },
+          {
+            "id": "xerxes-i",
+            "name": "Xerxes I",
+            "birthYear": -518,
+            "deathYear": -464,
+            "description": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC. He was the son of Darius the Great and Atossa.",
+            "categories": [
+              "king",
+              "monarch",
+              "Achaemenid_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Achaemenid Empire",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xerxes_I",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "xerxes-i",
+            "name": "Xerxes I",
+            "birthYear": -518,
+            "deathYear": -464,
+            "description": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC. He was the son of Darius the Great and Atossa.",
+            "categories": [
+              "king",
+              "monarch",
+              "Achaemenid_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Achaemenid Empire",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xerxes_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-shockley",
+            "name": "William Shockley",
+            "birthYear": 1910,
+            "deathYear": 1989,
+            "description": "William Bradford Shockley was an American physicist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shockley",
+            "interestingFacts": []
+          },
+          {
+            "id": "miriam-makeba",
+            "name": "Miriam_Makeba",
+            "birthYear": 1932,
+            "deathYear": 2008,
+            "description": "Zenzile Miriam Makeba, nicknamed Mama Africa, was a South African singer, songwriter, actress, and civil rights activist.",
+            "categories": [
+              "singer",
+              "activist",
+              "anti_apartheid_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-ii",
+            "name": "Queen Elizabeth II",
+            "birthYear": 1926,
+            "deathYear": 2022,
+            "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "17 Bruton Street, Mayfair",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "miriam-makeba",
+          "william-shockley",
+          "xerxes-i",
+          "queen-elizabeth-ii"
+        ]
+      },
+      "correctAnswer": [
+        "xerxes-i",
+        "william-shockley",
+        "miriam-makeba",
+        "queen-elizabeth-ii"
+      ]
+    }
+  ]
+}

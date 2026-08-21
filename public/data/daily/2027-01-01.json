@@ -1,0 +1,818 @@
+{
+  "puzzle_id": "2027-01-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          },
+          {
+            "id": "montezuma-ii",
+            "name": "Montezuma II",
+            "birthYear": 1466,
+            "deathYear": 1520,
+            "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Tenochtitlan, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+            "interestingFacts": [
+              "His empire had a population of 5-6 million people",
+              "He reportedly drank 50 cups of chocolate a day from golden goblets"
+            ]
+          },
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "montezuma-ii",
+          "name": "Montezuma II",
+          "birthYear": 1466,
+          "deathYear": 1520,
+          "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Americas",
+          "difficulty": "medium",
+          "birthPlace": "Tenochtitlan, Mexico",
+          "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+          "interestingFacts": [
+            "His empire had a population of 5-6 million people",
+            "He reportedly drank 50 cups of chocolate a day from golden goblets"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          },
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1935,
+        "usedPeopleIds": [
+          "jackie-chan",
+          "montezuma-ii",
+          "elvis-presley",
+          "francis-crick"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "steven-spielberg",
+            "name": "Steven Spielberg",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Steven Allan Spielberg is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cincinnati",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+            "interestingFacts": []
+          },
+          {
+            "id": "herodotus",
+            "name": "Herodotus",
+            "birthYear": -484,
+            "deathYear": -425,
+            "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+            "interestingFacts": [
+              "His Histories is the first great prose work in European literature",
+              "He traveled extensively from Egypt to Babylon to gather information for his histories"
+            ]
+          },
+          {
+            "id": "andreas-vesalius",
+            "name": "Andreas Vesalius",
+            "birthYear": 1515,
+            "deathYear": 1564,
+            "description": "Andries van Wezel, Latinized as Andreas Vesalius, was an anatomist and physician who wrote De Humani Corporis Fabrica Libri Septem, which is considered one of the most influential books on human",
+            "categories": [
+              "scientist",
+              "physician",
+              "anatomist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Mont aux Potences - Galgenberg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andreas_Vesalius",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "herodotus",
+            "name": "Herodotus",
+            "birthYear": -484,
+            "deathYear": -425,
+            "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+            "interestingFacts": [
+              "His Histories is the first great prose work in European literature",
+              "He traveled extensively from Egypt to Babylon to gather information for his histories"
+            ]
+          },
+          {
+            "id": "andreas-vesalius",
+            "name": "Andreas Vesalius",
+            "birthYear": 1515,
+            "deathYear": 1564,
+            "description": "Andries van Wezel, Latinized as Andreas Vesalius, was an anatomist and physician who wrote De Humani Corporis Fabrica Libri Septem, which is considered one of the most influential books on human",
+            "categories": [
+              "scientist",
+              "physician",
+              "anatomist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Mont aux Potences - Galgenberg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andreas_Vesalius",
+            "interestingFacts": []
+          },
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "steven-spielberg",
+            "name": "Steven Spielberg",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Steven Allan Spielberg is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cincinnati",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "herodotus",
+          "andreas-vesalius",
+          "steven-spielberg",
+          "catherine-the-great"
+        ]
+      },
+      "correctAnswer": [
+        "herodotus",
+        "andreas-vesalius",
+        "catherine-the-great",
+        "steven-spielberg"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bismillah-khan",
+          "name": "Bismillah Khan",
+          "birthYear": 1916,
+          "deathYear": 2006,
+          "description": "Ustad Bismillah Khan, often referred to by the title Ustad, was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument.",
+          "categories": [
+            "musician",
+            "shehnai_player"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Dumraon",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-philip-ii",
+            "name": "King Philip II",
+            "birthYear": 1527,
+            "deathYear": 1598,
+            "description": "Philip II, sometimes known in Spain as Philip the Prudent, was King of Spain from 1556, King of Portugal from 1580, and King of Naples and Sicily from 1554 until his death in 1598.",
+            "categories": [
+              "monarch",
+              "king",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palacio de Pimentel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Philip_II_of_Spain",
+            "interestingFacts": []
+          },
+          {
+            "id": "chien-shiung-wu",
+            "name": "Chien-Shiung Wu",
+            "birthYear": 1912,
+            "deathYear": 1997,
+            "description": "Chien-Shiung Wu was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics.",
+            "categories": [
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taicang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+            "interestingFacts": []
+          },
+          {
+            "id": "saladin",
+            "name": "Saladin",
+            "birthYear": 1137,
+            "deathYear": 1193,
+            "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tikrit, Iraq",
+            "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+            "interestingFacts": [
+              "He was respected by both Muslims and Christians for his chivalry and mercy",
+              "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "chien-shiung-wu",
+              "name": "Chien-Shiung Wu",
+              "birthYear": 1912,
+              "deathYear": 1997,
+              "description": "Chien-Shiung Wu was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics.",
+              "categories": [
+                "physicist",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Taicang",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 81
+          },
+          {
+            "person": {
+              "id": "king-philip-ii",
+              "name": "King Philip II",
+              "birthYear": 1527,
+              "deathYear": 1598,
+              "description": "Philip II, sometimes known in Spain as Philip the Prudent, was King of Spain from 1556, King of Portugal from 1580, and King of Naples and Sicily from 1554 until his death in 1598.",
+              "categories": [
+                "monarch",
+                "king",
+                "Spanish_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palacio de Pimentel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Philip_II_of_Spain",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "saladin",
+              "name": "Saladin",
+              "birthYear": 1137,
+              "deathYear": 1193,
+              "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Tikrit, Iraq",
+              "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+              "interestingFacts": [
+                "He was respected by both Muslims and Christians for his chivalry and mercy",
+                "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "bismillah-khan",
+          "king-philip-ii",
+          "chien-shiung-wu",
+          "saladin"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "thomas-sankara",
+          "name": "Thomas_Sankara",
+          "birthYear": 1949,
+          "deathYear": 1987,
+          "description": "Thomas Isidore Noël Sankara was a Burkinabé military officer, Marxist and Pan-Africanist revolutionary who, following his takeover in a coup, remained in power as the first President of Burkina Faso",
+          "categories": [
+            "politician",
+            "revolutionary",
+            "pan_Africanist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Yako",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Sankara",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikola-tesla",
+            "name": "Nikola Tesla",
+            "birthYear": 1856,
+            "deathYear": 1943,
+            "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Smiljan, Croatia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+            "interestingFacts": [
+              "He could visualize inventions completely in his head before building them",
+              "He held over 300 patents and died nearly penniless in a New York hotel room"
+            ]
+          },
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "shah-rukh-khan",
+              "name": "Shah Rukh Khan",
+              "birthYear": 1965,
+              "deathYear": null,
+              "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+              "categories": [
+                "actor",
+                "film",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New Delhi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 16
+          },
+          {
+            "person": {
+              "id": "jack-london",
+              "name": "Jack London",
+              "birthYear": 1876,
+              "deathYear": 1916,
+              "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+              "categories": [
+                "writer",
+                "novelist",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 73
+          },
+          {
+            "person": {
+              "id": "nikola-tesla",
+              "name": "Nikola Tesla",
+              "birthYear": 1856,
+              "deathYear": 1943,
+              "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Smiljan, Croatia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+              "interestingFacts": [
+                "He could visualize inventions completely in his head before building them",
+                "He held over 300 patents and died nearly penniless in a New York hotel room"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 93
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "shah-rukh-khan",
+          "name": "Shah Rukh Khan",
+          "birthYear": 1965,
+          "deathYear": null,
+          "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+          "categories": [
+            "actor",
+            "film",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "New Delhi",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "thomas-sankara",
+          "jack-london",
+          "nikola-tesla",
+          "shah-rukh-khan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          },
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          },
+          {
+            "id": "dadabhai-naoroji",
+            "name": "Dadabhai Naoroji",
+            "birthYear": 1825,
+            "deathYear": 1917,
+            "description": "Dadabhai Naoroji was an Indian political leader, merchant, scholar, and writer who played a role in both Indian and British public life.",
+            "categories": [
+              "politician",
+              "economist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertolt-brecht",
+            "name": "Bertolt Brecht",
+            "birthYear": 1898,
+            "deathYear": 1956,
+            "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+            "categories": [
+              "playwright",
+              "poet",
+              "theater_director"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Augsburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "dadabhai-naoroji",
+            "name": "Dadabhai Naoroji",
+            "birthYear": 1825,
+            "deathYear": 1917,
+            "description": "Dadabhai Naoroji was an Indian political leader, merchant, scholar, and writer who played a role in both Indian and British public life.",
+            "categories": [
+              "politician",
+              "economist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+            "interestingFacts": []
+          },
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertolt-brecht",
+            "name": "Bertolt Brecht",
+            "birthYear": 1898,
+            "deathYear": 1956,
+            "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+            "categories": [
+              "playwright",
+              "poet",
+              "theater_director"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Augsburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+            "interestingFacts": []
+          },
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "dadabhai-naoroji",
+          "bertolt-brecht",
+          "leopold-sedar-senghor",
+          "benito-mussolini"
+        ]
+      },
+      "correctAnswer": [
+        "dadabhai-naoroji",
+        "benito-mussolini",
+        "bertolt-brecht",
+        "leopold-sedar-senghor"
+      ]
+    }
+  ]
+}

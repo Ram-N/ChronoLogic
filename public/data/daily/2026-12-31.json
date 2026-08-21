@@ -1,0 +1,762 @@
+{
+  "puzzle_id": "2026-12-31",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "wole-soyinka",
+            "name": "Wole_Soyinka",
+            "birthYear": 1934,
+            "deathYear": null,
+            "description": "Akinwande Oluwole Babatunde Soyinka is a Nigerian writer, playwright, and poet. He has written three novels, ten collections of short stories, seven poetry collections, twenty-five plays and five",
+            "categories": [
+              "writer",
+              "playwright",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogun State",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+            "interestingFacts": []
+          },
+          {
+            "id": "reinhold-messner",
+            "name": "Reinhold Messner",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-calvin",
+            "name": "John Calvin",
+            "birthYear": 1509,
+            "deathYear": 1564,
+            "description": "John Calvin was a French theologian, pastor and reformer in Geneva during the Protestant Reformation. He was the principal figure in the development of the system of Christian theology later called",
+            "categories": [
+              "theologian",
+              "religious_leader",
+              "Reformation"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Noyon",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Calvin",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "john-calvin",
+          "name": "John Calvin",
+          "birthYear": 1509,
+          "deathYear": 1564,
+          "description": "John Calvin was a French theologian, pastor and reformer in Geneva during the Protestant Reformation. He was the principal figure in the development of the system of Christian theology later called",
+          "categories": [
+            "theologian",
+            "religious_leader",
+            "Reformation"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Noyon",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Calvin",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "wole-soyinka",
+            "name": "Wole_Soyinka",
+            "birthYear": 1934,
+            "deathYear": null,
+            "description": "Akinwande Oluwole Babatunde Soyinka is a Nigerian writer, playwright, and poet. He has written three novels, ten collections of short stories, seven poetry collections, twenty-five plays and five",
+            "categories": [
+              "writer",
+              "playwright",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogun State",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+            "interestingFacts": []
+          },
+          {
+            "id": "reinhold-messner",
+            "name": "Reinhold Messner",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1942,
+        "usedPeopleIds": [
+          "bruce-springsteen",
+          "wole-soyinka",
+          "reinhold-messner",
+          "john-calvin"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-letsie-iii",
+            "name": "King Letsie III",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+            "categories": [
+              "king",
+              "monarch",
+              "Lesotho"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morija",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-letsie-iii",
+            "name": "King Letsie III",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+            "categories": [
+              "king",
+              "monarch",
+              "Lesotho"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morija",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "yao-ming",
+          "shah-jahan",
+          "miles-davis",
+          "king-letsie-iii"
+        ]
+      },
+      "correctAnswer": [
+        "shah-jahan",
+        "miles-davis",
+        "king-letsie-iii",
+        "yao-ming"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "harald-hardrada",
+            "name": "Harald Hardrada",
+            "birthYear": 1015,
+            "deathYear": 1066,
+            "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ringerike",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+            "interestingFacts": []
+          },
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-adams",
+            "name": "John Adams",
+            "birthYear": 1735,
+            "deathYear": 1826,
+            "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+            "categories": [
+              "president",
+              "founding_father",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+            "interestingFacts": []
+          },
+          {
+            "id": "sundiata-keita",
+            "name": "Sundiata Keita",
+            "birthYear": 1217,
+            "deathYear": 1255,
+            "description": "Founder of the Mali Empire, one of the largest and wealthiest empires in African history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Niani, Mali",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sundiata_Keita",
+            "interestingFacts": [
+              "According to legend, he was unable to walk until age 7 but became a powerful warrior",
+              "The Epic of Sundiata is one of the great oral traditions of West Africa"
+            ]
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-adams",
+            "name": "John Adams",
+            "birthYear": 1735,
+            "deathYear": 1826,
+            "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+            "categories": [
+              "president",
+              "founding_father",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 99,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 99
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 202
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 518
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 617
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 720
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 819
+          }
+        ],
+        "usedPeopleIds": [
+          "harald-hardrada",
+          "dmitri-mendeleev",
+          "john-adams",
+          "sundiata-keita"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "tim-berners-lee",
+          "name": "Tim Berners-Lee",
+          "birthYear": 1955,
+          "deathYear": null,
+          "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+          "categories": [
+            "computer_scientist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "ben-okri",
+            "name": "Ben_Okri",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Minna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-monet",
+            "name": "Claude Monet",
+            "birthYear": 1840,
+            "deathYear": 1926,
+            "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+            "categories": [
+              "painter",
+              "artist",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+            "interestingFacts": []
+          },
+          {
+            "id": "aryabhata",
+            "name": "Aryabhata",
+            "birthYear": 476,
+            "deathYear": 550,
+            "description": "Aryabhata or Aryabhata I was the first of the major mathematician-astronomers and early physicist from the classical age of Indian mathematics and Indian astronomy.",
+            "categories": [
+              "scientist",
+              "mathematician",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pataliputra",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aryabhata",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ben-okri",
+              "name": "Ben_Okri",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Minna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 4
+          },
+          {
+            "person": {
+              "id": "claude-monet",
+              "name": "Claude Monet",
+              "birthYear": 1840,
+              "deathYear": 1926,
+              "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+              "categories": [
+                "painter",
+                "artist",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 115
+          },
+          {
+            "person": {
+              "id": "aryabhata",
+              "name": "Aryabhata",
+              "birthYear": 476,
+              "deathYear": 550,
+              "description": "Aryabhata or Aryabhata I was the first of the major mathematician-astronomers and early physicist from the classical age of Indian mathematics and Indian astronomy.",
+              "categories": [
+                "scientist",
+                "mathematician",
+                "astronomer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pataliputra",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aryabhata",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 1479
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "ben-okri",
+          "name": "Ben_Okri",
+          "birthYear": 1959,
+          "deathYear": null,
+          "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+          "categories": [
+            "writer",
+            "novelist",
+            "poet"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Minna",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "tim-berners-lee",
+          "ben-okri",
+          "claude-monet",
+          "aryabhata"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-nicholson",
+            "name": "Jack Nicholson",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "John Joseph Nicholson is an American retired actor and filmmaker. Nicholson is widely regarded as one of the greatest actors of the 20th century, often playing charismatic rebels fighting against the",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Neptune City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+            "interestingFacts": []
+          },
+          {
+            "id": "dev-anand",
+            "name": "Dev Anand",
+            "birthYear": 1923,
+            "deathYear": 2011,
+            "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shakargarh Tehsil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1937,
+            1961
+          ],
+          [
+            1903,
+            1927
+          ],
+          [
+            1887,
+            2026
+          ],
+          [
+            1971,
+            1995
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1937,
+          1961
+        ],
+        "usedPeopleIds": [
+          "erwin-schrodinger",
+          "jack-nicholson",
+          "dev-anand"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

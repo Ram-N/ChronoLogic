@@ -1,0 +1,735 @@
+{
+  "puzzle_id": "2027-05-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "s-chandrasekhar",
+            "name": "S. Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-von-neumann",
+            "name": "John von Neumann",
+            "birthYear": 1903,
+            "deathYear": 1957,
+            "description": "John von Neumann was a Hungarian and American mathematician, physicist, computer scientist and engineer.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_von_Neumann",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-v",
+            "name": "King Edward V",
+            "birthYear": 1470,
+            "deathYear": 1483,
+            "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "niels-bohr",
+            "name": "Niels Bohr",
+            "birthYear": 1885,
+            "deathYear": 1962,
+            "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+            "categories": [
+              "scientist",
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "king-edward-v",
+          "name": "King Edward V",
+          "birthYear": 1470,
+          "deathYear": 1483,
+          "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+          "categories": [
+            "monarch",
+            "king",
+            "York"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Westminster",
+          "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "niels-bohr",
+            "name": "Niels Bohr",
+            "birthYear": 1885,
+            "deathYear": 1962,
+            "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+            "categories": [
+              "scientist",
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-von-neumann",
+            "name": "John von Neumann",
+            "birthYear": 1903,
+            "deathYear": 1957,
+            "description": "John von Neumann was a Hungarian and American mathematician, physicist, computer scientist and engineer.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_von_Neumann",
+            "interestingFacts": []
+          },
+          {
+            "id": "s-chandrasekhar",
+            "name": "S. Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1899,
+        "usedPeopleIds": [
+          "s-chandrasekhar",
+          "john-von-neumann",
+          "king-edward-v",
+          "niels-bohr"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "hatshepsut",
+              "name": "Hatshepsut",
+              "birthYear": -1507,
+              "deathYear": -1458,
+              "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Thebes, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+              "interestingFacts": [
+                "She wore a false beard and male clothing in official representations",
+                "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+              ]
+            },
+            {
+              "id": "joseph-lister",
+              "name": "Joseph Lister",
+              "birthYear": 1827,
+              "deathYear": 1912,
+              "description": "Joseph Lister, 1st Baron Lister was an English surgeon, medical scientist, experimental pathologist and pioneer of antiseptic surgery and preventive healthcare.",
+              "categories": [
+                "surgeon",
+                "medical_scientist",
+                "antiseptic_surgery"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Upton House, Newham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Lister",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "andreas-vesalius",
+              "name": "Andreas Vesalius",
+              "birthYear": 1515,
+              "deathYear": 1564,
+              "description": "Andries van Wezel, Latinized as Andreas Vesalius, was an anatomist and physician who wrote De Humani Corporis Fabrica Libri Septem, which is considered one of the most influential books on human",
+              "categories": [
+                "scientist",
+                "physician",
+                "anatomist"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Mont aux Potences - Galgenberg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andreas_Vesalius",
+              "interestingFacts": []
+            },
+            {
+              "id": "t-e-lawrence",
+              "name": "T. E. Lawrence",
+              "birthYear": 1888,
+              "deathYear": 1935,
+              "description": "Thomas Edward Lawrence was a British Army officer, archaeologist, diplomat and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the",
+              "categories": [
+                "military_officer",
+                "archaeologist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tremadog",
+              "wikipedia": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "masayoshi-son",
+              "name": "Masayoshi Son",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "investor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tosu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+              "interestingFacts": []
+            },
+            {
+              "id": "robin-williams",
+              "name": "Robin Williams",
+              "birthYear": 1951,
+              "deathYear": 2014,
+              "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+              "categories": [
+                "actor",
+                "comedian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chicago",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "john-f-kennedy",
+              "name": "John F. Kennedy",
+              "birthYear": 1917,
+              "deathYear": 1963,
+              "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brookline",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+              "interestingFacts": []
+            },
+            {
+              "id": "vladimir-the-great",
+              "name": "Vladimir the Great",
+              "birthYear": 956,
+              "deathYear": 1015,
+              "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+              "categories": [
+                "prince",
+                "monarch",
+                "Christianization"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "robin-williams",
+            "name": "Robin Williams",
+            "birthYear": 1951,
+            "deathYear": 2014,
+            "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "hatshepsut",
+          "joseph-lister",
+          "andreas-vesalius",
+          "t-e-lawrence",
+          "masayoshi-son",
+          "robin-williams",
+          "john-f-kennedy",
+          "vladimir-the-great"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "taylor-swift",
+          "name": "Taylor Swift",
+          "birthYear": 1989,
+          "deathYear": null,
+          "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+          "categories": [
+            "singer",
+            "songwriter",
+            "producer",
+            "businesswoman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "West Reading",
+          "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "desmond-tutu",
+            "name": "Desmond_Tutu",
+            "birthYear": 1931,
+            "deathYear": 2021,
+            "description": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist.",
+            "categories": [
+              "cleric",
+              "anti_apartheid_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Munsieville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar",
+            "name": "Akbar",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+            "categories": [
+              "emperor",
+              "statesman",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Umarkot Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "desmond-tutu",
+              "name": "Desmond_Tutu",
+              "birthYear": 1931,
+              "deathYear": 2021,
+              "description": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist.",
+              "categories": [
+                "cleric",
+                "anti_apartheid_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Munsieville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "blaise-cendrars",
+              "name": "Blaise Cendrars",
+              "birthYear": 1887,
+              "deathYear": 1961,
+              "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+              "categories": [
+                "writer",
+                "poet",
+                "traveler",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "La Chaux-de-Fonds",
+              "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "akbar",
+              "name": "Akbar",
+              "birthYear": 1542,
+              "deathYear": 1605,
+              "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+              "categories": [
+                "emperor",
+                "statesman",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Umarkot Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "taylor-swift",
+          "blaise-cendrars",
+          "desmond-tutu",
+          "akbar"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther",
+            "name": "Martin Luther",
+            "birthYear": 1483,
+            "deathYear": 1546,
+            "description": "Martin Luther was a German priest, theologian, author, hymnwriter, professor, and former Augustinian friar.",
+            "categories": [
+              "theologian",
+              "religious_leader",
+              "Reformation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisleben",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther",
+            "interestingFacts": []
+          },
+          {
+            "id": "gregor-mendel",
+            "name": "Gregor Mendel",
+            "birthYear": 1822,
+            "deathYear": 1884,
+            "description": "Gregor Johann Mendel was an Austrian biologist, meteorologist, mathematician, Augustinian friar and abbot of St. Thomas' Abbey in Brno (Brünn), Margraviate of Moravia.",
+            "categories": [
+              "geneticist",
+              "biologist",
+              "genetics"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hynčice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "gregor-mendel",
+            "name": "Gregor Mendel",
+            "birthYear": 1822,
+            "deathYear": 1884,
+            "description": "Gregor Johann Mendel was an Austrian biologist, meteorologist, mathematician, Augustinian friar and abbot of St. Thomas' Abbey in Brno (Brünn), Margraviate of Moravia.",
+            "categories": [
+              "geneticist",
+              "biologist",
+              "genetics"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hynčice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 50,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 50
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 339
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 389
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 1148
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 1487
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 1537
+          }
+        ],
+        "usedPeopleIds": [
+          "sri-aurobindo",
+          "samudragupta",
+          "martin-luther",
+          "gregor-mendel"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "r-k-narayan",
+          "name": "R. K. Narayan",
+          "birthYear": 1906,
+          "deathYear": 2001,
+          "description": "Rasipuram Krishnaswami Narayanaswami, better known as R. K. Narayan, was an Indian writer and novelist known for his work set in the fictional South Indian town of Malgudi.",
+          "categories": [
+            "writer",
+            "novelist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chennai",
+          "wikipedia": "https://en.wikipedia.org/wiki/R._K._Narayan",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-2",
+          "name": "World War II",
+          "startYear": 1939,
+          "endYear": 1945,
+          "description": "Global conflict between the Allies and the Axis powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 33,
+        "ageOptions": [
+          16,
+          33,
+          50,
+          48
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "r-k-narayan"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "puzzle_id": "2027-08-28",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "morarji-desai",
+            "name": "Morarji Desai",
+            "birthYear": 1896,
+            "deathYear": 1995,
+            "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Valsad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+            "interestingFacts": []
+          },
+          {
+            "id": "hannibal-barca",
+            "name": "Hannibal Barca",
+            "birthYear": -247,
+            "deathYear": -183,
+            "description": "Carthaginian general who led one of the most audacious military campaigns in history, crossing the Alps with elephants",
+            "categories": [
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "medium",
+            "birthPlace": "Carthage (modern Tunisia)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+            "interestingFacts": [
+              "He crossed the Alps with war elephants, losing nearly half his army in the process",
+              "He remained undefeated on Italian soil for 15 years"
+            ]
+          },
+          {
+            "id": "stanley-kubrick",
+            "name": "Stanley Kubrick",
+            "birthYear": 1928,
+            "deathYear": 1999,
+            "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "The Bronx",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "hannibal-barca",
+          "name": "Hannibal Barca",
+          "birthYear": -247,
+          "deathYear": -183,
+          "description": "Carthaginian general who led one of the most audacious military campaigns in history, crossing the Alps with elephants",
+          "categories": [
+            "Military Leaders"
+          ],
+          "region": "Ancient Rome",
+          "difficulty": "medium",
+          "birthPlace": "Carthage (modern Tunisia)",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+          "interestingFacts": [
+            "He crossed the Alps with war elephants, losing nearly half his army in the process",
+            "He remained undefeated on Italian soil for 15 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "morarji-desai",
+            "name": "Morarji Desai",
+            "birthYear": 1896,
+            "deathYear": 1995,
+            "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Valsad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+            "interestingFacts": []
+          },
+          {
+            "id": "stanley-kubrick",
+            "name": "Stanley Kubrick",
+            "birthYear": 1928,
+            "deathYear": 1999,
+            "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "The Bronx",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1906,
+        "usedPeopleIds": [
+          "morarji-desai",
+          "hannibal-barca",
+          "stanley-kubrick",
+          "mao-zedong"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          },
+          {
+            "id": "meryl-streep",
+            "name": "Meryl Streep",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+            "categories": [
+              "actress"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Summit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+            "interestingFacts": []
+          },
+          {
+            "id": "samori-ture",
+            "name": "Samori_Ture",
+            "birthYear": 1830,
+            "deathYear": 1900,
+            "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+            "categories": [
+              "military_leader",
+              "anti_colonial_leader",
+              "West_African_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manyambaladugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-beckham",
+            "name": "David Beckham",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "samori-ture",
+            "name": "Samori_Ture",
+            "birthYear": 1830,
+            "deathYear": 1900,
+            "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+            "categories": [
+              "military_leader",
+              "anti_colonial_leader",
+              "West_African_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manyambaladugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+            "interestingFacts": []
+          },
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          },
+          {
+            "id": "meryl-streep",
+            "name": "Meryl Streep",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+            "categories": [
+              "actress"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Summit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-beckham",
+            "name": "David Beckham",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "atal-bihari-vajpayee",
+          "samori-ture",
+          "david-beckham",
+          "meryl-streep"
+        ]
+      },
+      "correctAnswer": [
+        "samori-ture",
+        "atal-bihari-vajpayee",
+        "meryl-streep",
+        "david-beckham"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "frantz-fanon",
+            "name": "Frantz_Fanon",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+            "categories": [
+              "writer",
+              "psychiatrist",
+              "philosopher",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fort-de-France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+            "interestingFacts": []
+          },
+          {
+            "id": "andrew-lloyd-webber",
+            "name": "Andrew Lloyd Webber",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Andrew Lloyd Webber, Baron Lloyd-Webber is an English composer and impresario of musical theatre. Several of his musicals have run for more than a decade both in the West End and on Broadway.",
+            "categories": [
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+            "interestingFacts": []
+          },
+          {
+            "id": "otto-hahn",
+            "name": "Otto Hahn",
+            "birthYear": 1879,
+            "deathYear": 1968,
+            "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+            "categories": [
+              "chemist",
+              "nuclear_chemistry",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+            "interestingFacts": []
+          },
+          {
+            "id": "son-heung-min",
+            "name": "Son Heung-min",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Son Heung-min is a South Korean professional footballer who plays as a left winger for Major League Soccer club Los Angeles FC and captains the South Korea national team.",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chuncheon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Son_Heung-min",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "frantz-fanon",
+            "name": "Frantz_Fanon",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+            "categories": [
+              "writer",
+              "psychiatrist",
+              "philosopher",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fort-de-France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+            "interestingFacts": []
+          },
+          {
+            "id": "andrew-lloyd-webber",
+            "name": "Andrew Lloyd Webber",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Andrew Lloyd Webber, Baron Lloyd-Webber is an English composer and impresario of musical theatre. Several of his musicals have run for more than a decade both in the West End and on Broadway.",
+            "categories": [
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 23,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 23
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 44
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 67
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 69
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 113
+          }
+        ],
+        "usedPeopleIds": [
+          "frantz-fanon",
+          "andrew-lloyd-webber",
+          "otto-hahn",
+          "son-heung-min"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "george-eliot",
+          "name": "George Eliot",
+          "birthYear": 1819,
+          "deathYear": 1880,
+          "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+          "categories": [
+            "novelist",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Nuneaton",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "alexandre-dumas",
+            "name": "Alexandre Dumas",
+            "birthYear": 1802,
+            "deathYear": 1870,
+            "description": "Alexandre Dumas, also known as Alexandre Dumas père, was a French novelist and playwright.",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Villers-Cotterêts",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandre_Dumas",
+            "interestingFacts": []
+          },
+          {
+            "id": "denzel-washington",
+            "name": "Denzel Washington",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+            "categories": [
+              "actor",
+              "director",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Vernon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "alexandre-dumas",
+              "name": "Alexandre Dumas",
+              "birthYear": 1802,
+              "deathYear": 1870,
+              "description": "Alexandre Dumas, also known as Alexandre Dumas père, was a French novelist and playwright.",
+              "categories": [
+                "novelist",
+                "writer",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Villers-Cotterêts",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexandre_Dumas",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 17
+          },
+          {
+            "person": {
+              "id": "denzel-washington",
+              "name": "Denzel Washington",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+              "categories": [
+                "actor",
+                "director",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mount Vernon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 135
+          },
+          {
+            "person": {
+              "id": "julius-caesar",
+              "name": "Julius Caesar",
+              "birthYear": -100,
+              "deathYear": -44,
+              "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Ancient Rome",
+              "difficulty": "easy",
+              "birthPlace": "Rome, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+              "interestingFacts": [
+                "He was kidnapped by pirates and reportedly joked with them about his ransom",
+                "The month of July is named after him"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 1919
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "alexandre-dumas",
+          "name": "Alexandre Dumas",
+          "birthYear": 1802,
+          "deathYear": 1870,
+          "description": "Alexandre Dumas, also known as Alexandre Dumas père, was a French novelist and playwright.",
+          "categories": [
+            "novelist",
+            "writer",
+            "adventurer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Villers-Cotterêts",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexandre_Dumas",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "george-eliot",
+          "alexandre-dumas",
+          "denzel-washington",
+          "julius-caesar"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "donald-trump",
+          "name": "Donald Trump",
+          "birthYear": 1946,
+          "deathYear": null,
+          "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States.",
+          "categories": [
+            "president",
+            "politician",
+            "businessman",
+            "television_personality"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Jamaica Hospital Medical Center",
+          "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "cuban-revolution",
+          "name": "Cuban Revolution",
+          "startYear": 1953,
+          "endYear": 1959,
+          "description": "Armed revolt led by Fidel Castro that overthrew the Batista regime",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 7,
+        "ageOptions": [
+          3,
+          11,
+          7,
+          22
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "donald-trump"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

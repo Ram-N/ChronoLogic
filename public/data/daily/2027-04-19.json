@@ -1,0 +1,810 @@
+{
+  "puzzle_id": "2027-04-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "nadia-comaneci",
+            "name": "Nadia Comăneci",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Nadia Elena Comăneci Conner is a Romanian retired gymnast. She is a five-time Olympic gold medalist, all in individual events.",
+            "categories": [
+              "athlete",
+              "gymnastics",
+              "Romanian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Onești",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+            "interestingFacts": []
+          },
+          {
+            "id": "galileo-galilei",
+            "name": "Galileo Galilei",
+            "birthYear": 1564,
+            "deathYear": 1642,
+            "description": "Italian astronomer and physicist, called the father of modern observational astronomy",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Pisa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+            "interestingFacts": [
+              "He was placed under house arrest for supporting the heliocentric model of the solar system",
+              "He discovered four of Jupiter's moons, now called the Galilean moons"
+            ]
+          },
+          {
+            "id": "salif-keita",
+            "name": "Salif_Keita",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Salif Keïta is a Malian singer-songwriter, referred to as the \"Golden Voice of Africa\". He is a member of the Keita royal family of Mali.",
+            "categories": [
+              "singer",
+              "musician",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Djoliba",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salif_Keita",
+            "interestingFacts": []
+          },
+          {
+            "id": "mencius",
+            "name": "Mencius",
+            "birthYear": -371,
+            "deathYear": -288,
+            "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+            "categories": [
+              "philosopher",
+              "thinker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zhu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "mencius",
+            "name": "Mencius",
+            "birthYear": -371,
+            "deathYear": -288,
+            "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+            "categories": [
+              "philosopher",
+              "thinker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zhu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+            "interestingFacts": []
+          },
+          {
+            "id": "galileo-galilei",
+            "name": "Galileo Galilei",
+            "birthYear": 1564,
+            "deathYear": 1642,
+            "description": "Italian astronomer and physicist, called the father of modern observational astronomy",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Pisa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+            "interestingFacts": [
+              "He was placed under house arrest for supporting the heliocentric model of the solar system",
+              "He discovered four of Jupiter's moons, now called the Galilean moons"
+            ]
+          },
+          {
+            "id": "salif-keita",
+            "name": "Salif_Keita",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Salif Keïta is a Malian singer-songwriter, referred to as the \"Golden Voice of Africa\". He is a member of the Keita royal family of Mali.",
+            "categories": [
+              "singer",
+              "musician",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Djoliba",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salif_Keita",
+            "interestingFacts": []
+          },
+          {
+            "id": "nadia-comaneci",
+            "name": "Nadia Comăneci",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Nadia Elena Comăneci Conner is a Romanian retired gymnast. She is a five-time Olympic gold medalist, all in individual events.",
+            "categories": [
+              "athlete",
+              "gymnastics",
+              "Romanian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Onești",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "salif-keita",
+          "mencius",
+          "nadia-comaneci",
+          "galileo-galilei"
+        ]
+      },
+      "correctAnswer": [
+        "mencius",
+        "galileo-galilei",
+        "salif-keita",
+        "nadia-comaneci"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "erasmus",
+            "name": "Erasmus",
+            "birthYear": 1466,
+            "deathYear": 1536,
+            "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+            "categories": [
+              "theologian",
+              "philosopher",
+              "writer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rotterdam",
+            "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+            "interestingFacts": []
+          },
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "haile-selassie",
+            "name": "Haile Selassie",
+            "birthYear": 1892,
+            "deathYear": 1975,
+            "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+            "categories": [
+              "emperor",
+              "politician",
+              "statesman",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ejersa Goro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "erasmus",
+          "name": "Erasmus",
+          "birthYear": 1466,
+          "deathYear": 1536,
+          "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+          "categories": [
+            "theologian",
+            "philosopher",
+            "writer",
+            "Renaissance"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Rotterdam",
+          "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "haile-selassie",
+            "name": "Haile Selassie",
+            "birthYear": 1892,
+            "deathYear": 1975,
+            "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+            "categories": [
+              "emperor",
+              "politician",
+              "statesman",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ejersa Goro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1882,
+        "usedPeopleIds": [
+          "erasmus",
+          "percy-fawcett",
+          "haile-selassie",
+          "chandrasekhara-venkata-raman"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "rosa-parks",
+          "name": "Rosa Parks",
+          "birthYear": 1913,
+          "deathYear": 2005,
+          "description": "American civil rights activist whose refusal to give up her bus seat sparked the Montgomery Bus Boycott",
+          "categories": [
+            "Political Leaders"
+          ],
+          "region": "Americas",
+          "difficulty": "easy",
+          "birthPlace": "Tuskegee, Alabama, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rosa_Parks",
+          "interestingFacts": [
+            "Her arrest was not spontaneous — she was an experienced activist and NAACP secretary",
+            "She received the Presidential Medal of Freedom and the Congressional Gold Medal"
+          ]
+        },
+        "options": [
+          {
+            "id": "herodotus",
+            "name": "Herodotus",
+            "birthYear": -484,
+            "deathYear": -425,
+            "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+            "interestingFacts": [
+              "His Histories is the first great prose work in European literature",
+              "He traveled extensively from Egypt to Babylon to gather information for his histories"
+            ]
+          },
+          {
+            "id": "rainer-maria-rilke",
+            "name": "Rainer Maria Rilke",
+            "birthYear": 1875,
+            "deathYear": 1926,
+            "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+            "categories": [
+              "poet",
+              "writer",
+              "German_literature"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-mallory",
+            "name": "George Mallory",
+            "birthYear": 1886,
+            "deathYear": 1924,
+            "description": "George Herbert Leigh-Mallory was an English mountaineer who participated in the first three British Mount Everest expeditions from the early to mid-1920s.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mobberley",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Mallory",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "rainer-maria-rilke",
+              "name": "Rainer Maria Rilke",
+              "birthYear": 1875,
+              "deathYear": 1926,
+              "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+              "categories": [
+                "poet",
+                "writer",
+                "German_literature"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Prague",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 13
+          },
+          {
+            "person": {
+              "id": "george-mallory",
+              "name": "George Mallory",
+              "birthYear": 1886,
+              "deathYear": 1924,
+              "description": "George Herbert Leigh-Mallory was an English mountaineer who participated in the first three British Mount Everest expeditions from the early to mid-1920s.",
+              "categories": [
+                "mountaineer",
+                "explorer",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mobberley",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Mallory",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 11
+          },
+          {
+            "person": {
+              "id": "herodotus",
+              "name": "Herodotus",
+              "birthYear": -484,
+              "deathYear": -425,
+              "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "expert",
+              "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+              "interestingFacts": [
+                "His Histories is the first great prose work in European literature",
+                "He traveled extensively from Egypt to Babylon to gather information for his histories"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "rosa-parks",
+          "herodotus",
+          "rainer-maria-rilke",
+          "george-mallory"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "georg-ohm",
+            "name": "Georg Ohm",
+            "birthYear": 1789,
+            "deathYear": 1854,
+            "description": "Georg Simon Ohm was a German mathematician and physicist. As a school teacher, Ohm began his research with the new electrochemical cell, invented by Italian scientist Alessandro Volta.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georg_Ohm",
+            "interestingFacts": []
+          },
+          {
+            "id": "ivan-pavlov",
+            "name": "Ivan Pavlov",
+            "birthYear": 1849,
+            "deathYear": 1936,
+            "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+            "categories": [
+              "scientist",
+              "physiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ryazan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+            "interestingFacts": []
+          },
+          {
+            "id": "p-t-usha",
+            "name": "P. T. Usha",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Pilavullakandi Thekkeparambil Usha is an Indian sports administrator, parliamentarian and retired track and field athlete.",
+            "categories": [
+              "athlete",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Payyoli",
+            "wikipedia": "https://en.wikipedia.org/wiki/P._T._Usha",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "georg-ohm",
+            "name": "Georg Ohm",
+            "birthYear": 1789,
+            "deathYear": 1854,
+            "description": "Georg Simon Ohm was a German mathematician and physicist. As a school teacher, Ohm began his research with the new electrochemical cell, invented by Italian scientist Alessandro Volta.",
+            "categories": [
+              "physicist",
+              "mathematician",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georg_Ohm",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 19,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 19
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 60
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 79
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 115
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 175
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 194
+          }
+        ],
+        "usedPeopleIds": [
+          "william-wordsworth",
+          "georg-ohm",
+          "ivan-pavlov",
+          "p-t-usha"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "bernard-montgomery",
+            "name": "Bernard Montgomery",
+            "birthYear": 1887,
+            "deathYear": 1976,
+            "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+            "categories": [
+              "military_officer",
+              "field_marshal"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kennington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+            "interestingFacts": []
+          },
+          {
+            "id": "marlon-brando",
+            "name": "Marlon Brando",
+            "birthYear": 1924,
+            "deathYear": 2004,
+            "description": "Marlon Brando Jr. was an American actor. Widely regarded as one of the greatest and most influential performers in the history of cinema, he received numerous accolades, including two Academy Awards,",
+            "categories": [
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marlon_Brando",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-sina",
+            "name": "Ibn Sina (Avicenna)",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Persian polymath regarded as the father of early modern medicine, author of The Canon of Medicine",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Afshana, Bukhara (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": [
+              "His Canon of Medicine was used as a textbook in European universities until the 17th century",
+              "He memorized the Quran by age 10 and was a practicing physician by age 16"
+            ]
+          },
+          {
+            "id": "raja-ravi-varma",
+            "name": "Raja Ravi Varma",
+            "birthYear": 1848,
+            "deathYear": 1906,
+            "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilimanoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ibn-sina",
+            "name": "Ibn Sina (Avicenna)",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Persian polymath regarded as the father of early modern medicine, author of The Canon of Medicine",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Afshana, Bukhara (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": [
+              "His Canon of Medicine was used as a textbook in European universities until the 17th century",
+              "He memorized the Quran by age 10 and was a practicing physician by age 16"
+            ]
+          },
+          {
+            "id": "raja-ravi-varma",
+            "name": "Raja Ravi Varma",
+            "birthYear": 1848,
+            "deathYear": 1906,
+            "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilimanoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+            "interestingFacts": []
+          },
+          {
+            "id": "bernard-montgomery",
+            "name": "Bernard Montgomery",
+            "birthYear": 1887,
+            "deathYear": 1976,
+            "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+            "categories": [
+              "military_officer",
+              "field_marshal"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kennington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+            "interestingFacts": []
+          },
+          {
+            "id": "marlon-brando",
+            "name": "Marlon Brando",
+            "birthYear": 1924,
+            "deathYear": 2004,
+            "description": "Marlon Brando Jr. was an American actor. Widely regarded as one of the greatest and most influential performers in the history of cinema, he received numerous accolades, including two Academy Awards,",
+            "categories": [
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marlon_Brando",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ibn-sina",
+          "marlon-brando",
+          "raja-ravi-varma",
+          "bernard-montgomery"
+        ]
+      },
+      "correctAnswer": [
+        "ibn-sina",
+        "raja-ravi-varma",
+        "bernard-montgomery",
+        "marlon-brando"
+      ]
+    }
+  ]
+}

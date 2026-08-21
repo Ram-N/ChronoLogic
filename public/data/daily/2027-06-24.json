@@ -1,0 +1,869 @@
+{
+  "puzzle_id": "2027-06-24",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          },
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-ii",
+            "name": "Queen Mary II",
+            "birthYear": 1662,
+            "deathYear": 1695,
+            "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "St James's Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-d-salinger",
+            "name": "J. D. Salinger",
+            "birthYear": 1919,
+            "deathYear": 2010,
+            "description": "Jerome David Salinger was an American author best known for his 1951 novel The Catcher in the Rye. Salinger published several short stories in Story magazine in 1940, before serving in World War II.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._D._Salinger",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "queen-mary-ii",
+          "name": "Queen Mary II",
+          "birthYear": 1662,
+          "deathYear": 1695,
+          "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+          "categories": [
+            "monarch",
+            "queen",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "St James's Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "j-d-salinger",
+            "name": "J. D. Salinger",
+            "birthYear": 1919,
+            "deathYear": 2010,
+            "description": "Jerome David Salinger was an American author best known for his 1951 novel The Catcher in the Rye. Salinger published several short stories in Story magazine in 1940, before serving in World War II.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._D._Salinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1927,
+        "usedPeopleIds": [
+          "king-simeon-ii",
+          "atal-bihari-vajpayee",
+          "queen-mary-ii",
+          "j-d-salinger"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "tony-blair",
+              "name": "Tony Blair",
+              "birthYear": 1953,
+              "deathYear": null,
+              "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+              "interestingFacts": []
+            },
+            {
+              "id": "william-blake",
+              "name": "William Blake",
+              "birthYear": 1757,
+              "deathYear": 1827,
+              "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+              "categories": [
+                "poet",
+                "artist",
+                "engraver"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "giuseppe-verdi",
+              "name": "Giuseppe Verdi",
+              "birthYear": 1813,
+              "deathYear": 1901,
+              "description": "Giuseppe Fortunino Francesco Verdi was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving",
+              "categories": [
+                "composer",
+                "opera"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Le Roncole",
+              "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+              "interestingFacts": []
+            },
+            {
+              "id": "tamerlane",
+              "name": "Tamerlane",
+              "birthYear": 1336,
+              "deathYear": 1405,
+              "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+              "categories": [
+                "conqueror",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shahrisabz",
+              "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "dian-fossey",
+              "name": "Dian Fossey",
+              "birthYear": 1932,
+              "deathYear": 1985,
+              "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+              "categories": [
+                "primatologist",
+                "conservationist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+              "interestingFacts": []
+            },
+            {
+              "id": "gamal-abdel-nasser",
+              "name": "Gamal_Abdel_Nasser",
+              "birthYear": 1918,
+              "deathYear": 1970,
+              "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+              "categories": [
+                "politician",
+                "military_leader",
+                "pan_Africanist",
+                "Arab_nationalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bakos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sitting-bull",
+              "name": "Sitting Bull",
+              "birthYear": 1831,
+              "deathYear": 1890,
+              "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+              "categories": [
+                "Political Leaders",
+                "Military Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Grand River, South Dakota, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+              "interestingFacts": [
+                "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+                "He briefly performed in Buffalo Bill's Wild West show"
+              ]
+            },
+            {
+              "id": "samudragupta",
+              "name": "Samudragupta",
+              "birthYear": 335,
+              "deathYear": 380,
+              "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Gupta_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Indraprastha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "dian-fossey",
+            "name": "Dian Fossey",
+            "birthYear": 1932,
+            "deathYear": 1985,
+            "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+            "categories": [
+              "primatologist",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+            "interestingFacts": []
+          },
+          {
+            "id": "gamal-abdel-nasser",
+            "name": "Gamal_Abdel_Nasser",
+            "birthYear": 1918,
+            "deathYear": 1970,
+            "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "pan_Africanist",
+              "Arab_nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bakos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tony-blair",
+          "william-blake",
+          "giuseppe-verdi",
+          "tamerlane",
+          "dian-fossey",
+          "gamal-abdel-nasser",
+          "sitting-bull",
+          "samudragupta"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "denzel-washington",
+            "name": "Denzel Washington",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+            "categories": [
+              "actor",
+              "director",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Vernon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "vijay-mallya",
+            "name": "Vijay Mallya",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+            "categories": [
+              "businessperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "denzel-washington",
+            "name": "Denzel Washington",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+            "categories": [
+              "actor",
+              "director",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Vernon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "vijay-mallya",
+            "name": "Vijay Mallya",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+            "categories": [
+              "businessperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 1,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 47
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 2509
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 2555
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2556
+          }
+        ],
+        "usedPeopleIds": [
+          "laozi",
+          "thurgood-marshall",
+          "denzel-washington",
+          "vijay-mallya"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "harper-lee",
+          "name": "Harper Lee",
+          "birthYear": 1926,
+          "deathYear": 2016,
+          "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+          "categories": [
+            "writer",
+            "novelist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Monroeville",
+          "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "michelle-yeoh",
+            "name": "Michelle Yeoh",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Michelle Yeoh Choo Kheng Todt is a Malaysian actress. In a career spanning over four decades, she has acted in film and television productions covering a wide range of genres and received various",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ipoh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          },
+          {
+            "id": "jeremy-bentham",
+            "name": "Jeremy Bentham",
+            "birthYear": 1748,
+            "deathYear": 1832,
+            "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+            "categories": [
+              "philosopher",
+              "jurist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "michelle-yeoh",
+              "name": "Michelle Yeoh",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "Michelle Yeoh Choo Kheng Todt is a Malaysian actress. In a career spanning over four decades, she has acted in film and television productions covering a wide range of genres and received various",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ipoh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 36
+          },
+          {
+            "person": {
+              "id": "jeremy-bentham",
+              "name": "Jeremy Bentham",
+              "birthYear": 1748,
+              "deathYear": 1832,
+              "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+              "categories": [
+                "philosopher",
+                "jurist",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 178
+          },
+          {
+            "person": {
+              "id": "julius-caesar",
+              "name": "Julius Caesar",
+              "birthYear": -100,
+              "deathYear": -44,
+              "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Ancient Rome",
+              "difficulty": "easy",
+              "birthPlace": "Rome, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+              "interestingFacts": [
+                "He was kidnapped by pirates and reportedly joked with them about his ransom",
+                "The month of July is named after him"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 2026
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "michelle-yeoh",
+          "name": "Michelle Yeoh",
+          "birthYear": 1962,
+          "deathYear": null,
+          "description": "Michelle Yeoh Choo Kheng Todt is a Malaysian actress. In a career spanning over four decades, she has acted in film and television productions covering a wide range of genres and received various",
+          "categories": [
+            "actor",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Ipoh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "harper-lee",
+          "michelle-yeoh",
+          "julius-caesar",
+          "jeremy-bentham"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "constantine-the-great",
+            "name": "Constantine the Great",
+            "birthYear": 272,
+            "deathYear": 337,
+            "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+            "categories": [
+              "emperor",
+              "Roman_history",
+              "Christianity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Niš",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "antoine-lavoisier",
+            "name": "Antoine Lavoisier",
+            "birthYear": 1743,
+            "deathYear": 1794,
+            "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+            "categories": [
+              "chemist",
+              "scientist",
+              "father_of_modern_chemistry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+            "interestingFacts": []
+          },
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          },
+          {
+            "id": "mark-rothko",
+            "name": "Mark Rothko",
+            "birthYear": 1903,
+            "deathYear": 1970,
+            "description": "Mark Rothko was a Latvian-born American abstract painter. He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from",
+            "categories": [
+              "painter",
+              "artist",
+              "abstract_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Daugavpils",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Rothko",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "constantine-the-great",
+            "name": "Constantine the Great",
+            "birthYear": 272,
+            "deathYear": 337,
+            "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+            "categories": [
+              "emperor",
+              "Roman_history",
+              "Christianity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Niš",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          },
+          {
+            "id": "antoine-lavoisier",
+            "name": "Antoine Lavoisier",
+            "birthYear": 1743,
+            "deathYear": 1794,
+            "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+            "categories": [
+              "chemist",
+              "scientist",
+              "father_of_modern_chemistry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-rothko",
+            "name": "Mark Rothko",
+            "birthYear": 1903,
+            "deathYear": 1970,
+            "description": "Mark Rothko was a Latvian-born American abstract painter. He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from",
+            "categories": [
+              "painter",
+              "artist",
+              "abstract_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Daugavpils",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Rothko",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "antoine-lavoisier",
+          "kublai-khan",
+          "mark-rothko",
+          "constantine-the-great"
+        ]
+      },
+      "correctAnswer": [
+        "constantine-the-great",
+        "kublai-khan",
+        "antoine-lavoisier",
+        "mark-rothko"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "puzzle_id": "2027-03-25",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "prince-william",
+              "name": "Prince William",
+              "birthYear": 1982,
+              "deathYear": null,
+              "description": "William, Prince of Wales, is the heir apparent to the British throne. He is the elder son of King Charles III and Diana, Princess of Wales.",
+              "categories": [
+                "royal",
+                "British_Royal_Family",
+                "heir_apparent"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "St Mary's Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Prince_of_Wales",
+              "interestingFacts": []
+            },
+            {
+              "id": "richard-the-lionheart",
+              "name": "Richard the Lionheart",
+              "birthYear": 1157,
+              "deathYear": 1199,
+              "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "henry-david-thoreau",
+              "name": "Henry David Thoreau",
+              "birthYear": 1817,
+              "deathYear": 1862,
+              "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+              "categories": [
+                "writer",
+                "philosopher",
+                "naturalist",
+                "transcendentalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Concord",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+              "interestingFacts": []
+            },
+            {
+              "id": "david-attenborough",
+              "name": "David Attenborough",
+              "birthYear": 1926,
+              "deathYear": null,
+              "description": "Sir David Frederick Attenborough is an English broadcaster, natural historian, and writer. His presenting career began as host of Zoo Quest in 1954, and has spanned seven decades; it includes the",
+              "categories": [
+                "broadcaster",
+                "biologist",
+                "natural_historian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Isleworth",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Attenborough",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "barack-obama",
+              "name": "Barack Obama",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Barack Hussein Obama II is an American former politician who served as the 44th president of the United States from 2009 to 2017.",
+              "categories": [
+                "president",
+                "politician",
+                "writer",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kapiolani Medical Center for Women and Children",
+              "wikipedia": "https://en.wikipedia.org/wiki/Barack_Obama",
+              "interestingFacts": []
+            },
+            {
+              "id": "oscar-hammerstein-ii",
+              "name": "Oscar Hammerstein II",
+              "birthYear": 1895,
+              "deathYear": 1960,
+              "description": "Oscar Greeley Clendenning Hammerstein II was an American lyricist, librettist, theatrical producer, and director in musical theater for nearly 40 years.",
+              "categories": [
+                "lyricist",
+                "composer",
+                "musical_theater"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "jean-piaget",
+              "name": "Jean Piaget",
+              "birthYear": 1896,
+              "deathYear": 1980,
+              "description": "Jean William Fritz Piaget was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology.",
+              "categories": [
+                "psychologist",
+                "educator",
+                "developmental_psychology"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Neuchâtel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jean_Piaget",
+              "interestingFacts": []
+            },
+            {
+              "id": "will-smith",
+              "name": "Will Smith",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+              "categories": [
+                "actor",
+                "musician",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Philadelphia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "jean-piaget",
+            "name": "Jean Piaget",
+            "birthYear": 1896,
+            "deathYear": 1980,
+            "description": "Jean William Fritz Piaget was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology.",
+            "categories": [
+              "psychologist",
+              "educator",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Neuchâtel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean_Piaget",
+            "interestingFacts": []
+          },
+          {
+            "id": "will-smith",
+            "name": "Will Smith",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+            "categories": [
+              "actor",
+              "musician",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "prince-william",
+          "richard-the-lionheart",
+          "henry-david-thoreau",
+          "david-attenborough",
+          "barack-obama",
+          "oscar-hammerstein-ii",
+          "jean-piaget",
+          "will-smith"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "empress-maria-theresa",
+            "name": "Empress Maria Theresa",
+            "birthYear": 1717,
+            "deathYear": 1780,
+            "description": "Maria Theresa was the ruler of the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right.",
+            "categories": [
+              "empress",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hofburg Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maria_Theresa",
+            "interestingFacts": []
+          },
+          {
+            "id": "tony-blair",
+            "name": "Tony Blair",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-charles",
+            "name": "Ray Charles",
+            "birthYear": 1930,
+            "deathYear": 2004,
+            "description": "Ray Charles Robinson was an American singer, songwriter, and pianist. He is regarded as one of the most influential musicians of the 20th century and was often referred to by contemporaries as \"The",
+            "categories": [
+              "singer",
+              "pianist",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Charles",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "empress-maria-theresa",
+          "name": "Empress Maria Theresa",
+          "birthYear": 1717,
+          "deathYear": 1780,
+          "description": "Maria Theresa was the ruler of the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right.",
+          "categories": [
+            "empress",
+            "monarch",
+            "Habsburg"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hofburg Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Maria_Theresa",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-charles",
+            "name": "Ray Charles",
+            "birthYear": 1930,
+            "deathYear": 2004,
+            "description": "Ray Charles Robinson was an American singer, songwriter, and pianist. He is regarded as one of the most influential musicians of the 20th century and was often referred to by contemporaries as \"The",
+            "categories": [
+              "singer",
+              "pianist",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Charles",
+            "interestingFacts": []
+          },
+          {
+            "id": "tony-blair",
+            "name": "Tony Blair",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1930,
+        "usedPeopleIds": [
+          "albert-sabin",
+          "empress-maria-theresa",
+          "tony-blair",
+          "ray-charles"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jagadish-chandra-bose",
+          "name": "Jagadish Chandra Bose",
+          "birthYear": 1858,
+          "deathYear": 1937,
+          "description": "Sir Jagadish Chandra Bose was a polymath with interests in biology, physics and writing science fiction.",
+          "categories": [
+            "scientist",
+            "physicist",
+            "biologist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Bikrampur",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          },
+          {
+            "id": "pythagoras",
+            "name": "Pythagoras",
+            "birthYear": -570,
+            "deathYear": -495,
+            "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Samos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+            "interestingFacts": [
+              "His followers believed that mathematics was the basis of all reality",
+              "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+            ]
+          },
+          {
+            "id": "bismillah-khan",
+            "name": "Bismillah Khan",
+            "birthYear": 1916,
+            "deathYear": 2006,
+            "description": "Ustad Bismillah Khan, often referred to by the title Ustad, was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument.",
+            "categories": [
+              "musician",
+              "shehnai_player"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dumraon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "robert-falcon-scott",
+              "name": "Robert Falcon Scott",
+              "birthYear": 1868,
+              "deathYear": 1912,
+              "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+              "categories": [
+                "explorer",
+                "naval_officer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Plymouth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 44
+          },
+          {
+            "person": {
+              "id": "bismillah-khan",
+              "name": "Bismillah Khan",
+              "birthYear": 1916,
+              "deathYear": 2006,
+              "description": "Ustad Bismillah Khan, often referred to by the title Ustad, was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument.",
+              "categories": [
+                "musician",
+                "shehnai_player"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Dumraon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 21
+          },
+          {
+            "person": {
+              "id": "pythagoras",
+              "name": "Pythagoras",
+              "birthYear": -570,
+              "deathYear": -495,
+              "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+              "categories": [
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Samos, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+              "interestingFacts": [
+                "His followers believed that mathematics was the basis of all reality",
+                "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "jagadish-chandra-bose",
+          "robert-falcon-scott",
+          "pythagoras",
+          "bismillah-khan"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "john-adams",
+          "name": "John Adams",
+          "birthYear": 1735,
+          "deathYear": 1826,
+          "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+          "categories": [
+            "president",
+            "founding_father",
+            "politician",
+            "diplomat",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Braintree",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "pablo-picasso",
+            "name": "Pablo Picasso",
+            "birthYear": 1881,
+            "deathYear": 1973,
+            "description": "Pablo Ruiz Picasso was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist",
+            "categories": [
+              "artist",
+              "painter",
+              "sculptor",
+              "cubism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Málaga",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+            "interestingFacts": []
+          },
+          {
+            "id": "maryam-mirzakhani",
+            "name": "Maryam Mirzakhani",
+            "birthYear": 1977,
+            "deathYear": 2017,
+            "description": "Maryam Mirzakhani was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tehran",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+            "interestingFacts": []
+          },
+          {
+            "id": "benjamin-franklin",
+            "name": "Benjamin Franklin",
+            "birthYear": 1706,
+            "deathYear": 1790,
+            "description": "Benjamin Franklin was an American polymath who was one of the Founding Fathers of the United States; a drafter and signer of the Declaration of Independence; and the first postmaster general.",
+            "categories": [
+              "founding_father",
+              "scientist",
+              "inventor",
+              "writer",
+              "politician",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "benjamin-franklin",
+              "name": "Benjamin Franklin",
+              "birthYear": 1706,
+              "deathYear": 1790,
+              "description": "Benjamin Franklin was an American polymath who was one of the Founding Fathers of the United States; a drafter and signer of the Declaration of Independence; and the first postmaster general.",
+              "categories": [
+                "founding_father",
+                "scientist",
+                "inventor",
+                "writer",
+                "politician",
+                "diplomat"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Boston",
+              "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 55
+          },
+          {
+            "person": {
+              "id": "pablo-picasso",
+              "name": "Pablo Picasso",
+              "birthYear": 1881,
+              "deathYear": 1973,
+              "description": "Pablo Ruiz Picasso was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist",
+              "categories": [
+                "artist",
+                "painter",
+                "sculptor",
+                "cubism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Málaga",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "maryam-mirzakhani",
+              "name": "Maryam Mirzakhani",
+              "birthYear": 1977,
+              "deathYear": 2017,
+              "description": "Maryam Mirzakhani was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology.",
+              "categories": [
+                "mathematician",
+                "scientist",
+                "Fields_Medalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tehran",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "john-adams",
+          "pablo-picasso",
+          "maryam-mirzakhani",
+          "benjamin-franklin"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "constantine-the-great",
+            "name": "Constantine the Great",
+            "birthYear": 272,
+            "deathYear": 337,
+            "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+            "categories": [
+              "emperor",
+              "Roman_history",
+              "Christianity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Niš",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-i",
+            "name": "King George I",
+            "birthYear": 1660,
+            "deathYear": 1727,
+            "description": "George I was King of Great Britain and Ireland from 1 August 1714 and ruler of the Electorate of Hanover within the Holy Roman Empire from 23 January 1698 until his death in 1727.",
+            "categories": [
+              "monarch",
+              "king",
+              "Hanover"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain",
+            "interestingFacts": []
+          },
+          {
+            "id": "marilyn-monroe",
+            "name": "Marilyn Monroe",
+            "birthYear": 1926,
+            "deathYear": 1962,
+            "description": "Marilyn Monroe was an American actress and model. Known for playing comic \"Blonde bombshell\" characters, she became one of the most popular sex symbols of the 1950s and early 1960s, as well as an",
+            "categories": [
+              "actress",
+              "model",
+              "singer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "constantine-the-great",
+            "name": "Constantine the Great",
+            "birthYear": 272,
+            "deathYear": 337,
+            "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+            "categories": [
+              "emperor",
+              "Roman_history",
+              "Christianity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Niš",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-i",
+            "name": "King George I",
+            "birthYear": 1660,
+            "deathYear": 1727,
+            "description": "George I was King of Great Britain and Ireland from 1 August 1714 and ruler of the Electorate of Hanover within the Holy Roman Empire from 23 January 1698 until his death in 1727.",
+            "categories": [
+              "monarch",
+              "king",
+              "Hanover"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain",
+            "interestingFacts": []
+          },
+          {
+            "id": "marilyn-monroe",
+            "name": "Marilyn Monroe",
+            "birthYear": 1926,
+            "deathYear": 1962,
+            "description": "Marilyn Monroe was an American actress and model. Known for playing comic \"Blonde bombshell\" characters, she became one of the most popular sex symbols of the 1950s and early 1960s, as well as an",
+            "categories": [
+              "actress",
+              "model",
+              "singer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-george-i",
+          "king-faisal-of-saudi-arabia",
+          "marilyn-monroe",
+          "constantine-the-great"
+        ]
+      },
+      "correctAnswer": [
+        "constantine-the-great",
+        "king-george-i",
+        "marilyn-monroe",
+        "king-faisal-of-saudi-arabia"
+      ]
+    }
+  ]
+}

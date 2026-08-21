@@ -1,0 +1,863 @@
+{
+  "puzzle_id": "2026-10-06",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "michael-schumacher",
+              "name": "Michael Schumacher",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+              "categories": [
+                "athlete",
+                "Formula_One",
+                "German_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hürth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+              "interestingFacts": []
+            },
+            {
+              "id": "volodymyr-zelenskyy",
+              "name": "Volodymyr Zelenskyy",
+              "birthYear": 1978,
+              "deathYear": null,
+              "description": "Volodymyr Oleksandrovych Zelenskyy is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019.",
+              "categories": [
+                "politician",
+                "president",
+                "wartime_leader",
+                "Ukraine"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kryvyi Rih",
+              "wikipedia": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-norodom-sihanouk",
+              "name": "King Norodom Sihanouk",
+              "birthYear": 1922,
+              "deathYear": 2012,
+              "description": "Norodom Sihanouk was King, Chief of State and Prime Minister of Cambodia. He is known as Samdech Euv or by his nickname The Pink Prince.",
+              "categories": [
+                "king",
+                "monarch",
+                "politician",
+                "Cambodia"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Phnom Penh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-rama-v",
+              "name": "King Rama V",
+              "birthYear": 1853,
+              "deathYear": 1910,
+              "description": "Chulalongkorn, posthumously honoured as King Chulalongkorn the Great, was the fifth king of Siam from the Chakri dynasty, titled Rama V.",
+              "categories": [
+                "king",
+                "monarch",
+                "reformer",
+                "Thailand"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bangkok",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chulalongkorn",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-henry-v",
+              "name": "King Henry V",
+              "birthYear": 1386,
+              "deathYear": 1422,
+              "description": "Henry V, also called Henry of Monmouth, was King of England, Lord of Ireland, and Duke of Aquitaine from 1413 until his death in 1422.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monmouth Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_V_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "ada-lovelace",
+              "name": "Ada Lovelace",
+              "birthYear": 1815,
+              "deathYear": 1852,
+              "description": "English mathematician, often regarded as the first computer programmer for her work on Babbage's Analytical Engine",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+              "interestingFacts": [
+                "She was the daughter of the poet Lord Byron, whom she never met",
+                "She envisioned that computing machines could go beyond pure calculation to create music and art"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "ronald-reagan",
+              "name": "Ronald Reagan",
+              "birthYear": 1911,
+              "deathYear": 2004,
+              "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+              "categories": [
+                "president",
+                "politician",
+                "actor",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Birthplace of Ronald Reagan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+              "interestingFacts": []
+            },
+            {
+              "id": "robert-peel",
+              "name": "Robert Peel",
+              "birthYear": 1788,
+              "deathYear": 1850,
+              "description": "Sir Robert Peel, 2nd Baronet, was a British Conservative statesman who twice was British Prime Minister, and simultaneously was Chancellor of the Exchequer (1834–1835).",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ramsbottom",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Peel",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "michael-schumacher",
+            "name": "Michael Schumacher",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+            "categories": [
+              "athlete",
+              "Formula_One",
+              "German_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hürth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+            "interestingFacts": []
+          },
+          {
+            "id": "volodymyr-zelenskyy",
+            "name": "Volodymyr Zelenskyy",
+            "birthYear": 1978,
+            "deathYear": null,
+            "description": "Volodymyr Oleksandrovych Zelenskyy is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "wartime_leader",
+              "Ukraine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kryvyi Rih",
+            "wikipedia": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "michael-schumacher",
+          "volodymyr-zelenskyy",
+          "king-norodom-sihanouk",
+          "king-rama-v",
+          "king-henry-v",
+          "ada-lovelace",
+          "ronald-reagan",
+          "robert-peel"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "adele",
+            "name": "Adele",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tottenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+            "interestingFacts": []
+          },
+          {
+            "id": "hernan-cortes",
+            "name": "Hernan Cortes",
+            "birthYear": 1485,
+            "deathYear": 1547,
+            "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medellín",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-william-i",
+            "name": "King William I",
+            "birthYear": 1028,
+            "deathYear": 1087,
+            "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+            "categories": [
+              "monarch",
+              "king",
+              "conqueror"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Falaise",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-william-i",
+            "name": "King William I",
+            "birthYear": 1028,
+            "deathYear": 1087,
+            "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+            "categories": [
+              "monarch",
+              "king",
+              "conqueror"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Falaise",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+            "interestingFacts": []
+          },
+          {
+            "id": "hernan-cortes",
+            "name": "Hernan Cortes",
+            "birthYear": 1485,
+            "deathYear": 1547,
+            "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medellín",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "adele",
+            "name": "Adele",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tottenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "adele",
+          "george-washington-carver",
+          "king-william-i",
+          "hernan-cortes"
+        ]
+      },
+      "correctAnswer": [
+        "king-william-i",
+        "hernan-cortes",
+        "george-washington-carver",
+        "adele"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "achille-mbembe",
+          "name": "Achille_Mbembe",
+          "birthYear": 1957,
+          "deathYear": null,
+          "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+          "categories": [
+            "philosopher",
+            "political_theorist",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Cameroon",
+          "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-constantine-ii",
+            "name": "King Constantine II",
+            "birthYear": 1940,
+            "deathYear": 2023,
+            "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+            "categories": [
+              "king",
+              "monarch",
+              "Greece"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Psychiko palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+            "interestingFacts": []
+          },
+          {
+            "id": "archimedes",
+            "name": "Archimedes",
+            "birthYear": -287,
+            "deathYear": -212,
+            "description": "Greek mathematician, physicist, and engineer who made fundamental contributions to mathematics and invented war machines",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Syracuse, Sicily",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archimedes",
+            "interestingFacts": [
+              "He reportedly shouted 'Eureka!' after discovering the principle of buoyancy in his bath",
+              "His war machines defended Syracuse against the Romans for two years"
+            ]
+          },
+          {
+            "id": "akbar",
+            "name": "Akbar",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+            "categories": [
+              "emperor",
+              "statesman",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Umarkot Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-constantine-ii",
+              "name": "King Constantine II",
+              "birthYear": 1940,
+              "deathYear": 2023,
+              "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+              "categories": [
+                "king",
+                "monarch",
+                "Greece"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Psychiko palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 17
+          },
+          {
+            "person": {
+              "id": "akbar",
+              "name": "Akbar",
+              "birthYear": 1542,
+              "deathYear": 1605,
+              "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+              "categories": [
+                "emperor",
+                "statesman",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Umarkot Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 415
+          },
+          {
+            "person": {
+              "id": "archimedes",
+              "name": "Archimedes",
+              "birthYear": -287,
+              "deathYear": -212,
+              "description": "Greek mathematician, physicist, and engineer who made fundamental contributions to mathematics and invented war machines",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Syracuse, Sicily",
+              "wikipedia": "https://en.wikipedia.org/wiki/Archimedes",
+              "interestingFacts": [
+                "He reportedly shouted 'Eureka!' after discovering the principle of buoyancy in his bath",
+                "His war machines defended Syracuse against the Romans for two years"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 2244
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "king-constantine-ii",
+          "name": "King Constantine II",
+          "birthYear": 1940,
+          "deathYear": 2023,
+          "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+          "categories": [
+            "king",
+            "monarch",
+            "Greece"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Psychiko palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "achille-mbembe",
+          "king-constantine-ii",
+          "archimedes",
+          "akbar"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "marie-antoinette",
+          "name": "Marie Antoinette",
+          "birthYear": 1755,
+          "deathYear": 1793,
+          "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "easy",
+          "birthPlace": "Vienna, Austria",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+          "interestingFacts": [
+            "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+            "She was executed by guillotine at age 37 during the French Revolution"
+          ]
+        },
+        "options": [
+          {
+            "id": "beethoven",
+            "name": "Ludwig van Beethoven",
+            "birthYear": 1770,
+            "deathYear": 1827,
+            "description": "German composer and pianist, a crucial figure in the transition between the Classical and Romantic eras",
+            "categories": [
+              "Musicians"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Bonn, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+            "interestingFacts": [
+              "He composed some of his greatest works after becoming completely deaf",
+              "He continued to conduct and perform even when he could no longer hear the orchestra"
+            ]
+          },
+          {
+            "id": "ferdinand-magellan",
+            "name": "Ferdinand Magellan",
+            "birthYear": 1480,
+            "deathYear": 1521,
+            "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "expedition_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ponte da Barca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-hirohito",
+            "name": "Emperor Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "beethoven",
+              "name": "Ludwig van Beethoven",
+              "birthYear": 1770,
+              "deathYear": 1827,
+              "description": "German composer and pianist, a crucial figure in the transition between the Classical and Romantic eras",
+              "categories": [
+                "Musicians"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Bonn, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+              "interestingFacts": [
+                "He composed some of his greatest works after becoming completely deaf",
+                "He continued to conduct and perform even when he could no longer hear the orchestra"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 23
+          },
+          {
+            "person": {
+              "id": "ferdinand-magellan",
+              "name": "Ferdinand Magellan",
+              "birthYear": 1480,
+              "deathYear": 1521,
+              "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "expedition_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ponte da Barca",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "emperor-hirohito",
+              "name": "Emperor Hirohito",
+              "birthYear": 1901,
+              "deathYear": 1989,
+              "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Japan",
+                "World_War_II"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Akasaka Estate",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "marie-antoinette",
+          "beethoven",
+          "ferdinand-magellan",
+          "emperor-hirohito"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "susan-b-anthony",
+            "name": "Susan B. Anthony",
+            "birthYear": 1820,
+            "deathYear": 1906,
+            "description": "Susan B. Anthony was an American social reformer and women's rights activist who played a pivotal role in the women's suffrage movement.",
+            "categories": [
+              "womens_rights_activist",
+              "abolitionist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Adams",
+            "wikipedia": "https://en.wikipedia.org/wiki/Susan_B._Anthony",
+            "interestingFacts": []
+          },
+          {
+            "id": "dervla-murphy",
+            "name": "Dervla Murphy",
+            "birthYear": 1931,
+            "deathYear": 2022,
+            "description": "Dervla Murphy was an Irish touring cyclist and author of adventure travel books, writing for more than 50 years.",
+            "categories": [
+              "traveler",
+              "writer",
+              "cyclist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lismore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dervla_Murphy",
+            "interestingFacts": []
+          },
+          {
+            "id": "oliver-tambo",
+            "name": "Oliver_Tambo",
+            "birthYear": 1917,
+            "deathYear": 1993,
+            "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkantolo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "susan-b-anthony",
+            "name": "Susan B. Anthony",
+            "birthYear": 1820,
+            "deathYear": 1906,
+            "description": "Susan B. Anthony was an American social reformer and women's rights activist who played a pivotal role in the women's suffrage movement.",
+            "categories": [
+              "womens_rights_activist",
+              "abolitionist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Adams",
+            "wikipedia": "https://en.wikipedia.org/wiki/Susan_B._Anthony",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "oliver-tambo",
+            "name": "Oliver_Tambo",
+            "birthYear": 1917,
+            "deathYear": 1993,
+            "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkantolo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+            "interestingFacts": []
+          },
+          {
+            "id": "dervla-murphy",
+            "name": "Dervla Murphy",
+            "birthYear": 1931,
+            "deathYear": 2022,
+            "description": "Dervla Murphy was an Irish touring cyclist and author of adventure travel books, writing for more than 50 years.",
+            "categories": [
+              "traveler",
+              "writer",
+              "cyclist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lismore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dervla_Murphy",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jomo-kenyatta",
+          "dervla-murphy",
+          "oliver-tambo",
+          "susan-b-anthony"
+        ]
+      },
+      "correctAnswer": [
+        "susan-b-anthony",
+        "jomo-kenyatta",
+        "oliver-tambo",
+        "dervla-murphy"
+      ]
+    }
+  ]
+}

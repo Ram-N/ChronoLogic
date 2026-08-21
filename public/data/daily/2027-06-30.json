@@ -1,0 +1,826 @@
+{
+  "puzzle_id": "2027-06-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "jennifer-doudna",
+              "name": "Jennifer Doudna",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+              "categories": [
+                "biochemist",
+                "geneticist",
+                "CRISPR",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Washington, D.C.",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+              "interestingFacts": []
+            },
+            {
+              "id": "mustafa-kemal-ataturk",
+              "name": "Mustafa Kemal Ataturk",
+              "birthYear": 1881,
+              "deathYear": 1938,
+              "description": "Mustafa Kemal Atatürk was a Turkish field marshal and statesperson who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938.",
+              "categories": [
+                "statesman",
+                "military_leader",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Thessaloniki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Ataturk",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "clement-attlee",
+              "name": "Clement Attlee",
+              "birthYear": 1883,
+              "deathYear": 1967,
+              "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Putney",
+              "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+              "interestingFacts": []
+            },
+            {
+              "id": "mehmed-ii",
+              "name": "Mehmed II",
+              "birthYear": 1432,
+              "deathYear": 1481,
+              "description": "Mehmed II, commonly known as Mehmed the Conqueror, was the sultan of the Ottoman Empire twice, from August 1444 to September 1446 and again from February 1451 to May 1481.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "conqueror",
+                "Ottoman_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edirne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mehmed_II",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "johnny-depp",
+              "name": "Johnny Depp",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "John Christopher Depp II is an American actor, musician, and filmmaker. He is the recipient of multiple accolades, including a Golden Globe Award and a Screen Actors Guild Award as well as",
+              "categories": [
+                "actor",
+                "musician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Owensboro",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Depp",
+              "interestingFacts": []
+            },
+            {
+              "id": "patrick-leigh-fermor",
+              "name": "Patrick Leigh Fermor",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+              "categories": [
+                "writer",
+                "traveler",
+                "soldier",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "marlon-brando",
+              "name": "Marlon Brando",
+              "birthYear": 1924,
+              "deathYear": 2004,
+              "description": "Marlon Brando Jr. was an American actor. Widely regarded as one of the greatest and most influential performers in the history of cinema, he received numerous accolades, including two Academy Awards,",
+              "categories": [
+                "actor",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Omaha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marlon_Brando",
+              "interestingFacts": []
+            },
+            {
+              "id": "johann-sebastian-bach",
+              "name": "Johann Sebastian Bach",
+              "birthYear": 1685,
+              "deathYear": 1750,
+              "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Eisenach",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "johnny-depp",
+            "name": "Johnny Depp",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "John Christopher Depp II is an American actor, musician, and filmmaker. He is the recipient of multiple accolades, including a Golden Globe Award and a Screen Actors Guild Award as well as",
+            "categories": [
+              "actor",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Owensboro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Depp",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jennifer-doudna",
+          "mustafa-kemal-ataturk",
+          "clement-attlee",
+          "mehmed-ii",
+          "johnny-depp",
+          "patrick-leigh-fermor",
+          "marlon-brando",
+          "johann-sebastian-bach"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "taharqa",
+            "name": "Taharqa",
+            "birthYear": -720,
+            "deathYear": -663,
+            "description": "Taharqa, also spelled Taharka or Taharqo, was a pharaoh of the Twenty-fifth Dynasty of Egypt and qore (king) of the Kingdom of Kush from 690 to 664 BC.",
+            "categories": [
+              "king",
+              "Kush",
+              "ancient_history"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taharqa",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-theroux",
+            "name": "Paul Theroux",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Paul Edward Theroux is an American novelist and travel writer who has written numerous books, including the travelogue The Great Railway Bazaar (1975).",
+            "categories": [
+              "writer",
+              "traveler",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Theroux",
+            "interestingFacts": []
+          },
+          {
+            "id": "fei-fei-li",
+            "name": "Fei-Fei Li",
+            "birthYear": 1976,
+            "deathYear": null,
+            "description": "Fei-Fei Li is a Chinese-born American computer scientist best known for establishing ImageNet, the dataset that enabled rapid advances in computer vision in the 2010s.",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+            "interestingFacts": []
+          },
+          {
+            "id": "brad-pitt",
+            "name": "Brad Pitt",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "William Bradley Pitt is an American actor and film producer. In a film career spanning more than thirty-five years, Pitt has received numerous accolades, including two Academy Awards, two British",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shawnee",
+            "wikipedia": "https://en.wikipedia.org/wiki/Brad_Pitt",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "taharqa",
+          "name": "Taharqa",
+          "birthYear": -720,
+          "deathYear": -663,
+          "description": "Taharqa, also spelled Taharka or Taharqo, was a pharaoh of the Twenty-fifth Dynasty of Egypt and qore (king) of the Kingdom of Kush from 690 to 664 BC.",
+          "categories": [
+            "king",
+            "Kush",
+            "ancient_history"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "",
+          "wikipedia": "https://en.wikipedia.org/wiki/Taharqa",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "paul-theroux",
+            "name": "Paul Theroux",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Paul Edward Theroux is an American novelist and travel writer who has written numerous books, including the travelogue The Great Railway Bazaar (1975).",
+            "categories": [
+              "writer",
+              "traveler",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Theroux",
+            "interestingFacts": []
+          },
+          {
+            "id": "brad-pitt",
+            "name": "Brad Pitt",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "William Bradley Pitt is an American actor and film producer. In a film career spanning more than thirty-five years, Pitt has received numerous accolades, including two Academy Awards, two British",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shawnee",
+            "wikipedia": "https://en.wikipedia.org/wiki/Brad_Pitt",
+            "interestingFacts": []
+          },
+          {
+            "id": "fei-fei-li",
+            "name": "Fei-Fei Li",
+            "birthYear": 1976,
+            "deathYear": null,
+            "description": "Fei-Fei Li is a Chinese-born American computer scientist best known for establishing ImageNet, the dataset that enabled rapid advances in computer vision in the 2010s.",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1960,
+        "usedPeopleIds": [
+          "taharqa",
+          "paul-theroux",
+          "fei-fei-li",
+          "brad-pitt"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bal-gangadhar-tilak",
+          "name": "Bal Gangadhar Tilak",
+          "birthYear": 1856,
+          "deathYear": 1920,
+          "description": "Bal Gangadhar Tilak, was an Indian nationalist and self-rule activist in the Indian independence movement. He was one third of the Lal Bal Pal triumvirate.",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "journalist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Ratnagiri",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-i-of-scotland",
+            "name": "Queen Mary I of Scotland",
+            "birthYear": 1542,
+            "deathYear": 1587,
+            "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "pierre-de-fermat",
+            "name": "Pierre de Fermat",
+            "birthYear": 1601,
+            "deathYear": 1665,
+            "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+            "categories": [
+              "mathematician",
+              "lawyer",
+              "number_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beaumont-de-Lomagne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "robert-millikan",
+              "name": "Robert Millikan",
+              "birthYear": 1868,
+              "deathYear": 1953,
+              "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+              "categories": [
+                "physicist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Morrison",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 52
+          },
+          {
+            "person": {
+              "id": "queen-mary-i-of-scotland",
+              "name": "Queen Mary I of Scotland",
+              "birthYear": 1542,
+              "deathYear": 1587,
+              "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Linlithgow Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "pierre-de-fermat",
+              "name": "Pierre de Fermat",
+              "birthYear": 1601,
+              "deathYear": 1665,
+              "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+              "categories": [
+                "mathematician",
+                "lawyer",
+                "number_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont-de-Lomagne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "bal-gangadhar-tilak",
+          "robert-millikan",
+          "queen-mary-i-of-scotland",
+          "pierre-de-fermat"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "edmund-hillary",
+          "name": "Edmund Hillary",
+          "birthYear": 1919,
+          "deathYear": 2008,
+          "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+          "categories": [
+            "mountaineer",
+            "explorer",
+            "humanitarian",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Auckland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "teresa-of-avila",
+            "name": "Teresa of Ávila",
+            "birthYear": 1515,
+            "deathYear": 1582,
+            "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+            "categories": [
+              "saint",
+              "mystic",
+              "writer",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ávila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+            "interestingFacts": []
+          },
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "bob-hope",
+            "name": "Bob Hope",
+            "birthYear": 1903,
+            "deathYear": 2003,
+            "description": "Lester Townes \"Bob\" Hope was a British-born American comedian, actor, entertainer and producer with a career that spanned nearly 80 years and achievements in vaudeville, network radio, television,",
+            "categories": [
+              "comedian",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q2057625",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Hope",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bob-hope",
+              "name": "Bob Hope",
+              "birthYear": 1903,
+              "deathYear": 2003,
+              "description": "Lester Townes \"Bob\" Hope was a British-born American comedian, actor, entertainer and producer with a career that spanned nearly 80 years and achievements in vaudeville, network radio, television,",
+              "categories": [
+                "comedian",
+                "actor",
+                "entertainer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Q2057625",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bob_Hope",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 84
+          },
+          {
+            "person": {
+              "id": "lyndon-b-johnson",
+              "name": "Lyndon B. Johnson",
+              "birthYear": 1908,
+              "deathYear": 1973,
+              "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Stonewall",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "teresa-of-avila",
+              "name": "Teresa of Ávila",
+              "birthYear": 1515,
+              "deathYear": 1582,
+              "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+              "categories": [
+                "saint",
+                "mystic",
+                "writer",
+                "Catholicism"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ávila",
+              "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "edmund-hillary",
+          "teresa-of-avila",
+          "lyndon-b-johnson",
+          "bob-hope"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-edward-iv",
+            "name": "King Edward IV",
+            "birthYear": 1442,
+            "deathYear": 1483,
+            "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rouen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "moliere",
+            "name": "Molière",
+            "birthYear": 1622,
+            "deathYear": 1673,
+            "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+            "categories": [
+              "playwright",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          },
+          {
+            "id": "fela-kuti",
+            "name": "Fela_Kuti",
+            "birthYear": 1938,
+            "deathYear": 1997,
+            "description": "Fela Aníkúlápó Kútì was a Nigerian musician and political activist. He is regarded as the principal innovator of Afrobeat, a Nigerian music genre that combines West African music with American funk",
+            "categories": [
+              "musician",
+              "singer",
+              "activist",
+              "Afrobeat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-edward-iv",
+            "name": "King Edward IV",
+            "birthYear": 1442,
+            "deathYear": 1483,
+            "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rouen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "moliere",
+            "name": "Molière",
+            "birthYear": 1622,
+            "deathYear": 1673,
+            "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+            "categories": [
+              "playwright",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+            "interestingFacts": []
+          },
+          {
+            "id": "fela-kuti",
+            "name": "Fela_Kuti",
+            "birthYear": 1938,
+            "deathYear": 1997,
+            "description": "Fela Aníkúlápó Kútì was a Nigerian musician and political activist. He is regarded as the principal innovator of Afrobeat, a Nigerian music genre that combines West African music with American funk",
+            "categories": [
+              "musician",
+              "singer",
+              "activist",
+              "Afrobeat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "robert-mugabe",
+          "fela-kuti",
+          "king-edward-iv",
+          "moliere"
+        ]
+      },
+      "correctAnswer": [
+        "king-edward-iv",
+        "moliere",
+        "fela-kuti",
+        "robert-mugabe"
+      ]
+    }
+  ]
+}

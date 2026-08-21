@@ -1,0 +1,688 @@
+{
+  "puzzle_id": "2026-11-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "aung-san-suu-kyi",
+            "name": "Aung San Suu Kyi",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Aung San Suu Kyi is a Burmese politician, diplomat and author who served as State Counsellor of Myanmar and Union Minister of Foreign Affairs from 2016 to 2021.",
+            "categories": [
+              "politician",
+              "activist",
+              "democracy_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yangon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+            "interestingFacts": []
+          },
+          {
+            "id": "alessandro-volta",
+            "name": "Alessandro Volta",
+            "birthYear": 1745,
+            "deathYear": 1827,
+            "description": "Alessandro Giuseppe Antonio Anastasio Volta was an Italian chemist and physicist who was a pioneer of electricity and power, and is credited as the inventor of the electric battery and the discoverer",
+            "categories": [
+              "physicist",
+              "inventor",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Como",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+            "interestingFacts": []
+          },
+          {
+            "id": "valentina-tereshkova",
+            "name": "Valentina Tereshkova",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+            "categories": [
+              "cosmonaut",
+              "space_pioneer",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bolshoye Maslennikovo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "alessandro-volta",
+            "name": "Alessandro Volta",
+            "birthYear": 1745,
+            "deathYear": 1827,
+            "description": "Alessandro Giuseppe Antonio Anastasio Volta was an Italian chemist and physicist who was a pioneer of electricity and power, and is credited as the inventor of the electric battery and the discoverer",
+            "categories": [
+              "physicist",
+              "inventor",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Como",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "valentina-tereshkova",
+            "name": "Valentina Tereshkova",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+            "categories": [
+              "cosmonaut",
+              "space_pioneer",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bolshoye Maslennikovo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+            "interestingFacts": []
+          },
+          {
+            "id": "aung-san-suu-kyi",
+            "name": "Aung San Suu Kyi",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Aung San Suu Kyi is a Burmese politician, diplomat and author who served as State Counsellor of Myanmar and Union Minister of Foreign Affairs from 2016 to 2021.",
+            "categories": [
+              "politician",
+              "activist",
+              "democracy_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yangon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alessandro-volta",
+          "aung-san-suu-kyi",
+          "abdul-hamid-ii",
+          "valentina-tereshkova"
+        ]
+      },
+      "correctAnswer": [
+        "alessandro-volta",
+        "abdul-hamid-ii",
+        "valentina-tereshkova",
+        "aung-san-suu-kyi"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "zheng-he",
+            "name": "Zheng He",
+            "birthYear": 1371,
+            "deathYear": 1433,
+            "description": "Chinese mariner and explorer who commanded seven major expeditions across the Indian Ocean",
+            "categories": [
+              "Explorers",
+              "Military Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Kunming, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zheng_He",
+            "interestingFacts": [
+              "His treasure ships were reportedly 400 feet long — five times larger than Columbus's vessels",
+              "He traveled as far as East Africa decades before European explorers reached Asia by sea"
+            ]
+          },
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-brattain",
+            "name": "Walter Brattain",
+            "birthYear": 1902,
+            "deathYear": 1987,
+            "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Xiamen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-steinbeck",
+            "name": "John Steinbeck",
+            "birthYear": 1902,
+            "deathYear": 1968,
+            "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salinas",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "zheng-he",
+          "name": "Zheng He",
+          "birthYear": 1371,
+          "deathYear": 1433,
+          "description": "Chinese mariner and explorer who commanded seven major expeditions across the Indian Ocean",
+          "categories": [
+            "Explorers",
+            "Military Leaders"
+          ],
+          "region": "Ancient China",
+          "difficulty": "medium",
+          "birthPlace": "Kunming, China",
+          "wikipedia": "https://en.wikipedia.org/wiki/Zheng_He",
+          "interestingFacts": [
+            "His treasure ships were reportedly 400 feet long — five times larger than Columbus's vessels",
+            "He traveled as far as East Africa decades before European explorers reached Asia by sea"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-brattain",
+            "name": "Walter Brattain",
+            "birthYear": 1902,
+            "deathYear": 1987,
+            "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Xiamen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-steinbeck",
+            "name": "John Steinbeck",
+            "birthYear": 1902,
+            "deathYear": 1968,
+            "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salinas",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1902,
+        "usedPeopleIds": [
+          "zheng-he",
+          "louis-armstrong",
+          "walter-brattain",
+          "john-steinbeck"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "w-e-b-du-bois",
+          "name": "W. E. B. Du Bois",
+          "birthYear": 1868,
+          "deathYear": 1963,
+          "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+          "categories": [
+            "sociologist",
+            "writer",
+            "civil_rights_activist",
+            "historian",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Great Barrington",
+          "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "samuel-pepys",
+            "name": "Samuel Pepys",
+            "birthYear": 1633,
+            "deathYear": 1703,
+            "description": "Samuel Pepys was an English writer and Tory politician. He served as an official in the Navy Board and Member of Parliament, but is now most renowned for the diary he kept for almost a decade, first",
+            "categories": [
+              "writer",
+              "diarist",
+              "naval_administrator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Pepys",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-luthuli",
+            "name": "Albert_Luthuli",
+            "birthYear": 1898,
+            "deathYear": 1967,
+            "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bulawayo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+            "interestingFacts": []
+          },
+          {
+            "id": "eleanor-roosevelt",
+            "name": "Eleanor Roosevelt",
+            "birthYear": 1884,
+            "deathYear": 1962,
+            "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+            "categories": [
+              "activist",
+              "diplomat",
+              "writer",
+              "first_lady",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "eleanor-roosevelt",
+              "name": "Eleanor Roosevelt",
+              "birthYear": 1884,
+              "deathYear": 1962,
+              "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+              "categories": [
+                "activist",
+                "diplomat",
+                "writer",
+                "first_lady",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 78
+          },
+          {
+            "person": {
+              "id": "albert-luthuli",
+              "name": "Albert_Luthuli",
+              "birthYear": 1898,
+              "deathYear": 1967,
+              "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bulawayo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 65
+          },
+          {
+            "person": {
+              "id": "samuel-pepys",
+              "name": "Samuel Pepys",
+              "birthYear": 1633,
+              "deathYear": 1703,
+              "description": "Samuel Pepys was an English writer and Tory politician. He served as an official in the Navy Board and Member of Parliament, but is now most renowned for the diary he kept for almost a decade, first",
+              "categories": [
+                "writer",
+                "diarist",
+                "naval_administrator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Pepys",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "w-e-b-du-bois",
+          "samuel-pepys",
+          "albert-luthuli",
+          "eleanor-roosevelt"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "robert-oppenheimer",
+          "name": "Robert Oppenheimer",
+          "birthYear": 1904,
+          "deathYear": 1967,
+          "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+          "categories": [
+            "physicist",
+            "scientist",
+            "academic",
+            "military_scientist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Manhattan",
+          "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "william-the-silent",
+            "name": "William the Silent",
+            "birthYear": 1533,
+            "deathYear": 1584,
+            "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+            "categories": [
+              "prince",
+              "monarch",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dillenburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+            "interestingFacts": []
+          },
+          {
+            "id": "toni-morrison",
+            "name": "Toni Morrison",
+            "birthYear": 1931,
+            "deathYear": 2019,
+            "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+            "categories": [
+              "writer",
+              "novelist",
+              "editor",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lorain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+            "interestingFacts": []
+          },
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "toni-morrison",
+              "name": "Toni Morrison",
+              "birthYear": 1931,
+              "deathYear": 2019,
+              "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+              "categories": [
+                "writer",
+                "novelist",
+                "editor",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lorain",
+              "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "sun-yat-sen",
+              "name": "Sun Yat-sen",
+              "birthYear": 1866,
+              "deathYear": 1925,
+              "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+              "categories": [
+                "revolutionary",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cuiheng",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 21
+          },
+          {
+            "person": {
+              "id": "william-the-silent",
+              "name": "William the Silent",
+              "birthYear": 1533,
+              "deathYear": 1584,
+              "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+              "categories": [
+                "prince",
+                "monarch",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Dillenburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "robert-oppenheimer",
+          "william-the-silent",
+          "toni-morrison",
+          "sun-yat-sen"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "richard-nixon",
+          "name": "Richard Nixon",
+          "birthYear": 1913,
+          "deathYear": 1994,
+          "description": "Richard Milhous Nixon was the 37th president of the United States, serving from 1969 until his resignation in 1974.",
+          "categories": [
+            "president",
+            "politician",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Yorba Linda",
+          "wikipedia": "https://en.wikipedia.org/wiki/Richard_Nixon",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "rwandan-genocide",
+          "name": "Rwandan Genocide",
+          "startYear": 1994,
+          "endYear": 1994,
+          "description": "Mass slaughter of Tutsi people in Rwanda by Hutu extremists",
+          "categories": [
+            "political"
+          ],
+          "region": "Africa"
+        },
+        "correctAge": 81,
+        "ageOptions": [
+          81,
+          96,
+          122,
+          40
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "richard-nixon"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

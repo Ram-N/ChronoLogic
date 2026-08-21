@@ -1,0 +1,851 @@
+{
+  "puzzle_id": "2027-07-22",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          },
+          {
+            "id": "archduke-franz-ferdinand",
+            "name": "Archduke Franz Ferdinand",
+            "birthYear": 1863,
+            "deathYear": 1914,
+            "description": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.",
+            "categories": [
+              "royalty",
+              "Austrian_history",
+              "World_War_I"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Graz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "dev-anand",
+            "name": "Dev Anand",
+            "birthYear": 1923,
+            "deathYear": 2011,
+            "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shakargarh Tehsil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+            "interestingFacts": []
+          },
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          },
+          {
+            "id": "archduke-franz-ferdinand",
+            "name": "Archduke Franz Ferdinand",
+            "birthYear": 1863,
+            "deathYear": 1914,
+            "description": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.",
+            "categories": [
+              "royalty",
+              "Austrian_history",
+              "World_War_I"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Graz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          },
+          {
+            "id": "dev-anand",
+            "name": "Dev Anand",
+            "birthYear": 1923,
+            "deathYear": 2011,
+            "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shakargarh Tehsil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "archduke-franz-ferdinand",
+          "friedrich-nietzsche",
+          "dev-anand",
+          "jawaharlal-nehru"
+        ]
+      },
+      "correctAnswer": [
+        "friedrich-nietzsche",
+        "archduke-franz-ferdinand",
+        "jawaharlal-nehru",
+        "dev-anand"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "barack-obama",
+              "name": "Barack Obama",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Barack Hussein Obama II is an American former politician who served as the 44th president of the United States from 2009 to 2017.",
+              "categories": [
+                "president",
+                "politician",
+                "writer",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kapiolani Medical Center for Women and Children",
+              "wikipedia": "https://en.wikipedia.org/wiki/Barack_Obama",
+              "interestingFacts": []
+            },
+            {
+              "id": "bernard-montgomery",
+              "name": "Bernard Montgomery",
+              "birthYear": 1887,
+              "deathYear": 1976,
+              "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+              "categories": [
+                "military_officer",
+                "field_marshal"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kennington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "harald-hardrada",
+              "name": "Harald Hardrada",
+              "birthYear": 1015,
+              "deathYear": 1066,
+              "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+              "categories": [
+                "king",
+                "monarch",
+                "Viking",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ringerike",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+              "interestingFacts": []
+            },
+            {
+              "id": "ngozi-okonjo-iweala",
+              "name": "Ngozi_Okonjo-Iweala",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Dr Ngozi Okonjo-Iweala is a Nigerian economist who has been serving as the director-general of the World Trade Organization since March 2021.",
+              "categories": [
+                "economist",
+                "diplomat",
+                "World_Trade_Organization"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ogwashi-Uku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ngozi_Okonjo-Iweala",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "kanshi-ram",
+              "name": "Kanshi Ram",
+              "birthYear": 1934,
+              "deathYear": 2006,
+              "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+              "categories": [
+                "politician",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rupnagar district",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+              "interestingFacts": []
+            },
+            {
+              "id": "nader-shah",
+              "name": "Nader Shah",
+              "birthYear": 1688,
+              "deathYear": 1747,
+              "description": "Nader Shah Afshar was the founder of the Afsharid dynasty of Iran and one of the most powerful rulers in Iranian history, ruling as the emperor of Iran (Persia) from 1736 to 1747, when he was",
+              "categories": [
+                "shah",
+                "monarch",
+                "military_leader",
+                "Persian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dastgerd",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nader_Shah",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "nicole-kidman",
+              "name": "Nicole Kidman",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Honolulu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+              "interestingFacts": []
+            },
+            {
+              "id": "victor-hugo",
+              "name": "Victor Hugo",
+              "birthYear": 1802,
+              "deathYear": 1885,
+              "description": "Victor-Marie Hugo, vicomte Hugo was a French Romantic author, poet, essayist, playwright, journalist, human rights activist and politician.",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet",
+                "French_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Besançon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Victor_Hugo",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "barack-obama",
+            "name": "Barack Obama",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Barack Hussein Obama II is an American former politician who served as the 44th president of the United States from 2009 to 2017.",
+            "categories": [
+              "president",
+              "politician",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapiolani Medical Center for Women and Children",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barack_Obama",
+            "interestingFacts": []
+          },
+          {
+            "id": "bernard-montgomery",
+            "name": "Bernard Montgomery",
+            "birthYear": 1887,
+            "deathYear": 1976,
+            "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+            "categories": [
+              "military_officer",
+              "field_marshal"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kennington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "barack-obama",
+          "bernard-montgomery",
+          "harald-hardrada",
+          "ngozi-okonjo-iweala",
+          "kanshi-ram",
+          "nader-shah",
+          "nicole-kidman",
+          "victor-hugo"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "thurgood-marshall",
+          "name": "Thurgood Marshall",
+          "birthYear": 1908,
+          "deathYear": 1993,
+          "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+          "categories": [
+            "lawyer",
+            "judge",
+            "civil_rights_activist",
+            "jurist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Baltimore",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "cyrus-the-great",
+            "name": "Cyrus the Great",
+            "birthYear": -600,
+            "deathYear": -530,
+            "description": "Founder of the Achaemenid Empire, the first Persian Empire, and author of the Cyrus Cylinder on human rights",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Anshan, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+            "interestingFacts": [
+              "The Cyrus Cylinder is sometimes considered the first declaration of human rights",
+              "He freed the Jews from Babylonian captivity, earning praise in the Hebrew Bible"
+            ]
+          },
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-b-elion",
+            "name": "Gertrude B. Elion",
+            "birthYear": 1918,
+            "deathYear": 1999,
+            "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+            "categories": [
+              "biochemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "gertrude-b-elion",
+              "name": "Gertrude B. Elion",
+              "birthYear": 1918,
+              "deathYear": 1999,
+              "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+              "categories": [
+                "biochemist",
+                "pharmacologist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 10
+          },
+          {
+            "person": {
+              "id": "rene-descartes",
+              "name": "René Descartes",
+              "birthYear": 1596,
+              "deathYear": 1650,
+              "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+              "categories": [
+                "philosopher",
+                "mathematician",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Descartes",
+              "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 312
+          },
+          {
+            "person": {
+              "id": "cyrus-the-great",
+              "name": "Cyrus the Great",
+              "birthYear": -600,
+              "deathYear": -530,
+              "description": "Founder of the Achaemenid Empire, the first Persian Empire, and author of the Cyrus Cylinder on human rights",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Anshan, Persia (modern Iran)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+              "interestingFacts": [
+                "The Cyrus Cylinder is sometimes considered the first declaration of human rights",
+                "He freed the Jews from Babylonian captivity, earning praise in the Hebrew Bible"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 2508
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "gertrude-b-elion",
+          "name": "Gertrude B. Elion",
+          "birthYear": 1918,
+          "deathYear": 1999,
+          "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+          "categories": [
+            "biochemist",
+            "pharmacologist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "thurgood-marshall",
+          "cyrus-the-great",
+          "rene-descartes",
+          "gertrude-b-elion"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dilip-kumar",
+          "name": "Dilip Kumar",
+          "birthYear": 1922,
+          "deathYear": 2021,
+          "description": "Muhammad Yusuf Khan, known professionally as Dilip Kumar, was an Indian actor, writer and film producer best known for his work in Hindi cinema.",
+          "categories": [
+            "actor",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Peshawar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dilip_Kumar",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "edward-i",
+            "name": "Edward I",
+            "birthYear": 1239,
+            "deathYear": 1307,
+            "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Palace of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "sachin-tendulkar",
+            "name": "Sachin Tendulkar",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Sachin Ramesh Tendulkar is an Indian former international cricketer who captained the Indian national team. Tendulkar is widely regarded as one of the greatest cricketers in the history of cricket.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "cristiano-ronaldo",
+            "name": "Cristiano Ronaldo",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Portuguese_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Funchal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "sachin-tendulkar",
+              "name": "Sachin Tendulkar",
+              "birthYear": 1973,
+              "deathYear": null,
+              "description": "Sachin Ramesh Tendulkar is an Indian former international cricketer who captained the Indian national team. Tendulkar is widely regarded as one of the greatest cricketers in the history of cricket.",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 48
+          },
+          {
+            "person": {
+              "id": "cristiano-ronaldo",
+              "name": "Cristiano Ronaldo",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Portuguese_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Funchal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "edward-i",
+              "name": "Edward I",
+              "birthYear": 1239,
+              "deathYear": 1307,
+              "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Palace of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dilip-kumar",
+          "edward-i",
+          "sachin-tendulkar",
+          "cristiano-ronaldo"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "marie-antoinette",
+            "name": "Marie Antoinette",
+            "birthYear": 1755,
+            "deathYear": 1793,
+            "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vienna, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+            "interestingFacts": [
+              "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+              "She was executed by guillotine at age 37 during the French Revolution"
+            ]
+          },
+          {
+            "id": "john-muir",
+            "name": "John Muir",
+            "birthYear": 1838,
+            "deathYear": 1914,
+            "description": "John Muir, also known as \"John of the Mountains\" and \"Father of the National Parks\", was a Scottish-born American naturalist, author, environmental philosopher, botanist, zoologist, glaciologist, and",
+            "categories": [
+              "explorer",
+              "naturalist",
+              "writer",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dunbar",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Muir",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "marie-antoinette",
+            "name": "Marie Antoinette",
+            "birthYear": 1755,
+            "deathYear": 1793,
+            "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vienna, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+            "interestingFacts": [
+              "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+              "She was executed by guillotine at age 37 during the French Revolution"
+            ]
+          },
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-muir",
+            "name": "John Muir",
+            "birthYear": 1838,
+            "deathYear": 1914,
+            "description": "John Muir, also known as \"John of the Mountains\" and \"Father of the National Parks\", was a Scottish-born American naturalist, author, environmental philosopher, botanist, zoologist, glaciologist, and",
+            "categories": [
+              "explorer",
+              "naturalist",
+              "writer",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dunbar",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Muir",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "marie-antoinette",
+          "menelik-ii",
+          "john-muir",
+          "toyotomi-hideyoshi"
+        ]
+      },
+      "correctAnswer": [
+        "toyotomi-hideyoshi",
+        "marie-antoinette",
+        "menelik-ii",
+        "john-muir"
+      ]
+    }
+  ]
+}

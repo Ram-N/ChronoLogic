@@ -1,0 +1,875 @@
+{
+  "puzzle_id": "2027-02-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "akira-kurosawa",
+              "name": "Akira Kurosawa",
+              "birthYear": 1910,
+              "deathYear": 1998,
+              "description": "Akira Kurosawa  was a Japanese filmmaker who directed 30 feature films in a career spanning six decades.",
+              "categories": [
+                "film_director",
+                "screenwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ōi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+              "interestingFacts": []
+            },
+            {
+              "id": "igor-stravinsky",
+              "name": "Igor Stravinsky",
+              "birthYear": 1882,
+              "deathYear": 1971,
+              "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+              "categories": [
+                "composer",
+                "conductor",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lomonosov",
+              "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "beethoven",
+              "name": "Ludwig van Beethoven",
+              "birthYear": 1770,
+              "deathYear": 1827,
+              "description": "German composer and pianist, a crucial figure in the transition between the Classical and Romantic eras",
+              "categories": [
+                "Musicians"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Bonn, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+              "interestingFacts": [
+                "He composed some of his greatest works after becoming completely deaf",
+                "He continued to conduct and perform even when he could no longer hear the orchestra"
+              ]
+            },
+            {
+              "id": "zheng-he",
+              "name": "Zheng He",
+              "birthYear": 1371,
+              "deathYear": 1433,
+              "description": "Chinese mariner and explorer who commanded seven major expeditions across the Indian Ocean",
+              "categories": [
+                "Explorers",
+                "Military Leaders"
+              ],
+              "region": "Ancient China",
+              "difficulty": "medium",
+              "birthPlace": "Kunming, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zheng_He",
+              "interestingFacts": [
+                "His treasure ships were reportedly 400 feet long — five times larger than Columbus's vessels",
+                "He traveled as far as East Africa decades before European explorers reached Asia by sea"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "alfred-the-great",
+              "name": "Alfred the Great",
+              "birthYear": 849,
+              "deathYear": 899,
+              "description": "Alfred the Great was King of the West Saxons from 871 to 886, and King of the Anglo-Saxons from 886 until his death in 899.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Wantage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_the_Great",
+              "interestingFacts": []
+            },
+            {
+              "id": "aung-san",
+              "name": "Aung San",
+              "birthYear": 1915,
+              "deathYear": 1947,
+              "description": "Aung San was a Burmese politician, independence activist and revolutionary. He was instrumental in Myanmar's struggle for independence from British rule, but he was assassinated just six months",
+              "categories": [
+                "independence_leader",
+                "politician",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Natmauk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aung_San",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "akhenaten",
+              "name": "Akhenaten",
+              "birthYear": -1400,
+              "deathYear": -1335,
+              "description": "Akhenaten, also spelled Akhenaton, Echnaton, and Khuenaten, was an ancient Egyptian pharaoh reigning c. 1353–1336 or 1351–1334 BC, the tenth ruler of the Eighteenth Dynasty.",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "",
+              "difficulty": "expert",
+              "birthPlace": "Thebes",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akhenaten",
+              "interestingFacts": []
+            },
+            {
+              "id": "vladimir-lenin",
+              "name": "Vladimir Lenin",
+              "birthYear": 1870,
+              "deathYear": 1924,
+              "description": "Vladimir Ilyich Ulyanov, better known as Vladimir Lenin, was a Russian revolutionary, politician, and political theorist.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "communism",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ulyanovsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "akira-kurosawa",
+            "name": "Akira Kurosawa",
+            "birthYear": 1910,
+            "deathYear": 1998,
+            "description": "Akira Kurosawa  was a Japanese filmmaker who directed 30 feature films in a career spanning six decades.",
+            "categories": [
+              "film_director",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ōi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "akira-kurosawa",
+          "igor-stravinsky",
+          "beethoven",
+          "zheng-he",
+          "alfred-the-great",
+          "aung-san",
+          "akhenaten",
+          "vladimir-lenin"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "johannes-kepler",
+            "name": "Johannes Kepler",
+            "birthYear": 1572,
+            "deathYear": 1630,
+            "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Weil der Stadt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-ii",
+            "name": "Queen Mary II",
+            "birthYear": 1662,
+            "deathYear": 1695,
+            "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "St James's Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "roald-amundsen",
+            "name": "Roald Amundsen",
+            "birthYear": 1872,
+            "deathYear": 1928,
+            "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+            "categories": [
+              "explorer",
+              "polar_explorer",
+              "navigator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Borge Municipality",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "johannes-kepler",
+            "name": "Johannes Kepler",
+            "birthYear": 1572,
+            "deathYear": 1630,
+            "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Weil der Stadt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-ii",
+            "name": "Queen Mary II",
+            "birthYear": 1662,
+            "deathYear": 1695,
+            "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "St James's Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "roald-amundsen",
+            "name": "Roald Amundsen",
+            "birthYear": 1872,
+            "deathYear": 1928,
+            "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+            "categories": [
+              "explorer",
+              "polar_explorer",
+              "navigator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Borge Municipality",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "queen-mary-ii",
+          "johannes-kepler",
+          "roald-amundsen",
+          "jules-verne"
+        ]
+      },
+      "correctAnswer": [
+        "johannes-kepler",
+        "queen-mary-ii",
+        "jules-verne",
+        "roald-amundsen"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "yayoi-kusama",
+          "name": "Yayoi Kusama",
+          "birthYear": 1929,
+          "deathYear": null,
+          "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+          "categories": [
+            "artist",
+            "sculptor",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Matsumoto",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "medium",
+            "birthPlace": "Toruń, Poland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": [
+              "He delayed publishing his theory for decades, and it was published just before his death",
+              "He was also a physician, mathematician, and canon of the Catholic Church"
+            ]
+          },
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          },
+          {
+            "id": "max-planck",
+            "name": "Max Planck",
+            "birthYear": 1858,
+            "deathYear": 1947,
+            "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kiel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-simeon-ii",
+              "name": "King Simeon II",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+              "categories": [
+                "king",
+                "monarch",
+                "politician",
+                "Bulgaria"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sofia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 8
+          },
+          {
+            "person": {
+              "id": "max-planck",
+              "name": "Max Planck",
+              "birthYear": 1858,
+              "deathYear": 1947,
+              "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_physics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kiel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 71
+          },
+          {
+            "person": {
+              "id": "copernicus",
+              "name": "Nicolaus Copernicus",
+              "birthYear": 1473,
+              "deathYear": 1543,
+              "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "medium",
+              "birthPlace": "Toruń, Poland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+              "interestingFacts": [
+                "He delayed publishing his theory for decades, and it was published just before his death",
+                "He was also a physician, mathematician, and canon of the Catholic Church"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 456
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "king-simeon-ii",
+          "name": "King Simeon II",
+          "birthYear": 1937,
+          "deathYear": null,
+          "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+          "categories": [
+            "king",
+            "monarch",
+            "politician",
+            "Bulgaria"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Sofia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "yayoi-kusama",
+          "copernicus",
+          "king-simeon-ii",
+          "max-planck"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-salman-of-saudi-arabia",
+            "name": "King Salman of Saudi Arabia",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "Salman bin Abdulaziz Al Saud is King of Saudi Arabia, having reigned since 2015. He is a son of King Abdulaziz, the founder of Saudi Arabia, and a member of the House of Saud.\nSalman is the",
+            "categories": [
+              "king",
+              "monarch",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-mallory",
+            "name": "George Mallory",
+            "birthYear": 1886,
+            "deathYear": 1924,
+            "description": "George Herbert Leigh-Mallory was an English mountaineer who participated in the first three British Mount Everest expeditions from the early to mid-1920s.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mobberley",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Mallory",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "george-mallory",
+            "name": "George Mallory",
+            "birthYear": 1886,
+            "deathYear": 1924,
+            "description": "George Herbert Leigh-Mallory was an English mountaineer who participated in the first three British Mount Everest expeditions from the early to mid-1920s.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mobberley",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Mallory",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 18,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 18
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 19
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 31
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 49
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 50
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 68
+          }
+        ],
+        "usedPeopleIds": [
+          "recep-tayyip-erdogan",
+          "king-salman-of-saudi-arabia",
+          "george-mallory",
+          "nnamdi-azikiwe"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar-the-great",
+            "name": "Akbar the Great",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Mughal Emperor who expanded and consolidated the Mughal Empire in India, known for religious tolerance",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Umerkot, Sindh (modern Pakistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": [
+              "Despite being one of the greatest rulers in history, he was likely dyslexic and never learned to read",
+              "He created Din-i-Ilahi, a syncretic religion combining elements of Islam, Hinduism, and Christianity"
+            ]
+          },
+          {
+            "id": "elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar-the-great",
+            "name": "Akbar the Great",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Mughal Emperor who expanded and consolidated the Mughal Empire in India, known for religious tolerance",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Umerkot, Sindh (modern Pakistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": [
+              "Despite being one of the greatest rulers in history, he was likely dyslexic and never learned to read",
+              "He created Din-i-Ilahi, a syncretic religion combining elements of Islam, Hinduism, and Christianity"
+            ]
+          },
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "akbar-the-great",
+          "wilbur-smith",
+          "jawaharlal-nehru",
+          "elizabeth-i"
+        ]
+      },
+      "correctAnswer": [
+        "elizabeth-i",
+        "akbar-the-great",
+        "jawaharlal-nehru",
+        "wilbur-smith"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "puzzle_id": "2027-02-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          },
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-viii",
+            "name": "King Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "king-henry-viii",
+          "name": "King Henry VIII",
+          "birthYear": 1491,
+          "deathYear": 1547,
+          "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+          "categories": [
+            "monarch",
+            "king",
+            "Tudor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1895,
+        "usedPeopleIds": [
+          "dorothy-hodgkin",
+          "edwin-hubble",
+          "king-henry-viii",
+          "chiang-kai-shek"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "kim-jong-un",
+              "name": "Kim Jong Un",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "\n\nKim Jong Un is a North Korean politician and dictator who is currently serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il.",
+              "categories": [
+                "politician",
+                "dictator",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Wonsan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+              "interestingFacts": []
+            },
+            {
+              "id": "abdul-hamid-ii",
+              "name": "Abdul Hamid II",
+              "birthYear": 1842,
+              "deathYear": 1918,
+              "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "Ottoman_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Istanbul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "c-rajagopalachari",
+              "name": "C. Rajagopalachari",
+              "birthYear": 1878,
+              "deathYear": 1972,
+              "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+              "categories": [
+                "politician",
+                "statesman",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Thorapalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+              "interestingFacts": []
+            },
+            {
+              "id": "francis-drake",
+              "name": "Francis Drake",
+              "birthYear": 1540,
+              "deathYear": 1596,
+              "description": "Sir Francis Drake was an English explorer and privateer best known for making the second circumnavigation of the world in a single expedition between 1577 and 1580.",
+              "categories": [
+                "explorer",
+                "sea_captain",
+                "privateer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tavistock",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Drake",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "max-planck",
+              "name": "Max Planck",
+              "birthYear": 1858,
+              "deathYear": 1947,
+              "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_physics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kiel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+              "interestingFacts": []
+            },
+            {
+              "id": "raja-ravi-varma",
+              "name": "Raja Ravi Varma",
+              "birthYear": 1848,
+              "deathYear": 1906,
+              "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+              "categories": [
+                "artist",
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kilimanoor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "bruce-lee",
+              "name": "Bruce Lee",
+              "birthYear": 1940,
+              "deathYear": 1973,
+              "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+              "categories": [
+                "martial_artist",
+                "actor",
+                "filmmaker"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco Chinese Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+              "interestingFacts": []
+            },
+            {
+              "id": "dmitri-mendeleev",
+              "name": "Dmitri Mendeleev",
+              "birthYear": 1834,
+              "deathYear": 1907,
+              "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+              "categories": [
+                "scientist",
+                "chemist",
+                "periodic_table"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tobolsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "max-planck",
+            "name": "Max Planck",
+            "birthYear": 1858,
+            "deathYear": 1947,
+            "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kiel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+            "interestingFacts": []
+          },
+          {
+            "id": "raja-ravi-varma",
+            "name": "Raja Ravi Varma",
+            "birthYear": 1848,
+            "deathYear": 1906,
+            "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilimanoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "kim-jong-un",
+          "abdul-hamid-ii",
+          "c-rajagopalachari",
+          "francis-drake",
+          "max-planck",
+          "raja-ravi-varma",
+          "bruce-lee",
+          "dmitri-mendeleev"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "sunil-gavaskar",
+          "name": "Sunil Gavaskar",
+          "birthYear": 1949,
+          "deathYear": null,
+          "description": " Sunil Manohar Gavaskar, is an Indian cricket commentator and former cricketer. He captained the Indian national cricket team while representing India and Mumbai from 1971 to 1987.",
+          "categories": [
+            "cricketer",
+            "sportsperson"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "aliko-dangote",
+            "name": "Aliko_Dangote",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Aliko Mohammad Dangote is a Nigerian businessman known for his key roles in Dangote Group and Dangote Refinery.",
+            "categories": [
+              "businessman",
+              "entrepreneur",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kano",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aliko_Dangote",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "aliko-dangote",
+              "name": "Aliko_Dangote",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Aliko Mohammad Dangote is a Nigerian businessman known for his key roles in Dangote Group and Dangote Refinery.",
+              "categories": [
+                "businessman",
+                "entrepreneur",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kano",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aliko_Dangote",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 69
+          },
+          {
+            "person": {
+              "id": "maurice-wilkins",
+              "name": "Maurice Wilkins",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+              "categories": [
+                "molecular_biologist",
+                "DNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pongaroa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 55
+          },
+          {
+            "person": {
+              "id": "sri-aurobindo",
+              "name": "Sri Aurobindo",
+              "birthYear": 1872,
+              "deathYear": 1950,
+              "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+              "categories": [
+                "philosopher",
+                "writer",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sri Aurobindo Bhawan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 1
+          }
+        ],
+        "usedPeopleIds": [
+          "sunil-gavaskar",
+          "sri-aurobindo",
+          "maurice-wilkins",
+          "aliko-dangote"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "hernan-cortes",
+          "name": "Hernan Cortes",
+          "birthYear": 1485,
+          "deathYear": 1547,
+          "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+          "categories": [
+            "conquistador",
+            "explorer",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Medellín",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "nicolaus-copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Toruń",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": []
+          },
+          {
+            "id": "hayao-miyazaki",
+            "name": "Hayao Miyazaki",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+            "categories": [
+              "film_director",
+              "animator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bunkyō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nicolaus-copernicus",
+              "name": "Nicolaus Copernicus",
+              "birthYear": 1473,
+              "deathYear": 1543,
+              "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+              "categories": [
+                "scientist",
+                "astronomer",
+                "Renaissance"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Toruń",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "jane-goodall",
+              "name": "Jane Goodall",
+              "birthYear": 1934,
+              "deathYear": 2025,
+              "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+              "categories": [
+                "primatologist",
+                "anthropologist",
+                "conservationist",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hampstead",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 449
+          },
+          {
+            "person": {
+              "id": "hayao-miyazaki",
+              "name": "Hayao Miyazaki",
+              "birthYear": 1941,
+              "deathYear": null,
+              "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+              "categories": [
+                "film_director",
+                "animator",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bunkyō-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 456
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "nicolaus-copernicus",
+          "name": "Nicolaus Copernicus",
+          "birthYear": 1473,
+          "deathYear": 1543,
+          "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+          "categories": [
+            "scientist",
+            "astronomer",
+            "Renaissance"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Toruń",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "hernan-cortes",
+          "nicolaus-copernicus",
+          "hayao-miyazaki",
+          "jane-goodall"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "edgar-allan-poe",
+            "name": "Edgar Allan Poe",
+            "birthYear": 1809,
+            "deathYear": 1849,
+            "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+            "categories": [
+              "writer",
+              "poet",
+              "novelist",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+            "interestingFacts": []
+          },
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "lal-bahadur-shastri",
+            "name": "Lal Bahadur Shastri",
+            "birthYear": 1904,
+            "deathYear": 1966,
+            "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+            "interestingFacts": []
+          },
+          {
+            "id": "otto-von-bismarck",
+            "name": "Otto von Bismarck",
+            "birthYear": 1815,
+            "deathYear": 1898,
+            "description": "Prussian statesman who unified Germany and served as its first Chancellor",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Schönhausen, Prussia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+            "interestingFacts": [
+              "He engineered three wars in eight years to unify Germany",
+              "He introduced the world's first welfare state, including health insurance and pensions"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "edgar-allan-poe",
+            "name": "Edgar Allan Poe",
+            "birthYear": 1809,
+            "deathYear": 1849,
+            "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+            "categories": [
+              "writer",
+              "poet",
+              "novelist",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+            "interestingFacts": []
+          },
+          {
+            "id": "otto-von-bismarck",
+            "name": "Otto von Bismarck",
+            "birthYear": 1815,
+            "deathYear": 1898,
+            "description": "Prussian statesman who unified Germany and served as its first Chancellor",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Schönhausen, Prussia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+            "interestingFacts": [
+              "He engineered three wars in eight years to unify Germany",
+              "He introduced the world's first welfare state, including health insurance and pensions"
+            ]
+          },
+          {
+            "id": "lal-bahadur-shastri",
+            "name": "Lal Bahadur Shastri",
+            "birthYear": 1904,
+            "deathYear": 1966,
+            "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+            "interestingFacts": []
+          },
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "edgar-allan-poe",
+          "hugh-masekela",
+          "lal-bahadur-shastri",
+          "otto-von-bismarck"
+        ]
+      },
+      "correctAnswer": [
+        "edgar-allan-poe",
+        "otto-von-bismarck",
+        "lal-bahadur-shastri",
+        "hugh-masekela"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "puzzle_id": "2027-03-18",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-battuta",
+            "name": "Ibn Battuta",
+            "birthYear": 1304,
+            "deathYear": 1369,
+            "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tangier, Morocco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+            "interestingFacts": [
+              "He traveled more than 70,000 miles — three times farther than Marco Polo",
+              "He visited the equivalent of 44 modern countries over 29 years"
+            ]
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "ibn-battuta",
+          "name": "Ibn Battuta",
+          "birthYear": 1304,
+          "deathYear": 1369,
+          "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "medium",
+          "birthPlace": "Tangier, Morocco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+          "interestingFacts": [
+            "He traveled more than 70,000 miles — three times farther than Marco Polo",
+            "He visited the equivalent of 44 modern countries over 29 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          },
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1934,
+        "usedPeopleIds": [
+          "shah-rukh-khan",
+          "orson-welles",
+          "ibn-battuta",
+          "stephanie-kwolek"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "ngugi-wa-thiong-o",
+              "name": "Ngũgĩ_wa_Thiong'o",
+              "birthYear": 1938,
+              "deathYear": 2025,
+              "description": "Ngũgĩ wa Thiong'o was a Kenyan author and academic, who has been described as East Africa's leading novelist and an important figure in modern African literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "playwright",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kamirithu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ngugi_wa_Thiong'o",
+              "interestingFacts": []
+            },
+            {
+              "id": "oprah-winfrey",
+              "name": "Oprah Winfrey",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Oprah Gail Winfrey is an American talk show host, television producer, actress, author, and media proprietor.",
+              "categories": [
+                "television_personality",
+                "producer",
+                "actress",
+                "businesswoman",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kosciusko",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ahmed-ben-bella",
+              "name": "Ahmed_Ben_Bella",
+              "birthYear": 1916,
+              "deathYear": 2012,
+              "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "revolutionary"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Maghnia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+              "interestingFacts": []
+            },
+            {
+              "id": "erasmus",
+              "name": "Erasmus",
+              "birthYear": 1466,
+              "deathYear": 1536,
+              "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+              "categories": [
+                "theologian",
+                "philosopher",
+                "writer",
+                "Renaissance"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rotterdam",
+              "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "queen-victoria",
+              "name": "Queen Victoria",
+              "birthYear": 1819,
+              "deathYear": 1901,
+              "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+              "interestingFacts": [
+                "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+                "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+              ]
+            },
+            {
+              "id": "kim-jong-un",
+              "name": "Kim Jong Un",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "\n\nKim Jong Un is a North Korean politician and dictator who is currently serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il.",
+              "categories": [
+                "politician",
+                "dictator",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Wonsan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "charlize-theron",
+              "name": "Charlize_Theron",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Charlize Theron is a South African and American actress and producer. One of the world's highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "Academy_Award_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Benoni",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charlize_Theron",
+              "interestingFacts": []
+            },
+            {
+              "id": "thomas-edison",
+              "name": "Thomas Edison",
+              "birthYear": 1847,
+              "deathYear": 1931,
+              "description": "American inventor and businessman who developed the phonograph, motion picture camera, and practical light bulb",
+              "categories": [
+                "Inventors"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Milan, Ohio, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Edison",
+              "interestingFacts": [
+                "He held 1,093 US patents, more than any other inventor",
+                "He was partially deaf for most of his life and said it helped him concentrate"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "ngugi-wa-thiong-o",
+            "name": "Ngũgĩ_wa_Thiong'o",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Ngũgĩ wa Thiong'o was a Kenyan author and academic, who has been described as East Africa's leading novelist and an important figure in modern African literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "playwright",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kamirithu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ngugi_wa_Thiong'o",
+            "interestingFacts": []
+          },
+          {
+            "id": "oprah-winfrey",
+            "name": "Oprah Winfrey",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Oprah Gail Winfrey is an American talk show host, television producer, actress, author, and media proprietor.",
+            "categories": [
+              "television_personality",
+              "producer",
+              "actress",
+              "businesswoman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kosciusko",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ngugi-wa-thiong-o",
+          "oprah-winfrey",
+          "ahmed-ben-bella",
+          "erasmus",
+          "queen-victoria",
+          "kim-jong-un",
+          "charlize-theron",
+          "thomas-edison"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "terence-tao",
+          "name": "Terence Tao",
+          "birthYear": 1975,
+          "deathYear": null,
+          "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+          "categories": [
+            "mathematician",
+            "scientist",
+            "Fields_Medalist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Adelaide",
+          "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther-king-jr",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "minister",
+              "orator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": []
+          },
+          {
+            "id": "serena-williams",
+            "name": "Serena Williams",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+            "categories": [
+              "tennis_player",
+              "athlete",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saginaw",
+            "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "serena-williams",
+              "name": "Serena Williams",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+              "categories": [
+                "tennis_player",
+                "athlete",
+                "businesswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saginaw",
+              "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "martin-luther-king-jr",
+              "name": "Martin Luther King Jr.",
+              "birthYear": 1929,
+              "deathYear": 1968,
+              "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+              "categories": [
+                "civil_rights_leader",
+                "activist",
+                "minister",
+                "orator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 46
+          },
+          {
+            "person": {
+              "id": "hideki-yukawa",
+              "name": "Hideki Yukawa",
+              "birthYear": 1907,
+              "deathYear": 1981,
+              "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+              "categories": [
+                "physicist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Azabu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 68
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "serena-williams",
+          "name": "Serena Williams",
+          "birthYear": 1981,
+          "deathYear": null,
+          "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+          "categories": [
+            "tennis_player",
+            "athlete",
+            "businesswoman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Saginaw",
+          "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "terence-tao",
+          "hideki-yukawa",
+          "martin-luther-king-jr",
+          "serena-williams"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "aung-san",
+            "name": "Aung San",
+            "birthYear": 1915,
+            "deathYear": 1947,
+            "description": "Aung San was a Burmese politician, independence activist and revolutionary. He was instrumental in Myanmar's struggle for independence from British rule, but he was assassinated just six months",
+            "categories": [
+              "independence_leader",
+              "politician",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Natmauk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San",
+            "interestingFacts": []
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-kangxi",
+            "name": "Emperor Kangxi",
+            "birthYear": 1654,
+            "deathYear": 1722,
+            "description": "The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-i",
+            "name": "King Henry I",
+            "birthYear": 1068,
+            "deathYear": 1135,
+            "description": "Henry I, also known as Henry Beauclerc, was King of England from 1100 to his death in 1135. He was the fourth son of William the Conqueror and was educated in Latin and the liberal arts.",
+            "categories": [
+              "monarch",
+              "king",
+              "Norman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Selby",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_I_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "aung-san",
+            "name": "Aung San",
+            "birthYear": 1915,
+            "deathYear": 1947,
+            "description": "Aung San was a Burmese politician, independence activist and revolutionary. He was instrumental in Myanmar's struggle for independence from British rule, but he was assassinated just six months",
+            "categories": [
+              "independence_leader",
+              "politician",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Natmauk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San",
+            "interestingFacts": []
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 22,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 261
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 283
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 586
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 847
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 869
+          }
+        ],
+        "usedPeopleIds": [
+          "aung-san",
+          "olusegun-obasanjo",
+          "emperor-kangxi",
+          "king-henry-i"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "trevor-noah",
+            "name": "Trevor_Noah",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Trevor Noah is a South African comedian, writer, producer, political commentator, actor, and television host.",
+            "categories": [
+              "comedian",
+              "television_host",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Trevor_Noah",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-nixon",
+            "name": "Richard Nixon",
+            "birthYear": 1913,
+            "deathYear": 1994,
+            "description": "Richard Milhous Nixon was the 37th president of the United States, serving from 1969 until his resignation in 1974.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yorba Linda",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Nixon",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            2004,
+            2014
+          ],
+          [
+            1913,
+            2026
+          ],
+          [
+            1984,
+            1994
+          ],
+          [
+            1964,
+            1974
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1984,
+          1994
+        ],
+        "usedPeopleIds": [
+          "trevor-noah",
+          "richard-nixon",
+          "hideki-shirakawa"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

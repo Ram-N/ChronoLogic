@@ -1,0 +1,827 @@
+{
+  "puzzle_id": "2027-07-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "albert-einstein",
+            "name": "Albert Einstein",
+            "birthYear": 1879,
+            "deathYear": 1955,
+            "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ulm, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+            "interestingFacts": [
+              "He published four groundbreaking papers in 1905, his 'miracle year'",
+              "His brain was removed and preserved after his death without his family's permission"
+            ]
+          },
+          {
+            "id": "sardar-vallabhbhai-patel",
+            "name": "Sardar Vallabhbhai Patel",
+            "birthYear": 1875,
+            "deathYear": 1950,
+            "description": "Vallabhbhai Patel, commonly known as Sardar Patel, was a Gandhian Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nadiad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-i",
+            "name": "King Richard I",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-richard-i",
+          "name": "King Richard I",
+          "birthYear": 1157,
+          "deathYear": 1199,
+          "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+          "categories": [
+            "monarch",
+            "king",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Beaumont Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "sardar-vallabhbhai-patel",
+            "name": "Sardar Vallabhbhai Patel",
+            "birthYear": 1875,
+            "deathYear": 1950,
+            "description": "Vallabhbhai Patel, commonly known as Sardar Patel, was a Gandhian Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nadiad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-einstein",
+            "name": "Albert Einstein",
+            "birthYear": 1879,
+            "deathYear": 1955,
+            "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ulm, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+            "interestingFacts": [
+              "He published four groundbreaking papers in 1905, his 'miracle year'",
+              "His brain was removed and preserved after his death without his family's permission"
+            ]
+          },
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1886,
+        "usedPeopleIds": [
+          "albert-einstein",
+          "sardar-vallabhbhai-patel",
+          "george-orwell",
+          "king-richard-i"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "leo-tolstoy",
+              "name": "Leo Tolstoy",
+              "birthYear": 1828,
+              "deathYear": 1910,
+              "description": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Yasnaya Polyana",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+              "interestingFacts": []
+            },
+            {
+              "id": "quentin-tarantino",
+              "name": "Quentin Tarantino",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Quentin Jerome Tarantino is an American filmmaker, actor, and author. His films are characterized by graphic violence, extended dialogue often featuring much profanity, and references to popular",
+              "categories": [
+                "film_director",
+                "screenwriter",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Knoxville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ram-manohar-lohia",
+              "name": "Ram Manohar Lohia",
+              "birthYear": 1910,
+              "deathYear": 1967,
+              "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+              "categories": [
+                "politician",
+                "socialist",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Akbarpur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+              "interestingFacts": []
+            },
+            {
+              "id": "evelyn-waugh",
+              "name": "Evelyn Waugh",
+              "birthYear": 1903,
+              "deathYear": 1966,
+              "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+              "categories": [
+                "writer",
+                "novelist",
+                "satirist",
+                "traveler"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "bessie-coleman",
+              "name": "Bessie Coleman",
+              "birthYear": 1892,
+              "deathYear": 1926,
+              "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+              "categories": [
+                "aviator",
+                "explorer",
+                "pioneer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+              "interestingFacts": []
+            },
+            {
+              "id": "andrew-lloyd-webber",
+              "name": "Andrew Lloyd Webber",
+              "birthYear": 1948,
+              "deathYear": null,
+              "description": "Andrew Lloyd Webber, Baron Lloyd-Webber is an English composer and impresario of musical theatre. Several of his musicals have run for more than a decade both in the West End and on Broadway.",
+              "categories": [
+                "composer",
+                "musical_theater"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kensington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "edvard-munch",
+              "name": "Edvard Munch",
+              "birthYear": 1863,
+              "deathYear": 1944,
+              "description": "Edvard Munch was a Norwegian painter. His 1893 work The Scream has become one of the most iconic and acclaimed images in all of Western art.",
+              "categories": [
+                "painter",
+                "artist",
+                "expressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ådalsbruk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edvard_Munch",
+              "interestingFacts": []
+            },
+            {
+              "id": "moliere",
+              "name": "Molière",
+              "birthYear": 1622,
+              "deathYear": 1673,
+              "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+              "categories": [
+                "playwright",
+                "actor",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "ram-manohar-lohia",
+            "name": "Ram Manohar Lohia",
+            "birthYear": 1910,
+            "deathYear": 1967,
+            "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+            "categories": [
+              "politician",
+              "socialist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Akbarpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+            "interestingFacts": []
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "leo-tolstoy",
+          "quentin-tarantino",
+          "ram-manohar-lohia",
+          "evelyn-waugh",
+          "bessie-coleman",
+          "andrew-lloyd-webber",
+          "edvard-munch",
+          "moliere"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nelson-mandela",
+          "name": "Nelson Mandela",
+          "birthYear": 1918,
+          "deathYear": 2013,
+          "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+          "categories": [
+            "Political Leaders",
+            "Rulers"
+          ],
+          "region": "Africa",
+          "difficulty": "easy",
+          "birthPlace": "Mvezo, South Africa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+          "interestingFacts": [
+            "He spent 27 years in prison before becoming South Africa's first Black president",
+            "He was originally sentenced to life imprisonment on charges of sabotage"
+          ]
+        },
+        "options": [
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-eto-o",
+            "name": "Samuel_Eto'o",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Samuel Eto'o Fils is a Cameroonian football administrator and former player who is the current president of the Cameroonian Football Federation.",
+            "categories": [
+              "footballer",
+              "athlete",
+              "Cameroon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Douala",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Eto'o",
+            "interestingFacts": []
+          },
+          {
+            "id": "frank-sinatra",
+            "name": "Frank Sinatra",
+            "birthYear": 1915,
+            "deathYear": 1998,
+            "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+            "categories": [
+              "singer",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hoboken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "frank-sinatra",
+              "name": "Frank Sinatra",
+              "birthYear": 1915,
+              "deathYear": 1998,
+              "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+              "categories": [
+                "singer",
+                "actor",
+                "entertainer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hoboken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 80
+          },
+          {
+            "person": {
+              "id": "sally-ride",
+              "name": "Sally Ride",
+              "birthYear": 1951,
+              "deathYear": 2012,
+              "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+              "categories": [
+                "astronaut",
+                "physicist",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Los Angeles",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 61
+          },
+          {
+            "person": {
+              "id": "samuel-eto-o",
+              "name": "Samuel_Eto'o",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Samuel Eto'o Fils is a Cameroonian football administrator and former player who is the current president of the Cameroonian Football Federation.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Cameroon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Douala",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Eto'o",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 32
+          }
+        ],
+        "usedPeopleIds": [
+          "nelson-mandela",
+          "sally-ride",
+          "samuel-eto-o",
+          "frank-sinatra"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "lord-byron",
+          "name": "Lord Byron",
+          "birthYear": 1788,
+          "deathYear": 1824,
+          "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+          "categories": [
+            "poet",
+            "writer",
+            "adventurer",
+            "politician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "City of Westminster",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lord_Byron",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lebron-james",
+            "name": "LeBron James",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "LeBron Raymone James Sr. is an American professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA).",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akron",
+            "wikipedia": "https://en.wikipedia.org/wiki/LeBron_James",
+            "interestingFacts": []
+          },
+          {
+            "id": "katalin-kariko",
+            "name": "Katalin Kariko",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Katalin \"Kati\" Karikó is a Hungarian and American biochemist who specializes in ribonucleic acid (RNA)-mediated mechanisms, particularly in vitro-transcribed messenger RNA (mRNA) for protein",
+            "categories": [
+              "biochemist",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Szolnok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katalin_Karikó",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-constable",
+            "name": "John Constable",
+            "birthYear": 1776,
+            "deathYear": 1837,
+            "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+            "categories": [
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Bergholt",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "john-constable",
+              "name": "John Constable",
+              "birthYear": 1776,
+              "deathYear": 1837,
+              "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+              "categories": [
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "East Bergholt",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "lebron-james",
+              "name": "LeBron James",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "LeBron Raymone James Sr. is an American professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA).",
+              "categories": [
+                "basketball_player",
+                "athlete",
+                "businessman",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Akron",
+              "wikipedia": "https://en.wikipedia.org/wiki/LeBron_James",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "katalin-kariko",
+              "name": "Katalin Kariko",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Katalin \"Kati\" Karikó is a Hungarian and American biochemist who specializes in ribonucleic acid (RNA)-mediated mechanisms, particularly in vitro-transcribed messenger RNA (mRNA) for protein",
+              "categories": [
+                "biochemist",
+                "scientist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Szolnok",
+              "wikipedia": "https://en.wikipedia.org/wiki/Katalin_Karikó",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "lord-byron",
+          "lebron-james",
+          "katalin-kariko",
+          "john-constable"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "josephine-de-beauharnais",
+            "name": "Josephine de Beauharnais",
+            "birthYear": 1763,
+            "deathYear": 1814,
+            "description": "Joséphine Bonaparte was the first wife of Emperor Napoleon I and as such Empress of the French from 18 May 1804 until their marriage was annulled on 10 January 1810.",
+            "categories": [
+              "empress",
+              "royal",
+              "Napoleonic_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Les Trois-Îlets",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-m-w-turner",
+            "name": "J. M. W. Turner",
+            "birthYear": 1775,
+            "deathYear": 1851,
+            "description": "Joseph Mallord William Turner, known in his time as William Turner, was an English Romantic painter and elevated the status of landscape painting.",
+            "categories": [
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maiden Lane",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._M._W._Turner",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-wellesley-1st-duke-of-wellington",
+            "name": "Arthur Wellesley, 1st Duke of Wellington",
+            "birthYear": 1769,
+            "deathYear": 1852,
+            "description": "Field Marshal Arthur Wellesley, 1st Duke of Wellington, was a British Army officer and statesman. A leading figure in early-19th-century British politics, Wellesley served as Prime Minister of the",
+            "categories": [
+              "military_leader",
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "josephine-de-beauharnais",
+            "name": "Josephine de Beauharnais",
+            "birthYear": 1763,
+            "deathYear": 1814,
+            "description": "Joséphine Bonaparte was the first wife of Emperor Napoleon I and as such Empress of the French from 18 May 1804 until their marriage was annulled on 10 January 1810.",
+            "categories": [
+              "empress",
+              "royal",
+              "Napoleonic_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Les Trois-Îlets",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-m-w-turner",
+            "name": "J. M. W. Turner",
+            "birthYear": 1775,
+            "deathYear": 1851,
+            "description": "Joseph Mallord William Turner, known in his time as William Turner, was an English Romantic painter and elevated the status of landscape painting.",
+            "categories": [
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maiden Lane",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._M._W._Turner",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-wellesley-1st-duke-of-wellington",
+            "name": "Arthur Wellesley, 1st Duke of Wellington",
+            "birthYear": 1769,
+            "deathYear": 1852,
+            "description": "Field Marshal Arthur Wellesley, 1st Duke of Wellington, was a British Army officer and statesman. A leading figure in early-19th-century British politics, Wellesley served as Prime Minister of the",
+            "categories": [
+              "military_leader",
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "josephine-de-beauharnais",
+          "arthur-wellesley-1st-duke-of-wellington",
+          "blaise-cendrars",
+          "j-m-w-turner"
+        ]
+      },
+      "correctAnswer": [
+        "josephine-de-beauharnais",
+        "j-m-w-turner",
+        "arthur-wellesley-1st-duke-of-wellington",
+        "blaise-cendrars"
+      ]
+    }
+  ]
+}

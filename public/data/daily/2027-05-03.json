@@ -1,0 +1,735 @@
+{
+  "puzzle_id": "2027-05-03",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-ii",
+            "name": "Queen Mary II",
+            "birthYear": 1662,
+            "deathYear": 1695,
+            "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "St James's Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmy-noether",
+            "name": "Emmy Noether",
+            "birthYear": 1882,
+            "deathYear": 1935,
+            "description": "Amalie Emmy Noether was a German mathematician who made many important contributions to abstract algebra.",
+            "categories": [
+              "mathematician",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmy_Noether",
+            "interestingFacts": []
+          },
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "queen-mary-ii",
+          "name": "Queen Mary II",
+          "birthYear": 1662,
+          "deathYear": 1695,
+          "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+          "categories": [
+            "monarch",
+            "queen",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "St James's Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "emmy-noether",
+            "name": "Emmy Noether",
+            "birthYear": 1882,
+            "deathYear": 1935,
+            "description": "Amalie Emmy Noether was a German mathematician who made many important contributions to abstract algebra.",
+            "categories": [
+              "mathematician",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmy_Noether",
+            "interestingFacts": []
+          },
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1886,
+        "usedPeopleIds": [
+          "king-edward-viii",
+          "queen-mary-ii",
+          "emmy-noether",
+          "franz-kafka"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "herodotus",
+            "name": "Herodotus",
+            "birthYear": -484,
+            "deathYear": -425,
+            "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+            "interestingFacts": [
+              "His Histories is the first great prose work in European literature",
+              "He traveled extensively from Egypt to Babylon to gather information for his histories"
+            ]
+          },
+          {
+            "id": "orhan-pamuk",
+            "name": "Orhan Pamuk",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Ferit Orhan Pamuk is a Turkish novelist, screenwriter, academic, and recipient of the 2006 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "herodotus",
+            "name": "Herodotus",
+            "birthYear": -484,
+            "deathYear": -425,
+            "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+            "interestingFacts": [
+              "His Histories is the first great prose work in European literature",
+              "He traveled extensively from Egypt to Babylon to gather information for his histories"
+            ]
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "orhan-pamuk",
+            "name": "Orhan Pamuk",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Ferit Orhan Pamuk is a Turkish novelist, screenwriter, academic, and recipient of the 2006 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "herodotus",
+          "orhan-pamuk",
+          "tim-berners-lee",
+          "ella-maillart"
+        ]
+      },
+      "correctAnswer": [
+        "herodotus",
+        "ella-maillart",
+        "orhan-pamuk",
+        "tim-berners-lee"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "tipu-sultan",
+            "name": "Tipu Sultan",
+            "birthYear": 1751,
+            "deathYear": 1799,
+            "description": "Tipu Sultan, commonly referred to as Sher-e-Mysore, was the Sultan of Mysore from 1782 until his death in 1799. He was a pioneer of rocket artillery.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "military_leader",
+              "Mysore"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Devanahalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tipu_Sultan",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-cook",
+            "name": "James Cook",
+            "birthYear": 1728,
+            "deathYear": 1779,
+            "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marton",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 23
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 164
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 167
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 187
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 190
+          }
+        ],
+        "usedPeopleIds": [
+          "tipu-sultan",
+          "arthur-miller",
+          "james-cook",
+          "richard-feynman"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "kim-jong-il",
+          "name": "Kim Jong Il",
+          "birthYear": 1941,
+          "deathYear": 2011,
+          "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+          "categories": [
+            "politician",
+            "dictator"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Vyatskoye",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          },
+          {
+            "id": "boris-johnson",
+            "name": "Boris Johnson",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "achille-mbembe",
+              "name": "Achille_Mbembe",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+              "categories": [
+                "philosopher",
+                "political_theorist",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Cameroon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "boris-johnson",
+              "name": "Boris Johnson",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 47
+          },
+          {
+            "person": {
+              "id": "jules-verne",
+              "name": "Jules Verne",
+              "birthYear": 1828,
+              "deathYear": 1905,
+              "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+              "categories": [
+                "writer",
+                "novelist",
+                "science_fiction"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nantes",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "kim-jong-il",
+          "jules-verne",
+          "achille-mbembe",
+          "boris-johnson"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "mustafa-kemal-ataturk",
+            "name": "Mustafa Kemal Ataturk",
+            "birthYear": 1881,
+            "deathYear": 1938,
+            "description": "Mustafa Kemal Atatürk was a Turkish field marshal and statesperson who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938.",
+            "categories": [
+              "statesman",
+              "military_leader",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Thessaloniki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Ataturk",
+            "interestingFacts": []
+          },
+          {
+            "id": "rajendra-prasad",
+            "name": "Rajendra Prasad",
+            "birthYear": 1884,
+            "deathYear": 1963,
+            "description": "Rajendra Prasad was an Indian politician, lawyer, journalist and scholar who served as the first president of India from 1950 to 1962 for two terms.",
+            "categories": [
+              "politician",
+              "president",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ziradei Block",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rajendra_Prasad",
+            "interestingFacts": []
+          },
+          {
+            "id": "chinua-achebe",
+            "name": "Chinua_Achebe",
+            "birthYear": 1930,
+            "deathYear": 2013,
+            "description": "Chinua Achebe was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogidi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1948,
+            1956
+          ],
+          [
+            1930,
+            1938
+          ],
+          [
+            1912,
+            1920
+          ],
+          [
+            1881,
+            2013
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1930,
+          1938
+        ],
+        "usedPeopleIds": [
+          "mustafa-kemal-ataturk",
+          "rajendra-prasad",
+          "chinua-achebe"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

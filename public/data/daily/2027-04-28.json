@@ -1,0 +1,779 @@
+{
+  "puzzle_id": "2027-04-28",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          },
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "nefertiti",
+            "name": "Nefertiti",
+            "birthYear": -1370,
+            "deathYear": -1330,
+            "description": "Queen of Egypt and wife of Pharaoh Akhenaten, famous for her painted sandstone bust",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nefertiti",
+            "interestingFacts": [
+              "Her bust is one of the most copied works of ancient Egypt",
+              "She may have ruled as pharaoh under a different name after Akhenaten's death"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "nefertiti",
+            "name": "Nefertiti",
+            "birthYear": -1370,
+            "deathYear": -1330,
+            "description": "Queen of Egypt and wife of Pharaoh Akhenaten, famous for her painted sandstone bust",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nefertiti",
+            "interestingFacts": [
+              "Her bust is one of the most copied works of ancient Egypt",
+              "She may have ruled as pharaoh under a different name after Akhenaten's death"
+            ]
+          },
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          },
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-sejong-the-great",
+          "laozi",
+          "nefertiti",
+          "hirohito"
+        ]
+      },
+      "correctAnswer": [
+        "nefertiti",
+        "laozi",
+        "king-sejong-the-great",
+        "hirohito"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "aruna-asaf-ali",
+              "name": "Aruna Asaf Ali",
+              "birthYear": 1909,
+              "deathYear": 1996,
+              "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+              "categories": [
+                "independence_leader",
+                "politician"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Kalka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+              "interestingFacts": []
+            },
+            {
+              "id": "cristiano-ronaldo",
+              "name": "Cristiano Ronaldo",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Portuguese_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Funchal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "yann-lecun",
+              "name": "Yann LeCun",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Yann André Le Cun is a French-American computer scientist working in the fields of artificial intelligence, machine learning, computer vision, robotics and image compression. He is the Jacob T.",
+              "categories": [
+                "computer_scientist",
+                "artificial_intelligence",
+                "deep_learning"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Soisy-sous-Montmorency",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yann_LeCun",
+              "interestingFacts": []
+            },
+            {
+              "id": "darius-the-great",
+              "name": "Darius the Great",
+              "birthYear": -549,
+              "deathYear": -485,
+              "description": "Darius I, commonly known as Darius the Great, was the third King of Kings of the Achaemenid Empire, reigning from 522 BCE until his death in 486 BCE.",
+              "categories": [
+                "king",
+                "monarch",
+                "Achaemenid_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Darius_the_Great",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "james-cook",
+              "name": "James Cook",
+              "birthYear": 1728,
+              "deathYear": 1779,
+              "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "cartographer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marton",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+              "interestingFacts": []
+            },
+            {
+              "id": "sundiata-keita",
+              "name": "Sundiata Keita",
+              "birthYear": 1217,
+              "deathYear": 1255,
+              "description": "Founder of the Mali Empire, one of the largest and wealthiest empires in African history",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Africa",
+              "difficulty": "expert",
+              "birthPlace": "Niani, Mali",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sundiata_Keita",
+              "interestingFacts": [
+                "According to legend, he was unable to walk until age 7 but became a powerful warrior",
+                "The Epic of Sundiata is one of the great oral traditions of West Africa"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "king-zog-i",
+              "name": "King Zog I",
+              "birthYear": 1895,
+              "deathYear": 1961,
+              "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+              "categories": [
+                "king",
+                "monarch",
+                "Albania"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burgajet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+              "interestingFacts": []
+            },
+            {
+              "id": "jim-carrey",
+              "name": "Jim Carrey",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+              "categories": [
+                "actor",
+                "comedian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Newmarket",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "cristiano-ronaldo",
+            "name": "Cristiano Ronaldo",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Portuguese_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Funchal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "aruna-asaf-ali",
+          "cristiano-ronaldo",
+          "yann-lecun",
+          "darius-the-great",
+          "james-cook",
+          "sundiata-keita",
+          "king-zog-i",
+          "jim-carrey"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "emmanuelle-charpentier",
+          "name": "Emmanuelle Charpentier",
+          "birthYear": 1968,
+          "deathYear": null,
+          "description": "Emmanuelle Marie Charpentier is a French professor and researcher in microbiology, genetics, and biochemistry.",
+          "categories": [
+            "microbiologist",
+            "geneticist",
+            "CRISPR",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Juvisy-sur-Orge",
+          "wikipedia": "https://en.wikipedia.org/wiki/Emmanuelle_Charpentier",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-henry-iv",
+            "name": "King Henry IV",
+            "birthYear": 1367,
+            "deathYear": 1413,
+            "description": "Henry IV, also known as Henry Bolingbroke, was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Lancaster"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bolingbroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "daniel-craig",
+            "name": "Daniel Craig",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Daniel Wroughton Craig is an English actor. He gained international fame by playing the fictional secret agent James Bond in the films Casino Royale (2006), Quantum of Solace (2008), Skyfall (2012),",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Craig",
+            "interestingFacts": []
+          },
+          {
+            "id": "deng-xiaoping",
+            "name": "Deng Xiaoping",
+            "birthYear": 1904,
+            "deathYear": 1997,
+            "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+            "categories": [
+              "politician",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Guang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "daniel-craig",
+              "name": "Daniel Craig",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Daniel Wroughton Craig is an English actor. He gained international fame by playing the fictional secret agent James Bond in the films Casino Royale (2006), Quantum of Solace (2008), Skyfall (2012),",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Craig",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 0
+          },
+          {
+            "person": {
+              "id": "deng-xiaoping",
+              "name": "Deng Xiaoping",
+              "birthYear": 1904,
+              "deathYear": 1997,
+              "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+              "categories": [
+                "politician",
+                "statesman",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Guang'an",
+              "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 64
+          },
+          {
+            "person": {
+              "id": "king-henry-iv",
+              "name": "King Henry IV",
+              "birthYear": 1367,
+              "deathYear": 1413,
+              "description": "Henry IV, also known as Henry Bolingbroke, was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine.",
+              "categories": [
+                "monarch",
+                "king",
+                "Lancaster"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bolingbroke Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 601
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "daniel-craig",
+          "name": "Daniel Craig",
+          "birthYear": 1968,
+          "deathYear": null,
+          "description": "Daniel Wroughton Craig is an English actor. He gained international fame by playing the fictional secret agent James Bond in the films Casino Royale (2006), Quantum of Solace (2008), Skyfall (2012),",
+          "categories": [
+            "actor",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chester",
+          "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Craig",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "emmanuelle-charpentier",
+          "king-henry-iv",
+          "daniel-craig",
+          "deng-xiaoping"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "masayoshi-son",
+          "name": "Masayoshi Son",
+          "birthYear": 1957,
+          "deathYear": null,
+          "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+          "categories": [
+            "entrepreneur",
+            "businessman",
+            "investor"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Tosu",
+          "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "maryam-mirzakhani",
+            "name": "Maryam Mirzakhani",
+            "birthYear": 1977,
+            "deathYear": 2017,
+            "description": "Maryam Mirzakhani was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tehran",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-robinson",
+            "name": "Jackie Robinson",
+            "birthYear": 1919,
+            "deathYear": 1972,
+            "description": "Jack Roosevelt Robinson was an American professional baseball player who was the first African American to play in Major League Baseball (MLB) in the modern era.",
+            "categories": [
+              "baseball_player",
+              "athlete",
+              "civil_rights_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Robinson",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "george-w-bush",
+              "name": "George W. Bush",
+              "birthYear": 1946,
+              "deathYear": null,
+              "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+              "categories": [
+                "president",
+                "politician",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New Haven",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 69
+          },
+          {
+            "person": {
+              "id": "maryam-mirzakhani",
+              "name": "Maryam Mirzakhani",
+              "birthYear": 1977,
+              "deathYear": 2017,
+              "description": "Maryam Mirzakhani was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology.",
+              "categories": [
+                "mathematician",
+                "scientist",
+                "Fields_Medalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tehran",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 40
+          },
+          {
+            "person": {
+              "id": "jackie-robinson",
+              "name": "Jackie Robinson",
+              "birthYear": 1919,
+              "deathYear": 1972,
+              "description": "Jack Roosevelt Robinson was an American professional baseball player who was the first African American to play in Major League Baseball (MLB) in the modern era.",
+              "categories": [
+                "baseball_player",
+                "athlete",
+                "civil_rights_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cairo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Robinson",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 15
+          }
+        ],
+        "usedPeopleIds": [
+          "masayoshi-son",
+          "maryam-mirzakhani",
+          "george-w-bush",
+          "jackie-robinson"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "emperor-akihito",
+            "name": "Emperor Akihito",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo Imperial Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+            "interestingFacts": []
+          },
+          {
+            "id": "drew-weissman",
+            "name": "Drew Weissman",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Drew Weissman is a Nobel Prize winning American physician and immunologist known for his contributions to RNA biology.\nWeissman is the inaugural Roberts Family Professor in Vaccine Research, director",
+            "categories": [
+              "immunologist",
+              "mRNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lexington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Drew_Weissman",
+            "interestingFacts": []
+          },
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1975,
+            1981
+          ],
+          [
+            1959,
+            1965
+          ],
+          [
+            1925,
+            2026
+          ],
+          [
+            1943,
+            1949
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1959,
+          1965
+        ],
+        "usedPeopleIds": [
+          "emperor-akihito",
+          "drew-weissman",
+          "malcolm-x"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "puzzle_id": "2026-11-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "queen-victoria",
+            "name": "Queen Victoria",
+            "birthYear": 1819,
+            "deathYear": 1901,
+            "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+            "interestingFacts": [
+              "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+              "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+            ]
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "al-biruni",
+            "name": "Al-Biruni",
+            "birthYear": 973,
+            "deathYear": 1048,
+            "description": "Persian scholar and polymath who made major contributions to mathematics, astronomy, and natural science",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Kath, Khwarezm (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Biruni",
+            "interestingFacts": [
+              "He calculated the Earth's radius with remarkable accuracy using trigonometry",
+              "He studied Indian culture extensively and wrote a comprehensive book on Hindu philosophy"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "al-biruni",
+          "name": "Al-Biruni",
+          "birthYear": 973,
+          "deathYear": 1048,
+          "description": "Persian scholar and polymath who made major contributions to mathematics, astronomy, and natural science",
+          "categories": [
+            "Scientists"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "expert",
+          "birthPlace": "Kath, Khwarezm (modern Uzbekistan)",
+          "wikipedia": "https://en.wikipedia.org/wiki/Al-Biruni",
+          "interestingFacts": [
+            "He calculated the Earth's radius with remarkable accuracy using trigonometry",
+            "He studied Indian culture extensively and wrote a comprehensive book on Hindu philosophy"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "queen-victoria",
+            "name": "Queen Victoria",
+            "birthYear": 1819,
+            "deathYear": 1901,
+            "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+            "interestingFacts": [
+              "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+              "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+            ]
+          },
+          {
+            "id": "abdul-hamid-ii",
+            "name": "Abdul Hamid II",
+            "birthYear": 1842,
+            "deathYear": 1918,
+            "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1837,
+        "usedPeopleIds": [
+          "queen-victoria",
+          "robert-louis-stevenson",
+          "abdul-hamid-ii",
+          "al-biruni"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          },
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          },
+          {
+            "id": "leonardo-dicaprio",
+            "name": "Leonardo DiCaprio",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Leonardo Wilhelm DiCaprio is an American actor and film producer. Known for his work in biographical and period films, he is the recipient of numerous accolades, including an Academy Award, an Actor",
+            "categories": [
+              "actor",
+              "producer",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-khaldun",
+            "name": "Ibn Khaldun",
+            "birthYear": 1332,
+            "deathYear": 1406,
+            "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tunis, Tunisia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+            "interestingFacts": [
+              "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+              "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ibn-khaldun",
+            "name": "Ibn Khaldun",
+            "birthYear": 1332,
+            "deathYear": 1406,
+            "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tunis, Tunisia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+            "interestingFacts": [
+              "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+              "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+            ]
+          },
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          },
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          },
+          {
+            "id": "leonardo-dicaprio",
+            "name": "Leonardo DiCaprio",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Leonardo Wilhelm DiCaprio is an American actor and film producer. Known for his work in biographical and period films, he is the recipient of numerous accolades, including an Academy Award, an Actor",
+            "categories": [
+              "actor",
+              "producer",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "michelangelo",
+          "ibn-khaldun",
+          "leonardo-dicaprio",
+          "w-e-b-du-bois"
+        ]
+      },
+      "correctAnswer": [
+        "ibn-khaldun",
+        "michelangelo",
+        "w-e-b-du-bois",
+        "leonardo-dicaprio"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bob-hope",
+          "name": "Bob Hope",
+          "birthYear": 1903,
+          "deathYear": 2003,
+          "description": "Lester Townes \"Bob\" Hope was a British-born American comedian, actor, entertainer and producer with a career that spanned nearly 80 years and achievements in vaudeville, network radio, television,",
+          "categories": [
+            "comedian",
+            "actor",
+            "entertainer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Q2057625",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bob_Hope",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "amrita-sher-gil",
+            "name": "Amrita Sher-Gil",
+            "birthYear": 1913,
+            "deathYear": 1941,
+            "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-s-dhoni",
+            "name": "M. S. Dhoni",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Mahendra Singh Dhoni is an Indian professional cricketer who plays as a right-handed batter and a wicket-keeper.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ranchi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mahendra_Singh_Dhoni",
+            "interestingFacts": []
+          },
+          {
+            "id": "beethoven",
+            "name": "Ludwig van Beethoven",
+            "birthYear": 1770,
+            "deathYear": 1827,
+            "description": "German composer and pianist, a crucial figure in the transition between the Classical and Romantic eras",
+            "categories": [
+              "Musicians"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Bonn, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+            "interestingFacts": [
+              "He composed some of his greatest works after becoming completely deaf",
+              "He continued to conduct and perform even when he could no longer hear the orchestra"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "amrita-sher-gil",
+              "name": "Amrita Sher-Gil",
+              "birthYear": 1913,
+              "deathYear": 1941,
+              "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+              "categories": [
+                "artist",
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Budapest",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 10
+          },
+          {
+            "person": {
+              "id": "m-s-dhoni",
+              "name": "M. S. Dhoni",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Mahendra Singh Dhoni is an Indian professional cricketer who plays as a right-handed batter and a wicket-keeper.",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ranchi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mahendra_Singh_Dhoni",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 78
+          },
+          {
+            "person": {
+              "id": "beethoven",
+              "name": "Ludwig van Beethoven",
+              "birthYear": 1770,
+              "deathYear": 1827,
+              "description": "German composer and pianist, a crucial figure in the transition between the Classical and Romantic eras",
+              "categories": [
+                "Musicians"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Bonn, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+              "interestingFacts": [
+                "He composed some of his greatest works after becoming completely deaf",
+                "He continued to conduct and perform even when he could no longer hear the orchestra"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 133
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "amrita-sher-gil",
+          "name": "Amrita Sher-Gil",
+          "birthYear": 1913,
+          "deathYear": 1941,
+          "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+          "categories": [
+            "artist",
+            "painter"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Budapest",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "bob-hope",
+          "amrita-sher-gil",
+          "m-s-dhoni",
+          "beethoven"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "igor-stravinsky",
+          "name": "Igor Stravinsky",
+          "birthYear": 1882,
+          "deathYear": 1971,
+          "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+          "categories": [
+            "composer",
+            "conductor",
+            "classical_music"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lomonosov",
+          "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "leo-szilard",
+            "name": "Leo Szilard",
+            "birthYear": 1898,
+            "deathYear": 1964,
+            "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+            "interestingFacts": []
+          },
+          {
+            "id": "walt-whitman",
+            "name": "Walt Whitman",
+            "birthYear": 1819,
+            "deathYear": 1892,
+            "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "leo-szilard",
+              "name": "Leo Szilard",
+              "birthYear": 1898,
+              "deathYear": 1964,
+              "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+              "categories": [
+                "physicist",
+                "inventor",
+                "nuclear_physics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Budapest",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 66
+          },
+          {
+            "person": {
+              "id": "walt-whitman",
+              "name": "Walt Whitman",
+              "birthYear": 1819,
+              "deathYear": 1892,
+              "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+              "categories": [
+                "poet",
+                "writer",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Long Island",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 10
+          },
+          {
+            "person": {
+              "id": "samudragupta",
+              "name": "Samudragupta",
+              "birthYear": 335,
+              "deathYear": 380,
+              "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Gupta_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Indraprastha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "igor-stravinsky",
+          "samudragupta",
+          "leo-szilard",
+          "walt-whitman"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          },
+          {
+            "id": "ernest-hemingway",
+            "name": "Ernest Hemingway",
+            "birthYear": 1899,
+            "deathYear": 1961,
+            "description": "Ernest Miller Hemingway was an American novelist, short-story writer, and journalist. Known for an economical, understated style that influenced later 20th-century writers, he has been romanticized",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist",
+              "war_correspondent"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oak Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+            "interestingFacts": []
+          },
+          {
+            "id": "rajiv-gandhi",
+            "name": "Rajiv Gandhi",
+            "birthYear": 1944,
+            "deathYear": 1991,
+            "description": "Rajiv Ratna Gandhi was an Indian aircraft pilot, technocrat and statesman who served as the prime minister of India from 1984 to 1989 for two terms.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+            "interestingFacts": []
+          },
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "ernest-hemingway",
+            "name": "Ernest Hemingway",
+            "birthYear": 1899,
+            "deathYear": 1961,
+            "description": "Ernest Miller Hemingway was an American novelist, short-story writer, and journalist. Known for an economical, understated style that influenced later 20th-century writers, he has been romanticized",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist",
+              "war_correspondent"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oak Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+            "interestingFacts": []
+          },
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          },
+          {
+            "id": "rajiv-gandhi",
+            "name": "Rajiv Gandhi",
+            "birthYear": 1944,
+            "deathYear": 1991,
+            "description": "Rajiv Ratna Gandhi was an Indian aircraft pilot, technocrat and statesman who served as the prime minister of India from 1984 to 1989 for two terms.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "oskar-schindler",
+          "rajiv-gandhi",
+          "tomiris",
+          "ernest-hemingway"
+        ]
+      },
+      "correctAnswer": [
+        "tomiris",
+        "ernest-hemingway",
+        "oskar-schindler",
+        "rajiv-gandhi"
+      ]
+    }
+  ]
+}

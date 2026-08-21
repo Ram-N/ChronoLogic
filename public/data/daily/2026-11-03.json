@@ -1,0 +1,789 @@
+{
+  "puzzle_id": "2026-11-03",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-hassan-ii",
+            "name": "King Hassan II",
+            "birthYear": 1929,
+            "deathYear": 1999,
+            "description": "Hassan II was King of Morocco from 1961 until his death in 1999. Before his accession, he served as Crown Prince of Morocco from 1957 to 1961 and held key positions including commander-in-chief of",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Morocco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rabat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hassan_II_of_Morocco",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "edward-i",
+            "name": "Edward I",
+            "birthYear": 1239,
+            "deathYear": 1307,
+            "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Palace of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "oscar-hammerstein-ii",
+            "name": "Oscar Hammerstein II",
+            "birthYear": 1895,
+            "deathYear": 1960,
+            "description": "Oscar Greeley Clendenning Hammerstein II was an American lyricist, librettist, theatrical producer, and director in musical theater for nearly 40 years.",
+            "categories": [
+              "lyricist",
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "edward-i",
+          "name": "Edward I",
+          "birthYear": 1239,
+          "deathYear": 1307,
+          "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+          "categories": [
+            "monarch",
+            "king"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Palace of Westminster",
+          "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "oscar-hammerstein-ii",
+            "name": "Oscar Hammerstein II",
+            "birthYear": 1895,
+            "deathYear": 1960,
+            "description": "Oscar Greeley Clendenning Hammerstein II was an American lyricist, librettist, theatrical producer, and director in musical theater for nearly 40 years.",
+            "categories": [
+              "lyricist",
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-hassan-ii",
+            "name": "King Hassan II",
+            "birthYear": 1929,
+            "deathYear": 1999,
+            "description": "Hassan II was King of Morocco from 1961 until his death in 1999. Before his accession, he served as Crown Prince of Morocco from 1957 to 1961 and held key positions including commander-in-chief of",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Morocco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rabat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hassan_II_of_Morocco",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1904,
+        "usedPeopleIds": [
+          "king-hassan-ii",
+          "chandrasekhara-venkata-raman",
+          "edward-i",
+          "oscar-hammerstein-ii"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "king-george-ii",
+              "name": "King George II",
+              "birthYear": 1683,
+              "deathYear": 1760,
+              "description": "George II was King of Great Britain and Ireland, Duke of Brunswick-Lüneburg (Hanover) and a prince-elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hanover",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_II_of_Great_Britain",
+              "interestingFacts": []
+            },
+            {
+              "id": "jack-kilby",
+              "name": "Jack Kilby",
+              "birthYear": 1923,
+              "deathYear": 2005,
+              "description": "Jack St. Clair Kilby was an American electrical engineer who took part, along with Robert Noyce of Fairchild Semiconductor, in the realization of the first integrated circuit while working at Texas",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "integrated_circuit",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Jefferson City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kilby",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "angela-merkel",
+              "name": "Angela Merkel",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+              "categories": [
+                "politician",
+                "statesman",
+                "German_history",
+                "chancellor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Elim hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+              "interestingFacts": []
+            },
+            {
+              "id": "j-r-r-tolkien",
+              "name": "J. R. R. Tolkien",
+              "birthYear": 1892,
+              "deathYear": 1973,
+              "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+              "categories": [
+                "novelist",
+                "philologist",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bloemfontein",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "archduke-franz-ferdinand",
+              "name": "Archduke Franz Ferdinand",
+              "birthYear": 1863,
+              "deathYear": 1914,
+              "description": "Archduke Franz Ferdinand Carl Ludwig Joseph Maria of Austria was the heir presumptive to the throne of Austria-Hungary. His assassination in Sarajevo was the most immediate cause of World War I.",
+              "categories": [
+                "royalty",
+                "Austrian_history",
+                "World_War_I"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Graz",
+              "wikipedia": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+              "interestingFacts": []
+            },
+            {
+              "id": "babur",
+              "name": "Babur",
+              "birthYear": 1483,
+              "deathYear": 1530,
+              "description": "Founder of the Mughal Empire in the Indian subcontinent, descendant of both Genghis Khan and Timur",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "India",
+              "difficulty": "expert",
+              "birthPlace": "Andijan, Fergana Valley (modern Uzbekistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Babur",
+              "interestingFacts": [
+                "He wrote a famous autobiography, the Baburnama, which is considered a masterpiece of autobiography",
+                "He descended from Genghis Khan on his mother's side and Timur on his father's side"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "beyonce",
+              "name": "Beyoncé",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Beyoncé Giselle Knowles-Carter is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one",
+              "categories": [
+                "singer",
+                "songwriter",
+                "actress",
+                "producer",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Houston",
+              "wikipedia": "https://en.wikipedia.org/wiki/Beyoncé",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-coltrane",
+              "name": "John Coltrane",
+              "birthYear": 1926,
+              "deathYear": 1967,
+              "description": "John William Coltrane was an American jazz saxophonist, bandleader, and composer. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+              "categories": [
+                "jazz_musician",
+                "saxophonist",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hamlet",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Coltrane",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "angela-merkel",
+            "name": "Angela Merkel",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+            "categories": [
+              "politician",
+              "statesman",
+              "German_history",
+              "chancellor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Elim hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-george-ii",
+          "jack-kilby",
+          "angela-merkel",
+          "j-r-r-tolkien",
+          "archduke-franz-ferdinand",
+          "babur",
+          "beyonce",
+          "john-coltrane"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "chien-shiung-wu",
+            "name": "Chien-Shiung Wu",
+            "birthYear": 1912,
+            "deathYear": 1997,
+            "description": "Chien-Shiung Wu was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics.",
+            "categories": [
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taicang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jordan",
+            "name": "Michael Jordan",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmanuelle-charpentier",
+            "name": "Emmanuelle Charpentier",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Emmanuelle Marie Charpentier is a French professor and researcher in microbiology, genetics, and biochemistry.",
+            "categories": [
+              "microbiologist",
+              "geneticist",
+              "CRISPR",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Juvisy-sur-Orge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmanuelle_Charpentier",
+            "interestingFacts": []
+          },
+          {
+            "id": "hedy-lamarr",
+            "name": "Hedy Lamarr",
+            "birthYear": 1914,
+            "deathYear": 2000,
+            "description": "Hedy Lamarr was an Austrian and American actress and inventor. Regarded as a successful film star, she also co-invented a radio guidance system during World War II.",
+            "categories": [
+              "inventor",
+              "actor",
+              "wireless_communication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "chien-shiung-wu",
+            "name": "Chien-Shiung Wu",
+            "birthYear": 1912,
+            "deathYear": 1997,
+            "description": "Chien-Shiung Wu was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics.",
+            "categories": [
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taicang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+            "interestingFacts": []
+          },
+          {
+            "id": "hedy-lamarr",
+            "name": "Hedy Lamarr",
+            "birthYear": 1914,
+            "deathYear": 2000,
+            "description": "Hedy Lamarr was an Austrian and American actress and inventor. Regarded as a successful film star, she also co-invented a radio guidance system during World War II.",
+            "categories": [
+              "inventor",
+              "actor",
+              "wireless_communication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 2,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 5
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 49
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 51
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 54
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 56
+          }
+        ],
+        "usedPeopleIds": [
+          "chien-shiung-wu",
+          "michael-jordan",
+          "emmanuelle-charpentier",
+          "hedy-lamarr"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "andreas-vesalius",
+          "name": "Andreas Vesalius",
+          "birthYear": 1515,
+          "deathYear": 1564,
+          "description": "Andries van Wezel, Latinized as Andreas Vesalius, was an anatomist and physician who wrote De Humani Corporis Fabrica Libri Septem, which is considered one of the most influential books on human",
+          "categories": [
+            "scientist",
+            "physician",
+            "anatomist"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Mont aux Potences - Galgenberg",
+          "wikipedia": "https://en.wikipedia.org/wiki/Andreas_Vesalius",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "reinhold-messner",
+            "name": "Reinhold Messner",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brixen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+            "interestingFacts": []
+          },
+          {
+            "id": "ramesses-ii",
+            "name": "Ramesses II",
+            "birthYear": -1303,
+            "deathYear": -1213,
+            "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+            "interestingFacts": [
+              "He lived to about 90 years old, extraordinarily long for the era",
+              "He had over 100 children and built more monuments than any other pharaoh"
+            ]
+          },
+          {
+            "id": "raphael",
+            "name": "Raphael",
+            "birthYear": 1483,
+            "deathYear": 1520,
+            "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+            "categories": [
+              "painter",
+              "artist",
+              "architect",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Urbino",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "raphael",
+              "name": "Raphael",
+              "birthYear": 1483,
+              "deathYear": 1520,
+              "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+              "categories": [
+                "painter",
+                "artist",
+                "architect",
+                "renaissance"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Urbino",
+              "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 5
+          },
+          {
+            "person": {
+              "id": "reinhold-messner",
+              "name": "Reinhold Messner",
+              "birthYear": 1944,
+              "deathYear": null,
+              "description": "Reinhold Andreas Messner is an Italian climber, explorer, and author from the German-speaking province of South Tyrol.",
+              "categories": [
+                "mountaineer",
+                "explorer",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brixen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Reinhold_Messner",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "ramesses-ii",
+              "name": "Ramesses II",
+              "birthYear": -1303,
+              "deathYear": -1213,
+              "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Memphis, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+              "interestingFacts": [
+                "He lived to about 90 years old, extraordinarily long for the era",
+                "He had over 100 children and built more monuments than any other pharaoh"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "andreas-vesalius",
+          "reinhold-messner",
+          "ramesses-ii",
+          "raphael"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "chimamanda-ngozi-adichie",
+            "name": "Chimamanda_Ngozi_Adichie",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Enugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+            "interestingFacts": []
+          },
+          {
+            "id": "malala-yousafzai",
+            "name": "Malala Yousafzai",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Malala Yousafzai is a Pakistani female education activist, and producer of film and television. She is the youngest Nobel Prize laureate in history, receiving the Peace Prize in 2014 at age 17, and",
+            "categories": [
+              "activist",
+              "education_advocate",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mingora",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malala_Yousafzai",
+            "interestingFacts": []
+          },
+          {
+            "id": "mohammed-bin-salman",
+            "name": "Mohammed bin Salman",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Mohammed bin Salman Al Saud, also known as MbS, is the de facto ruler of the Kingdom of Saudi Arabia, formally serving as Crown Prince and Prime Minister.",
+            "categories": [
+              "crown_prince",
+              "royal",
+              "politician",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            2036,
+            2065
+          ],
+          [
+            1997,
+            2026
+          ],
+          [
+            1977,
+            2026
+          ],
+          [
+            1958,
+            1987
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1997,
+          2026
+        ],
+        "usedPeopleIds": [
+          "chimamanda-ngozi-adichie",
+          "malala-yousafzai",
+          "mohammed-bin-salman"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

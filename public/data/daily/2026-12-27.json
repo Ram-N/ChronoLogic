@@ -1,0 +1,794 @@
+{
+  "puzzle_id": "2026-12-27",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-aquinas",
+            "name": "Thomas Aquinas",
+            "birthYear": 1225,
+            "deathYear": 1274,
+            "description": "Italian Dominican friar and philosopher whose Summa Theologica is a cornerstone of Catholic theology",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "expert",
+            "birthPlace": "Roccasecca, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+            "interestingFacts": [
+              "His classmates called him 'the dumb ox' because of his large build and quiet demeanor",
+              "He synthesized Aristotelian philosophy with Christian theology"
+            ]
+          },
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          },
+          {
+            "id": "tenzing-norgay",
+            "name": "Tenzing Norgay",
+            "birthYear": 1914,
+            "deathYear": 1986,
+            "description": "Tenzing Norgay, born Namgyal Wangdi, and also referred to as Sherpa Tenzing, was a Nepalese-Indian Sherpa mountaineer.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ü-Tsang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "thomas-aquinas",
+          "name": "Thomas Aquinas",
+          "birthYear": 1225,
+          "deathYear": 1274,
+          "description": "Italian Dominican friar and philosopher whose Summa Theologica is a cornerstone of Catholic theology",
+          "categories": [
+            "Philosophers",
+            "Religious Leaders"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "expert",
+          "birthPlace": "Roccasecca, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "interestingFacts": [
+            "His classmates called him 'the dumb ox' because of his large build and quiet demeanor",
+            "He synthesized Aristotelian philosophy with Christian theology"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          },
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          },
+          {
+            "id": "tenzing-norgay",
+            "name": "Tenzing Norgay",
+            "birthYear": 1914,
+            "deathYear": 1986,
+            "description": "Tenzing Norgay, born Namgyal Wangdi, and also referred to as Sherpa Tenzing, was a Nepalese-Indian Sherpa mountaineer.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ü-Tsang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1903,
+        "usedPeopleIds": [
+          "edwin-hubble",
+          "thomas-aquinas",
+          "leopold-sedar-senghor",
+          "tenzing-norgay"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "boudica",
+            "name": "Boudica",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "queen",
+              "rebel_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-priestley",
+            "name": "Joseph Priestley",
+            "birthYear": 1733,
+            "deathYear": 1804,
+            "description": "Joseph Priestley was an English chemist, Unitarian, natural philosopher, separatist theologian, grammarian, multi-subject educator and classical liberal political theorist.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birstall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+            "interestingFacts": []
+          },
+          {
+            "id": "sarojini-naidu",
+            "name": "Sarojini Naidu",
+            "birthYear": 1879,
+            "deathYear": 1949,
+            "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+            "categories": [
+              "poet",
+              "politician",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-viii",
+            "name": "Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "boudica",
+            "name": "Boudica",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "queen",
+              "rebel_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-viii",
+            "name": "Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-priestley",
+            "name": "Joseph Priestley",
+            "birthYear": 1733,
+            "deathYear": 1804,
+            "description": "Joseph Priestley was an English chemist, Unitarian, natural philosopher, separatist theologian, grammarian, multi-subject educator and classical liberal political theorist.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birstall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+            "interestingFacts": []
+          },
+          {
+            "id": "sarojini-naidu",
+            "name": "Sarojini Naidu",
+            "birthYear": 1879,
+            "deathYear": 1949,
+            "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+            "categories": [
+              "poet",
+              "politician",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "joseph-priestley",
+          "sarojini-naidu",
+          "boudica",
+          "henry-viii"
+        ]
+      },
+      "correctAnswer": [
+        "boudica",
+        "henry-viii",
+        "joseph-priestley",
+        "sarojini-naidu"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "winnie-mandela",
+          "name": "Winnie_Mandela",
+          "birthYear": 1936,
+          "deathYear": 2018,
+          "description": "Nomzamo Winifred Zanyiwe Madikizela-Mandela, also known as Winnie Mandela, was a South African politician, anti-apartheid activist, and second wife of Nelson Mandela.",
+          "categories": [
+            "politician",
+            "anti_apartheid_activist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bizana",
+          "wikipedia": "https://en.wikipedia.org/wiki/Winnie_Madikizela-Mandela",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "pele",
+            "name": "Pelé",
+            "birthYear": 1940,
+            "deathYear": 2022,
+            "description": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Brazilian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Três Corações",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pelé",
+            "interestingFacts": []
+          },
+          {
+            "id": "harald-hardrada",
+            "name": "Harald Hardrada",
+            "birthYear": 1015,
+            "deathYear": 1066,
+            "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ringerike",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "pele",
+              "name": "Pelé",
+              "birthYear": 1940,
+              "deathYear": 2022,
+              "description": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Brazilian_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Três Corações",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pelé",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 78
+          },
+          {
+            "person": {
+              "id": "miles-davis",
+              "name": "Miles Davis",
+              "birthYear": 1926,
+              "deathYear": 1991,
+              "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+              "categories": [
+                "musician",
+                "trumpeter",
+                "jazz_pioneer",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 55
+          },
+          {
+            "person": {
+              "id": "harald-hardrada",
+              "name": "Harald Hardrada",
+              "birthYear": 1015,
+              "deathYear": 1066,
+              "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+              "categories": [
+                "king",
+                "monarch",
+                "Viking",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ringerike",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "winnie-mandela",
+          "pele",
+          "harald-hardrada",
+          "miles-davis"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "julius-malema",
+          "name": "Julius_Malema",
+          "birthYear": 1981,
+          "deathYear": null,
+          "description": "Julius Sello Malema is a South African politician. He is the founder and leader of the Economic Freedom Fighters (EFF), a communist and black nationalist political party since 2013.",
+          "categories": [
+            "politician",
+            "activist",
+            "South_African_politics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Seshego",
+          "wikipedia": "https://en.wikipedia.org/wiki/Julius_Malema",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bob-marley",
+            "name": "Bob Marley",
+            "birthYear": 1945,
+            "deathYear": 1981,
+            "description": "Robert Nesta Marley was a Jamaican reggae singer, songwriter, and guitarist. Considered one of the pioneers of the genre, he was renowned for his distinctive vocal and songwriting style.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "reggae",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nine Mile",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Marley",
+            "interestingFacts": []
+          },
+          {
+            "id": "neil-gaiman",
+            "name": "Neil Gaiman",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+            "categories": [
+              "writer",
+              "novelist",
+              "comic_book_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Portchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+            "interestingFacts": []
+          },
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "neil-gaiman",
+              "name": "Neil Gaiman",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+              "categories": [
+                "writer",
+                "novelist",
+                "comic_book_writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Portchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 45
+          },
+          {
+            "person": {
+              "id": "bob-marley",
+              "name": "Bob Marley",
+              "birthYear": 1945,
+              "deathYear": 1981,
+              "description": "Robert Nesta Marley was a Jamaican reggae singer, songwriter, and guitarist. Considered one of the pioneers of the genre, he was renowned for his distinctive vocal and songwriting style.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "reggae",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nine Mile",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bob_Marley",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "duchess-anastasia",
+              "name": "Duchess Anastasia",
+              "birthYear": 1901,
+              "deathYear": 1918,
+              "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+              "categories": [
+                "royal",
+                "Romanov",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Peterhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "julius-malema",
+          "bob-marley",
+          "neil-gaiman",
+          "duchess-anastasia"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          },
+          {
+            "id": "aurangzeb",
+            "name": "Aurangzeb",
+            "birthYear": 1618,
+            "deathYear": 1707,
+            "description": "Alamgir I, commonly known by the title Aurangzeb, was the sixth Mughal emperor, reigning from 1658 until his death in 1707.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dahod",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aurangzeb",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "aurangzeb",
+            "name": "Aurangzeb",
+            "birthYear": 1618,
+            "deathYear": 1707,
+            "description": "Alamgir I, commonly known by the title Aurangzeb, was the sixth Mughal emperor, reigning from 1658 until his death in 1707.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dahod",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aurangzeb",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          },
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "aurangzeb",
+          "jan-morris",
+          "h-g-wells",
+          "michael-jackson"
+        ]
+      },
+      "correctAnswer": [
+        "aurangzeb",
+        "h-g-wells",
+        "michael-jackson",
+        "jan-morris"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "puzzle_id": "2027-02-23",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "roald-amundsen",
+              "name": "Roald Amundsen",
+              "birthYear": 1872,
+              "deathYear": 1928,
+              "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+              "categories": [
+                "explorer",
+                "polar_explorer",
+                "navigator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Borge Municipality",
+              "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+              "interestingFacts": []
+            },
+            {
+              "id": "amartya-sen",
+              "name": "Amartya Sen",
+              "birthYear": 1933,
+              "deathYear": null,
+              "description": "Amartya Kumar Sen is an Indian economist and philosopher. Sen has taught and worked in England and the United States since 1972.",
+              "categories": [
+                "economist",
+                "philosopher",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Santiniketan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amartya_Sen",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "lord-byron",
+              "name": "Lord Byron",
+              "birthYear": 1788,
+              "deathYear": 1824,
+              "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+              "categories": [
+                "poet",
+                "writer",
+                "adventurer",
+                "politician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "City of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lord_Byron",
+              "interestingFacts": []
+            },
+            {
+              "id": "thomas-aquinas",
+              "name": "Thomas Aquinas",
+              "birthYear": 1225,
+              "deathYear": 1274,
+              "description": "Italian Dominican friar and philosopher whose Summa Theologica is a cornerstone of Catholic theology",
+              "categories": [
+                "Philosophers",
+                "Religious Leaders"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "expert",
+              "birthPlace": "Roccasecca, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+              "interestingFacts": [
+                "His classmates called him 'the dumb ox' because of his large build and quiet demeanor",
+                "He synthesized Aristotelian philosophy with Christian theology"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "siddhartha-gautama",
+              "name": "Siddhartha Gautama",
+              "birthYear": -500,
+              "deathYear": -500,
+              "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded",
+              "categories": [
+                "religious_figure",
+                "philosopher",
+                "spiritual_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": []
+            },
+            {
+              "id": "sitting-bull",
+              "name": "Sitting Bull",
+              "birthYear": 1831,
+              "deathYear": 1890,
+              "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+              "categories": [
+                "Political Leaders",
+                "Military Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Grand River, South Dakota, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+              "interestingFacts": [
+                "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+                "He briefly performed in Buffalo Bill's Wild West show"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "w-e-b-du-bois",
+              "name": "W. E. B. Du Bois",
+              "birthYear": 1868,
+              "deathYear": 1963,
+              "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+              "categories": [
+                "sociologist",
+                "writer",
+                "civil_rights_activist",
+                "historian",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Great Barrington",
+              "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+              "interestingFacts": []
+            },
+            {
+              "id": "michael-jackson",
+              "name": "Michael Jackson",
+              "birthYear": 1958,
+              "deathYear": 2009,
+              "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+              "categories": [
+                "musician",
+                "singer",
+                "dancer",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gary",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "roald-amundsen",
+          "amartya-sen",
+          "lord-byron",
+          "thomas-aquinas",
+          "siddhartha-gautama",
+          "sitting-bull",
+          "w-e-b-du-bois",
+          "michael-jackson"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-koch",
+            "name": "Robert Koch",
+            "birthYear": 1843,
+            "deathYear": 1910,
+            "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+            "categories": [
+              "scientist",
+              "physician",
+              "microbiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clausthal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-william-iii",
+            "name": "King William III",
+            "birthYear": 1650,
+            "deathYear": 1702,
+            "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Binnenhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "king-william-iii",
+          "name": "King William III",
+          "birthYear": 1650,
+          "deathYear": 1702,
+          "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+          "categories": [
+            "monarch",
+            "king",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Binnenhof",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "robert-koch",
+            "name": "Robert Koch",
+            "birthYear": 1843,
+            "deathYear": 1910,
+            "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+            "categories": [
+              "scientist",
+              "physician",
+              "microbiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clausthal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+            "interestingFacts": []
+          },
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1866,
+        "usedPeopleIds": [
+          "robert-koch",
+          "king-william-iii",
+          "percy-fawcett",
+          "edwin-hubble"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "omar-khayyam",
+            "name": "Omar Khayyam",
+            "birthYear": 1048,
+            "deathYear": 1131,
+            "description": "Persian mathematician, astronomer, and poet, author of the Rubáiyát",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Nishapur, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+            "interestingFacts": [
+              "He reformed the Persian calendar to be more accurate than the Gregorian calendar",
+              "He solved cubic equations geometrically centuries before European mathematicians"
+            ]
+          },
+          {
+            "id": "kapil-dev",
+            "name": "Kapil Dev",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Kapildev Ramlal Nikhanj is an Indian former cricket team captain. Regarded as one of the greatest all-rounders in the history of cricket, he was a fast-medium bowler and a hard-hitting middle-order",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chandigarh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kapil_Dev",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-theroux",
+            "name": "Paul Theroux",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Paul Edward Theroux is an American novelist and travel writer who has written numerous books, including the travelogue The Great Railway Bazaar (1975).",
+            "categories": [
+              "writer",
+              "traveler",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Theroux",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-theroux",
+            "name": "Paul Theroux",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Paul Edward Theroux is an American novelist and travel writer who has written numerous books, including the travelogue The Great Railway Bazaar (1975).",
+            "categories": [
+              "writer",
+              "traveler",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Theroux",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 16,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 16
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 18
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 34
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 877
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 893
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 911
+          }
+        ],
+        "usedPeopleIds": [
+          "omar-khayyam",
+          "kapil-dev",
+          "patrice-lumumba",
+          "paul-theroux"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "stephen-colbert",
+          "name": "Stephen Colbert",
+          "birthYear": 1964,
+          "deathYear": null,
+          "description": "Stephen Tyrone Colbert is an American comedian, writer, producer, political commentator, actor, and television host.",
+          "categories": [
+            "comedian",
+            "television_host",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Washington, D.C.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Colbert",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "christopher-nolan",
+            "name": "Christopher Nolan",
+            "birthYear": 1970,
+            "deathYear": null,
+            "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-david-thoreau",
+            "name": "Henry David Thoreau",
+            "birthYear": 1817,
+            "deathYear": 1862,
+            "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+            "categories": [
+              "writer",
+              "philosopher",
+              "naturalist",
+              "transcendentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Concord",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "christopher-nolan",
+              "name": "Christopher Nolan",
+              "birthYear": 1970,
+              "deathYear": null,
+              "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+              "categories": [
+                "film_director",
+                "screenwriter",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "patrick-leigh-fermor",
+              "name": "Patrick Leigh Fermor",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+              "categories": [
+                "writer",
+                "traveler",
+                "soldier",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 49
+          },
+          {
+            "person": {
+              "id": "henry-david-thoreau",
+              "name": "Henry David Thoreau",
+              "birthYear": 1817,
+              "deathYear": 1862,
+              "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+              "categories": [
+                "writer",
+                "philosopher",
+                "naturalist",
+                "transcendentalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Concord",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 147
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "christopher-nolan",
+          "name": "Christopher Nolan",
+          "birthYear": 1970,
+          "deathYear": null,
+          "description": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century.",
+          "categories": [
+            "film_director",
+            "screenwriter",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "stephen-colbert",
+          "christopher-nolan",
+          "henry-david-thoreau",
+          "patrick-leigh-fermor"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "isaac-newton",
+            "name": "Isaac Newton",
+            "birthYear": 1643,
+            "deathYear": 1727,
+            "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Woolsthorpe, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+            "interestingFacts": [
+              "He was born the same year Galileo died",
+              "He spent more time on alchemy and biblical chronology than on physics"
+            ]
+          },
+          {
+            "id": "simone-de-beauvoir",
+            "name": "Simone de Beauvoir",
+            "birthYear": 1908,
+            "deathYear": 1986,
+            "description": "French existentialist philosopher and feminist whose work The Second Sex became a foundational text of feminism",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Paris, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+            "interestingFacts": [
+              "She and Jean-Paul Sartre maintained a lifelong intellectual partnership but never married",
+              "The Second Sex was placed on the Vatican's list of prohibited books"
+            ]
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "jimmy-carter",
+            "name": "Jimmy Carter",
+            "birthYear": 1924,
+            "deathYear": 2024,
+            "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+            "categories": [
+              "president",
+              "politician",
+              "humanitarian",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lillian G. Carter Nursing Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "isaac-newton",
+            "name": "Isaac Newton",
+            "birthYear": 1643,
+            "deathYear": 1727,
+            "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Woolsthorpe, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+            "interestingFacts": [
+              "He was born the same year Galileo died",
+              "He spent more time on alchemy and biblical chronology than on physics"
+            ]
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          },
+          {
+            "id": "simone-de-beauvoir",
+            "name": "Simone de Beauvoir",
+            "birthYear": 1908,
+            "deathYear": 1986,
+            "description": "French existentialist philosopher and feminist whose work The Second Sex became a foundational text of feminism",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Paris, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+            "interestingFacts": [
+              "She and Jean-Paul Sartre maintained a lifelong intellectual partnership but never married",
+              "The Second Sex was placed on the Vatican's list of prohibited books"
+            ]
+          },
+          {
+            "id": "jimmy-carter",
+            "name": "Jimmy Carter",
+            "birthYear": 1924,
+            "deathYear": 2024,
+            "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+            "categories": [
+              "president",
+              "politician",
+              "humanitarian",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lillian G. Carter Nursing Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "isaac-newton",
+          "jimmy-carter",
+          "blaise-cendrars",
+          "simone-de-beauvoir"
+        ]
+      },
+      "correctAnswer": [
+        "isaac-newton",
+        "blaise-cendrars",
+        "simone-de-beauvoir",
+        "jimmy-carter"
+      ]
+    }
+  ]
+}

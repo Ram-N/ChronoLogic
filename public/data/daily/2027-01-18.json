@@ -1,0 +1,691 @@
+{
+  "puzzle_id": "2027-01-18",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "viswanathan-anand",
+            "name": "Viswanathan Anand",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+            "categories": [
+              "chess_player",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+            "interestingFacts": []
+          },
+          {
+            "id": "simón-bolívar",
+            "name": "Simón Bolívar",
+            "birthYear": 1783,
+            "deathYear": 1830,
+            "description": "Venezuelan military and political leader who led the independence of six South American countries from Spain",
+            "categories": [
+              "Military Leaders",
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Caracas, Venezuela",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+            "interestingFacts": [
+              "He is called 'El Libertador' and has countries (Bolivia), cities, and currencies named after him",
+              "He dreamed of a united South American republic but died disillusioned at age 47"
+            ]
+          },
+          {
+            "id": "james-watt",
+            "name": "James Watt",
+            "birthYear": 1736,
+            "deathYear": 1819,
+            "description": "James Watt was a Scottish inventor, engineer and chemist who improved on Thomas Newcomen's 1712 Newcomen steam engine with his Watt steam engine in 1776, which was fundamental to the changes brought",
+            "categories": [
+              "inventor",
+              "mechanical_engineer",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Greenock",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Watt",
+            "interestingFacts": []
+          },
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "james-watt",
+            "name": "James Watt",
+            "birthYear": 1736,
+            "deathYear": 1819,
+            "description": "James Watt was a Scottish inventor, engineer and chemist who improved on Thomas Newcomen's 1712 Newcomen steam engine with his Watt steam engine in 1776, which was fundamental to the changes brought",
+            "categories": [
+              "inventor",
+              "mechanical_engineer",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Greenock",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Watt",
+            "interestingFacts": []
+          },
+          {
+            "id": "simón-bolívar",
+            "name": "Simón Bolívar",
+            "birthYear": 1783,
+            "deathYear": 1830,
+            "description": "Venezuelan military and political leader who led the independence of six South American countries from Spain",
+            "categories": [
+              "Military Leaders",
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Caracas, Venezuela",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+            "interestingFacts": [
+              "He is called 'El Libertador' and has countries (Bolivia), cities, and currencies named after him",
+              "He dreamed of a united South American republic but died disillusioned at age 47"
+            ]
+          },
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          },
+          {
+            "id": "viswanathan-anand",
+            "name": "Viswanathan Anand",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+            "categories": [
+              "chess_player",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "james-watt",
+          "viswanathan-anand",
+          "malcolm-x",
+          "simón-bolívar"
+        ]
+      },
+      "correctAnswer": [
+        "james-watt",
+        "simón-bolívar",
+        "malcolm-x",
+        "viswanathan-anand"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-viii",
+            "name": "Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "franklin-d-roosevelt",
+            "name": "Franklin D. Roosevelt",
+            "birthYear": 1882,
+            "deathYear": 1945,
+            "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyde Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "henry-viii",
+          "name": "Henry VIII",
+          "birthYear": 1491,
+          "deathYear": 1547,
+          "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+          "categories": [
+            "monarch",
+            "king"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          },
+          {
+            "id": "franklin-d-roosevelt",
+            "name": "Franklin D. Roosevelt",
+            "birthYear": 1882,
+            "deathYear": 1945,
+            "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyde Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1882,
+        "usedPeopleIds": [
+          "muhammad-ali-jinnah",
+          "henry-viii",
+          "franklin-d-roosevelt",
+          "georgia-o-keeffe"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dhirubhai-ambani",
+          "name": "Dhirubhai Ambani",
+          "birthYear": 1932,
+          "deathYear": 2002,
+          "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+          "categories": [
+            "businessperson",
+            "industrialist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Junagadh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          },
+          {
+            "id": "kofi-annan",
+            "name": "Kofi_Annan",
+            "birthYear": 1938,
+            "deathYear": 2018,
+            "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+            "categories": [
+              "diplomat",
+              "UN_secretary_general",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kumasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+            "interestingFacts": []
+          },
+          {
+            "id": "alfred-nobel",
+            "name": "Alfred Nobel",
+            "birthYear": 1833,
+            "deathYear": 1896,
+            "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+            "categories": [
+              "inventor",
+              "chemist",
+              "businessman",
+              "Nobel_Prize"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jakob and Johannes parish",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ryszard-kapuscinski",
+              "name": "Ryszard Kapuscinski",
+              "birthYear": 1932,
+              "deathYear": 2007,
+              "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+              "categories": [
+                "journalist",
+                "writer",
+                "traveler",
+                "reporter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pinsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 70
+          },
+          {
+            "person": {
+              "id": "kofi-annan",
+              "name": "Kofi_Annan",
+              "birthYear": 1938,
+              "deathYear": 2018,
+              "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+              "categories": [
+                "diplomat",
+                "UN_secretary_general",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kumasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 64
+          },
+          {
+            "person": {
+              "id": "alfred-nobel",
+              "name": "Alfred Nobel",
+              "birthYear": 1833,
+              "deathYear": 1896,
+              "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+              "categories": [
+                "inventor",
+                "chemist",
+                "businessman",
+                "Nobel_Prize"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jakob and Johannes parish",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dhirubhai-ambani",
+          "ryszard-kapuscinski",
+          "kofi-annan",
+          "alfred-nobel"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "emperor-meiji",
+          "name": "Emperor Meiji",
+          "birthYear": 1852,
+          "deathYear": 1912,
+          "description": "Emperor Meiji was Emperor of Japan from 30 January 1867 until his death in 1912. The Meiji Restoration proclaimed the Empire of Japan in 1868, beginning the Meiji era.",
+          "categories": [
+            "emperor",
+            "statesman",
+            "reformer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Site of the Nakayama Residence",
+          "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "mencius",
+            "name": "Mencius",
+            "birthYear": -371,
+            "deathYear": -288,
+            "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+            "categories": [
+              "philosopher",
+              "thinker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zhu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmeline-pankhurst",
+            "name": "Emmeline Pankhurst",
+            "birthYear": 1858,
+            "deathYear": 1928,
+            "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+            "categories": [
+              "activist",
+              "suffragette"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+            "interestingFacts": []
+          },
+          {
+            "id": "mohamed-salah",
+            "name": "Mohamed_Salah",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+            "categories": [
+              "footballer",
+              "athlete",
+              "Egypt"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagrig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "emmeline-pankhurst",
+              "name": "Emmeline Pankhurst",
+              "birthYear": 1858,
+              "deathYear": 1928,
+              "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+              "categories": [
+                "activist",
+                "suffragette"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "mohamed-salah",
+              "name": "Mohamed_Salah",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Egypt"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nagrig",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 140
+          },
+          {
+            "person": {
+              "id": "mencius",
+              "name": "Mencius",
+              "birthYear": -371,
+              "deathYear": -288,
+              "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+              "categories": [
+                "philosopher",
+                "thinker",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zhu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 2223
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "emmeline-pankhurst",
+          "name": "Emmeline Pankhurst",
+          "birthYear": 1858,
+          "deathYear": 1928,
+          "description": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918, partially due to her",
+          "categories": [
+            "activist",
+            "suffragette"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Manchester",
+          "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "emperor-meiji",
+          "mencius",
+          "emmeline-pankhurst",
+          "mohamed-salah"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "deng-xiaoping",
+          "name": "Deng Xiaoping",
+          "birthYear": 1904,
+          "deathYear": 1997,
+          "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+          "categories": [
+            "politician",
+            "statesman",
+            "reformer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Guang'an",
+          "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "watergate-scandal",
+          "name": "Watergate Scandal",
+          "startYear": 1972,
+          "endYear": 1974,
+          "description": "Political scandal that led to the resignation of US President Richard Nixon",
+          "categories": [
+            "political"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 68,
+        "ageOptions": [
+          83,
+          68,
+          102,
+          34
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "deng-xiaoping"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

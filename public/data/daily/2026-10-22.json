@@ -1,0 +1,681 @@
+{
+  "puzzle_id": "2026-10-22",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          },
+          {
+            "id": "marco-polo",
+            "name": "Marco Polo",
+            "birthYear": 1254,
+            "deathYear": 1324,
+            "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "easy",
+            "birthPlace": "Venice, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+            "interestingFacts": [
+              "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+              "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+            ]
+          },
+          {
+            "id": "tennessee-williams",
+            "name": "Tennessee Williams",
+            "birthYear": 1911,
+            "deathYear": 1983,
+            "description": "Thomas Lanier Williams III, known by his pen name Tennessee Williams, was an American playwright and screenwriter.",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "jacob-zuma",
+            "name": "Jacob_Zuma",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+            "categories": [
+              "politician",
+              "statesman",
+              "South_African_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkandla",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "marco-polo",
+          "name": "Marco Polo",
+          "birthYear": 1254,
+          "deathYear": 1324,
+          "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "easy",
+          "birthPlace": "Venice, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+          "interestingFacts": [
+            "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+            "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "tennessee-williams",
+            "name": "Tennessee Williams",
+            "birthYear": 1911,
+            "deathYear": 1983,
+            "description": "Thomas Lanier Williams III, known by his pen name Tennessee Williams, was an American playwright and screenwriter.",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          },
+          {
+            "id": "jacob-zuma",
+            "name": "Jacob_Zuma",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+            "categories": [
+              "politician",
+              "statesman",
+              "South_African_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkandla",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1926,
+        "usedPeopleIds": [
+          "robert-mugabe",
+          "marco-polo",
+          "tennessee-williams",
+          "jacob-zuma"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dian-fossey",
+            "name": "Dian Fossey",
+            "birthYear": 1932,
+            "deathYear": 1985,
+            "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+            "categories": [
+              "primatologist",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+            "interestingFacts": []
+          },
+          {
+            "id": "ayi-kwei-armah",
+            "name": "Ayi_Kwei_Armah",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sekondi-Takoradi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+            "interestingFacts": []
+          },
+          {
+            "id": "subhas-chandra-bose",
+            "name": "Subhas Chandra Bose",
+            "birthYear": 1897,
+            "deathYear": 1945,
+            "description": "Subhas Chandra Bose was an Indian anti-colonial nationalist whose defiance of British authority in India made him a hero among many Indians, but his wartime alliances with Nazi Germany and the Empire",
+            "categories": [
+              "military",
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuttack",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "vinoba-bhave",
+            "name": "Vinoba Bhave",
+            "birthYear": 1895,
+            "deathYear": 1982,
+            "description": "Vinayak Narahar Bhave, also known as Vinoba Bhave, was an Indian philosopher and an advocate of nonviolence and human rights.",
+            "categories": [
+              "social_reformer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Raigad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "vinoba-bhave",
+            "name": "Vinoba Bhave",
+            "birthYear": 1895,
+            "deathYear": 1982,
+            "description": "Vinayak Narahar Bhave, also known as Vinoba Bhave, was an Indian philosopher and an advocate of nonviolence and human rights.",
+            "categories": [
+              "social_reformer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Raigad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+            "interestingFacts": []
+          },
+          {
+            "id": "subhas-chandra-bose",
+            "name": "Subhas Chandra Bose",
+            "birthYear": 1897,
+            "deathYear": 1945,
+            "description": "Subhas Chandra Bose was an Indian anti-colonial nationalist whose defiance of British authority in India made him a hero among many Indians, but his wartime alliances with Nazi Germany and the Empire",
+            "categories": [
+              "military",
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuttack",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "dian-fossey",
+            "name": "Dian Fossey",
+            "birthYear": 1932,
+            "deathYear": 1985,
+            "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+            "categories": [
+              "primatologist",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+            "interestingFacts": []
+          },
+          {
+            "id": "ayi-kwei-armah",
+            "name": "Ayi_Kwei_Armah",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sekondi-Takoradi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ayi-kwei-armah",
+          "dian-fossey",
+          "vinoba-bhave",
+          "subhas-chandra-bose"
+        ]
+      },
+      "correctAnswer": [
+        "vinoba-bhave",
+        "subhas-chandra-bose",
+        "dian-fossey",
+        "ayi-kwei-armah"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "henry-morton-stanley",
+          "name": "Henry Morton Stanley",
+          "birthYear": 1841,
+          "deathYear": 1904,
+          "description": "Sir Henry Morton Stanley was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and",
+          "categories": [
+            "explorer",
+            "journalist",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Denbigh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "james-watson",
+            "name": "James Watson",
+            "birthYear": 1928,
+            "deathYear": 2025,
+            "description": "James Dewey Watson was an American molecular biologist, geneticist, and zoologist. In 1953, he and Francis Crick co-authored an academic paper in Nature proposing the double helix structure of the",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Watson",
+            "interestingFacts": []
+          },
+          {
+            "id": "bram-stoker",
+            "name": "Bram Stoker",
+            "birthYear": 1847,
+            "deathYear": 1912,
+            "description": "Abraham Stoker was an Irish writer, barrister, literary critic, and theatre manager. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count",
+            "categories": [
+              "writer",
+              "novelist",
+              "gothic_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Clontarf",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bram_Stoker",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther-king-jr",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "minister",
+              "orator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bram-stoker",
+              "name": "Bram Stoker",
+              "birthYear": 1847,
+              "deathYear": 1912,
+              "description": "Abraham Stoker was an Irish writer, barrister, literary critic, and theatre manager. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count",
+              "categories": [
+                "writer",
+                "novelist",
+                "gothic_fiction"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Clontarf",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bram_Stoker",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "james-watson",
+              "name": "James Watson",
+              "birthYear": 1928,
+              "deathYear": 2025,
+              "description": "James Dewey Watson was an American molecular biologist, geneticist, and zoologist. In 1953, he and Francis Crick co-authored an academic paper in Nature proposing the double helix structure of the",
+              "categories": [
+                "molecular_biologist",
+                "DNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chicago",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Watson",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 87
+          },
+          {
+            "person": {
+              "id": "martin-luther-king-jr",
+              "name": "Martin Luther King Jr.",
+              "birthYear": 1929,
+              "deathYear": 1968,
+              "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+              "categories": [
+                "civil_rights_leader",
+                "activist",
+                "minister",
+                "orator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 88
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "bram-stoker",
+          "name": "Bram Stoker",
+          "birthYear": 1847,
+          "deathYear": 1912,
+          "description": "Abraham Stoker was an Irish writer, barrister, literary critic, and theatre manager. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count",
+          "categories": [
+            "writer",
+            "novelist",
+            "gothic_fiction"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Clontarf",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bram_Stoker",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "henry-morton-stanley",
+          "james-watson",
+          "bram-stoker",
+          "martin-luther-king-jr"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "elizabeth-taylor",
+          "name": "Elizabeth Taylor",
+          "birthYear": 1932,
+          "deathYear": 2011,
+          "description": "Dame Elizabeth Rosemond Taylor was a British and American actress. She began her career as a child actress in the early 1940s and was one of the most popular stars of classical Hollywood cinema in",
+          "categories": [
+            "actor",
+            "humanitarian"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hampstead Garden Suburb",
+          "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Taylor",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "meryl-streep",
+            "name": "Meryl Streep",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+            "categories": [
+              "actress"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Summit",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+            "interestingFacts": []
+          },
+          {
+            "id": "kofi-annan",
+            "name": "Kofi_Annan",
+            "birthYear": 1938,
+            "deathYear": 2018,
+            "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+            "categories": [
+              "diplomat",
+              "UN_secretary_general",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kumasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+            "interestingFacts": []
+          },
+          {
+            "id": "dev-anand",
+            "name": "Dev Anand",
+            "birthYear": 1923,
+            "deathYear": 2011,
+            "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shakargarh Tehsil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dev-anand",
+              "name": "Dev Anand",
+              "birthYear": 1923,
+              "deathYear": 2011,
+              "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+              "categories": [
+                "actor",
+                "film",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Shakargarh Tehsil",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 79
+          },
+          {
+            "person": {
+              "id": "kofi-annan",
+              "name": "Kofi_Annan",
+              "birthYear": 1938,
+              "deathYear": 2018,
+              "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+              "categories": [
+                "diplomat",
+                "UN_secretary_general",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kumasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 73
+          },
+          {
+            "person": {
+              "id": "meryl-streep",
+              "name": "Meryl Streep",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": "Mary Louise \"Meryl\" Streep is an American actress. Widely regarded by peers and critics as the greatest actress of her generation, and by many as the greatest of all time, she is recognized as one of",
+              "categories": [
+                "actress"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Summit",
+              "wikipedia": "https://en.wikipedia.org/wiki/Meryl_Streep",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 62
+          }
+        ],
+        "usedPeopleIds": [
+          "elizabeth-taylor",
+          "meryl-streep",
+          "kofi-annan",
+          "dev-anand"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "angelique-kidjo",
+          "name": "Angélique_Kidjo",
+          "birthYear": 1960,
+          "deathYear": null,
+          "description": "Angélique Kpasseloko Hinto Hounsinou Kandjo Manta Zogbin Kidjo is a French-Beninese musician, actress, and activist. Kidjo has won five Grammy Awards and a Polar Music Prize.",
+          "categories": [
+            "singer",
+            "musician",
+            "activist",
+            "Grammy_winner"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Ouidah",
+          "wikipedia": "https://en.wikipedia.org/wiki/Angélique_Kidjo",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "rwandan-genocide",
+          "name": "Rwandan Genocide",
+          "startYear": 1994,
+          "endYear": 1994,
+          "description": "Mass slaughter of Tutsi people in Rwanda by Hutu extremists",
+          "categories": [
+            "political"
+          ],
+          "region": "Africa"
+        },
+        "correctAge": 34,
+        "ageOptions": [
+          49,
+          51,
+          34,
+          17
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "angelique-kidjo"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

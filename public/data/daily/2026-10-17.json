@@ -1,0 +1,753 @@
+{
+  "puzzle_id": "2026-10-17",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "friedrich-nietzsche",
+              "name": "Friedrich Nietzsche",
+              "birthYear": 1844,
+              "deathYear": 1900,
+              "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+              "categories": [
+                "philosopher",
+                "writer",
+                "cultural_critic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Röcken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+              "interestingFacts": []
+            },
+            {
+              "id": "max-planck",
+              "name": "Max Planck",
+              "birthYear": 1858,
+              "deathYear": 1947,
+              "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_physics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kiel",
+              "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "pythagoras",
+              "name": "Pythagoras",
+              "birthYear": -570,
+              "deathYear": -495,
+              "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+              "categories": [
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Samos, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+              "interestingFacts": [
+                "His followers believed that mathematics was the basis of all reality",
+                "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+              ]
+            },
+            {
+              "id": "paul-dirac",
+              "name": "Paul Dirac",
+              "birthYear": 1902,
+              "deathYear": 1984,
+              "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_mechanics"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Bristol",
+              "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "leo-tolstoy",
+              "name": "Leo Tolstoy",
+              "birthYear": 1828,
+              "deathYear": 1910,
+              "description": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Yasnaya Polyana",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+              "interestingFacts": []
+            },
+            {
+              "id": "hannibal",
+              "name": "Hannibal",
+              "birthYear": -246,
+              "deathYear": -182,
+              "description": "Hannibal was a Carthaginian general and statesman who commanded the forces of Carthage in their battle against the Roman Republic during the Second Punic War.",
+              "categories": [
+                "military_leader",
+                "Carthage",
+                "ancient_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Carthage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sophocles",
+              "name": "Sophocles",
+              "birthYear": -495,
+              "deathYear": -405,
+              "description": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+              "categories": [
+                "playwright",
+                "poet",
+                "ancient_Greece"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Colonus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sophocles",
+              "interestingFacts": []
+            },
+            {
+              "id": "tokugawa-ieyasu",
+              "name": "Tokugawa Ieyasu",
+              "birthYear": 1543,
+              "deathYear": 1616,
+              "description": "Founder and first shogun of the Tokugawa shogunate, which ruled Japan for over 250 years",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Japan",
+              "difficulty": "medium",
+              "birthPlace": "Okazaki, Japan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+              "interestingFacts": [
+                "He waited patiently for decades while rivals fought, then seized power when the time was right",
+                "He died in the same year as Shakespeare and Cervantes"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          },
+          {
+            "id": "max-planck",
+            "name": "Max Planck",
+            "birthYear": 1858,
+            "deathYear": 1947,
+            "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kiel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "friedrich-nietzsche",
+          "max-planck",
+          "pythagoras",
+          "paul-dirac",
+          "leo-tolstoy",
+          "hannibal",
+          "sophocles",
+          "tokugawa-ieyasu"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "emperor-akihito",
+            "name": "Emperor Akihito",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo Imperial Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-nixon",
+            "name": "Richard Nixon",
+            "birthYear": 1913,
+            "deathYear": 1994,
+            "description": "Richard Milhous Nixon was the 37th president of the United States, serving from 1969 until his resignation in 1974.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yorba Linda",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Nixon",
+            "interestingFacts": []
+          },
+          {
+            "id": "boudica",
+            "name": "Boudica",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "queen",
+              "rebel_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "boudica",
+          "name": "Boudica",
+          "birthYear": 30,
+          "deathYear": 61,
+          "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+          "categories": [
+            "queen",
+            "rebel_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Roman Britain",
+          "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-nixon",
+            "name": "Richard Nixon",
+            "birthYear": 1913,
+            "deathYear": 1994,
+            "description": "Richard Milhous Nixon was the 37th president of the United States, serving from 1969 until his resignation in 1974.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yorba Linda",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Nixon",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-akihito",
+            "name": "Emperor Akihito",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo Imperial Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1916,
+        "usedPeopleIds": [
+          "emperor-akihito",
+          "louis-armstrong",
+          "richard-nixon",
+          "boudica"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "aung-san-suu-kyi",
+            "name": "Aung San Suu Kyi",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Aung San Suu Kyi is a Burmese politician, diplomat and author who served as State Counsellor of Myanmar and Union Minister of Foreign Affairs from 2016 to 2021.",
+            "categories": [
+              "politician",
+              "activist",
+              "democracy_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yangon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-cameron",
+            "name": "David Cameron",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "David William Donald Cameron, Baron Cameron of Chipping Norton, is a British politician who served as Prime Minister of the United Kingdom from 2010 to 2016.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marylebone",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Cameron",
+            "interestingFacts": []
+          },
+          {
+            "id": "antonie-van-leeuwenhoek",
+            "name": "Antonie van Leeuwenhoek",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+            "categories": [
+              "microscopist",
+              "biologist",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delft",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+            "interestingFacts": []
+          },
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "david-cameron",
+            "name": "David Cameron",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "David William Donald Cameron, Baron Cameron of Chipping Norton, is a British politician who served as Prime Minister of the United Kingdom from 2010 to 2016.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marylebone",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Cameron",
+            "interestingFacts": []
+          },
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 9,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 9
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 12
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 21
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 313
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 325
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 334
+          }
+        ],
+        "usedPeopleIds": [
+          "aung-san-suu-kyi",
+          "david-cameron",
+          "antonie-van-leeuwenhoek",
+          "achille-mbembe"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "aruna-asaf-ali",
+          "name": "Aruna Asaf Ali",
+          "birthYear": 1909,
+          "deathYear": 1996,
+          "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+          "categories": [
+            "independence_leader",
+            "politician"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Kalka",
+          "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-frederik-x",
+            "name": "King Frederik X",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+            "categories": [
+              "king",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rigshospitalet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederik_X",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "herman-melville",
+            "name": "Herman Melville",
+            "birthYear": 1819,
+            "deathYear": 1891,
+            "description": "Herman Melville was an American writer of the American Renaissance period. Among his best-known works are Moby-Dick (1851), Typee (1846), a romanticized account of his experiences in Polynesia, and",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herman_Melville",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "pablo-neruda",
+              "name": "Pablo Neruda",
+              "birthYear": 1904,
+              "deathYear": 1973,
+              "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+              "categories": [
+                "poet",
+                "diplomat",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Parral",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "king-frederik-x",
+              "name": "King Frederik X",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+              "categories": [
+                "king",
+                "monarch",
+                "Denmark"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rigshospitalet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederik_X",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 59
+          },
+          {
+            "person": {
+              "id": "herman-melville",
+              "name": "Herman Melville",
+              "birthYear": 1819,
+              "deathYear": 1891,
+              "description": "Herman Melville was an American writer of the American Renaissance period. Among his best-known works are Moby-Dick (1851), Typee (1846), a romanticized account of his experiences in Polynesia, and",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herman_Melville",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 90
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "pablo-neruda",
+          "name": "Pablo Neruda",
+          "birthYear": 1904,
+          "deathYear": 1973,
+          "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+          "categories": [
+            "poet",
+            "diplomat",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Parral",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "aruna-asaf-ali",
+          "king-frederik-x",
+          "pablo-neruda",
+          "herman-melville"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "roger-federer",
+          "name": "Roger Federer",
+          "birthYear": 1981,
+          "deathYear": null,
+          "description": "Roger Federer is a Swiss former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 310 weeks, including a record 237",
+          "categories": [
+            "athlete",
+            "tennis",
+            "Swiss_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Basel",
+          "wikipedia": "https://en.wikipedia.org/wiki/Roger_Federer",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "september-11-attacks",
+          "name": "September 11 Attacks",
+          "startYear": 2001,
+          "endYear": 2001,
+          "description": "Terrorist attacks on the United States that killed nearly 3,000 people",
+          "categories": [
+            "political"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 20,
+        "ageOptions": [
+          20,
+          30,
+          10,
+          35
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "roger-federer"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "puzzle_id": "2027-04-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "hernán-cortés",
+            "name": "Hernán Cortés",
+            "birthYear": 1485,
+            "deathYear": 1547,
+            "description": "Spanish conquistador who led the expedition that caused the fall of the Aztec Empire",
+            "categories": [
+              "Explorers",
+              "Military Leaders"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "medium",
+            "birthPlace": "Medellín, Spain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+            "interestingFacts": [
+              "He conquered the Aztec Empire with fewer than 600 soldiers, aided by indigenous allies and disease",
+              "He scuttled his own ships to prevent his men from retreating"
+            ]
+          },
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "tycho-brahe",
+            "name": "Tycho Brahe",
+            "birthYear": 1546,
+            "deathYear": 1601,
+            "description": "Tycho Brahe, generally called Tycho for short, was a Danish astronomer known for his comprehensive and unprecedentedly accurate astronomical observations which helped to turn astronomy into the first",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Knutstorp Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "hernán-cortés",
+            "name": "Hernán Cortés",
+            "birthYear": 1485,
+            "deathYear": 1547,
+            "description": "Spanish conquistador who led the expedition that caused the fall of the Aztec Empire",
+            "categories": [
+              "Explorers",
+              "Military Leaders"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "medium",
+            "birthPlace": "Medellín, Spain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+            "interestingFacts": [
+              "He conquered the Aztec Empire with fewer than 600 soldiers, aided by indigenous allies and disease",
+              "He scuttled his own ships to prevent his men from retreating"
+            ]
+          },
+          {
+            "id": "tycho-brahe",
+            "name": "Tycho Brahe",
+            "birthYear": 1546,
+            "deathYear": 1601,
+            "description": "Tycho Brahe, generally called Tycho for short, was a Danish astronomer known for his comprehensive and unprecedentedly accurate astronomical observations which helped to turn astronomy into the first",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Knutstorp Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+            "interestingFacts": []
+          },
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tycho-brahe",
+          "hernán-cortés",
+          "catherine-the-great",
+          "claude-debussy"
+        ]
+      },
+      "correctAnswer": [
+        "hernán-cortés",
+        "tycho-brahe",
+        "catherine-the-great",
+        "claude-debussy"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "richard-the-lionheart",
+            "name": "Richard the Lionheart",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-ix",
+            "name": "King Rama IX",
+            "birthYear": 1927,
+            "deathYear": 2016,
+            "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+            "categories": [
+              "king",
+              "monarch",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Auburn Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "richard-the-lionheart",
+          "name": "Richard the Lionheart",
+          "birthYear": 1157,
+          "deathYear": 1199,
+          "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+          "categories": [
+            "monarch",
+            "king",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Beaumont Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-ix",
+            "name": "King Rama IX",
+            "birthYear": 1927,
+            "deathYear": 2016,
+            "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+            "categories": [
+              "king",
+              "monarch",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Auburn Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1915,
+        "usedPeopleIds": [
+          "richard-the-lionheart",
+          "meghnad-saha",
+          "king-rama-ix",
+          "abdus-salam"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "david-hockney",
+            "name": "David Hockney",
+            "birthYear": 1937,
+            "deathYear": 2026,
+            "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+            "categories": [
+              "painter",
+              "photographer",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Q22905",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-vi",
+            "name": "King Edward VI",
+            "birthYear": 1537,
+            "deathYear": 1553,
+            "description": "Edward VI was King of England and Ireland from 28 January 1547 until his death in 1553. He was crowned on 20 February 1547 at the age of nine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hampton Court Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VI_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "david-hockney",
+            "name": "David Hockney",
+            "birthYear": 1937,
+            "deathYear": 2026,
+            "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+            "categories": [
+              "painter",
+              "photographer",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Q22905",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+            "interestingFacts": []
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 20,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 20
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 59
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 79
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 341
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 400
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 420
+          }
+        ],
+        "usedPeopleIds": [
+          "david-hockney",
+          "joseph-stalin",
+          "masayoshi-son",
+          "king-edward-vi"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alastair-humphreys",
+          "name": "Alastair Humphreys",
+          "birthYear": 1976,
+          "deathYear": null,
+          "description": "Alastair Humphreys is an English adventurer and author. Over a four-year period he bicycled 46,000 miles (74,000 km) around the world. He was a National Geographic Adventurer of the Year in 2012.",
+          "categories": [
+            "adventurer",
+            "explorer",
+            "writer",
+            "cyclist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Humphreys",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "ernest-hemingway",
+            "name": "Ernest Hemingway",
+            "birthYear": 1899,
+            "deathYear": 1961,
+            "description": "Ernest Miller Hemingway was an American novelist, short-story writer, and journalist. Known for an economical, understated style that influenced later 20th-century writers, he has been romanticized",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist",
+              "war_correspondent"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oak Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+            "interestingFacts": []
+          },
+          {
+            "id": "arundhati-roy",
+            "name": "Arundhati Roy",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Suzanna Arundhati Roy is an Indian author best known for her novel The God of Small Things (1997), which won the Booker Prize for Fiction in 1997 and became the biggest-selling book by a",
+            "categories": [
+              "writer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shillong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+            "interestingFacts": []
+          },
+          {
+            "id": "harry-s-truman",
+            "name": "Harry S. Truman",
+            "birthYear": 1884,
+            "deathYear": 1972,
+            "description": "Harry S. Truman was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lamar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "arundhati-roy",
+              "name": "Arundhati Roy",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Suzanna Arundhati Roy is an Indian author best known for her novel The God of Small Things (1997), which won the Booker Prize for Fiction in 1997 and became the biggest-selling book by a",
+              "categories": [
+                "writer",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shillong",
+              "wikipedia": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 15
+          },
+          {
+            "person": {
+              "id": "ernest-hemingway",
+              "name": "Ernest Hemingway",
+              "birthYear": 1899,
+              "deathYear": 1961,
+              "description": "Ernest Miller Hemingway was an American novelist, short-story writer, and journalist. Known for an economical, understated style that influenced later 20th-century writers, he has been romanticized",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist",
+                "war_correspondent"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oak Park",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 77
+          },
+          {
+            "person": {
+              "id": "harry-s-truman",
+              "name": "Harry S. Truman",
+              "birthYear": 1884,
+              "deathYear": 1972,
+              "description": "Harry S. Truman was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lamar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 92
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "arundhati-roy",
+          "name": "Arundhati Roy",
+          "birthYear": 1961,
+          "deathYear": null,
+          "description": "Suzanna Arundhati Roy is an Indian author best known for her novel The God of Small Things (1997), which won the Booker Prize for Fiction in 1997 and became the biggest-selling book by a",
+          "categories": [
+            "writer",
+            "activist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shillong",
+          "wikipedia": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "alastair-humphreys",
+          "ernest-hemingway",
+          "arundhati-roy",
+          "harry-s-truman"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-de-niro",
+            "name": "Robert De Niro",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Robert Anthony De Niro is an American actor and producer. Widely regarded as one of the greatest and most influential actors of his generation, he has received various accolades, including two",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-nyerere",
+            "name": "Julius Nyerere",
+            "birthYear": 1922,
+            "deathYear": 1999,
+            "description": "Julius Kambarage Nyerere was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Butiama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+            "interestingFacts": []
+          },
+          {
+            "id": "drew-weissman",
+            "name": "Drew Weissman",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Drew Weissman is a Nobel Prize winning American physician and immunologist known for his contributions to RNA biology.\nWeissman is the inaugural Roberts Family Professor in Vaccine Research, director",
+            "categories": [
+              "immunologist",
+              "mRNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lexington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Drew_Weissman",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1922,
+            2026
+          ],
+          [
+            1909,
+            1949
+          ],
+          [
+            1959,
+            1999
+          ],
+          [
+            2009,
+            2049
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1959,
+          1999
+        ],
+        "usedPeopleIds": [
+          "robert-de-niro",
+          "julius-nyerere",
+          "drew-weissman"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

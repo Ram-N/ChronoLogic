@@ -1,0 +1,738 @@
+{
+  "puzzle_id": "2027-03-12",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-sagan",
+            "name": "Carl Sagan",
+            "birthYear": 1934,
+            "deathYear": 1996,
+            "description": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan",
+            "categories": [
+              "astronomer",
+              "scientist",
+              "author",
+              "science_communicator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Sagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "shah-jahan",
+          "name": "Shah Jahan",
+          "birthYear": 1592,
+          "deathYear": 1666,
+          "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Mughal_Empire",
+            "patron_of_architecture"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lahore Fort",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-sagan",
+            "name": "Carl Sagan",
+            "birthYear": 1934,
+            "deathYear": 1996,
+            "description": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan",
+            "categories": [
+              "astronomer",
+              "scientist",
+              "author",
+              "science_communicator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Sagan",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1933,
+        "usedPeopleIds": [
+          "ryszard-kapuscinski",
+          "carl-sagan",
+          "shah-jahan",
+          "jane-goodall"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "agatha-christie",
+            "name": "Agatha Christie",
+            "birthYear": 1890,
+            "deathYear": 1976,
+            "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+            "categories": [
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ashfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "rajendra-chola-i",
+            "name": "Rajendra Chola I",
+            "birthYear": 1000,
+            "deathYear": 1044,
+            "description": "Rajendra I, often referred to as Rajendra the Great, was a Chola Emperor who reigned from 1014 to 1044. He was born in Thanjavur to Rajaraja I.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Chola_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rajendra_Chola_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "s-chandrasekhar",
+            "name": "S. Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "rajendra-chola-i",
+            "name": "Rajendra Chola I",
+            "birthYear": 1000,
+            "deathYear": 1044,
+            "description": "Rajendra I, often referred to as Rajendra the Great, was a Chola Emperor who reigned from 1014 to 1044. He was born in Thanjavur to Rajaraja I.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Chola_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rajendra_Chola_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "agatha-christie",
+            "name": "Agatha Christie",
+            "birthYear": 1890,
+            "deathYear": 1976,
+            "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+            "categories": [
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ashfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+            "interestingFacts": []
+          },
+          {
+            "id": "s-chandrasekhar",
+            "name": "S. Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "rajendra-chola-i",
+          "hideki-shirakawa",
+          "s-chandrasekhar",
+          "agatha-christie"
+        ]
+      },
+      "correctAnswer": [
+        "rajendra-chola-i",
+        "agatha-christie",
+        "s-chandrasekhar",
+        "hideki-shirakawa"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "vijay-mallya",
+          "name": "Vijay Mallya",
+          "birthYear": 1955,
+          "deathYear": null,
+          "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+          "categories": [
+            "businessperson"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kolkata",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "zinedine-zidane",
+            "name": "Zinedine Zidane",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "French_sport",
+              "coach"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "16th arrondissement of Marseille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-bacon",
+            "name": "Francis Bacon",
+            "birthYear": 1561,
+            "deathYear": 1626,
+            "description": "Francis Bacon, 1st Viscount St Alban was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I.",
+            "categories": [
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Bacon",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nicole-kidman",
+              "name": "Nicole Kidman",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Honolulu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 59
+          },
+          {
+            "person": {
+              "id": "zinedine-zidane",
+              "name": "Zinedine Zidane",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "French_sport",
+                "coach"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "16th arrondissement of Marseille",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "francis-bacon",
+              "name": "Francis Bacon",
+              "birthYear": 1561,
+              "deathYear": 1626,
+              "description": "Francis Bacon, 1st Viscount St Alban was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I.",
+              "categories": [
+                "philosopher",
+                "scientist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Bacon",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "vijay-mallya",
+          "zinedine-zidane",
+          "francis-bacon",
+          "nicole-kidman"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "sor-juana-ines-de-la-cruz",
+            "name": "Sor Juana Inés de la Cruz",
+            "birthYear": 1651,
+            "deathYear": 1695,
+            "description": "Juana Inés de Asbaje y Ramírez de Santillana, better known as Sor Juana Inés de la Cruz, was a Hieronymite nun and a Novohispanic writer, philosopher, composer and poet of the Baroque period,",
+            "categories": [
+              "Writers",
+              "Musicians",
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nepantla de Sor Juana Inés de la Cruz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sor_Juana_Inés_de_la_Cruz",
+            "interestingFacts": []
+          },
+          {
+            "id": "cristiano-ronaldo",
+            "name": "Cristiano Ronaldo",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Portuguese_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Funchal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+            "interestingFacts": []
+          },
+          {
+            "id": "will-smith",
+            "name": "Will Smith",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+            "categories": [
+              "actor",
+              "musician",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "cristiano-ronaldo",
+            "name": "Cristiano Ronaldo",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Portuguese_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Funchal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+            "interestingFacts": []
+          },
+          {
+            "id": "will-smith",
+            "name": "Will Smith",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+            "categories": [
+              "actor",
+              "musician",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 17,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 17
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 29
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 288
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 317
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 334
+          }
+        ],
+        "usedPeopleIds": [
+          "hugh-masekela",
+          "sor-juana-ines-de-la-cruz",
+          "cristiano-ronaldo",
+          "will-smith"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-charles-iii",
+            "name": "King Charles III",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Charles III is King of the United Kingdom and 14 other Commonwealth realms.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Buckingham Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1933,
+            2026
+          ],
+          [
+            1899,
+            1955
+          ],
+          [
+            1965,
+            2021
+          ],
+          [
+            2031,
+            2087
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1965,
+          2021
+        ],
+        "usedPeopleIds": [
+          "king-charles-iii",
+          "shah-rukh-khan",
+          "wilbur-smith"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

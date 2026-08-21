@@ -1,0 +1,743 @@
+{
+  "puzzle_id": "2027-03-06",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-battuta",
+            "name": "Ibn Battuta",
+            "birthYear": 1304,
+            "deathYear": 1369,
+            "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tangier, Morocco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+            "interestingFacts": [
+              "He traveled more than 70,000 miles — three times farther than Marco Polo",
+              "He visited the equivalent of 44 modern countries over 29 years"
+            ]
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ibn-battuta",
+            "name": "Ibn Battuta",
+            "birthYear": 1304,
+            "deathYear": 1369,
+            "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tangier, Morocco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+            "interestingFacts": [
+              "He traveled more than 70,000 miles — three times farther than Marco Polo",
+              "He visited the equivalent of 44 modern countries over 29 years"
+            ]
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          },
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "hideki-shirakawa",
+          "ibn-battuta",
+          "orson-welles",
+          "virginia-woolf"
+        ]
+      },
+      "correctAnswer": [
+        "ibn-battuta",
+        "virginia-woolf",
+        "orson-welles",
+        "hideki-shirakawa"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "edward-jenner",
+              "name": "Edward Jenner",
+              "birthYear": 1749,
+              "deathYear": 1823,
+              "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+              "categories": [
+                "physician",
+                "vaccination",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berkeley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+              "interestingFacts": []
+            },
+            {
+              "id": "kazuo-ishiguro",
+              "name": "Kazuo Ishiguro",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+              "categories": [
+                "writer",
+                "novelist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nagasaki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-edward-i",
+              "name": "King Edward I",
+              "birthYear": 1239,
+              "deathYear": 1307,
+              "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palace of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "johannes-kepler",
+              "name": "Johannes Kepler",
+              "birthYear": 1572,
+              "deathYear": 1630,
+              "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+              "categories": [
+                "scientist",
+                "astronomer",
+                "mathematician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Weil der Stadt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "michael-jackson",
+              "name": "Michael Jackson",
+              "birthYear": 1958,
+              "deathYear": 2009,
+              "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+              "categories": [
+                "musician",
+                "singer",
+                "dancer",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gary",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+              "interestingFacts": []
+            },
+            {
+              "id": "alexander-ii-of-russia",
+              "name": "Alexander II of Russia",
+              "birthYear": 1818,
+              "deathYear": 1881,
+              "description": "Alexander II was Emperor of Russia, King of Poland, and Grand Duke of Finland from 2 March 1855 until his assassination on 13 March 1881.",
+              "categories": [
+                "tsar",
+                "monarch",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Small Nicholas Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_II_of_Russia",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "clive-cussler",
+              "name": "Clive Cussler",
+              "birthYear": 1931,
+              "deathYear": 2020,
+              "description": "Clive Eric Cussler was an American adventure novelist and underwater explorer. His thriller novels, many featuring the character Dirk Pitt, have been listed on The New York Times fiction best-seller",
+              "categories": [
+                "writer",
+                "novelist",
+                "adventure_fiction",
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Aurora",
+              "wikipedia": "https://en.wikipedia.org/wiki/Clive_Cussler",
+              "interestingFacts": []
+            },
+            {
+              "id": "j-robert-oppenheimer",
+              "name": "J. Robert Oppenheimer",
+              "birthYear": 1904,
+              "deathYear": 1967,
+              "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+              "categories": [
+                "physicist",
+                "nuclear_physics",
+                "Manhattan_Project"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "clive-cussler",
+            "name": "Clive Cussler",
+            "birthYear": 1931,
+            "deathYear": 2020,
+            "description": "Clive Eric Cussler was an American adventure novelist and underwater explorer. His thriller novels, many featuring the character Dirk Pitt, have been listed on The New York Times fiction best-seller",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aurora",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clive_Cussler",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-robert-oppenheimer",
+            "name": "J. Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "Manhattan_Project"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "edward-jenner",
+          "kazuo-ishiguro",
+          "king-edward-i",
+          "johannes-kepler",
+          "michael-jackson",
+          "alexander-ii-of-russia",
+          "clive-cussler",
+          "j-robert-oppenheimer"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "lao-she",
+          "name": "Lao She",
+          "birthYear": 1899,
+          "deathYear": 1966,
+          "description": "Shu Qingchun, known by his pen name Lao She, was a Chinese writer of Manchu ethnicity, known for his vivid portrayal of urban life and his colorful use of the Beijing dialect, such as in the novel",
+          "categories": [
+            "Writers"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Beijing",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lao_She",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "antoine-lavoisier",
+            "name": "Antoine Lavoisier",
+            "birthYear": 1743,
+            "deathYear": 1794,
+            "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+            "categories": [
+              "chemist",
+              "scientist",
+              "father_of_modern_chemistry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+            "interestingFacts": []
+          },
+          {
+            "id": "jennifer-doudna",
+            "name": "Jennifer Doudna",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+            "categories": [
+              "biochemist",
+              "geneticist",
+              "CRISPR",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-jung",
+            "name": "Carl Jung",
+            "birthYear": 1875,
+            "deathYear": 1961,
+            "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+            "categories": [
+              "psychologist",
+              "psychiatrist",
+              "analytical_psychology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kesswil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "carl-jung",
+              "name": "Carl Jung",
+              "birthYear": 1875,
+              "deathYear": 1961,
+              "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+              "categories": [
+                "psychologist",
+                "psychiatrist",
+                "analytical_psychology"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kesswil",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 62
+          },
+          {
+            "person": {
+              "id": "jennifer-doudna",
+              "name": "Jennifer Doudna",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+              "categories": [
+                "biochemist",
+                "geneticist",
+                "CRISPR",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Washington, D.C.",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 2
+          },
+          {
+            "person": {
+              "id": "antoine-lavoisier",
+              "name": "Antoine Lavoisier",
+              "birthYear": 1743,
+              "deathYear": 1794,
+              "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+              "categories": [
+                "chemist",
+                "scientist",
+                "father_of_modern_chemistry"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "lao-she",
+          "antoine-lavoisier",
+          "jennifer-doudna",
+          "carl-jung"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "duke-ellington",
+          "name": "Duke Ellington",
+          "birthYear": 1899,
+          "deathYear": 1974,
+          "description": "Edward Kennedy \"Duke\" Ellington was an American jazz pianist, composer, and leader of his eponymous jazz orchestra from 1924 through the rest of his life. Music critic Ralph J.",
+          "categories": [
+            "jazz_musician",
+            "composer",
+            "bandleader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Washington, D.C.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Duke_Ellington",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "zinedine-zidane",
+            "name": "Zinedine Zidane",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "French_sport",
+              "coach"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "16th arrondissement of Marseille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-shockley",
+            "name": "William Shockley",
+            "birthYear": 1910,
+            "deathYear": 1989,
+            "description": "William Bradford Shockley was an American physicist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shockley",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "william-shockley",
+              "name": "William Shockley",
+              "birthYear": 1910,
+              "deathYear": 1989,
+              "description": "William Bradford Shockley was an American physicist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain.",
+              "categories": [
+                "physicist",
+                "inventor",
+                "transistor",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Shockley",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 11
+          },
+          {
+            "person": {
+              "id": "zinedine-zidane",
+              "name": "Zinedine Zidane",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "French_sport",
+                "coach"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "16th arrondissement of Marseille",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 73
+          },
+          {
+            "person": {
+              "id": "king-sejong-the-great",
+              "name": "King Sejong the Great",
+              "birthYear": 1397,
+              "deathYear": 1450,
+              "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+              "categories": [
+                "king",
+                "monarch",
+                "scholar",
+                "Korea"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tongin-dong",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 502
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "william-shockley",
+          "name": "William Shockley",
+          "birthYear": 1910,
+          "deathYear": 1989,
+          "description": "William Bradford Shockley was an American physicist. He was the manager of a research group at Bell Labs that included John Bardeen and Walter Brattain.",
+          "categories": [
+            "physicist",
+            "inventor",
+            "transistor",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_Shockley",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "duke-ellington",
+          "king-sejong-the-great",
+          "zinedine-zidane",
+          "william-shockley"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "charaka",
+          "name": "Charaka",
+          "birthYear": 50,
+          "deathYear": null,
+          "description": "Charaka was one of the principal contributors to Ayurveda, a system of medicine and lifestyle developed in ancient India.",
+          "categories": [
+            "physician",
+            "scholar"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charaka",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "watergate-scandal",
+          "name": "Watergate Scandal",
+          "startYear": 1972,
+          "endYear": 1974,
+          "description": "Political scandal that led to the resignation of US President Richard Nixon",
+          "categories": [
+            "political"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 1922,
+        "ageOptions": [
+          961,
+          1922,
+          1937,
+          2883
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "charaka"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

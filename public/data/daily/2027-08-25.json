@@ -1,0 +1,806 @@
+{
+  "puzzle_id": "2027-08-25",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "novak-djokovic",
+            "name": "Novak Djokovic",
+            "birthYear": 1987,
+            "deathYear": null,
+            "description": "Novak Djokovic is a Serbian professional tennis player. He has been ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for a record 428 weeks, finished as the",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Serbian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Belgrade",
+            "wikipedia": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-joyce",
+            "name": "James Joyce",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-pasteur",
+            "name": "Louis Pasteur",
+            "birthYear": 1822,
+            "deathYear": 1895,
+            "description": "Louis Pasteur was a French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was",
+            "categories": [
+              "scientist",
+              "chemist",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dole",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+            "interestingFacts": []
+          },
+          {
+            "id": "fyodor-dostoevsky",
+            "name": "Fyodor Dostoevsky",
+            "birthYear": 1821,
+            "deathYear": 1881,
+            "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mariinsky Hospital for the Poor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "fyodor-dostoevsky",
+            "name": "Fyodor Dostoevsky",
+            "birthYear": 1821,
+            "deathYear": 1881,
+            "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mariinsky Hospital for the Poor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-pasteur",
+            "name": "Louis Pasteur",
+            "birthYear": 1822,
+            "deathYear": 1895,
+            "description": "Louis Pasteur was a French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was",
+            "categories": [
+              "scientist",
+              "chemist",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dole",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-joyce",
+            "name": "James Joyce",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "novak-djokovic",
+            "name": "Novak Djokovic",
+            "birthYear": 1987,
+            "deathYear": null,
+            "description": "Novak Djokovic is a Serbian professional tennis player. He has been ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for a record 428 weeks, finished as the",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Serbian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Belgrade",
+            "wikipedia": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "james-joyce",
+          "louis-pasteur",
+          "fyodor-dostoevsky",
+          "novak-djokovic"
+        ]
+      },
+      "correctAnswer": [
+        "fyodor-dostoevsky",
+        "louis-pasteur",
+        "james-joyce",
+        "novak-djokovic"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "homer",
+            "name": "Homer",
+            "birthYear": -900,
+            "deathYear": -800,
+            "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "epic_poetry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+            "interestingFacts": []
+          },
+          {
+            "id": "elizabeth-taylor",
+            "name": "Elizabeth Taylor",
+            "birthYear": 1932,
+            "deathYear": 2011,
+            "description": "Dame Elizabeth Rosemond Taylor was a British and American actress. She began her career as a child actress in the early 1940s and was one of the most popular stars of classical Hollywood cinema in",
+            "categories": [
+              "actor",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead Garden Suburb",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Taylor",
+            "interestingFacts": []
+          },
+          {
+            "id": "golda-meir",
+            "name": "Golda Meir",
+            "birthYear": 1898,
+            "deathYear": 1978,
+            "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "homer",
+          "name": "Homer",
+          "birthYear": -900,
+          "deathYear": -800,
+          "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+          "categories": [
+            "poet",
+            "writer",
+            "epic_poetry"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+          "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "golda-meir",
+            "name": "Golda Meir",
+            "birthYear": 1898,
+            "deathYear": 1978,
+            "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+            "interestingFacts": []
+          },
+          {
+            "id": "elizabeth-taylor",
+            "name": "Elizabeth Taylor",
+            "birthYear": 1932,
+            "deathYear": 2011,
+            "description": "Dame Elizabeth Rosemond Taylor was a British and American actress. She began her career as a child actress in the early 1940s and was one of the most popular stars of classical Hollywood cinema in",
+            "categories": [
+              "actor",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead Garden Suburb",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Taylor",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1906,
+        "usedPeopleIds": [
+          "chiang-kai-shek",
+          "homer",
+          "elizabeth-taylor",
+          "golda-meir"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nelson-mandela",
+          "name": "Nelson Mandela",
+          "birthYear": 1918,
+          "deathYear": 2013,
+          "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+          "categories": [
+            "Political Leaders",
+            "Rulers"
+          ],
+          "region": "Africa",
+          "difficulty": "easy",
+          "birthPlace": "Mvezo, South Africa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+          "interestingFacts": [
+            "He spent 27 years in prison before becoming South Africa's first Black president",
+            "He was originally sentenced to life imprisonment on charges of sabotage"
+          ]
+        },
+        "options": [
+          {
+            "id": "robert-baden-powell",
+            "name": "Robert Baden-Powell",
+            "birthYear": 1857,
+            "deathYear": 1941,
+            "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+            "categories": [
+              "soldier",
+              "adventurer",
+              "writer",
+              "founder_of_scouting"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paddington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+            "interestingFacts": []
+          },
+          {
+            "id": "margaret-thatcher",
+            "name": "Margaret Thatcher",
+            "birthYear": 1925,
+            "deathYear": 2013,
+            "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "stateswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Grantham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+            "interestingFacts": []
+          },
+          {
+            "id": "democritus",
+            "name": "Democritus",
+            "birthYear": -460,
+            "deathYear": -360,
+            "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+            "categories": [
+              "philosopher",
+              "physicist",
+              "atomic_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Miletus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "margaret-thatcher",
+              "name": "Margaret Thatcher",
+              "birthYear": 1925,
+              "deathYear": 2013,
+              "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "stateswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Grantham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 7
+          },
+          {
+            "person": {
+              "id": "robert-baden-powell",
+              "name": "Robert Baden-Powell",
+              "birthYear": 1857,
+              "deathYear": 1941,
+              "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+              "categories": [
+                "soldier",
+                "adventurer",
+                "writer",
+                "founder_of_scouting"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paddington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 61
+          },
+          {
+            "person": {
+              "id": "democritus",
+              "name": "Democritus",
+              "birthYear": -460,
+              "deathYear": -360,
+              "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+              "categories": [
+                "philosopher",
+                "physicist",
+                "atomic_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Miletus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 2378
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "margaret-thatcher",
+          "name": "Margaret Thatcher",
+          "birthYear": 1925,
+          "deathYear": 2013,
+          "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+          "categories": [
+            "politician",
+            "prime_minister",
+            "stateswoman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Grantham",
+          "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "nelson-mandela",
+          "robert-baden-powell",
+          "margaret-thatcher",
+          "democritus"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "gutenberg",
+          "name": "Johannes Gutenberg",
+          "birthYear": 1400,
+          "deathYear": 1468,
+          "description": "German inventor who introduced mechanical movable type printing to Europe, revolutionizing communication",
+          "categories": [
+            "Inventors"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "medium",
+          "birthPlace": "Mainz, Germany",
+          "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+          "interestingFacts": [
+            "His printing press is often cited as the most important invention of the second millennium",
+            "He went bankrupt and lost his press to his investor Johann Fust before seeing its full impact"
+          ]
+        },
+        "options": [
+          {
+            "id": "emperor-hirohito",
+            "name": "Emperor Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          },
+          {
+            "id": "charaka",
+            "name": "Charaka",
+            "birthYear": 50,
+            "deathYear": null,
+            "description": "Charaka was one of the principal contributors to Ayurveda, a system of medicine and lifestyle developed in ancient India.",
+            "categories": [
+              "physician",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "empress-maria-theresa",
+            "name": "Empress Maria Theresa",
+            "birthYear": 1717,
+            "deathYear": 1780,
+            "description": "Maria Theresa was the ruler of the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right.",
+            "categories": [
+              "empress",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hofburg Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maria_Theresa",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "charaka",
+              "name": "Charaka",
+              "birthYear": 50,
+              "deathYear": null,
+              "description": "Charaka was one of the principal contributors to Ayurveda, a system of medicine and lifestyle developed in ancient India.",
+              "categories": [
+                "physician",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charaka",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 68
+          },
+          {
+            "person": {
+              "id": "emperor-hirohito",
+              "name": "Emperor Hirohito",
+              "birthYear": 1901,
+              "deathYear": 1989,
+              "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Japan",
+                "World_War_II"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Akasaka Estate",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "empress-maria-theresa",
+              "name": "Empress Maria Theresa",
+              "birthYear": 1717,
+              "deathYear": 1780,
+              "description": "Maria Theresa was the ruler of the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right.",
+              "categories": [
+                "empress",
+                "monarch",
+                "Habsburg"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hofburg Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maria_Theresa",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "gutenberg",
+          "emperor-hirohito",
+          "charaka",
+          "empress-maria-theresa"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "boudicca",
+            "name": "Boudicca",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "v-s-naipaul",
+            "name": "V. S. Naipaul",
+            "birthYear": 1932,
+            "deathYear": 2018,
+            "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chaguanas",
+            "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+            "interestingFacts": []
+          },
+          {
+            "id": "isaac-newton",
+            "name": "Isaac Newton",
+            "birthYear": 1643,
+            "deathYear": 1727,
+            "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Woolsthorpe, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+            "interestingFacts": [
+              "He was born the same year Galileo died",
+              "He spent more time on alchemy and biblical chronology than on physics"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "boudicca",
+            "name": "Boudicca",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "isaac-newton",
+            "name": "Isaac Newton",
+            "birthYear": 1643,
+            "deathYear": 1727,
+            "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Woolsthorpe, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+            "interestingFacts": [
+              "He was born the same year Galileo died",
+              "He spent more time on alchemy and biblical chronology than on physics"
+            ]
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "v-s-naipaul",
+            "name": "V. S. Naipaul",
+            "birthYear": 1932,
+            "deathYear": 2018,
+            "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chaguanas",
+            "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "v-s-naipaul",
+          "boudicca",
+          "isaac-newton",
+          "nnamdi-azikiwe"
+        ]
+      },
+      "correctAnswer": [
+        "boudicca",
+        "isaac-newton",
+        "nnamdi-azikiwe",
+        "v-s-naipaul"
+      ]
+    }
+  ]
+}

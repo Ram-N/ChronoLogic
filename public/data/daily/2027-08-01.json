@@ -1,0 +1,726 @@
+{
+  "puzzle_id": "2027-08-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "catherine-princess-of-wales",
+            "name": "Catherine Princess of Wales",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "Catherine, Princess of Wales is a member of the British royal family. She is married to William, Prince of Wales, the heir apparent to the British throne.",
+            "categories": [
+              "royal",
+              "British_Royal_Family"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Royal Berkshire Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Princess_of_Wales",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          },
+          {
+            "id": "samia-suluhu-hassan",
+            "name": "Samia_Suluhu_Hassan",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Samia Suluhu Hassan is a Tanzanian politician and the sixth president of Tanzania, serving since 19 March 2021.",
+            "categories": [
+              "politician",
+              "stateswoman",
+              "Tanzanian_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Makunduchi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samia_Suluhu_Hassan",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          },
+          {
+            "id": "samia-suluhu-hassan",
+            "name": "Samia_Suluhu_Hassan",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Samia Suluhu Hassan is a Tanzanian politician and the sixth president of Tanzania, serving since 19 March 2021.",
+            "categories": [
+              "politician",
+              "stateswoman",
+              "Tanzanian_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Makunduchi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samia_Suluhu_Hassan",
+            "interestingFacts": []
+          },
+          {
+            "id": "catherine-princess-of-wales",
+            "name": "Catherine Princess of Wales",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "Catherine, Princess of Wales is a member of the British royal family. She is married to William, Prince of Wales, the heir apparent to the British throne.",
+            "categories": [
+              "royal",
+              "British_Royal_Family"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Royal Berkshire Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Princess_of_Wales",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "dorothy-hodgkin",
+          "samia-suluhu-hassan",
+          "king-george-vi",
+          "catherine-princess-of-wales"
+        ]
+      },
+      "correctAnswer": [
+        "king-george-vi",
+        "dorothy-hodgkin",
+        "samia-suluhu-hassan",
+        "catherine-princess-of-wales"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "al-biruni",
+            "name": "Al-Biruni",
+            "birthYear": 973,
+            "deathYear": 1048,
+            "description": "Persian scholar and polymath who made major contributions to mathematics, astronomy, and natural science",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Kath, Khwarezm (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Biruni",
+            "interestingFacts": [
+              "He calculated the Earth's radius with remarkable accuracy using trigonometry",
+              "He studied Indian culture extensively and wrote a comprehensive book on Hindu philosophy"
+            ]
+          },
+          {
+            "id": "bob-hope",
+            "name": "Bob Hope",
+            "birthYear": 1903,
+            "deathYear": 2003,
+            "description": "Lester Townes \"Bob\" Hope was a British-born American comedian, actor, entertainer and producer with a career that spanned nearly 80 years and achievements in vaudeville, network radio, television,",
+            "categories": [
+              "comedian",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q2057625",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Hope",
+            "interestingFacts": []
+          },
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          },
+          {
+            "id": "audrey-hepburn",
+            "name": "Audrey Hepburn",
+            "birthYear": 1929,
+            "deathYear": 1993,
+            "description": "Audrey Kathleen Hepburn was a British actress and humanitarian. Recognised as a film and fashion icon, she was ranked by the American Film Institute as the third-greatest female screen legend from",
+            "categories": [
+              "actor",
+              "humanitarian",
+              "British_cinema"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rue Keyenveld - Keienveldstraat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "al-biruni",
+          "name": "Al-Biruni",
+          "birthYear": 973,
+          "deathYear": 1048,
+          "description": "Persian scholar and polymath who made major contributions to mathematics, astronomy, and natural science",
+          "categories": [
+            "Scientists"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "expert",
+          "birthPlace": "Kath, Khwarezm (modern Uzbekistan)",
+          "wikipedia": "https://en.wikipedia.org/wiki/Al-Biruni",
+          "interestingFacts": [
+            "He calculated the Earth's radius with remarkable accuracy using trigonometry",
+            "He studied Indian culture extensively and wrote a comprehensive book on Hindu philosophy"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "bob-hope",
+            "name": "Bob Hope",
+            "birthYear": 1903,
+            "deathYear": 2003,
+            "description": "Lester Townes \"Bob\" Hope was a British-born American comedian, actor, entertainer and producer with a career that spanned nearly 80 years and achievements in vaudeville, network radio, television,",
+            "categories": [
+              "comedian",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q2057625",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Hope",
+            "interestingFacts": []
+          },
+          {
+            "id": "audrey-hepburn",
+            "name": "Audrey Hepburn",
+            "birthYear": 1929,
+            "deathYear": 1993,
+            "description": "Audrey Kathleen Hepburn was a British actress and humanitarian. Recognised as a film and fashion icon, she was ranked by the American Film Institute as the third-greatest female screen legend from",
+            "categories": [
+              "actor",
+              "humanitarian",
+              "British_cinema"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rue Keyenveld - Keienveldstraat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+            "interestingFacts": []
+          },
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1921,
+        "usedPeopleIds": [
+          "al-biruni",
+          "bob-hope",
+          "dhirubhai-ambani",
+          "audrey-hepburn"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "george-weah",
+          "name": "George_Weah",
+          "birthYear": 1966,
+          "deathYear": null,
+          "description": "George Manneh Oppong Weah is a Liberian politician and former professional footballer who served as the 25th president of Liberia from 2018 to 2024.",
+          "categories": [
+            "politician",
+            "footballer",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Monrovia",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_Weah",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "c-rajagopalachari",
+            "name": "C. Rajagopalachari",
+            "birthYear": 1878,
+            "deathYear": 1972,
+            "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+            "categories": [
+              "politician",
+              "statesman",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Thorapalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-carl-xvi-gustaf",
+            "name": "King Carl XVI Gustaf",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Carl XVI Gustaf is King of Sweden since 15 September 1973. Having reigned for 52 years, he is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
+            "categories": [
+              "king",
+              "monarch",
+              "Sweden"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Haga Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-ix",
+            "name": "King Rama IX",
+            "birthYear": 1927,
+            "deathYear": 2016,
+            "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+            "categories": [
+              "king",
+              "monarch",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Auburn Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-carl-xvi-gustaf",
+              "name": "King Carl XVI Gustaf",
+              "birthYear": 1946,
+              "deathYear": null,
+              "description": "Carl XVI Gustaf is King of Sweden since 15 September 1973. Having reigned for 52 years, he is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
+              "categories": [
+                "king",
+                "monarch",
+                "Sweden"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Haga Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 60
+          },
+          {
+            "person": {
+              "id": "king-rama-ix",
+              "name": "King Rama IX",
+              "birthYear": 1927,
+              "deathYear": 2016,
+              "description": "Bhumibol Adulyadej, titled Rama IX, was King of Thailand from 9 June 1946 until his death in 2016. His reign of 70 years and 126 days is the longest of any Thai monarch, the longest on record of any",
+              "categories": [
+                "king",
+                "monarch",
+                "Thailand"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mount Auburn Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bhumibol_Adulyadej",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "c-rajagopalachari",
+              "name": "C. Rajagopalachari",
+              "birthYear": 1878,
+              "deathYear": 1972,
+              "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+              "categories": [
+                "politician",
+                "statesman",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Thorapalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 6
+          }
+        ],
+        "usedPeopleIds": [
+          "george-weah",
+          "c-rajagopalachari",
+          "king-carl-xvi-gustaf",
+          "king-rama-ix"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "claude-debussy",
+          "name": "Claude Debussy",
+          "birthYear": 1862,
+          "deathYear": 1918,
+          "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+          "categories": [
+            "composer",
+            "classical_music",
+            "impressionism"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Saint-Germain-en-Laye",
+          "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jack-ma",
+            "name": "Jack Ma",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Ma Yun, also known as Jack Ma, is a Chinese businessman and philanthropist. He is the founder of the Jack Ma Foundation, and co-founder of Alibaba Group and Yunfeng Capital.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "technology_executive"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hangzhou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Ma",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-william-i",
+            "name": "King William I",
+            "birthYear": 1028,
+            "deathYear": 1087,
+            "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+            "categories": [
+              "monarch",
+              "king",
+              "conqueror"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Falaise",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-v",
+            "name": "King George V",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marlborough House",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-george-v",
+              "name": "King George V",
+              "birthYear": 1865,
+              "deathYear": 1936,
+              "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marlborough House",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 3
+          },
+          {
+            "person": {
+              "id": "jack-ma",
+              "name": "Jack Ma",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Ma Yun, also known as Jack Ma, is a Chinese businessman and philanthropist. He is the founder of the Jack Ma Foundation, and co-founder of Alibaba Group and Yunfeng Capital.",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "technology_executive"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hangzhou",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Ma",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 102
+          },
+          {
+            "person": {
+              "id": "king-william-i",
+              "name": "King William I",
+              "birthYear": 1028,
+              "deathYear": 1087,
+              "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+              "categories": [
+                "monarch",
+                "king",
+                "conqueror"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Falaise",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 834
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "king-george-v",
+          "name": "King George V",
+          "birthYear": 1865,
+          "deathYear": 1936,
+          "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+          "categories": [
+            "monarch",
+            "king",
+            "British_Empire"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Marlborough House",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "claude-debussy",
+          "jack-ma",
+          "king-william-i",
+          "king-george-v"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-mallory",
+            "name": "George Mallory",
+            "birthYear": 1886,
+            "deathYear": 1924,
+            "description": "George Herbert Leigh-Mallory was an English mountaineer who participated in the first three British Mount Everest expeditions from the early to mid-1920s.",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mobberley",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Mallory",
+            "interestingFacts": []
+          },
+          {
+            "id": "ahmed-ben-bella",
+            "name": "Ahmed_Ben_Bella",
+            "birthYear": 1916,
+            "deathYear": 2012,
+            "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maghnia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+            "interestingFacts": []
+          },
+          {
+            "id": "homi-j-bhabha",
+            "name": "Homi J. Bhabha",
+            "birthYear": 1909,
+            "deathYear": 1966,
+            "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1898,
+            1906
+          ],
+          [
+            1886,
+            2012
+          ],
+          [
+            1916,
+            1924
+          ],
+          [
+            1934,
+            1942
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1916,
+          1924
+        ],
+        "usedPeopleIds": [
+          "george-mallory",
+          "ahmed-ben-bella",
+          "homi-j-bhabha"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

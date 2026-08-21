@@ -1,0 +1,682 @@
+{
+  "puzzle_id": "2027-08-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "constantine-the-great",
+            "name": "Constantine the Great",
+            "birthYear": 272,
+            "deathYear": 337,
+            "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+            "categories": [
+              "emperor",
+              "Roman_history",
+              "Christianity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Niš",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "constantine-the-great",
+          "name": "Constantine the Great",
+          "birthYear": 272,
+          "deathYear": 337,
+          "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+          "categories": [
+            "emperor",
+            "Roman_history",
+            "Christianity"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Niš",
+          "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1908,
+        "usedPeopleIds": [
+          "claude-shannon",
+          "nnamdi-azikiwe",
+          "constantine-the-great",
+          "george-orwell"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "johannes-kepler",
+            "name": "Johannes Kepler",
+            "birthYear": 1572,
+            "deathYear": 1630,
+            "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Weil der Stadt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "johannes-kepler",
+            "name": "Johannes Kepler",
+            "birthYear": 1572,
+            "deathYear": 1630,
+            "description": "Johannes Kepler was a German polymath who was an astronomer, mathematician, astrologer, natural philosopher and music theorist.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Weil der Stadt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "johannes-kepler",
+          "lawrence-durrell",
+          "pablo-neruda",
+          "chandrasekhara-venkata-raman"
+        ]
+      },
+      "correctAnswer": [
+        "johannes-kepler",
+        "chandrasekhara-venkata-raman",
+        "pablo-neruda",
+        "lawrence-durrell"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "sundar-pichai",
+          "name": "Sundar Pichai",
+          "birthYear": 1972,
+          "deathYear": null,
+          "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+          "categories": [
+            "businessperson",
+            "technology"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Madurai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "michael-jordan",
+            "name": "Michael Jordan",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikola-tesla",
+            "name": "Nikola Tesla",
+            "birthYear": 1856,
+            "deathYear": 1943,
+            "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Smiljan, Croatia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+            "interestingFacts": [
+              "He could visualize inventions completely in his head before building them",
+              "He held over 300 patents and died nearly penniless in a New York hotel room"
+            ]
+          },
+          {
+            "id": "robert-baden-powell",
+            "name": "Robert Baden-Powell",
+            "birthYear": 1857,
+            "deathYear": 1941,
+            "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+            "categories": [
+              "soldier",
+              "adventurer",
+              "writer",
+              "founder_of_scouting"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paddington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "michael-jordan",
+              "name": "Michael Jordan",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+              "categories": [
+                "basketball_player",
+                "athlete",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brooklyn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "nikola-tesla",
+              "name": "Nikola Tesla",
+              "birthYear": 1856,
+              "deathYear": 1943,
+              "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Smiljan, Croatia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+              "interestingFacts": [
+                "He could visualize inventions completely in his head before building them",
+                "He held over 300 patents and died nearly penniless in a New York hotel room"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "robert-baden-powell",
+              "name": "Robert Baden-Powell",
+              "birthYear": 1857,
+              "deathYear": 1941,
+              "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+              "categories": [
+                "soldier",
+                "adventurer",
+                "writer",
+                "founder_of_scouting"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paddington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "sundar-pichai",
+          "michael-jordan",
+          "nikola-tesla",
+          "robert-baden-powell"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jimmy-carter",
+          "name": "Jimmy Carter",
+          "birthYear": 1924,
+          "deathYear": 2024,
+          "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+          "categories": [
+            "president",
+            "politician",
+            "humanitarian",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lillian G. Carter Nursing Center",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "empress-elisabeth-of-austria",
+            "name": "Empress Elisabeth of Austria",
+            "birthYear": 1837,
+            "deathYear": 1898,
+            "description": "Elisabeth, nicknamed Sisi, was Empress of Austria and Queen of Hungary from her marriage to Franz Joseph I on 24 April 1854 until her assassination in 1898.",
+            "categories": [
+              "empress",
+              "royal",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Munich",
+            "wikipedia": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+            "interestingFacts": []
+          },
+          {
+            "id": "whitney-houston",
+            "name": "Whitney Houston",
+            "birthYear": 1963,
+            "deathYear": 2012,
+            "description": "Whitney Elizabeth Houston was an American singer, actress, film producer, and record producer. Commonly referred to as \"the Voice\", she is one of the most awarded entertainers of all time.",
+            "categories": [
+              "singer",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Whitney_Houston",
+            "interestingFacts": []
+          },
+          {
+            "id": "nursultan-nazarbayev",
+            "name": "Nursultan Nazarbayev",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shamalgan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nursultan-nazarbayev",
+              "name": "Nursultan Nazarbayev",
+              "birthYear": 1940,
+              "deathYear": null,
+              "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+              "categories": [
+                "politician",
+                "president",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Shamalgan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 84
+          },
+          {
+            "person": {
+              "id": "whitney-houston",
+              "name": "Whitney Houston",
+              "birthYear": 1963,
+              "deathYear": 2012,
+              "description": "Whitney Elizabeth Houston was an American singer, actress, film producer, and record producer. Commonly referred to as \"the Voice\", she is one of the most awarded entertainers of all time.",
+              "categories": [
+                "singer",
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Newark",
+              "wikipedia": "https://en.wikipedia.org/wiki/Whitney_Houston",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 49
+          },
+          {
+            "person": {
+              "id": "empress-elisabeth-of-austria",
+              "name": "Empress Elisabeth of Austria",
+              "birthYear": 1837,
+              "deathYear": 1898,
+              "description": "Elisabeth, nicknamed Sisi, was Empress of Austria and Queen of Hungary from her marriage to Franz Joseph I on 24 April 1854 until her assassination in 1898.",
+              "categories": [
+                "empress",
+                "royal",
+                "Habsburg"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Munich",
+              "wikipedia": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "jimmy-carter",
+          "empress-elisabeth-of-austria",
+          "whitney-houston",
+          "nursultan-nazarbayev"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "yukio-mishima",
+          "name": "Yukio Mishima",
+          "birthYear": 1925,
+          "deathYear": 1970,
+          "description": "Kimitake Hiraoka , known by his pen name Yukio Mishima , was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that",
+          "categories": [
+            "writer",
+            "novelist",
+            "playwright"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Tokyo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "cultural-revolution",
+          "name": "Chinese Cultural Revolution",
+          "startYear": 1966,
+          "endYear": 1976,
+          "description": "Sociopolitical movement launched by Mao Zedong to enforce communism",
+          "categories": [
+            "political",
+            "revolution"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 41,
+        "ageOptions": [
+          41,
+          62,
+          56,
+          20
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "yukio-mishima"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

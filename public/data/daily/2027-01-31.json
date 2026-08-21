@@ -1,0 +1,747 @@
+{
+  "puzzle_id": "2027-01-31",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "pierre-de-fermat",
+            "name": "Pierre de Fermat",
+            "birthYear": 1601,
+            "deathYear": 1665,
+            "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+            "categories": [
+              "mathematician",
+              "lawyer",
+              "number_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beaumont-de-Lomagne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+            "interestingFacts": []
+          },
+          {
+            "id": "sitting-bull",
+            "name": "Sitting Bull",
+            "birthYear": 1831,
+            "deathYear": 1890,
+            "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+            "categories": [
+              "Political Leaders",
+              "Military Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Grand River, South Dakota, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+            "interestingFacts": [
+              "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+              "He briefly performed in Buffalo Bill's Wild West show"
+            ]
+          },
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          },
+          {
+            "id": "leo-tolstoy",
+            "name": "Leo Tolstoy",
+            "birthYear": 1828,
+            "deathYear": 1910,
+            "description": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yasnaya Polyana",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "pierre-de-fermat",
+          "name": "Pierre de Fermat",
+          "birthYear": 1601,
+          "deathYear": 1665,
+          "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+          "categories": [
+            "mathematician",
+            "lawyer",
+            "number_theory"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Beaumont-de-Lomagne",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "leo-tolstoy",
+            "name": "Leo Tolstoy",
+            "birthYear": 1828,
+            "deathYear": 1910,
+            "description": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yasnaya Polyana",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+            "interestingFacts": []
+          },
+          {
+            "id": "sitting-bull",
+            "name": "Sitting Bull",
+            "birthYear": 1831,
+            "deathYear": 1890,
+            "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+            "categories": [
+              "Political Leaders",
+              "Military Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Grand River, South Dakota, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+            "interestingFacts": [
+              "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+              "He briefly performed in Buffalo Bill's Wild West show"
+            ]
+          },
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1842,
+        "usedPeopleIds": [
+          "pierre-de-fermat",
+          "sitting-bull",
+          "robert-falcon-scott",
+          "leo-tolstoy"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "mark-twain",
+              "name": "Mark Twain",
+              "birthYear": 1835,
+              "deathYear": 1910,
+              "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Florida, Missouri, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+              "interestingFacts": [
+                "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+                "He lost most of his fortune investing in a typesetting machine that never worked"
+              ]
+            },
+            {
+              "id": "king-mohammed-vi",
+              "name": "King Mohammed VI",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Mohammed VI is King of Morocco. A member of the Alawi dynasty, he has reigned since 1999. Mohammed was born during the reign of his father, King Hassan II.",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Morocco"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rabat",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_VI_of_Morocco",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "alfred-russel-wallace",
+              "name": "Alfred_Russel_Wallace",
+              "birthYear": 1823,
+              "deathYear": 1913,
+              "description": "Alfred Russel Wallace was an English naturalist, explorer, geographer, anthropologist and illustrator.",
+              "categories": [
+                "naturalist",
+                "biologist",
+                "evolution"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Usk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+              "interestingFacts": []
+            },
+            {
+              "id": "ibn-khaldun",
+              "name": "Ibn Khaldun",
+              "birthYear": 1332,
+              "deathYear": 1406,
+              "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Tunis, Tunisia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+              "interestingFacts": [
+                "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+                "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "adele",
+              "name": "Adele",
+              "birthYear": 1988,
+              "deathYear": null,
+              "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+              "categories": [
+                "singer",
+                "songwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tottenham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-isabella-i",
+              "name": "Queen Isabella I",
+              "birthYear": 1451,
+              "deathYear": 1504,
+              "description": "Isabella I, also known as Isabella the Catholic, was Queen of Castile and León from 1474 until her death in 1504.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Spanish_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monasterio de Nuestra Señora de Gracia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "elizabeth-taylor",
+              "name": "Elizabeth Taylor",
+              "birthYear": 1932,
+              "deathYear": 2011,
+              "description": "Dame Elizabeth Rosemond Taylor was a British and American actress. She began her career as a child actress in the early 1940s and was one of the most popular stars of classical Hollywood cinema in",
+              "categories": [
+                "actor",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hampstead Garden Suburb",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Taylor",
+              "interestingFacts": []
+            },
+            {
+              "id": "graham-greene",
+              "name": "Graham Greene",
+              "birthYear": 1904,
+              "deathYear": 1991,
+              "description": "Henry Graham Greene was an English writer and journalist regarded by many as one of the leading novelists of the 20th century.",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist",
+                "traveler"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berkhamsted",
+              "wikipedia": "https://en.wikipedia.org/wiki/Graham_Greene",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "elizabeth-taylor",
+            "name": "Elizabeth Taylor",
+            "birthYear": 1932,
+            "deathYear": 2011,
+            "description": "Dame Elizabeth Rosemond Taylor was a British and American actress. She began her career as a child actress in the early 1940s and was one of the most popular stars of classical Hollywood cinema in",
+            "categories": [
+              "actor",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead Garden Suburb",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Taylor",
+            "interestingFacts": []
+          },
+          {
+            "id": "graham-greene",
+            "name": "Graham Greene",
+            "birthYear": 1904,
+            "deathYear": 1991,
+            "description": "Henry Graham Greene was an English writer and journalist regarded by many as one of the leading novelists of the 20th century.",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berkhamsted",
+            "wikipedia": "https://en.wikipedia.org/wiki/Graham_Greene",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mark-twain",
+          "king-mohammed-vi",
+          "alfred-russel-wallace",
+          "ibn-khaldun",
+          "adele",
+          "queen-isabella-i",
+          "elizabeth-taylor",
+          "graham-greene"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ali-farka-toure",
+          "name": "Ali_Farka_Touré",
+          "birthYear": 1939,
+          "deathYear": 2006,
+          "description": "Ali Ibrahim \"Ali Farka\" Touré was a Malian singer and multi-instrumentalist, and one of the African continent's most internationally renowned musicians.",
+          "categories": [
+            "musician",
+            "blues",
+            "guitarist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Timbuktu",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ali_Farka_Toure",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          },
+          {
+            "id": "lech-waesa",
+            "name": "Lech Wałęsa",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+            "categories": [
+              "politician",
+              "activist",
+              "labor_leader",
+              "Poland"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Popowo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+            "interestingFacts": []
+          },
+          {
+            "id": "brahmagupta",
+            "name": "Brahmagupta",
+            "birthYear": 598,
+            "deathYear": 670,
+            "description": "Brahmagupta was an Indian mathematician and astronomer who is credited as the first person to understand and formalize the concept of the number zero for nothing in mathematics.",
+            "categories": [
+              "scientist",
+              "mathematician",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Bhinmal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Brahmagupta",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "robert-mugabe",
+              "name": "Robert_Mugabe",
+              "birthYear": 1924,
+              "deathYear": 2019,
+              "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kutama",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 67
+          },
+          {
+            "person": {
+              "id": "lech-waesa",
+              "name": "Lech Wałęsa",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+              "categories": [
+                "politician",
+                "activist",
+                "labor_leader",
+                "Poland"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Popowo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 63
+          },
+          {
+            "person": {
+              "id": "brahmagupta",
+              "name": "Brahmagupta",
+              "birthYear": 598,
+              "deathYear": 670,
+              "description": "Brahmagupta was an Indian mathematician and astronomer who is credited as the first person to understand and formalize the concept of the number zero for nothing in mathematics.",
+              "categories": [
+                "scientist",
+                "mathematician",
+                "astronomer"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Bhinmal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Brahmagupta",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "ali-farka-toure",
+          "robert-mugabe",
+          "lech-waesa",
+          "brahmagupta"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bruce-lee",
+          "name": "Bruce Lee",
+          "birthYear": 1940,
+          "deathYear": 1973,
+          "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+          "categories": [
+            "martial_artist",
+            "actor",
+            "filmmaker"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "San Francisco Chinese Hospital",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "carl-linnaeus",
+            "name": "Carl Linnaeus",
+            "birthYear": 1707,
+            "deathYear": 1778,
+            "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+            "categories": [
+              "botanist",
+              "zoologist",
+              "taxonomy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Råshult",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          },
+          {
+            "id": "hildegard-of-bingen",
+            "name": "Hildegard of Bingen",
+            "birthYear": 1098,
+            "deathYear": 1179,
+            "description": "German Benedictine abbess, writer, composer, philosopher, and mystic",
+            "categories": [
+              "Religious Leaders",
+              "Musicians",
+              "Scientists"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "expert",
+            "birthPlace": "Bermersheim, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+            "interestingFacts": [
+              "She composed over 70 musical works, more than most medieval composers",
+              "She wrote medical and scientific texts describing the use of herbs and natural remedies"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jack-kerouac",
+              "name": "Jack Kerouac",
+              "birthYear": 1922,
+              "deathYear": 1969,
+              "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+              "categories": [
+                "writer",
+                "novelist",
+                "traveler",
+                "beat_generation"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lowell",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 18
+          },
+          {
+            "person": {
+              "id": "carl-linnaeus",
+              "name": "Carl Linnaeus",
+              "birthYear": 1707,
+              "deathYear": 1778,
+              "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+              "categories": [
+                "botanist",
+                "zoologist",
+                "taxonomy"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Råshult",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 233
+          },
+          {
+            "person": {
+              "id": "hildegard-of-bingen",
+              "name": "Hildegard of Bingen",
+              "birthYear": 1098,
+              "deathYear": 1179,
+              "description": "German Benedictine abbess, writer, composer, philosopher, and mystic",
+              "categories": [
+                "Religious Leaders",
+                "Musicians",
+                "Scientists"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "expert",
+              "birthPlace": "Bermersheim, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+              "interestingFacts": [
+                "She composed over 70 musical works, more than most medieval composers",
+                "She wrote medical and scientific texts describing the use of herbs and natural remedies"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 842
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "jack-kerouac",
+          "name": "Jack Kerouac",
+          "birthYear": 1922,
+          "deathYear": 1969,
+          "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+          "categories": [
+            "writer",
+            "novelist",
+            "traveler",
+            "beat_generation"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lowell",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "bruce-lee",
+          "carl-linnaeus",
+          "jack-kerouac",
+          "hildegard-of-bingen"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "yaa-asantewaa",
+          "name": "Yaa_Asantewaa",
+          "birthYear": 1832,
+          "deathYear": 1921,
+          "description": "Yaa Asantewaa I was the Queen Mother of Ejisu in the Ashanti Empire, now part of modern-day Ghana. She was appointed by her brother Nana Akwasi Afrane Okese, the Edwesuhene, or ruler, of Edwesu.",
+          "categories": [
+            "queen_mother",
+            "anti_colonial_leader",
+            "Ghanaian_history"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Besease",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yaa_Asantewaa",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "california-gold-rush",
+          "name": "California Gold Rush",
+          "startYear": 1848,
+          "endYear": 1855,
+          "description": "Mass migration to California after gold was discovered at Sutter's Mill",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 16,
+        "ageOptions": [
+          31,
+          24,
+          8,
+          16
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "yaa-asantewaa"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

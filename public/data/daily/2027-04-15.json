@@ -1,0 +1,736 @@
+{
+  "puzzle_id": "2027-04-15",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "leo-szilard",
+            "name": "Leo Szilard",
+            "birthYear": 1898,
+            "deathYear": 1964,
+            "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-i",
+            "name": "Queen Mary I",
+            "birthYear": 1516,
+            "deathYear": 1558,
+            "description": "Mary I was Queen of England and Ireland from July 1553 and Queen of Spain as the wife of King Philip II from January 1556 until her death in 1558.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "golda-meir",
+            "name": "Golda Meir",
+            "birthYear": 1898,
+            "deathYear": 1978,
+            "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "queen-mary-i",
+          "name": "Queen Mary I",
+          "birthYear": 1516,
+          "deathYear": 1558,
+          "description": "Mary I was Queen of England and Ireland from July 1553 and Queen of Spain as the wife of King Philip II from January 1556 until her death in 1558.",
+          "categories": [
+            "monarch",
+            "queen",
+            "Tudor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "j-r-r-tolkien",
+            "name": "J. R. R. Tolkien",
+            "birthYear": 1892,
+            "deathYear": 1973,
+            "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+            "categories": [
+              "novelist",
+              "philologist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bloemfontein",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+            "interestingFacts": []
+          },
+          {
+            "id": "golda-meir",
+            "name": "Golda Meir",
+            "birthYear": 1898,
+            "deathYear": 1978,
+            "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+            "interestingFacts": []
+          },
+          {
+            "id": "leo-szilard",
+            "name": "Leo Szilard",
+            "birthYear": 1898,
+            "deathYear": 1964,
+            "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1896,
+        "usedPeopleIds": [
+          "leo-szilard",
+          "queen-mary-i",
+          "j-r-r-tolkien",
+          "golda-meir"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-burns",
+            "name": "Robert Burns",
+            "birthYear": 1759,
+            "deathYear": 1796,
+            "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Alloway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+            "interestingFacts": []
+          },
+          {
+            "id": "yayoi-kusama",
+            "name": "Yayoi Kusama",
+            "birthYear": 1929,
+            "deathYear": null,
+            "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Matsumoto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+            "interestingFacts": []
+          },
+          {
+            "id": "ferdinand-magellan",
+            "name": "Ferdinand Magellan",
+            "birthYear": 1480,
+            "deathYear": 1521,
+            "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "expedition_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ponte da Barca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+            "interestingFacts": []
+          },
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ferdinand-magellan",
+            "name": "Ferdinand Magellan",
+            "birthYear": 1480,
+            "deathYear": 1521,
+            "description": "Ferdinand Magellan was a Portuguese explorer best known for planning and leading the 1519–1522 Spanish expedition to the East Indies.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "expedition_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ponte da Barca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-burns",
+            "name": "Robert Burns",
+            "birthYear": 1759,
+            "deathYear": 1796,
+            "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Alloway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+            "interestingFacts": []
+          },
+          {
+            "id": "yayoi-kusama",
+            "name": "Yayoi Kusama",
+            "birthYear": 1929,
+            "deathYear": null,
+            "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Matsumoto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+            "interestingFacts": []
+          },
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "yayoi-kusama",
+          "ferdinand-magellan",
+          "buchi-emecheta",
+          "robert-burns"
+        ]
+      },
+      "correctAnswer": [
+        "ferdinand-magellan",
+        "robert-burns",
+        "yayoi-kusama",
+        "buchi-emecheta"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "m-f-husain",
+            "name": "M. F. Husain",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandharpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+            "interestingFacts": []
+          },
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          },
+          {
+            "id": "dian-fossey",
+            "name": "Dian Fossey",
+            "birthYear": 1932,
+            "deathYear": 1985,
+            "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+            "categories": [
+              "primatologist",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+            "interestingFacts": []
+          },
+          {
+            "id": "ali-mazrui",
+            "name": "Ali_Mazrui",
+            "birthYear": 1933,
+            "deathYear": 2014,
+            "description": "Ali Al'amin Mazrui, was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya.",
+            "categories": [
+              "academic",
+              "political_scientist",
+              "writer",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mombasa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ali_Mazrui",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "dian-fossey",
+            "name": "Dian Fossey",
+            "birthYear": 1932,
+            "deathYear": 1985,
+            "description": "Dian Fossey was an American primatologist and conservationist known for undertaking an extensive study of mountain gorilla groups from 1966 until her murder in 1985.",
+            "categories": [
+              "primatologist",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dian_Fossey",
+            "interestingFacts": []
+          },
+          {
+            "id": "ali-mazrui",
+            "name": "Ali_Mazrui",
+            "birthYear": 1933,
+            "deathYear": 2014,
+            "description": "Ali Al'amin Mazrui, was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya.",
+            "categories": [
+              "academic",
+              "political_scientist",
+              "writer",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mombasa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ali_Mazrui",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 1,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 17
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 18
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 21
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 39
+          }
+        ],
+        "usedPeopleIds": [
+          "m-f-husain",
+          "recep-tayyip-erdogan",
+          "dian-fossey",
+          "ali-mazrui"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alexander-ii-of-russia",
+          "name": "Alexander II of Russia",
+          "birthYear": 1818,
+          "deathYear": 1881,
+          "description": "Alexander II was Emperor of Russia, King of Poland, and Grand Duke of Finland from 2 March 1855 until his assassination on 13 March 1881.",
+          "categories": [
+            "tsar",
+            "monarch",
+            "reformer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Small Nicholas Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexander_II_of_Russia",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "babe-ruth",
+            "name": "Babe Ruth",
+            "birthYear": 1895,
+            "deathYear": 1948,
+            "description": "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935.",
+            "categories": [
+              "baseball_player",
+              "athlete",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Babe_Ruth",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "napoleon-bonaparte",
+            "name": "Napoleon Bonaparte",
+            "birthYear": 1769,
+            "deathYear": 1821,
+            "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ajaccio, Corsica",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+            "interestingFacts": [
+              "He was actually average height for his era — the myth of his shortness came from British propaganda",
+              "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jules-verne",
+              "name": "Jules Verne",
+              "birthYear": 1828,
+              "deathYear": 1905,
+              "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+              "categories": [
+                "writer",
+                "novelist",
+                "science_fiction"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nantes",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 53
+          },
+          {
+            "person": {
+              "id": "napoleon-bonaparte",
+              "name": "Napoleon Bonaparte",
+              "birthYear": 1769,
+              "deathYear": 1821,
+              "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ajaccio, Corsica",
+              "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+              "interestingFacts": [
+                "He was actually average height for his era — the myth of his shortness came from British propaganda",
+                "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 3
+          },
+          {
+            "person": {
+              "id": "babe-ruth",
+              "name": "Babe Ruth",
+              "birthYear": 1895,
+              "deathYear": 1948,
+              "description": "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935.",
+              "categories": [
+                "baseball_player",
+                "athlete",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Baltimore",
+              "wikipedia": "https://en.wikipedia.org/wiki/Babe_Ruth",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-ii-of-russia",
+          "babe-ruth",
+          "jules-verne",
+          "napoleon-bonaparte"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-pryor",
+            "name": "Richard Pryor",
+            "birthYear": 1940,
+            "deathYear": 2005,
+            "description": "Richard Franklin Lennox Thomas Pryor was an American stand-up comedian and actor. Known for reaching a broad audience with his trenchant observations and storytelling style, he is regarded as one of",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peoria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Pryor",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1921,
+            1936
+          ],
+          [
+            1946,
+            1961
+          ],
+          [
+            1925,
+            2005
+          ],
+          [
+            1971,
+            1986
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1946,
+          1961
+        ],
+        "usedPeopleIds": [
+          "steve-biko",
+          "richard-pryor",
+          "patrice-lumumba"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "puzzle_id": "2026-11-24",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-e-howard",
+            "name": "Robert E. Howard",
+            "birthYear": 1906,
+            "deathYear": 1936,
+            "description": "Robert Ervin Howard was an American author, known for writing pulp fiction in a diverse range of genres.",
+            "categories": [
+              "writer",
+              "novelist",
+              "fantasy",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peaster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_E._Howard",
+            "interestingFacts": []
+          },
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "tennessee-williams",
+            "name": "Tennessee Williams",
+            "birthYear": 1911,
+            "deathYear": 1983,
+            "description": "Thomas Lanier Williams III, known by his pen name Tennessee Williams, was an American playwright and screenwriter.",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "frida-kahlo",
+            "name": "Frida Kahlo",
+            "birthYear": 1907,
+            "deathYear": 1954,
+            "description": "Mexican painter known for her self-portraits and works inspired by Mexican folk art and surrealism",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Coyoacán, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+            "interestingFacts": [
+              "She began painting while recovering from a devastating bus accident at age 18",
+              "55 of her 143 paintings are self-portraits"
+            ]
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "samudragupta",
+          "name": "Samudragupta",
+          "birthYear": 335,
+          "deathYear": 380,
+          "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Gupta_Empire"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Indraprastha",
+          "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "robert-e-howard",
+            "name": "Robert E. Howard",
+            "birthYear": 1906,
+            "deathYear": 1936,
+            "description": "Robert Ervin Howard was an American author, known for writing pulp fiction in a diverse range of genres.",
+            "categories": [
+              "writer",
+              "novelist",
+              "fantasy",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peaster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_E._Howard",
+            "interestingFacts": []
+          },
+          {
+            "id": "frida-kahlo",
+            "name": "Frida Kahlo",
+            "birthYear": 1907,
+            "deathYear": 1954,
+            "description": "Mexican painter known for her self-portraits and works inspired by Mexican folk art and surrealism",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Coyoacán, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+            "interestingFacts": [
+              "She began painting while recovering from a devastating bus accident at age 18",
+              "55 of her 143 paintings are self-portraits"
+            ]
+          },
+          {
+            "id": "tennessee-williams",
+            "name": "Tennessee Williams",
+            "birthYear": 1911,
+            "deathYear": 1983,
+            "description": "Thomas Lanier Williams III, known by his pen name Tennessee Williams, was an American playwright and screenwriter.",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1908,
+        "usedPeopleIds": [
+          "robert-e-howard",
+          "samudragupta",
+          "tennessee-williams",
+          "frida-kahlo"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "andy-murray",
+              "name": "Andy Murray",
+              "birthYear": 1987,
+              "deathYear": null,
+              "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+              "categories": [
+                "tennis_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Glasgow",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-harald-v",
+              "name": "King Harald V",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+              "categories": [
+                "king",
+                "monarch",
+                "Norway"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Skaugum",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "james-watt",
+              "name": "James Watt",
+              "birthYear": 1736,
+              "deathYear": 1819,
+              "description": "James Watt was a Scottish inventor, engineer and chemist who improved on Thomas Newcomen's 1712 Newcomen steam engine with his Watt steam engine in 1776, which was fundamental to the changes brought",
+              "categories": [
+                "inventor",
+                "mechanical_engineer",
+                "chemist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Greenock",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Watt",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-mary-i",
+              "name": "Queen Mary I",
+              "birthYear": 1516,
+              "deathYear": 1558,
+              "description": "Mary I was Queen of England and Ireland from July 1553 and Queen of Spain as the wife of King Philip II from January 1556 until her death in 1558.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Tudor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palace of Placentia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sren-kierkegaard",
+              "name": "Søren Kierkegaard",
+              "birthYear": 1813,
+              "deathYear": 1855,
+              "description": "Søren Aabye Kierkegaard was a Danish philosopher, Lutheran theologian, poet, social critic, and religious author who is widely considered to be the first existentialist philosopher.",
+              "categories": [
+                "philosopher",
+                "theologian",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Copenhagen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Søren_Kierkegaard",
+              "interestingFacts": []
+            },
+            {
+              "id": "strive-masiyiwa",
+              "name": "Strive_Masiyiwa",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+              "categories": [
+                "businessman",
+                "entrepreneur",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zimbabwe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "john-f-kennedy",
+              "name": "John F. Kennedy",
+              "birthYear": 1917,
+              "deathYear": 1963,
+              "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brookline",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+              "interestingFacts": []
+            },
+            {
+              "id": "shaka-zulu",
+              "name": "Shaka Zulu",
+              "birthYear": 1787,
+              "deathYear": 1828,
+              "description": "Founder of the Zulu Kingdom who revolutionized military tactics in southern Africa",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Africa",
+              "difficulty": "medium",
+              "birthPlace": "KwaZulu-Natal, South Africa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shaka",
+              "interestingFacts": [
+                "He introduced the short stabbing spear and large shield, transforming Zulu warfare",
+                "He united over 100 chiefdoms into the powerful Zulu Kingdom in just 12 years"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "andy-murray",
+            "name": "Andy Murray",
+            "birthYear": 1987,
+            "deathYear": null,
+            "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+            "categories": [
+              "tennis_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Glasgow",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "andy-murray",
+          "king-harald-v",
+          "james-watt",
+          "queen-mary-i",
+          "sren-kierkegaard",
+          "strive-masiyiwa",
+          "john-f-kennedy",
+          "shaka-zulu"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "duke-ellington",
+          "name": "Duke Ellington",
+          "birthYear": 1899,
+          "deathYear": 1974,
+          "description": "Edward Kennedy \"Duke\" Ellington was an American jazz pianist, composer, and leader of his eponymous jazz orchestra from 1924 through the rest of his life. Music critic Ralph J.",
+          "categories": [
+            "jazz_musician",
+            "composer",
+            "bandleader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Washington, D.C.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Duke_Ellington",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "oscar-hammerstein-ii",
+            "name": "Oscar Hammerstein II",
+            "birthYear": 1895,
+            "deathYear": 1960,
+            "description": "Oscar Greeley Clendenning Hammerstein II was an American lyricist, librettist, theatrical producer, and director in musical theater for nearly 40 years.",
+            "categories": [
+              "lyricist",
+              "composer",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-lennon",
+            "name": "John Lennon",
+            "birthYear": 1940,
+            "deathYear": 1980,
+            "description": "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder, co-lead vocalist and rhythm guitarist of the Beatles.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "peace_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Liverpool Maternity Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Lennon",
+            "interestingFacts": []
+          },
+          {
+            "id": "umberto-eco",
+            "name": "Umberto Eco",
+            "birthYear": 1932,
+            "deathYear": 2016,
+            "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "semiotician",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alessandria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "oscar-hammerstein-ii",
+              "name": "Oscar Hammerstein II",
+              "birthYear": 1895,
+              "deathYear": 1960,
+              "description": "Oscar Greeley Clendenning Hammerstein II was an American lyricist, librettist, theatrical producer, and director in musical theater for nearly 40 years.",
+              "categories": [
+                "lyricist",
+                "composer",
+                "musical_theater"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 61
+          },
+          {
+            "person": {
+              "id": "umberto-eco",
+              "name": "Umberto Eco",
+              "birthYear": 1932,
+              "deathYear": 2016,
+              "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+              "categories": [
+                "writer",
+                "philosopher",
+                "semiotician",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alessandria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 42
+          },
+          {
+            "person": {
+              "id": "john-lennon",
+              "name": "John Lennon",
+              "birthYear": 1940,
+              "deathYear": 1980,
+              "description": "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder, co-lead vocalist and rhythm guitarist of the Beatles.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "peace_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Liverpool Maternity Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Lennon",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 34
+          }
+        ],
+        "usedPeopleIds": [
+          "duke-ellington",
+          "oscar-hammerstein-ii",
+          "john-lennon",
+          "umberto-eco"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "tipu-sultan",
+          "name": "Tipu Sultan",
+          "birthYear": 1751,
+          "deathYear": 1799,
+          "description": "Tipu Sultan, commonly referred to as Sher-e-Mysore, was the Sultan of Mysore from 1782 until his death in 1799. He was a pioneer of rocket artillery.",
+          "categories": [
+            "sultan",
+            "monarch",
+            "military_leader",
+            "Mysore"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Devanahalli",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tipu_Sultan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "alexander-i-of-russia",
+            "name": "Alexander I of Russia",
+            "birthYear": 1777,
+            "deathYear": 1825,
+            "description": "Alexander I of Russia, nicknamed \"the Blessed\", was Emperor of Russia from 1801, the first King of Congress Poland from 1815, and the Grand Duke of Finland from 1809 to his death in 1825.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint Petersburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "ram-manohar-lohia",
+            "name": "Ram Manohar Lohia",
+            "birthYear": 1910,
+            "deathYear": 1967,
+            "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+            "categories": [
+              "politician",
+              "socialist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Akbarpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+            "interestingFacts": []
+          },
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "alexander-i-of-russia",
+              "name": "Alexander I of Russia",
+              "birthYear": 1777,
+              "deathYear": 1825,
+              "description": "Alexander I of Russia, nicknamed \"the Blessed\", was Emperor of Russia from 1801, the first King of Congress Poland from 1815, and the Grand Duke of Finland from 1809 to his death in 1825.",
+              "categories": [
+                "tsar",
+                "monarch",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Saint Petersburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 22
+          },
+          {
+            "person": {
+              "id": "ram-manohar-lohia",
+              "name": "Ram Manohar Lohia",
+              "birthYear": 1910,
+              "deathYear": 1967,
+              "description": "Ram Manohar Lohia was an Indian political activist of the Indian independence movement and a socialist politician.",
+              "categories": [
+                "politician",
+                "socialist",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Akbarpur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ram_Manohar_Lohia",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "dmitri-mendeleev",
+              "name": "Dmitri Mendeleev",
+              "birthYear": 1834,
+              "deathYear": 1907,
+              "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+              "categories": [
+                "scientist",
+                "chemist",
+                "periodic_table"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tobolsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "tipu-sultan",
+          "alexander-i-of-russia",
+          "ram-manohar-lohia",
+          "dmitri-mendeleev"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "kenzaburo-oe",
+            "name": "Kenzaburo Oe",
+            "birthYear": 1935,
+            "deathYear": 2023,
+            "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ōse",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+            "interestingFacts": []
+          },
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "oskar-schindler",
+            "name": "Oskar Schindler",
+            "birthYear": 1908,
+            "deathYear": 1974,
+            "description": "Oskar Schindler was a German industrialist and humanitarian who is credited with saving the lives of 1,200 Jews during the Holocaust by employing them in his enamelware and ammunitions factories in",
+            "categories": [
+              "humanitarian",
+              "businessman",
+              "Holocaust"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Svitavy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oskar_Schindler",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1893,
+            2023
+          ],
+          [
+            1966,
+            1987
+          ],
+          [
+            1935,
+            1956
+          ],
+          [
+            1904,
+            1925
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1935,
+          1956
+        ],
+        "usedPeopleIds": [
+          "kenzaburo-oe",
+          "meghnad-saha",
+          "oskar-schindler"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

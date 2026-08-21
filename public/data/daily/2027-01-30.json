@@ -1,0 +1,692 @@
+{
+  "puzzle_id": "2027-01-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "christopher-wren",
+            "name": "Christopher Wren",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+            "categories": [
+              "architect",
+              "scientist",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Knoyle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+            "interestingFacts": []
+          },
+          {
+            "id": "walt-disney",
+            "name": "Walt Disney",
+            "birthYear": 1901,
+            "deathYear": 1966,
+            "description": "Walter Elias Disney was an American animator, film producer, voice actor, and entrepreneur. A pioneer of the American animation industry, he introduced several developments in the production of",
+            "categories": [
+              "animator",
+              "entrepreneur",
+              "film_producer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walt_Disney",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "ernest-shackleton",
+            "name": "Ernest Shackleton",
+            "birthYear": 1874,
+            "deathYear": 1922,
+            "description": "Sir Ernest Henry Shackleton was an Anglo-Irish Antarctic explorer who led three British expeditions to the Antarctic.",
+            "categories": [
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilkea Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "christopher-wren",
+          "name": "Christopher Wren",
+          "birthYear": 1632,
+          "deathYear": 1723,
+          "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+          "categories": [
+            "architect",
+            "scientist",
+            "astronomer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "East Knoyle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "ernest-shackleton",
+            "name": "Ernest Shackleton",
+            "birthYear": 1874,
+            "deathYear": 1922,
+            "description": "Sir Ernest Henry Shackleton was an Anglo-Irish Antarctic explorer who led three British expeditions to the Antarctic.",
+            "categories": [
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilkea Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "walt-disney",
+            "name": "Walt Disney",
+            "birthYear": 1901,
+            "deathYear": 1966,
+            "description": "Walter Elias Disney was an American animator, film producer, voice actor, and entrepreneur. A pioneer of the American animation industry, he introduced several developments in the production of",
+            "categories": [
+              "animator",
+              "entrepreneur",
+              "film_producer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walt_Disney",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1890,
+        "usedPeopleIds": [
+          "christopher-wren",
+          "walt-disney",
+          "king-edward-viii",
+          "ernest-shackleton"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "aurangzeb",
+            "name": "Aurangzeb",
+            "birthYear": 1618,
+            "deathYear": 1707,
+            "description": "Alamgir I, commonly known by the title Aurangzeb, was the sixth Mughal emperor, reigning from 1658 until his death in 1707.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dahod",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aurangzeb",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-akihito",
+            "name": "Emperor Akihito",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo Imperial Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+            "interestingFacts": []
+          },
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "aurangzeb",
+            "name": "Aurangzeb",
+            "birthYear": 1618,
+            "deathYear": 1707,
+            "description": "Alamgir I, commonly known by the title Aurangzeb, was the sixth Mughal emperor, reigning from 1658 until his death in 1707.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dahod",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aurangzeb",
+            "interestingFacts": []
+          },
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-akihito",
+            "name": "Emperor Akihito",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo Imperial Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "emperor-akihito",
+          "friedrich-nietzsche",
+          "rene-descartes",
+          "aurangzeb"
+        ]
+      },
+      "correctAnswer": [
+        "rene-descartes",
+        "aurangzeb",
+        "friedrich-nietzsche",
+        "emperor-akihito"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "david-beckham",
+            "name": "David Beckham",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          },
+          {
+            "id": "audrey-hepburn",
+            "name": "Audrey Hepburn",
+            "birthYear": 1929,
+            "deathYear": 1993,
+            "description": "Audrey Kathleen Hepburn was a British actress and humanitarian. Recognised as a film and fashion icon, she was ranked by the American Film Institute as the third-greatest female screen legend from",
+            "categories": [
+              "actor",
+              "humanitarian",
+              "British_cinema"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rue Keyenveld - Keienveldstraat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+            "interestingFacts": []
+          },
+          {
+            "id": "boudicca",
+            "name": "Boudicca",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "david-beckham",
+            "name": "David Beckham",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 21,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 21
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 25
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1899
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 1924
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 1945
+          }
+        ],
+        "usedPeopleIds": [
+          "david-beckham",
+          "jackie-chan",
+          "audrey-hepburn",
+          "boudicca"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "frederick-douglass",
+          "name": "Frederick Douglass",
+          "birthYear": 1818,
+          "deathYear": 1895,
+          "description": "American social reformer, abolitionist, and writer who escaped slavery and became a national leader",
+          "categories": [
+            "Political Leaders",
+            "Writers"
+          ],
+          "region": "Americas",
+          "difficulty": "medium",
+          "birthPlace": "Talbot County, Maryland, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+          "interestingFacts": [
+            "He taught himself to read and write, which was illegal for enslaved people",
+            "He was the most photographed American of the 19th century"
+          ]
+        },
+        "options": [
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          },
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-twain",
+            "name": "Mark Twain",
+            "birthYear": 1835,
+            "deathYear": 1910,
+            "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Florida, Missouri, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+            "interestingFacts": [
+              "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+              "He lost most of his fortune investing in a typesetting machine that never worked"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "mark-twain",
+              "name": "Mark Twain",
+              "birthYear": 1835,
+              "deathYear": 1910,
+              "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Florida, Missouri, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+              "interestingFacts": [
+                "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+                "He lost most of his fortune investing in a typesetting machine that never worked"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 60
+          },
+          {
+            "person": {
+              "id": "benito-mussolini",
+              "name": "Benito Mussolini",
+              "birthYear": 1883,
+              "deathYear": 1945,
+              "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+              "categories": [
+                "politician",
+                "dictator",
+                "fascism",
+                "Italian_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Predappio",
+              "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 12
+          },
+          {
+            "person": {
+              "id": "hugh-masekela",
+              "name": "Hugh_Masekela",
+              "birthYear": 1939,
+              "deathYear": 2018,
+              "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+              "categories": [
+                "musician",
+                "trumpeter",
+                "jazz"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Witbank",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "frederick-douglass",
+          "benito-mussolini",
+          "hugh-masekela",
+          "mark-twain"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "viswanathan-anand",
+          "name": "Viswanathan Anand",
+          "birthYear": 1969,
+          "deathYear": null,
+          "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+          "categories": [
+            "chess_player",
+            "sportsperson"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Chennai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "soviet-afghan-war",
+          "name": "Soviet-Afghan War",
+          "startYear": 1979,
+          "endYear": 1989,
+          "description": "Soviet military intervention in Afghanistan that became a prolonged guerrilla conflict",
+          "categories": [
+            "war"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 10,
+        "ageOptions": [
+          5,
+          15,
+          25,
+          10
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "viswanathan-anand"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

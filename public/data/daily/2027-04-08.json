@@ -1,0 +1,847 @@
+{
+  "puzzle_id": "2027-04-08",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "hayao-miyazaki",
+            "name": "Hayao Miyazaki",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+            "categories": [
+              "film_director",
+              "animator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bunkyō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+            "interestingFacts": []
+          },
+          {
+            "id": "bhaskara-ii",
+            "name": "Bhaskara II",
+            "birthYear": 1114,
+            "deathYear": 1185,
+            "description": "Bhāskara II, also known as Bhāskarāchārya, was an Indian polymath, mathematician, and astronomer. From verses in his main work, Siddhānta Śiromaṇi, it can be inferred that he was born in 1114 in",
+            "categories": [
+              "scientist",
+              "mathematician",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Bidar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bhaskara_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "yoko-ono",
+            "name": "Yoko Ono",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+            "categories": [
+              "artist",
+              "musician",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+            "interestingFacts": []
+          },
+          {
+            "id": "yayoi-kusama",
+            "name": "Yayoi Kusama",
+            "birthYear": 1929,
+            "deathYear": null,
+            "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Matsumoto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "bhaskara-ii",
+          "name": "Bhaskara II",
+          "birthYear": 1114,
+          "deathYear": 1185,
+          "description": "Bhāskara II, also known as Bhāskarāchārya, was an Indian polymath, mathematician, and astronomer. From verses in his main work, Siddhānta Śiromaṇi, it can be inferred that he was born in 1114 in",
+          "categories": [
+            "scientist",
+            "mathematician",
+            "astronomer"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Bidar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhaskara_II",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "yayoi-kusama",
+            "name": "Yayoi Kusama",
+            "birthYear": 1929,
+            "deathYear": null,
+            "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Matsumoto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+            "interestingFacts": []
+          },
+          {
+            "id": "yoko-ono",
+            "name": "Yoko Ono",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+            "categories": [
+              "artist",
+              "musician",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+            "interestingFacts": []
+          },
+          {
+            "id": "hayao-miyazaki",
+            "name": "Hayao Miyazaki",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+            "categories": [
+              "film_director",
+              "animator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bunkyō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1934,
+        "usedPeopleIds": [
+          "hayao-miyazaki",
+          "bhaskara-ii",
+          "yoko-ono",
+          "yayoi-kusama"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "carl-friedrich-gauss",
+              "name": "Carl Friedrich Gauss",
+              "birthYear": 1777,
+              "deathYear": 1855,
+              "description": "Johann Carl Friedrich Gauss was a German mathematician, astronomer, geodesist, and physicist, who contributed to many fields in mathematics and science.",
+              "categories": [
+                "mathematician",
+                "astronomer",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brunswick",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+              "interestingFacts": []
+            },
+            {
+              "id": "dorothy-vaughan",
+              "name": "Dorothy Vaughan",
+              "birthYear": 1910,
+              "deathYear": 2008,
+              "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "NASA"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kansas City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-faisal-of-saudi-arabia",
+              "name": "King Faisal of Saudi Arabia",
+              "birthYear": 1906,
+              "deathYear": 1975,
+              "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Saudi_Arabia"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Riyadh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+              "interestingFacts": []
+            },
+            {
+              "id": "shohei-ohtani",
+              "name": "Shohei Ohtani",
+              "birthYear": 1994,
+              "deathYear": null,
+              "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+              "categories": [
+                "baseball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mizusawa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "nikolai-gogol",
+              "name": "Nikolai Gogol",
+              "birthYear": 1809,
+              "deathYear": 1852,
+              "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+              "categories": [
+                "writer",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Velyki Sorochyntsi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-hassan-ii",
+              "name": "King Hassan II",
+              "birthYear": 1929,
+              "deathYear": 1999,
+              "description": "Hassan II was King of Morocco from 1961 until his death in 1999. Before his accession, he served as Crown Prince of Morocco from 1957 to 1961 and held key positions including commander-in-chief of",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Morocco"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rabat",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hassan_II_of_Morocco",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "edward-viii",
+              "name": "Edward VIII",
+              "birthYear": 1894,
+              "deathYear": 1972,
+              "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "White Lodge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+              "interestingFacts": []
+            },
+            {
+              "id": "pablo-neruda",
+              "name": "Pablo Neruda",
+              "birthYear": 1904,
+              "deathYear": 1973,
+              "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+              "categories": [
+                "poet",
+                "diplomat",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Parral",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "edward-viii",
+            "name": "Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "carl-friedrich-gauss",
+          "dorothy-vaughan",
+          "king-faisal-of-saudi-arabia",
+          "shohei-ohtani",
+          "nikolai-gogol",
+          "king-hassan-ii",
+          "edward-viii",
+          "pablo-neruda"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "johnny-cash",
+          "name": "Johnny Cash",
+          "birthYear": 1932,
+          "deathYear": 2003,
+          "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+          "categories": [
+            "singer",
+            "songwriter",
+            "musician",
+            "actor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kingsland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "james-cameron",
+            "name": "James Cameron",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "James Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapuskasing",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cameron",
+            "interestingFacts": []
+          },
+          {
+            "id": "cleopatra",
+            "name": "Cleopatra VII",
+            "birthYear": -69,
+            "deathYear": -30,
+            "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "easy",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+            "interestingFacts": [
+              "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+              "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+            ]
+          },
+          {
+            "id": "william-blake",
+            "name": "William Blake",
+            "birthYear": 1757,
+            "deathYear": 1827,
+            "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+            "categories": [
+              "poet",
+              "artist",
+              "engraver"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "james-cameron",
+              "name": "James Cameron",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "James Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him",
+              "categories": [
+                "film_director",
+                "producer",
+                "screenwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kapuskasing",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Cameron",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 49
+          },
+          {
+            "person": {
+              "id": "cleopatra",
+              "name": "Cleopatra VII",
+              "birthYear": -69,
+              "deathYear": -30,
+              "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "easy",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+              "interestingFacts": [
+                "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+                "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "william-blake",
+              "name": "William Blake",
+              "birthYear": 1757,
+              "deathYear": 1827,
+              "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+              "categories": [
+                "poet",
+                "artist",
+                "engraver"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "johnny-cash",
+          "james-cameron",
+          "cleopatra",
+          "william-blake"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "robert-louis-stevenson",
+          "name": "Robert Louis Stevenson",
+          "birthYear": 1850,
+          "deathYear": 1894,
+          "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+          "categories": [
+            "writer",
+            "novelist",
+            "poet"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Edinburgh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "aung-san-suu-kyi",
+            "name": "Aung San Suu Kyi",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Aung San Suu Kyi is a Burmese politician, diplomat and author who served as State Counsellor of Myanmar and Union Minister of Foreign Affairs from 2016 to 2021.",
+            "categories": [
+              "politician",
+              "activist",
+              "democracy_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yangon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+            "interestingFacts": []
+          },
+          {
+            "id": "subrahmanyan-chandrasekhar",
+            "name": "Subrahmanyan Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "alexandra-david-neel",
+              "name": "Alexandra David-Néel",
+              "birthYear": 1868,
+              "deathYear": 1969,
+              "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+              "categories": [
+                "explorer",
+                "traveler",
+                "writer",
+                "spiritualist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Saint-Mandé",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 18
+          },
+          {
+            "person": {
+              "id": "subrahmanyan-chandrasekhar",
+              "name": "Subrahmanyan Chandrasekhar",
+              "birthYear": 1910,
+              "deathYear": 1995,
+              "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Lahore",
+              "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 60
+          },
+          {
+            "person": {
+              "id": "aung-san-suu-kyi",
+              "name": "Aung San Suu Kyi",
+              "birthYear": 1945,
+              "deathYear": null,
+              "description": "Aung San Suu Kyi is a Burmese politician, diplomat and author who served as State Counsellor of Myanmar and Union Minister of Foreign Affairs from 2016 to 2021.",
+              "categories": [
+                "politician",
+                "activist",
+                "democracy_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Yangon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 95
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "alexandra-david-neel",
+          "name": "Alexandra David-Néel",
+          "birthYear": 1868,
+          "deathYear": 1969,
+          "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+          "categories": [
+            "explorer",
+            "traveler",
+            "writer",
+            "spiritualist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Saint-Mandé",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "robert-louis-stevenson",
+          "aung-san-suu-kyi",
+          "subrahmanyan-chandrasekhar",
+          "alexandra-david-neel"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "william-the-conqueror",
+            "name": "William the Conqueror",
+            "birthYear": 1028,
+            "deathYear": 1087,
+            "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Falaise",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+            "interestingFacts": []
+          },
+          {
+            "id": "cheikh-anta-diop",
+            "name": "Cheikh_Anta_Diop",
+            "birthYear": 1923,
+            "deathYear": 1986,
+            "description": "Cheikh Anta Diop was a Senegalese historian, anthropologist, physicist, and politician who studied the human race's origins and pre-colonial African culture.",
+            "categories": [
+              "historian",
+              "anthropologist",
+              "scientist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Diourbel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+            "interestingFacts": []
+          },
+          {
+            "id": "lise-meitner",
+            "name": "Lise Meitner",
+            "birthYear": 1878,
+            "deathYear": 1968,
+            "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "fission"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+            "interestingFacts": []
+          },
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "william-the-conqueror",
+            "name": "William the Conqueror",
+            "birthYear": 1028,
+            "deathYear": 1087,
+            "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Falaise",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+            "interestingFacts": []
+          },
+          {
+            "id": "lise-meitner",
+            "name": "Lise Meitner",
+            "birthYear": 1878,
+            "deathYear": 1968,
+            "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "fission"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+            "interestingFacts": []
+          },
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "cheikh-anta-diop",
+            "name": "Cheikh_Anta_Diop",
+            "birthYear": 1923,
+            "deathYear": 1986,
+            "description": "Cheikh Anta Diop was a Senegalese historian, anthropologist, physicist, and politician who studied the human race's origins and pre-colonial African culture.",
+            "categories": [
+              "historian",
+              "anthropologist",
+              "scientist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Diourbel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "cheikh-anta-diop",
+          "william-the-conqueror",
+          "chiang-kai-shek",
+          "lise-meitner"
+        ]
+      },
+      "correctAnswer": [
+        "william-the-conqueror",
+        "lise-meitner",
+        "chiang-kai-shek",
+        "cheikh-anta-diop"
+      ]
+    }
+  ]
+}

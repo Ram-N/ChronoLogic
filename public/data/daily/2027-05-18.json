@@ -1,0 +1,863 @@
+{
+  "puzzle_id": "2027-05-18",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-letsie-iii",
+            "name": "King Letsie III",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+            "categories": [
+              "king",
+              "monarch",
+              "Lesotho"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morija",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-paul-sartre",
+            "name": "Jean-Paul Sartre",
+            "birthYear": 1905,
+            "deathYear": 1980,
+            "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "existentialism",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-fenimore-cooper",
+            "name": "James Fenimore Cooper",
+            "birthYear": 1789,
+            "deathYear": 1851,
+            "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Burlington City",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "james-fenimore-cooper",
+            "name": "James Fenimore Cooper",
+            "birthYear": 1789,
+            "deathYear": 1851,
+            "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Burlington City",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-paul-sartre",
+            "name": "Jean-Paul Sartre",
+            "birthYear": 1905,
+            "deathYear": 1980,
+            "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "existentialism",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-letsie-iii",
+            "name": "King Letsie III",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+            "categories": [
+              "king",
+              "monarch",
+              "Lesotho"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morija",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-letsie-iii",
+          "james-fenimore-cooper",
+          "yuan-longping",
+          "jean-paul-sartre"
+        ]
+      },
+      "correctAnswer": [
+        "james-fenimore-cooper",
+        "jean-paul-sartre",
+        "yuan-longping",
+        "king-letsie-iii"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "george-w-bush",
+              "name": "George W. Bush",
+              "birthYear": 1946,
+              "deathYear": null,
+              "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+              "categories": [
+                "president",
+                "politician",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New Haven",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+              "interestingFacts": []
+            },
+            {
+              "id": "jeremy-bentham",
+              "name": "Jeremy Bentham",
+              "birthYear": 1748,
+              "deathYear": 1832,
+              "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+              "categories": [
+                "philosopher",
+                "jurist",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "dwight-d-eisenhower",
+              "name": "Dwight D. Eisenhower",
+              "birthYear": 1890,
+              "deathYear": 1969,
+              "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+              "categories": [
+                "president",
+                "general",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Denison",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+              "interestingFacts": []
+            },
+            {
+              "id": "duchess-anastasia",
+              "name": "Duchess Anastasia",
+              "birthYear": 1901,
+              "deathYear": 1918,
+              "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+              "categories": [
+                "royal",
+                "Romanov",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Peterhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "fyodor-dostoevsky",
+              "name": "Fyodor Dostoevsky",
+              "birthYear": 1821,
+              "deathYear": 1881,
+              "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mariinsky Hospital for the Poor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+              "interestingFacts": []
+            },
+            {
+              "id": "aruna-asaf-ali",
+              "name": "Aruna Asaf Ali",
+              "birthYear": 1909,
+              "deathYear": 1996,
+              "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+              "categories": [
+                "independence_leader",
+                "politician"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Kalka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hayao-miyazaki",
+              "name": "Hayao Miyazaki",
+              "birthYear": 1941,
+              "deathYear": null,
+              "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+              "categories": [
+                "film_director",
+                "animator",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bunkyō-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+              "interestingFacts": []
+            },
+            {
+              "id": "shivaji",
+              "name": "Shivaji",
+              "birthYear": 1627,
+              "deathYear": 1680,
+              "description": "Shivaji I was an Indian ruler and a member of the Bhonsle dynasty. Shivaji inherited a fiefdom from his father who served as a retainer for the Sultanate of Bijapur, which later formed the genesis of",
+              "categories": [
+                "monarch",
+                "military_leader",
+                "Maratha_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shivneri Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shivaji",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "dwight-d-eisenhower",
+            "name": "Dwight D. Eisenhower",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+            "categories": [
+              "president",
+              "general",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+            "interestingFacts": []
+          },
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "george-w-bush",
+          "jeremy-bentham",
+          "dwight-d-eisenhower",
+          "duchess-anastasia",
+          "fyodor-dostoevsky",
+          "aruna-asaf-ali",
+          "hayao-miyazaki",
+          "shivaji"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "teresa-of-avila",
+            "name": "Teresa of Ávila",
+            "birthYear": 1515,
+            "deathYear": 1582,
+            "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+            "categories": [
+              "saint",
+              "mystic",
+              "writer",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ávila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-wozniak",
+            "name": "Steve Wozniak",
+            "birthYear": 1950,
+            "deathYear": null,
+            "description": "Stephen Gary Wozniak, also known by his nickname Woz, is an American technology entrepreneur, electrical engineer, computer programmer, and inventor. In 1976, he co-founded Apple Inc.",
+            "categories": [
+              "inventor",
+              "computer_engineer",
+              "Apple"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Jose",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Wozniak",
+            "interestingFacts": []
+          },
+          {
+            "id": "simon-bolivar",
+            "name": "Simón Bolívar",
+            "birthYear": 1783,
+            "deathYear": 1830,
+            "description": "Simón José Antonio de la Santísima Trinidad Bolívar Palacios Ponte y Blanco was a Venezuelan military officer and statesman who led what are currently the countries of Bolivia, Colombia, Ecuador,",
+            "categories": [
+              "revolutionary",
+              "military_leader",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Caracas",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simón_Bolívar",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-cook",
+            "name": "James Cook",
+            "birthYear": 1728,
+            "deathYear": 1779,
+            "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marton",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "simon-bolivar",
+            "name": "Simón Bolívar",
+            "birthYear": 1783,
+            "deathYear": 1830,
+            "description": "Simón José Antonio de la Santísima Trinidad Bolívar Palacios Ponte y Blanco was a Venezuelan military officer and statesman who led what are currently the countries of Bolivia, Colombia, Ecuador,",
+            "categories": [
+              "revolutionary",
+              "military_leader",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Caracas",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simón_Bolívar",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-cook",
+            "name": "James Cook",
+            "birthYear": 1728,
+            "deathYear": 1779,
+            "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marton",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 55,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 55
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 167
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 213
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 222
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 268
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 435
+          }
+        ],
+        "usedPeopleIds": [
+          "teresa-of-avila",
+          "steve-wozniak",
+          "simon-bolivar",
+          "james-cook"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "george-orwell",
+          "name": "George Orwell",
+          "birthYear": 1903,
+          "deathYear": 1950,
+          "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+          "categories": [
+            "novelist",
+            "essayist",
+            "journalist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Motihari",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "louis-pasteur",
+            "name": "Louis Pasteur",
+            "birthYear": 1822,
+            "deathYear": 1895,
+            "description": "Louis Pasteur was a French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was",
+            "categories": [
+              "scientist",
+              "chemist",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dole",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-blake",
+            "name": "William Blake",
+            "birthYear": 1757,
+            "deathYear": 1827,
+            "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+            "categories": [
+              "poet",
+              "artist",
+              "engraver"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+            "interestingFacts": []
+          },
+          {
+            "id": "gerald-ford",
+            "name": "Gerald Ford",
+            "birthYear": 1913,
+            "deathYear": 2006,
+            "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "gerald-ford",
+              "name": "Gerald Ford",
+              "birthYear": 1913,
+              "deathYear": 2006,
+              "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Omaha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 37
+          },
+          {
+            "person": {
+              "id": "louis-pasteur",
+              "name": "Louis Pasteur",
+              "birthYear": 1822,
+              "deathYear": 1895,
+              "description": "Louis Pasteur was a French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was",
+              "categories": [
+                "scientist",
+                "chemist",
+                "microbiologist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dole",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "william-blake",
+              "name": "William Blake",
+              "birthYear": 1757,
+              "deathYear": 1827,
+              "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+              "categories": [
+                "poet",
+                "artist",
+                "engraver"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "george-orwell",
+          "louis-pasteur",
+          "william-blake",
+          "gerald-ford"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "pope-francis",
+            "name": "Pope Francis",
+            "birthYear": 1936,
+            "deathYear": 2025,
+            "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Flores",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+            "interestingFacts": []
+          },
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "leonardo-da-vinci",
+            "name": "Leonardo da Vinci",
+            "birthYear": 1452,
+            "deathYear": 1519,
+            "description": "Renaissance polymath, painter of the Mona Lisa, engineer, anatomist, and inventor",
+            "categories": [
+              "Artists",
+              "Inventors",
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vinci, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+            "interestingFacts": [
+              "He filled over 7,000 pages of notebooks with drawings and observations",
+              "He was left-handed and wrote in mirror script"
+            ]
+          },
+          {
+            "id": "edward-jenner",
+            "name": "Edward Jenner",
+            "birthYear": 1749,
+            "deathYear": 1823,
+            "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+            "categories": [
+              "physician",
+              "vaccination",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berkeley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "leonardo-da-vinci",
+            "name": "Leonardo da Vinci",
+            "birthYear": 1452,
+            "deathYear": 1519,
+            "description": "Renaissance polymath, painter of the Mona Lisa, engineer, anatomist, and inventor",
+            "categories": [
+              "Artists",
+              "Inventors",
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vinci, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+            "interestingFacts": [
+              "He filled over 7,000 pages of notebooks with drawings and observations",
+              "He was left-handed and wrote in mirror script"
+            ]
+          },
+          {
+            "id": "edward-jenner",
+            "name": "Edward Jenner",
+            "birthYear": 1749,
+            "deathYear": 1823,
+            "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+            "categories": [
+              "physician",
+              "vaccination",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berkeley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-francis",
+            "name": "Pope Francis",
+            "birthYear": 1936,
+            "deathYear": 2025,
+            "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Flores",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tomiris",
+          "edward-jenner",
+          "pope-francis",
+          "leonardo-da-vinci"
+        ]
+      },
+      "correctAnswer": [
+        "tomiris",
+        "leonardo-da-vinci",
+        "edward-jenner",
+        "pope-francis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "puzzle_id": "2027-01-29",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "buddha",
+            "name": "Siddhartha Gautama (Buddha)",
+            "birthYear": -563,
+            "deathYear": -483,
+            "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+            "categories": [
+              "Religious Leaders",
+              "Philosophers"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Lumbini, Nepal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+            "interestingFacts": [
+              "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+              "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+            ]
+          },
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          },
+          {
+            "id": "roald-amundsen",
+            "name": "Roald Amundsen",
+            "birthYear": 1872,
+            "deathYear": 1928,
+            "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+            "categories": [
+              "explorer",
+              "polar_explorer",
+              "navigator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Borge Municipality",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "buddha",
+          "name": "Siddhartha Gautama (Buddha)",
+          "birthYear": -563,
+          "deathYear": -483,
+          "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+          "categories": [
+            "Religious Leaders",
+            "Philosophers"
+          ],
+          "region": "India",
+          "difficulty": "easy",
+          "birthPlace": "Lumbini, Nepal",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+          "interestingFacts": [
+            "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+            "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "roald-amundsen",
+            "name": "Roald Amundsen",
+            "birthYear": 1872,
+            "deathYear": 1928,
+            "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+            "categories": [
+              "explorer",
+              "polar_explorer",
+              "navigator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Borge Municipality",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+            "interestingFacts": []
+          },
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1863,
+        "usedPeopleIds": [
+          "dmitri-mendeleev",
+          "buddha",
+          "clement-attlee",
+          "roald-amundsen"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "shah-abbas-i",
+            "name": "Shah Abbas I",
+            "birthYear": 1571,
+            "deathYear": 1629,
+            "description": "Abbas I, commonly known as Abbas the Great, was the fifth Safavid shah of Iran from 1588 to 1629. The third son of Shah Mohammad Khodabanda, he is generally considered one of the most important",
+            "categories": [
+              "shah",
+              "monarch",
+              "Safavid_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Herat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abbas_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "steven-spielberg",
+            "name": "Steven Spielberg",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Steven Allan Spielberg is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cincinnati",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-ii",
+            "name": "King James II",
+            "birthYear": 1633,
+            "deathYear": 1701,
+            "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "venkatraman-radhakrishnan",
+            "name": "Venkatraman Radhakrishnan",
+            "birthYear": 1929,
+            "deathYear": 2011,
+            "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "shah-abbas-i",
+            "name": "Shah Abbas I",
+            "birthYear": 1571,
+            "deathYear": 1629,
+            "description": "Abbas I, commonly known as Abbas the Great, was the fifth Safavid shah of Iran from 1588 to 1629. The third son of Shah Mohammad Khodabanda, he is generally considered one of the most important",
+            "categories": [
+              "shah",
+              "monarch",
+              "Safavid_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Herat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abbas_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-ii",
+            "name": "King James II",
+            "birthYear": 1633,
+            "deathYear": 1701,
+            "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "venkatraman-radhakrishnan",
+            "name": "Venkatraman Radhakrishnan",
+            "birthYear": 1929,
+            "deathYear": 2011,
+            "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+            "interestingFacts": []
+          },
+          {
+            "id": "steven-spielberg",
+            "name": "Steven Spielberg",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Steven Allan Spielberg is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cincinnati",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "steven-spielberg",
+          "king-james-ii",
+          "venkatraman-radhakrishnan",
+          "shah-abbas-i"
+        ]
+      },
+      "correctAnswer": [
+        "shah-abbas-i",
+        "king-james-ii",
+        "venkatraman-radhakrishnan",
+        "steven-spielberg"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "sun-yat-sen",
+          "name": "Sun Yat-sen",
+          "birthYear": 1866,
+          "deathYear": 1925,
+          "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+          "categories": [
+            "revolutionary",
+            "politician",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Cuiheng",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-gates",
+            "name": "Bill Gates",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "William Henry Gates III is an American businessman and philanthropist. A pioneer of the microcomputer revolution of the 1970s and 1980s, he co-founded the software company Microsoft in 1975 with his",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "philanthropist",
+              "programmer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Seattle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Gates",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "george-washington-carver",
+              "name": "George Washington Carver",
+              "birthYear": 1864,
+              "deathYear": 1943,
+              "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+              "categories": [
+                "scientist",
+                "botanist",
+                "inventor",
+                "educator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "United States",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 2
+          },
+          {
+            "person": {
+              "id": "queen-margrethe-ii",
+              "name": "Queen Margrethe II",
+              "birthYear": 1940,
+              "deathYear": null,
+              "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+              "categories": [
+                "queen",
+                "monarch",
+                "Denmark"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Copenhagen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 74
+          },
+          {
+            "person": {
+              "id": "bill-gates",
+              "name": "Bill Gates",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "William Henry Gates III is an American businessman and philanthropist. A pioneer of the microcomputer revolution of the 1970s and 1980s, he co-founded the software company Microsoft in 1975 with his",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "philanthropist",
+                "programmer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Seattle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bill_Gates",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 89
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "george-washington-carver",
+          "name": "George Washington Carver",
+          "birthYear": 1864,
+          "deathYear": 1943,
+          "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+          "categories": [
+            "scientist",
+            "botanist",
+            "inventor",
+            "educator"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "United States",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "sun-yat-sen",
+          "george-washington-carver",
+          "queen-margrethe-ii",
+          "bill-gates"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-louis-xvi",
+            "name": "King Louis XVI",
+            "birthYear": 1754,
+            "deathYear": 1793,
+            "description": "Louis XVI was the last king of France before the fall of the monarchy during the French Revolution. The son of Louis, Dauphin of France, and Maria Josepha of Saxony, Louis became the new Dauphin when",
+            "categories": [
+              "monarch",
+              "king",
+              "French_Revolution"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Versailles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XVI",
+            "interestingFacts": []
+          },
+          {
+            "id": "amerigo-vespucci",
+            "name": "Amerigo Vespucci",
+            "birthYear": 1454,
+            "deathYear": 1512,
+            "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-f-husain",
+            "name": "M. F. Husain",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandharpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "m-f-husain",
+            "name": "M. F. Husain",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandharpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 12,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 12
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 161
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 173
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 300
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 461
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 473
+          }
+        ],
+        "usedPeopleIds": [
+          "king-louis-xvi",
+          "amerigo-vespucci",
+          "m-f-husain",
+          "gabriel-garcia-marquez"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "ahmed-ben-bella",
+          "name": "Ahmed_Ben_Bella",
+          "birthYear": 1916,
+          "deathYear": 2012,
+          "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "revolutionary"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Maghnia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "falklands-war",
+          "name": "Falklands War",
+          "startYear": 1982,
+          "endYear": 1982,
+          "description": "Brief war between Argentina and the United Kingdom over the Falkland Islands",
+          "categories": [
+            "war"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 66,
+        "ageOptions": [
+          33,
+          81,
+          99,
+          66
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "ahmed-ben-bella"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

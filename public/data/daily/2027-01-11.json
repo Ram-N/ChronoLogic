@@ -1,0 +1,858 @@
+{
+  "puzzle_id": "2027-01-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "rosalind-franklin",
+            "name": "Rosalind Franklin",
+            "birthYear": 1920,
+            "deathYear": 1958,
+            "description": "Rosalind Elsie Franklin was an English chemist and X-ray crystallographer. Her work was central to the understanding of the molecular structures of DNA, RNA, viruses, coal, and graphite.",
+            "categories": [
+              "chemist",
+              "x_ray_crystallographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Notting Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "thabo-mbeki",
+            "name": "Thabo_Mbeki",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Thabo Mvuyelwa Mbeki is a South African politician and economist who served as the president of South Africa from 14 June 1999 to 24 September 2008, when he resigned at the request of his party, the",
+            "categories": [
+              "politician",
+              "statesman",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mbewuleni",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thabo_Mbeki",
+            "interestingFacts": []
+          },
+          {
+            "id": "taylor-swift",
+            "name": "Taylor Swift",
+            "birthYear": 1989,
+            "deathYear": null,
+            "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "producer",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "West Reading",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "fela-kuti",
+            "name": "Fela_Kuti",
+            "birthYear": 1938,
+            "deathYear": 1997,
+            "description": "Fela Aníkúlápó Kútì was a Nigerian musician and political activist. He is regarded as the principal innovator of Afrobeat, a Nigerian music genre that combines West African music with American funk",
+            "categories": [
+              "musician",
+              "singer",
+              "activist",
+              "Afrobeat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "rosalind-franklin",
+            "name": "Rosalind Franklin",
+            "birthYear": 1920,
+            "deathYear": 1958,
+            "description": "Rosalind Elsie Franklin was an English chemist and X-ray crystallographer. Her work was central to the understanding of the molecular structures of DNA, RNA, viruses, coal, and graphite.",
+            "categories": [
+              "chemist",
+              "x_ray_crystallographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Notting Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "fela-kuti",
+            "name": "Fela_Kuti",
+            "birthYear": 1938,
+            "deathYear": 1997,
+            "description": "Fela Aníkúlápó Kútì was a Nigerian musician and political activist. He is regarded as the principal innovator of Afrobeat, a Nigerian music genre that combines West African music with American funk",
+            "categories": [
+              "musician",
+              "singer",
+              "activist",
+              "Afrobeat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+            "interestingFacts": []
+          },
+          {
+            "id": "thabo-mbeki",
+            "name": "Thabo_Mbeki",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Thabo Mvuyelwa Mbeki is a South African politician and economist who served as the president of South Africa from 14 June 1999 to 24 September 2008, when he resigned at the request of his party, the",
+            "categories": [
+              "politician",
+              "statesman",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mbewuleni",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thabo_Mbeki",
+            "interestingFacts": []
+          },
+          {
+            "id": "taylor-swift",
+            "name": "Taylor Swift",
+            "birthYear": 1989,
+            "deathYear": null,
+            "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "producer",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "West Reading",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "taylor-swift",
+          "thabo-mbeki",
+          "fela-kuti",
+          "rosalind-franklin"
+        ]
+      },
+      "correctAnswer": [
+        "rosalind-franklin",
+        "fela-kuti",
+        "thabo-mbeki",
+        "taylor-swift"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "elvis-presley",
+              "name": "Elvis Presley",
+              "birthYear": 1935,
+              "deathYear": 1977,
+              "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+              "categories": [
+                "musician",
+                "singer",
+                "actor",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tupelo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+              "interestingFacts": []
+            },
+            {
+              "id": "edvard-munch",
+              "name": "Edvard Munch",
+              "birthYear": 1863,
+              "deathYear": 1944,
+              "description": "Edvard Munch was a Norwegian painter. His 1893 work The Scream has become one of the most iconic and acclaimed images in all of Western art.",
+              "categories": [
+                "painter",
+                "artist",
+                "expressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ådalsbruk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edvard_Munch",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hernan-cortes",
+              "name": "Hernan Cortes",
+              "birthYear": 1485,
+              "deathYear": 1547,
+              "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+              "categories": [
+                "conquistador",
+                "explorer",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Medellín",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+              "interestingFacts": []
+            },
+            {
+              "id": "stanislaw-ulam",
+              "name": "Stanislaw Ulam",
+              "birthYear": 1909,
+              "deathYear": 1984,
+              "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "nuclear_physics"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Lviv",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "virat-kohli",
+              "name": "Virat Kohli",
+              "birthYear": 1988,
+              "deathYear": null,
+              "description": "Virat Kohli is an Indian international cricketer and former all-format captain of the Indian national cricket team. He is a right-handed batter and an occasional right-arm medium-pace bowler.",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Delhi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Virat_Kohli",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-william-iii",
+              "name": "King William III",
+              "birthYear": 1650,
+              "deathYear": 1702,
+              "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Binnenhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "walter-raleigh",
+              "name": "Walter Raleigh",
+              "birthYear": 1552,
+              "deathYear": 1618,
+              "description": "Sir Walter Raleigh was an English statesman, soldier, writer and explorer. One of the most notable figures of the Elizabethan era, he played a leading part in English colonisation of North America,",
+              "categories": [
+                "explorer",
+                "writer",
+                "poet",
+                "soldier"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hayes Barton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Raleigh",
+              "interestingFacts": []
+            },
+            {
+              "id": "black-sherif",
+              "name": "Black_Sherif",
+              "birthYear": 2002,
+              "deathYear": null,
+              "description": "Mohammed Ismail Sherif, professionally known as Black Sherif and formerly Blacko, is a Ghanaian singer, rapper and fashion model.",
+              "categories": [
+                "singer",
+                "musician",
+                "hip_hop"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Konongo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Black_Sherif",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          },
+          {
+            "id": "edvard-munch",
+            "name": "Edvard Munch",
+            "birthYear": 1863,
+            "deathYear": 1944,
+            "description": "Edvard Munch was a Norwegian painter. His 1893 work The Scream has become one of the most iconic and acclaimed images in all of Western art.",
+            "categories": [
+              "painter",
+              "artist",
+              "expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ådalsbruk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edvard_Munch",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "elvis-presley",
+          "edvard-munch",
+          "hernan-cortes",
+          "stanislaw-ulam",
+          "virat-kohli",
+          "king-william-iii",
+          "walter-raleigh",
+          "black-sherif"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "roald-amundsen",
+          "name": "Roald Amundsen",
+          "birthYear": 1872,
+          "deathYear": 1928,
+          "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+          "categories": [
+            "explorer",
+            "polar_explorer",
+            "navigator"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Borge Municipality",
+          "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "rajendra-prasad",
+            "name": "Rajendra Prasad",
+            "birthYear": 1884,
+            "deathYear": 1963,
+            "description": "Rajendra Prasad was an Indian politician, lawyer, journalist and scholar who served as the first president of India from 1950 to 1962 for two terms.",
+            "categories": [
+              "politician",
+              "president",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ziradei Block",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rajendra_Prasad",
+            "interestingFacts": []
+          },
+          {
+            "id": "nefertiti",
+            "name": "Nefertiti",
+            "birthYear": -1370,
+            "deathYear": -1330,
+            "description": "Queen of Egypt and wife of Pharaoh Akhenaten, famous for her painted sandstone bust",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nefertiti",
+            "interestingFacts": [
+              "Her bust is one of the most copied works of ancient Egypt",
+              "She may have ruled as pharaoh under a different name after Akhenaten's death"
+            ]
+          },
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "rajendra-prasad",
+              "name": "Rajendra Prasad",
+              "birthYear": 1884,
+              "deathYear": 1963,
+              "description": "Rajendra Prasad was an Indian politician, lawyer, journalist and scholar who served as the first president of India from 1950 to 1962 for two terms.",
+              "categories": [
+                "politician",
+                "president",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ziradei Block",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rajendra_Prasad",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "jane-goodall",
+              "name": "Jane Goodall",
+              "birthYear": 1934,
+              "deathYear": 2025,
+              "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+              "categories": [
+                "primatologist",
+                "anthropologist",
+                "conservationist",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hampstead",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 62
+          },
+          {
+            "person": {
+              "id": "nefertiti",
+              "name": "Nefertiti",
+              "birthYear": -1370,
+              "deathYear": -1330,
+              "description": "Queen of Egypt and wife of Pharaoh Akhenaten, famous for her painted sandstone bust",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Thebes, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nefertiti",
+              "interestingFacts": [
+                "Her bust is one of the most copied works of ancient Egypt",
+                "She may have ruled as pharaoh under a different name after Akhenaten's death"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 3242
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "rajendra-prasad",
+          "name": "Rajendra Prasad",
+          "birthYear": 1884,
+          "deathYear": 1963,
+          "description": "Rajendra Prasad was an Indian politician, lawyer, journalist and scholar who served as the first president of India from 1950 to 1962 for two terms.",
+          "categories": [
+            "politician",
+            "president",
+            "independence_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Ziradei Block",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rajendra_Prasad",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "roald-amundsen",
+          "rajendra-prasad",
+          "nefertiti",
+          "jane-goodall"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "strive-masiyiwa",
+          "name": "Strive_Masiyiwa",
+          "birthYear": 1961,
+          "deathYear": null,
+          "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+          "categories": [
+            "businessman",
+            "entrepreneur",
+            "philanthropist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Zimbabwe",
+          "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "kabir",
+            "name": "Kabir",
+            "birthYear": 1398,
+            "deathYear": 1518,
+            "description": "Kabir was a famous Indian devotional mystic poet and saint. His writings influenced Hinduism's Bhakti movement, and his verses are found in Sikhism's scripture Guru Granth Sahib, the Satguru Granth",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kabir",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-zog-i",
+            "name": "King Zog I",
+            "birthYear": 1895,
+            "deathYear": 1961,
+            "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+            "categories": [
+              "king",
+              "monarch",
+              "Albania"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burgajet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-simeon-ii",
+              "name": "King Simeon II",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+              "categories": [
+                "king",
+                "monarch",
+                "politician",
+                "Bulgaria"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sofia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 65
+          },
+          {
+            "person": {
+              "id": "kabir",
+              "name": "Kabir",
+              "birthYear": 1398,
+              "deathYear": 1518,
+              "description": "Kabir was a famous Indian devotional mystic poet and saint. His writings influenced Hinduism's Bhakti movement, and his verses are found in Sikhism's scripture Guru Granth Sahib, the Satguru Granth",
+              "categories": [
+                "poet",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Varanasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kabir",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "king-zog-i",
+              "name": "King Zog I",
+              "birthYear": 1895,
+              "deathYear": 1961,
+              "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+              "categories": [
+                "king",
+                "monarch",
+                "Albania"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burgajet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "strive-masiyiwa",
+          "kabir",
+          "king-simeon-ii",
+          "king-zog-i"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "chuck-berry",
+            "name": "Chuck Berry",
+            "birthYear": 1926,
+            "deathYear": 2017,
+            "description": "Charles Edward Anderson Berry was an American guitarist, singer, and songwriter who was one of the pioneers of rock and roll.",
+            "categories": [
+              "musician",
+              "singer",
+              "songwriter",
+              "rock_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St. Louis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chuck_Berry",
+            "interestingFacts": []
+          },
+          {
+            "id": "franklin-d-roosevelt",
+            "name": "Franklin D. Roosevelt",
+            "birthYear": 1882,
+            "deathYear": 1945,
+            "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyde Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "tamerlane",
+            "name": "Tamerlane",
+            "birthYear": 1336,
+            "deathYear": 1405,
+            "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+            "categories": [
+              "conqueror",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shahrisabz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-shakespeare",
+            "name": "William Shakespeare",
+            "birthYear": 1564,
+            "deathYear": 1616,
+            "description": "English playwright and poet, widely regarded as the greatest writer in the English language",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Stratford-upon-Avon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+            "interestingFacts": [
+              "He invented over 1,700 words still used in English today",
+              "He was born and died on approximately the same date: April 23"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "tamerlane",
+            "name": "Tamerlane",
+            "birthYear": 1336,
+            "deathYear": 1405,
+            "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+            "categories": [
+              "conqueror",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shahrisabz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-shakespeare",
+            "name": "William Shakespeare",
+            "birthYear": 1564,
+            "deathYear": 1616,
+            "description": "English playwright and poet, widely regarded as the greatest writer in the English language",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Stratford-upon-Avon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+            "interestingFacts": [
+              "He invented over 1,700 words still used in English today",
+              "He was born and died on approximately the same date: April 23"
+            ]
+          },
+          {
+            "id": "franklin-d-roosevelt",
+            "name": "Franklin D. Roosevelt",
+            "birthYear": 1882,
+            "deathYear": 1945,
+            "description": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyde Park",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "chuck-berry",
+            "name": "Chuck Berry",
+            "birthYear": 1926,
+            "deathYear": 2017,
+            "description": "Charles Edward Anderson Berry was an American guitarist, singer, and songwriter who was one of the pioneers of rock and roll.",
+            "categories": [
+              "musician",
+              "singer",
+              "songwriter",
+              "rock_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St. Louis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chuck_Berry",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "chuck-berry",
+          "franklin-d-roosevelt",
+          "william-shakespeare",
+          "tamerlane"
+        ]
+      },
+      "correctAnswer": [
+        "tamerlane",
+        "william-shakespeare",
+        "franklin-d-roosevelt",
+        "chuck-berry"
+      ]
+    }
+  ]
+}

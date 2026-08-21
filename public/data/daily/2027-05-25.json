@@ -1,0 +1,691 @@
+{
+  "puzzle_id": "2027-05-25",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "tu-youyou",
+            "name": "Tu Youyou",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Tu Youyou is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century",
+            "categories": [
+              "chemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ningbo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tu_Youyou",
+            "interestingFacts": []
+          },
+          {
+            "id": "daniel-defoe",
+            "name": "Daniel Defoe",
+            "birthYear": 1660,
+            "deathYear": 1731,
+            "description": "Daniel Defoe was an English writer, journalist, merchant and spy. He is famous for his novels Robinson Crusoe (1719), Moll Flanders (1722) and Roxana: The Fortunate Mistress (1724).",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+            "interestingFacts": []
+          },
+          {
+            "id": "chien-shiung-wu",
+            "name": "Chien-Shiung Wu",
+            "birthYear": 1912,
+            "deathYear": 1997,
+            "description": "Chien-Shiung Wu was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics.",
+            "categories": [
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taicang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+            "interestingFacts": []
+          },
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "daniel-defoe",
+            "name": "Daniel Defoe",
+            "birthYear": 1660,
+            "deathYear": 1731,
+            "description": "Daniel Defoe was an English writer, journalist, merchant and spy. He is famous for his novels Robinson Crusoe (1719), Moll Flanders (1722) and Roxana: The Fortunate Mistress (1724).",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+            "interestingFacts": []
+          },
+          {
+            "id": "chien-shiung-wu",
+            "name": "Chien-Shiung Wu",
+            "birthYear": 1912,
+            "deathYear": 1997,
+            "description": "Chien-Shiung Wu was a Chinese-American particle and experimental physicist who made significant contributions in the fields of nuclear and particle physics.",
+            "categories": [
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taicang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+            "interestingFacts": []
+          },
+          {
+            "id": "tu-youyou",
+            "name": "Tu Youyou",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Tu Youyou is a Nobel Prize-winning Chinese pharmaceutical chemist. She discovered artemisinin and dihydroartemisinin, used to treat malaria; these discoveries were a breakthrough in twentieth-century",
+            "categories": [
+              "chemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ningbo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tu_Youyou",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tu-youyou",
+          "toyotomi-hideyoshi",
+          "chien-shiung-wu",
+          "daniel-defoe"
+        ]
+      },
+      "correctAnswer": [
+        "toyotomi-hideyoshi",
+        "daniel-defoe",
+        "chien-shiung-wu",
+        "tu-youyou"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "william-wilberforce",
+            "name": "William Wilberforce",
+            "birthYear": 1759,
+            "deathYear": 1833,
+            "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+            "categories": [
+              "politician",
+              "abolitionist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wilberforce House",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+            "interestingFacts": []
+          },
+          {
+            "id": "hannibal",
+            "name": "Hannibal",
+            "birthYear": -246,
+            "deathYear": -182,
+            "description": "Hannibal was a Carthaginian general and statesman who commanded the forces of Carthage in their battle against the Roman Republic during the Second Punic War.",
+            "categories": [
+              "military_leader",
+              "Carthage",
+              "ancient_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Carthage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-friedrich-gauss",
+            "name": "Carl Friedrich Gauss",
+            "birthYear": 1777,
+            "deathYear": 1855,
+            "description": "Johann Carl Friedrich Gauss was a German mathematician, astronomer, geodesist, and physicist, who contributed to many fields in mathematics and science.",
+            "categories": [
+              "mathematician",
+              "astronomer",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brunswick",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+            "interestingFacts": []
+          },
+          {
+            "id": "jeremy-bentham",
+            "name": "Jeremy Bentham",
+            "birthYear": 1748,
+            "deathYear": 1832,
+            "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+            "categories": [
+              "philosopher",
+              "jurist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "hannibal",
+          "name": "Hannibal",
+          "birthYear": -246,
+          "deathYear": -182,
+          "description": "Hannibal was a Carthaginian general and statesman who commanded the forces of Carthage in their battle against the Roman Republic during the Second Punic War.",
+          "categories": [
+            "military_leader",
+            "Carthage",
+            "ancient_history"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Carthage",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "jeremy-bentham",
+            "name": "Jeremy Bentham",
+            "birthYear": 1748,
+            "deathYear": 1832,
+            "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+            "categories": [
+              "philosopher",
+              "jurist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-wilberforce",
+            "name": "William Wilberforce",
+            "birthYear": 1759,
+            "deathYear": 1833,
+            "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+            "categories": [
+              "politician",
+              "abolitionist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wilberforce House",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-friedrich-gauss",
+            "name": "Carl Friedrich Gauss",
+            "birthYear": 1777,
+            "deathYear": 1855,
+            "description": "Johann Carl Friedrich Gauss was a German mathematician, astronomer, geodesist, and physicist, who contributed to many fields in mathematics and science.",
+            "categories": [
+              "mathematician",
+              "astronomer",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brunswick",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1761,
+        "usedPeopleIds": [
+          "william-wilberforce",
+          "hannibal",
+          "carl-friedrich-gauss",
+          "jeremy-bentham"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bruce-chatwin",
+          "name": "Bruce Chatwin",
+          "birthYear": 1940,
+          "deathYear": 1989,
+          "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+          "categories": [
+            "writer",
+            "traveler",
+            "explorer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Sheffield",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "graca-machel",
+            "name": "Graça_Machel",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Graça Machel is a Mozambican politician and humanitarian. She is an international advocate for women's and children's rights and was made an honorary Dame Commander of the Order of the British Empire",
+            "categories": [
+              "politician",
+              "activist",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portuguese Mozambique",
+            "wikipedia": "https://en.wikipedia.org/wiki/Graca_Machel",
+            "interestingFacts": []
+          },
+          {
+            "id": "voltaire",
+            "name": "Voltaire",
+            "birthYear": 1694,
+            "deathYear": 1778,
+            "description": "French Enlightenment writer and philosopher known for his wit, criticism of Christianity, and advocacy of civil liberties",
+            "categories": [
+              "Writers",
+              "Philosophers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Paris, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Voltaire",
+            "interestingFacts": [
+              "He drank 40 cups of coffee a day mixed with chocolate",
+              "He wrote over 20,000 letters and 2,000 books and pamphlets"
+            ]
+          },
+          {
+            "id": "lao-she",
+            "name": "Lao She",
+            "birthYear": 1899,
+            "deathYear": 1966,
+            "description": "Shu Qingchun, known by his pen name Lao She, was a Chinese writer of Manchu ethnicity, known for his vivid portrayal of urban life and his colorful use of the Beijing dialect, such as in the novel",
+            "categories": [
+              "Writers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lao_She",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "graca-machel",
+              "name": "Graça_Machel",
+              "birthYear": 1945,
+              "deathYear": null,
+              "description": "Graça Machel is a Mozambican politician and humanitarian. She is an international advocate for women's and children's rights and was made an honorary Dame Commander of the Order of the British Empire",
+              "categories": [
+                "politician",
+                "activist",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Portuguese Mozambique",
+              "wikipedia": "https://en.wikipedia.org/wiki/Graca_Machel",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 44
+          },
+          {
+            "person": {
+              "id": "lao-she",
+              "name": "Lao She",
+              "birthYear": 1899,
+              "deathYear": 1966,
+              "description": "Shu Qingchun, known by his pen name Lao She, was a Chinese writer of Manchu ethnicity, known for his vivid portrayal of urban life and his colorful use of the Beijing dialect, such as in the novel",
+              "categories": [
+                "Writers"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lao_She",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 26
+          },
+          {
+            "person": {
+              "id": "voltaire",
+              "name": "Voltaire",
+              "birthYear": 1694,
+              "deathYear": 1778,
+              "description": "French Enlightenment writer and philosopher known for his wit, criticism of Christianity, and advocacy of civil liberties",
+              "categories": [
+                "Writers",
+                "Philosophers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Paris, France",
+              "wikipedia": "https://en.wikipedia.org/wiki/Voltaire",
+              "interestingFacts": [
+                "He drank 40 cups of coffee a day mixed with chocolate",
+                "He wrote over 20,000 letters and 2,000 books and pamphlets"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "bruce-chatwin",
+          "graca-machel",
+          "voltaire",
+          "lao-she"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "josephine-de-beauharnais",
+            "name": "Josephine de Beauharnais",
+            "birthYear": 1763,
+            "deathYear": 1814,
+            "description": "Joséphine Bonaparte was the first wife of Emperor Napoleon I and as such Empress of the French from 18 May 1804 until their marriage was annulled on 10 January 1810.",
+            "categories": [
+              "empress",
+              "royal",
+              "Napoleonic_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Les Trois-Îlets",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+            "interestingFacts": []
+          },
+          {
+            "id": "rainer-maria-rilke",
+            "name": "Rainer Maria Rilke",
+            "birthYear": 1875,
+            "deathYear": 1926,
+            "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+            "categories": [
+              "poet",
+              "writer",
+              "German_literature"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-hockney",
+            "name": "David Hockney",
+            "birthYear": 1937,
+            "deathYear": 2026,
+            "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+            "categories": [
+              "painter",
+              "photographer",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Q22905",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "david-hockney",
+            "name": "David Hockney",
+            "birthYear": 1937,
+            "deathYear": 2026,
+            "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+            "categories": [
+              "painter",
+              "photographer",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Q22905",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 62
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 65
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 112
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 174
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 177
+          }
+        ],
+        "usedPeopleIds": [
+          "josephine-de-beauharnais",
+          "rainer-maria-rilke",
+          "david-hockney",
+          "queen-margrethe-ii"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "dilip-kumar",
+          "name": "Dilip Kumar",
+          "birthYear": 1922,
+          "deathYear": 2021,
+          "description": "Muhammad Yusuf Khan, known professionally as Dilip Kumar, was an Indian actor, writer and film producer best known for his work in Hindi cinema.",
+          "categories": [
+            "actor",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Peshawar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dilip_Kumar",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "covid-19-pandemic",
+          "name": "COVID-19 Pandemic",
+          "startYear": 2020,
+          "endYear": 2023,
+          "description": "Global pandemic caused by the SARS-CoV-2 virus",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 98,
+        "ageOptions": [
+          49,
+          147,
+          98,
+          113
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "dilip-kumar"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

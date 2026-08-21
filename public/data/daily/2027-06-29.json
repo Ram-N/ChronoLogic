@@ -1,0 +1,803 @@
+{
+  "puzzle_id": "2027-06-29",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "robert-falcon-scott",
+              "name": "Robert Falcon Scott",
+              "birthYear": 1868,
+              "deathYear": 1912,
+              "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+              "categories": [
+                "explorer",
+                "naval_officer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Plymouth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+              "interestingFacts": []
+            },
+            {
+              "id": "oliver-tambo",
+              "name": "Oliver_Tambo",
+              "birthYear": 1917,
+              "deathYear": 1993,
+              "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkantolo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "adam-smith",
+              "name": "Adam Smith",
+              "birthYear": 1723,
+              "deathYear": 1790,
+              "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+              "categories": [
+                "economist",
+                "philosopher"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kirkcaldy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+              "interestingFacts": []
+            },
+            {
+              "id": "vasco-da-gama",
+              "name": "Vasco da Gama",
+              "birthYear": 1460,
+              "deathYear": 1525,
+              "description": "Vasco da Gama was a Portuguese mariner, explorer and nobleman. His discovery of the first direct maritime route between Europe and India via the Cape of Good Hope and across the Indian Ocean from",
+              "categories": [
+                "explorer",
+                "navigator",
+                "sailor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Sines",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "letsile-tebogo",
+              "name": "Letsile_Tebogo",
+              "birthYear": 2003,
+              "deathYear": null,
+              "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+              "categories": [
+                "athlete",
+                "sprinter",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kanye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+              "interestingFacts": []
+            },
+            {
+              "id": "nicole-kidman",
+              "name": "Nicole Kidman",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Honolulu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "oscar-wilde",
+              "name": "Oscar Wilde",
+              "birthYear": 1854,
+              "deathYear": 1900,
+              "description": "Oscar Fingal O'Fflahertie Wills Wilde was an Irish author, poet and playwright. After writing in different literary styles throughout the 1880s, he became one of the most popular and influential",
+              "categories": [
+                "playwright",
+                "poet",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dublin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Wilde",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-margrethe-ii",
+              "name": "Queen Margrethe II",
+              "birthYear": 1940,
+              "deathYear": null,
+              "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+              "categories": [
+                "queen",
+                "monarch",
+                "Denmark"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Copenhagen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "letsile-tebogo",
+            "name": "Letsile_Tebogo",
+            "birthYear": 2003,
+            "deathYear": null,
+            "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+            "categories": [
+              "athlete",
+              "sprinter",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kanye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "robert-falcon-scott",
+          "oliver-tambo",
+          "adam-smith",
+          "vasco-da-gama",
+          "letsile-tebogo",
+          "nicole-kidman",
+          "oscar-wilde",
+          "queen-margrethe-ii"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "lise-meitner",
+            "name": "Lise Meitner",
+            "birthYear": 1878,
+            "deathYear": 1968,
+            "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "fission"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-beckett",
+            "name": "Samuel Beckett",
+            "birthYear": 1906,
+            "deathYear": 1989,
+            "description": "Samuel Barclay Beckett was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life,",
+            "categories": [
+              "playwright",
+              "novelist",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Foxrock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-frederik-x",
+            "name": "King Frederik X",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+            "categories": [
+              "king",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rigshospitalet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederik_X",
+            "interestingFacts": []
+          },
+          {
+            "id": "johnny-cash",
+            "name": "Johnny Cash",
+            "birthYear": 1932,
+            "deathYear": 2003,
+            "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kingsland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "lise-meitner",
+            "name": "Lise Meitner",
+            "birthYear": 1878,
+            "deathYear": 1968,
+            "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "fission"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-beckett",
+            "name": "Samuel Beckett",
+            "birthYear": 1906,
+            "deathYear": 1989,
+            "description": "Samuel Barclay Beckett was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life,",
+            "categories": [
+              "playwright",
+              "novelist",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Foxrock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+            "interestingFacts": []
+          },
+          {
+            "id": "johnny-cash",
+            "name": "Johnny Cash",
+            "birthYear": 1932,
+            "deathYear": 2003,
+            "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kingsland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-frederik-x",
+            "name": "King Frederik X",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+            "categories": [
+              "king",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rigshospitalet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederik_X",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "lise-meitner",
+          "samuel-beckett",
+          "king-frederik-x",
+          "johnny-cash"
+        ]
+      },
+      "correctAnswer": [
+        "lise-meitner",
+        "samuel-beckett",
+        "johnny-cash",
+        "king-frederik-x"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "chanakya",
+            "name": "Chanakya",
+            "birthYear": -374,
+            "deathYear": -282,
+            "description": "Chanakya, according to legendary narratives preserved in various traditions dating from the 4th to 11th century CE, was a Brahmin who assisted the first Mauryan emperor Chandragupta in his rise to",
+            "categories": [
+              "political_philosopher",
+              "scholar",
+              "economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Taxila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chanakya",
+            "interestingFacts": []
+          },
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "a-r-rahman",
+            "name": "A. R. Rahman",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly",
+            "categories": [
+              "musician",
+              "composer",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/A._R._Rahman",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-l-stevenson",
+            "name": "R. L. Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-l-stevenson",
+            "name": "R. L. Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 37,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 37
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 79
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 116
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2224
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 2261
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 2340
+          }
+        ],
+        "usedPeopleIds": [
+          "chanakya",
+          "erwin-schrodinger",
+          "a-r-rahman",
+          "r-l-stevenson"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-hassan-ii",
+          "name": "King Hassan II",
+          "birthYear": 1929,
+          "deathYear": 1999,
+          "description": "Hassan II was King of Morocco from 1961 until his death in 1999. Before his accession, he served as Crown Prince of Morocco from 1957 to 1961 and held key positions including commander-in-chief of",
+          "categories": [
+            "king",
+            "monarch",
+            "statesman",
+            "Morocco"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Rabat",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hassan_II_of_Morocco",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "leymah-gbowee",
+            "name": "Leymah_Gbowee",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Leymah Roberta Gbowee is a Liberian peace activist responsible for leading a women's non-violent peace movement, Women of Liberia Mass Action for Peace that helped bring an end to the Second Liberian",
+            "categories": [
+              "activist",
+              "peace_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+            "interestingFacts": []
+          },
+          {
+            "id": "volodymyr-zelenskyy",
+            "name": "Volodymyr Zelenskyy",
+            "birthYear": 1978,
+            "deathYear": null,
+            "description": "Volodymyr Oleksandrovych Zelenskyy is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "wartime_leader",
+              "Ukraine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kryvyi Rih",
+            "wikipedia": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bruce-springsteen",
+              "name": "Bruce Springsteen",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Long Branch",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 20
+          },
+          {
+            "person": {
+              "id": "leymah-gbowee",
+              "name": "Leymah_Gbowee",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Leymah Roberta Gbowee is a Liberian peace activist responsible for leading a women's non-violent peace movement, Women of Liberia Mass Action for Peace that helped bring an end to the Second Liberian",
+              "categories": [
+                "activist",
+                "peace_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Monrovia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 43
+          },
+          {
+            "person": {
+              "id": "volodymyr-zelenskyy",
+              "name": "Volodymyr Zelenskyy",
+              "birthYear": 1978,
+              "deathYear": null,
+              "description": "Volodymyr Oleksandrovych Zelenskyy is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019.",
+              "categories": [
+                "politician",
+                "president",
+                "wartime_leader",
+                "Ukraine"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kryvyi Rih",
+              "wikipedia": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 49
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "bruce-springsteen",
+          "name": "Bruce Springsteen",
+          "birthYear": 1949,
+          "deathYear": null,
+          "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+          "categories": [
+            "singer",
+            "songwriter",
+            "musician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Long Branch",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "king-hassan-ii",
+          "bruce-springsteen",
+          "leymah-gbowee",
+          "volodymyr-zelenskyy"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "wright-brothers",
+            "name": "Wilbur Wright",
+            "birthYear": 1867,
+            "deathYear": 1912,
+            "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Millville, Indiana, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+            "interestingFacts": [
+              "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+              "Neither brother ever married — they devoted their lives to aviation"
+            ]
+          },
+          {
+            "id": "vinoba-bhave",
+            "name": "Vinoba Bhave",
+            "birthYear": 1895,
+            "deathYear": 1982,
+            "description": "Vinayak Narahar Bhave, also known as Vinoba Bhave, was an Indian philosopher and an advocate of nonviolence and human rights.",
+            "categories": [
+              "social_reformer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Raigad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1895,
+            1912
+          ],
+          [
+            1867,
+            1982
+          ],
+          [
+            1922,
+            1939
+          ],
+          [
+            1868,
+            1885
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1895,
+          1912
+        ],
+        "usedPeopleIds": [
+          "wright-brothers",
+          "vinoba-bhave",
+          "robert-millikan"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

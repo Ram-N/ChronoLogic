@@ -1,0 +1,867 @@
+{
+  "puzzle_id": "2027-08-13",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "humayun",
+            "name": "Humayun",
+            "birthYear": 1508,
+            "deathYear": 1556,
+            "description": "Nasir al-Din Muhammad, commonly known by his regnal name Humayun, was the second Mughal emperor, who ruled much of what is now eastern Afghanistan, Bangladesh, Northern India, and Pakistan from 1530",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Humayun",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-ben-gurion",
+            "name": "David Ben-Gurion",
+            "birthYear": 1886,
+            "deathYear": 1973,
+            "description": "David Ben-Gurion was the primary national founder and first prime minister of the State of Israel. As head of the Jewish Agency from 1935, and later president of the Jewish Agency Executive, he was",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Płońsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+            "interestingFacts": []
+          },
+          {
+            "id": "winston-churchill",
+            "name": "Winston Churchill",
+            "birthYear": 1874,
+            "deathYear": 1965,
+            "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+            "categories": [
+              "politician",
+              "statesman",
+              "prime_minister",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Blenheim Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "humayun",
+          "name": "Humayun",
+          "birthYear": 1508,
+          "deathYear": 1556,
+          "description": "Nasir al-Din Muhammad, commonly known by his regnal name Humayun, was the second Mughal emperor, who ruled much of what is now eastern Afghanistan, Bangladesh, Northern India, and Pakistan from 1530",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Mughal_Empire"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kabul",
+          "wikipedia": "https://en.wikipedia.org/wiki/Humayun",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "winston-churchill",
+            "name": "Winston Churchill",
+            "birthYear": 1874,
+            "deathYear": 1965,
+            "description": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from",
+            "categories": [
+              "politician",
+              "statesman",
+              "prime_minister",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Blenheim Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Winston_Churchill",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-ben-gurion",
+            "name": "David Ben-Gurion",
+            "birthYear": 1886,
+            "deathYear": 1973,
+            "description": "David Ben-Gurion was the primary national founder and first prime minister of the State of Israel. As head of the Jewish Agency from 1935, and later president of the Jewish Agency Executive, he was",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Płońsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1887,
+        "usedPeopleIds": [
+          "humayun",
+          "paul-dirac",
+          "david-ben-gurion",
+          "winston-churchill"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "moliere",
+              "name": "Molière",
+              "birthYear": 1622,
+              "deathYear": 1673,
+              "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+              "categories": [
+                "playwright",
+                "actor",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+              "interestingFacts": []
+            },
+            {
+              "id": "michelangelo",
+              "name": "Michelangelo",
+              "birthYear": 1475,
+              "deathYear": 1564,
+              "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Caprese, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+              "interestingFacts": [
+                "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+                "He wrote a poem complaining about the neck pain from painting the ceiling"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "bruce-springsteen",
+              "name": "Bruce Springsteen",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Long Branch",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+              "interestingFacts": []
+            },
+            {
+              "id": "barbara-mcclintock",
+              "name": "Barbara McClintock",
+              "birthYear": 1902,
+              "deathYear": 1992,
+              "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+              "categories": [
+                "geneticist",
+                "cytogenetics",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hartford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-louis-xv",
+              "name": "King Louis XV",
+              "birthYear": 1710,
+              "deathYear": 1774,
+              "description": "Louis XV, known as Louis the Beloved, was King of France from 1 September 1715 until his death in 1774. He succeeded his great-grandfather Louis XIV at the age of five.",
+              "categories": [
+                "monarch",
+                "king",
+                "Bourbon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Versailles",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_XV",
+              "interestingFacts": []
+            },
+            {
+              "id": "johnny-cash",
+              "name": "Johnny Cash",
+              "birthYear": 1932,
+              "deathYear": 2003,
+              "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kingsland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-edward-vii",
+              "name": "King Edward VII",
+              "birthYear": 1841,
+              "deathYear": 1910,
+              "description": "Edward VII was King of the United Kingdom and the British Dominions, and Emperor of India, from 22 January 1901 until his death in 1910.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Buckingham Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_VII",
+              "interestingFacts": []
+            },
+            {
+              "id": "toni-morrison",
+              "name": "Toni Morrison",
+              "birthYear": 1931,
+              "deathYear": 2019,
+              "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+              "categories": [
+                "writer",
+                "novelist",
+                "editor",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lorain",
+              "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "barbara-mcclintock",
+            "name": "Barbara McClintock",
+            "birthYear": 1902,
+            "deathYear": 1992,
+            "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+            "categories": [
+              "geneticist",
+              "cytogenetics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hartford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "moliere",
+          "michelangelo",
+          "bruce-springsteen",
+          "barbara-mcclintock",
+          "king-louis-xv",
+          "johnny-cash",
+          "king-edward-vii",
+          "toni-morrison"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "lise-meitner",
+            "name": "Lise Meitner",
+            "birthYear": 1878,
+            "deathYear": 1968,
+            "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "fission"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertrand-russell",
+            "name": "Bertrand Russell",
+            "birthYear": 1872,
+            "deathYear": 1970,
+            "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+            "categories": [
+              "philosopher",
+              "logician",
+              "mathematician",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Trellech",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+            "interestingFacts": []
+          },
+          {
+            "id": "tiger-woods",
+            "name": "Tiger Woods",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Eldrick Tont \"Tiger\" Woods is an American professional golfer. He is widely regarded as one of the greatest golfers of all time and as one of the most famous athletes in modern history.",
+            "categories": [
+              "golfer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cypress",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "lise-meitner",
+            "name": "Lise Meitner",
+            "birthYear": 1878,
+            "deathYear": 1968,
+            "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "fission"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+            "interestingFacts": []
+          },
+          {
+            "id": "bertrand-russell",
+            "name": "Bertrand Russell",
+            "birthYear": 1872,
+            "deathYear": 1970,
+            "description": "Bertrand Arthur William Russell, 3rd Earl Russell, was an English philosopher, logician, and social reformer.",
+            "categories": [
+              "philosopher",
+              "logician",
+              "mathematician",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Trellech",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertrand_Russell",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 6,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 6
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 44
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 50
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 97
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 103
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 147
+          }
+        ],
+        "usedPeopleIds": [
+          "lise-meitner",
+          "bertrand-russell",
+          "tiger-woods",
+          "jules-verne"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jacob-zuma",
+          "name": "Jacob_Zuma",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+          "categories": [
+            "politician",
+            "statesman",
+            "South_African_politics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Nkandla",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bal-gangadhar-tilak",
+            "name": "Bal Gangadhar Tilak",
+            "birthYear": 1856,
+            "deathYear": 1920,
+            "description": "Bal Gangadhar Tilak, was an Indian nationalist and self-rule activist in the Indian independence movement. He was one third of the Lal Bal Pal triumvirate.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ratnagiri",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+            "interestingFacts": []
+          },
+          {
+            "id": "harry-s-truman",
+            "name": "Harry S. Truman",
+            "birthYear": 1884,
+            "deathYear": 1972,
+            "description": "Harry S. Truman was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lamar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+            "interestingFacts": []
+          },
+          {
+            "id": "sunil-gavaskar",
+            "name": "Sunil Gavaskar",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": " Sunil Manohar Gavaskar, is an Indian cricket commentator and former cricketer. He captained the Indian national cricket team while representing India and Mumbai from 1971 to 1987.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "sunil-gavaskar",
+              "name": "Sunil Gavaskar",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": " Sunil Manohar Gavaskar, is an Indian cricket commentator and former cricketer. He captained the Indian national cricket team while representing India and Mumbai from 1971 to 1987.",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 7
+          },
+          {
+            "person": {
+              "id": "harry-s-truman",
+              "name": "Harry S. Truman",
+              "birthYear": 1884,
+              "deathYear": 1972,
+              "description": "Harry S. Truman was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lamar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 58
+          },
+          {
+            "person": {
+              "id": "bal-gangadhar-tilak",
+              "name": "Bal Gangadhar Tilak",
+              "birthYear": 1856,
+              "deathYear": 1920,
+              "description": "Bal Gangadhar Tilak, was an Indian nationalist and self-rule activist in the Indian independence movement. He was one third of the Lal Bal Pal triumvirate.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ratnagiri",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 86
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "sunil-gavaskar",
+          "name": "Sunil Gavaskar",
+          "birthYear": 1949,
+          "deathYear": null,
+          "description": " Sunil Manohar Gavaskar, is an Indian cricket commentator and former cricketer. He captained the Indian national cricket team while representing India and Mumbai from 1971 to 1987.",
+          "categories": [
+            "cricketer",
+            "sportsperson"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "jacob-zuma",
+          "bal-gangadhar-tilak",
+          "harry-s-truman",
+          "sunil-gavaskar"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "leo-tolstoy",
+            "name": "Leo Tolstoy",
+            "birthYear": 1828,
+            "deathYear": 1910,
+            "description": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yasnaya Polyana",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-jong-il",
+            "name": "Kim Jong Il",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+            "categories": [
+              "politician",
+              "dictator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vyatskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          },
+          {
+            "id": "yukio-mishima",
+            "name": "Yukio Mishima",
+            "birthYear": 1925,
+            "deathYear": 1970,
+            "description": "Kimitake Hiraoka , known by his pen name Yukio Mishima , was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that",
+            "categories": [
+              "writer",
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "leo-tolstoy",
+            "name": "Leo Tolstoy",
+            "birthYear": 1828,
+            "deathYear": 1910,
+            "description": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yasnaya Polyana",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+            "interestingFacts": []
+          },
+          {
+            "id": "yukio-mishima",
+            "name": "Yukio Mishima",
+            "birthYear": 1925,
+            "deathYear": 1970,
+            "description": "Kimitake Hiraoka , known by his pen name Yukio Mishima , was a Japanese novelist, playwright, short story writer, actor, martial artist, model, and the leader of an attempted coup d'état that",
+            "categories": [
+              "writer",
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-shannon",
+            "name": "Claude Shannon",
+            "birthYear": 1916,
+            "deathYear": 2001,
+            "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "information_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Petoskey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-jong-il",
+            "name": "Kim Jong Il",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+            "categories": [
+              "politician",
+              "dictator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vyatskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "yukio-mishima",
+          "leo-tolstoy",
+          "claude-shannon",
+          "kim-jong-il"
+        ]
+      },
+      "correctAnswer": [
+        "leo-tolstoy",
+        "yukio-mishima",
+        "claude-shannon",
+        "kim-jong-il"
+      ]
+    }
+  ]
+}

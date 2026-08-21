@@ -1,0 +1,741 @@
+{
+  "puzzle_id": "2027-06-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-lister",
+            "name": "Joseph Lister",
+            "birthYear": 1827,
+            "deathYear": 1912,
+            "description": "Joseph Lister, 1st Baron Lister was an English surgeon, medical scientist, experimental pathologist and pioneer of antiseptic surgery and preventive healthcare.",
+            "categories": [
+              "surgeon",
+              "medical_scientist",
+              "antiseptic_surgery"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Upton House, Newham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Lister",
+            "interestingFacts": []
+          },
+          {
+            "id": "satya-nadella",
+            "name": "Satya Nadella",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Satya Narayana Nadella is an Indian-American business executive. He is the chairman and chief executive officer (CEO) of Microsoft, succeeding Steve Ballmer in 2014 as CEO and John W.",
+            "categories": [
+              "businessperson",
+              "technology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satya_Nadella",
+            "interestingFacts": []
+          },
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "joseph-lister",
+            "name": "Joseph Lister",
+            "birthYear": 1827,
+            "deathYear": 1912,
+            "description": "Joseph Lister, 1st Baron Lister was an English surgeon, medical scientist, experimental pathologist and pioneer of antiseptic surgery and preventive healthcare.",
+            "categories": [
+              "surgeon",
+              "medical_scientist",
+              "antiseptic_surgery"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Upton House, Newham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Lister",
+            "interestingFacts": []
+          },
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          },
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "satya-nadella",
+            "name": "Satya Nadella",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Satya Narayana Nadella is an Indian-American business executive. He is the chairman and chief executive officer (CEO) of Microsoft, succeeding Steve Ballmer in 2014 as CEO and John W.",
+            "categories": [
+              "businessperson",
+              "technology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satya_Nadella",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "satya-nadella",
+          "joseph-lister",
+          "nelson-mandela",
+          "geoffrey-hinton"
+        ]
+      },
+      "correctAnswer": [
+        "joseph-lister",
+        "nelson-mandela",
+        "geoffrey-hinton",
+        "satya-nadella"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "har-gobind-khorana",
+              "name": "Har Gobind Khorana",
+              "birthYear": 1922,
+              "deathYear": 2011,
+              "description": "Har Gobind Khorana was an Indian-American biochemist. While on the faculty of the University of Wisconsin–Madison, he shared the 1968 Nobel Prize for Physiology or Medicine with Marshall W.",
+              "categories": [
+                "scientist",
+                "biochemist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Raipur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Har_Gobind_Khorana",
+              "interestingFacts": []
+            },
+            {
+              "id": "johannes-vermeer",
+              "name": "Johannes Vermeer",
+              "birthYear": 1632,
+              "deathYear": 1675,
+              "description": "Johannes Vermeer was a Dutch painter who specialized in domestic interior scenes of middle-class life. He is considered one of the greatest painters of the Dutch Golden Age.",
+              "categories": [
+                "painter",
+                "artist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Delft",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Vermeer",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "raj-kapoor",
+              "name": "Raj Kapoor",
+              "birthYear": 1924,
+              "deathYear": 1988,
+              "description": "Ranbir Raj Kapoor, popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema.",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Peshawar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+              "interestingFacts": []
+            },
+            {
+              "id": "robin-williams",
+              "name": "Robin Williams",
+              "birthYear": 1951,
+              "deathYear": 2014,
+              "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+              "categories": [
+                "actor",
+                "comedian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chicago",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "david-hockney",
+              "name": "David Hockney",
+              "birthYear": 1937,
+              "deathYear": 2026,
+              "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+              "categories": [
+                "painter",
+                "photographer",
+                "artist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Q22905",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-louis-xv",
+              "name": "King Louis XV",
+              "birthYear": 1710,
+              "deathYear": 1774,
+              "description": "Louis XV, known as Louis the Beloved, was King of France from 1 September 1715 until his death in 1774. He succeeded his great-grandfather Louis XIV at the age of five.",
+              "categories": [
+                "monarch",
+                "king",
+                "Bourbon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Versailles",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louis_XV",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "miguel-de-cervantes",
+              "name": "Miguel de Cervantes",
+              "birthYear": 1547,
+              "deathYear": 1616,
+              "description": "Miguel de Cervantes Saavedra was a Spanish writer widely regarded as the greatest writer in the Spanish language and one of the world's pre-eminent novelists.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Spanish_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alcalá de Henares",
+              "wikipedia": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+              "interestingFacts": []
+            },
+            {
+              "id": "robert-oppenheimer",
+              "name": "Robert Oppenheimer",
+              "birthYear": 1904,
+              "deathYear": 1967,
+              "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+              "categories": [
+                "physicist",
+                "scientist",
+                "academic",
+                "military_scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "raj-kapoor",
+            "name": "Raj Kapoor",
+            "birthYear": 1924,
+            "deathYear": 1988,
+            "description": "Ranbir Raj Kapoor, popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peshawar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+            "interestingFacts": []
+          },
+          {
+            "id": "robin-williams",
+            "name": "Robin Williams",
+            "birthYear": 1951,
+            "deathYear": 2014,
+            "description": "Robin McLaurin Williams was an American actor and comedian. Known for his improvisational skills and the wide variety of characters he created spontaneously and portrayed in drama and comedy films,",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robin_Williams",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "har-gobind-khorana",
+          "johannes-vermeer",
+          "raj-kapoor",
+          "robin-williams",
+          "david-hockney",
+          "king-louis-xv",
+          "miguel-de-cervantes",
+          "robert-oppenheimer"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "george-lucas",
+          "name": "George Lucas",
+          "birthYear": 1944,
+          "deathYear": null,
+          "description": "George Walton Lucas Jr. is an American filmmaker, philanthropist, and entrepreneur. He created the Star Wars franchise and its fictional universe, the Indiana Jones franchise, and founded Lucasfilm,",
+          "categories": [
+            "filmmaker",
+            "producer",
+            "screenwriter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Modesto",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_Lucas",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-vii",
+            "name": "King Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bruce-springsteen",
+              "name": "Bruce Springsteen",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Long Branch",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 77
+          },
+          {
+            "person": {
+              "id": "king-henry-vii",
+              "name": "King Henry VII",
+              "birthYear": 1457,
+              "deathYear": 1509,
+              "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+              "categories": [
+                "monarch",
+                "king",
+                "Tudor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pembroke Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "gustav-klimt",
+              "name": "Gustav Klimt",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+              "categories": [
+                "painter",
+                "artist",
+                "symbolism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Baumgarten",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "george-lucas",
+          "bruce-springsteen",
+          "king-henry-vii",
+          "gustav-klimt"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "t-e-lawrence",
+            "name": "T. E. Lawrence",
+            "birthYear": 1888,
+            "deathYear": 1935,
+            "description": "Thomas Edward Lawrence was a British Army officer, archaeologist, diplomat and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the",
+            "categories": [
+              "military_officer",
+              "archaeologist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tremadog",
+            "wikipedia": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+            "interestingFacts": []
+          },
+          {
+            "id": "jerry-yang",
+            "name": "Jerry Yang",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Jerry Chih-Yuan Yang is a Taiwanese-born American billionaire computer programmer, internet entrepreneur, and venture capitalist. He is the co-founder and former CEO of Yahoo! Inc.",
+            "categories": [
+              "entrepreneur",
+              "computer_scientist",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Taipei",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jerry_Yang",
+            "interestingFacts": []
+          },
+          {
+            "id": "adolf-hitler",
+            "name": "Adolf Hitler",
+            "birthYear": 1889,
+            "deathYear": 1945,
+            "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+            "categories": [
+              "politician",
+              "dictator",
+              "Nazi_Germany",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braunau am Inn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "t-e-lawrence",
+            "name": "T. E. Lawrence",
+            "birthYear": 1888,
+            "deathYear": 1935,
+            "description": "Thomas Edward Lawrence was a British Army officer, archaeologist, diplomat and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the",
+            "categories": [
+              "military_officer",
+              "archaeologist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tremadog",
+            "wikipedia": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+            "interestingFacts": []
+          },
+          {
+            "id": "adolf-hitler",
+            "name": "Adolf Hitler",
+            "birthYear": 1889,
+            "deathYear": 1945,
+            "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+            "categories": [
+              "politician",
+              "dictator",
+              "Nazi_Germany",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braunau am Inn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 1,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 1
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 19
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 20
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 60
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 79
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 80
+          }
+        ],
+        "usedPeopleIds": [
+          "thurgood-marshall",
+          "t-e-lawrence",
+          "jerry-yang",
+          "adolf-hitler"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "hayao-miyazaki",
+          "name": "Hayao Miyazaki",
+          "birthYear": 1941,
+          "deathYear": null,
+          "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+          "categories": [
+            "film_director",
+            "animator",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bunkyō-ku",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "arab-spring",
+          "name": "Arab Spring",
+          "startYear": 2010,
+          "endYear": 2012,
+          "description": "Wave of pro-democracy protests and uprisings across the Arab world",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Middle East"
+        },
+        "correctAge": 69,
+        "ageOptions": [
+          84,
+          69,
+          104,
+          34
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "hayao-miyazaki"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

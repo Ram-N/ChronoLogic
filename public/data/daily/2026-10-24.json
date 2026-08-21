@@ -1,0 +1,860 @@
+{
+  "puzzle_id": "2026-10-24",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "christopher-wren",
+            "name": "Christopher Wren",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+            "categories": [
+              "architect",
+              "scientist",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Knoyle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+            "interestingFacts": []
+          },
+          {
+            "id": "haile-selassie",
+            "name": "Haile Selassie",
+            "birthYear": 1892,
+            "deathYear": 1975,
+            "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+            "categories": [
+              "emperor",
+              "politician",
+              "statesman",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ejersa Goro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "christopher-wren",
+          "name": "Christopher Wren",
+          "birthYear": 1632,
+          "deathYear": 1723,
+          "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+          "categories": [
+            "architect",
+            "scientist",
+            "astronomer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "East Knoyle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "haile-selassie",
+            "name": "Haile Selassie",
+            "birthYear": 1892,
+            "deathYear": 1975,
+            "description": "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930.",
+            "categories": [
+              "emperor",
+              "politician",
+              "statesman",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ejersa Goro",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Selassie",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1891,
+        "usedPeopleIds": [
+          "christopher-wren",
+          "haile-selassie",
+          "georgia-o-keeffe",
+          "jomo-kenyatta"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "john-calvin",
+              "name": "John Calvin",
+              "birthYear": 1509,
+              "deathYear": 1564,
+              "description": "John Calvin was a French theologian, pastor and reformer in Geneva during the Protestant Reformation. He was the principal figure in the development of the system of Christian theology later called",
+              "categories": [
+                "theologian",
+                "religious_leader",
+                "Reformation"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Noyon",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Calvin",
+              "interestingFacts": []
+            },
+            {
+              "id": "katherine-blodgett",
+              "name": "Katherine Blodgett",
+              "birthYear": 1898,
+              "deathYear": 1979,
+              "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+              "categories": [
+                "physicist",
+                "inventor",
+                "chemist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Schenectady",
+              "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "johnny-cash",
+              "name": "Johnny Cash",
+              "birthYear": 1932,
+              "deathYear": 2003,
+              "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kingsland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+              "interestingFacts": []
+            },
+            {
+              "id": "steven-spielberg",
+              "name": "Steven Spielberg",
+              "birthYear": 1946,
+              "deathYear": null,
+              "description": "Steven Allan Spielberg is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most",
+              "categories": [
+                "film_director",
+                "producer",
+                "screenwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cincinnati",
+              "wikipedia": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "samuel-eto-o",
+              "name": "Samuel_Eto'o",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Samuel Eto'o Fils is a Cameroonian football administrator and former player who is the current president of the Cameroonian Football Federation.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Cameroon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Douala",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Eto'o",
+              "interestingFacts": []
+            },
+            {
+              "id": "saint-augustine",
+              "name": "Saint Augustine",
+              "birthYear": 354,
+              "deathYear": 430,
+              "description": "Augustine of Hippo, also well-known as St. Augustine, or Saint Augustine, was a Christian theologian and philosopher from Thagaste, Numidia Cirtensis and the Bishop of Hippo Regius.",
+              "categories": [
+                "theologian",
+                "philosopher",
+                "Christianity"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Thagaste",
+              "wikipedia": "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "james-gosling",
+              "name": "James Gosling",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "James Arthur Gosling is a Canadian computer scientist, best known as the founder and lead designer behind the Java programming language.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "Java"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Calgary",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Gosling",
+              "interestingFacts": []
+            },
+            {
+              "id": "maximilien-robespierre",
+              "name": "Maximilien Robespierre",
+              "birthYear": 1758,
+              "deathYear": 1794,
+              "description": "Maximilien François Marie Isidore de Robespierre was a French lawyer and statesman, widely recognised as one of the most influential figures of the French Revolution.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "French_Revolution"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Arras",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "johnny-cash",
+            "name": "Johnny Cash",
+            "birthYear": 1932,
+            "deathYear": 2003,
+            "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kingsland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+            "interestingFacts": []
+          },
+          {
+            "id": "steven-spielberg",
+            "name": "Steven Spielberg",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Steven Allan Spielberg is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cincinnati",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "john-calvin",
+          "katherine-blodgett",
+          "johnny-cash",
+          "steven-spielberg",
+          "samuel-eto-o",
+          "saint-augustine",
+          "james-gosling",
+          "maximilien-robespierre"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "oda-nobunaga",
+          "name": "Oda Nobunaga",
+          "birthYear": 1534,
+          "deathYear": 1582,
+          "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+          "categories": [
+            "military_leader",
+            "daimyo",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shobata Castle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          },
+          {
+            "id": "erasmus",
+            "name": "Erasmus",
+            "birthYear": 1466,
+            "deathYear": 1536,
+            "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+            "categories": [
+              "theologian",
+              "philosopher",
+              "writer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rotterdam",
+            "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+            "interestingFacts": []
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "erasmus",
+              "name": "Erasmus",
+              "birthYear": 1466,
+              "deathYear": 1536,
+              "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+              "categories": [
+                "theologian",
+                "philosopher",
+                "writer",
+                "Renaissance"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rotterdam",
+              "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 2
+          },
+          {
+            "person": {
+              "id": "jack-london",
+              "name": "Jack London",
+              "birthYear": 1876,
+              "deathYear": 1916,
+              "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+              "categories": [
+                "writer",
+                "novelist",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "masayoshi-son",
+              "name": "Masayoshi Son",
+              "birthYear": 1957,
+              "deathYear": null,
+              "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "investor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tosu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "oda-nobunaga",
+          "jack-london",
+          "erasmus",
+          "masayoshi-son"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-norodom-sihanouk",
+          "name": "King Norodom Sihanouk",
+          "birthYear": 1922,
+          "deathYear": 2012,
+          "description": "Norodom Sihanouk was King, Chief of State and Prime Minister of Cambodia. He is known as Samdech Euv or by his nickname The Pink Prince.",
+          "categories": [
+            "king",
+            "monarch",
+            "politician",
+            "Cambodia"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Phnom Penh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "nikolai-gogol",
+            "name": "Nikolai Gogol",
+            "birthYear": 1809,
+            "deathYear": 1852,
+            "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+            "categories": [
+              "writer",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Velyki Sorochyntsi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephen-hawking",
+            "name": "Stephen Hawking",
+            "birthYear": 1942,
+            "deathYear": 2018,
+            "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+            "categories": [
+              "theoretical_physicist",
+              "cosmologist",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oxford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-jefferson",
+            "name": "Thomas Jefferson",
+            "birthYear": 1743,
+            "deathYear": 1826,
+            "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801.",
+            "categories": [
+              "president",
+              "politician",
+              "founding_father",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shadwell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "stephen-hawking",
+              "name": "Stephen Hawking",
+              "birthYear": 1942,
+              "deathYear": 2018,
+              "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+              "categories": [
+                "theoretical_physicist",
+                "cosmologist",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oxford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 20
+          },
+          {
+            "person": {
+              "id": "nikolai-gogol",
+              "name": "Nikolai Gogol",
+              "birthYear": 1809,
+              "deathYear": 1852,
+              "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+              "categories": [
+                "writer",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Velyki Sorochyntsi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 113
+          },
+          {
+            "person": {
+              "id": "thomas-jefferson",
+              "name": "Thomas Jefferson",
+              "birthYear": 1743,
+              "deathYear": 1826,
+              "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801.",
+              "categories": [
+                "president",
+                "politician",
+                "founding_father",
+                "writer",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shadwell",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 179
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "stephen-hawking",
+          "name": "Stephen Hawking",
+          "birthYear": 1942,
+          "deathYear": 2018,
+          "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+          "categories": [
+            "theoretical_physicist",
+            "cosmologist",
+            "author"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Oxford",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "king-norodom-sihanouk",
+          "nikolai-gogol",
+          "stephen-hawking",
+          "thomas-jefferson"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-johnson",
+            "name": "Katherine Johnson",
+            "birthYear": 1918,
+            "deathYear": 2020,
+            "description": "Creola Katherine Johnson was an American mathematician and human computer whose calculations of orbital mechanics as a NASA employee were critical to the success of the first and subsequent U.S.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "engineer",
+              "space_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Sulphur Springs",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther-king",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+            "categories": [
+              "Political Leaders",
+              "Religious Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta, Georgia, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": [
+              "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+              "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "martin-luther-king",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+            "categories": [
+              "Political Leaders",
+              "Religious Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta, Georgia, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": [
+              "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+              "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+            ]
+          },
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-johnson",
+            "name": "Katherine Johnson",
+            "birthYear": 1918,
+            "deathYear": 2020,
+            "description": "Creola Katherine Johnson was an American mathematician and human computer whose calculations of orbital mechanics as a NASA employee were critical to the success of the first and subsequent U.S.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "engineer",
+              "space_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Sulphur Springs",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "martin-luther-king",
+          "katherine-johnson",
+          "gabriel-garcia-marquez",
+          "sally-ride"
+        ]
+      },
+      "correctAnswer": [
+        "martin-luther-king",
+        "sally-ride",
+        "gabriel-garcia-marquez",
+        "katherine-johnson"
+      ]
+    }
+  ]
+}

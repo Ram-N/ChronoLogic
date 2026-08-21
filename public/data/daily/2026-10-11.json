@@ -1,0 +1,796 @@
+{
+  "puzzle_id": "2026-10-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-forsyth",
+            "name": "Frederick Forsyth",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ashford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          },
+          {
+            "id": "leonardo-da-vinci",
+            "name": "Leonardo da Vinci",
+            "birthYear": 1452,
+            "deathYear": 1519,
+            "description": "Renaissance polymath, painter of the Mona Lisa, engineer, anatomist, and inventor",
+            "categories": [
+              "Artists",
+              "Inventors",
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vinci, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+            "interestingFacts": [
+              "He filled over 7,000 pages of notebooks with drawings and observations",
+              "He was left-handed and wrote in mirror script"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "leonardo-da-vinci",
+            "name": "Leonardo da Vinci",
+            "birthYear": 1452,
+            "deathYear": 1519,
+            "description": "Renaissance polymath, painter of the Mona Lisa, engineer, anatomist, and inventor",
+            "categories": [
+              "Artists",
+              "Inventors",
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vinci, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+            "interestingFacts": [
+              "He filled over 7,000 pages of notebooks with drawings and observations",
+              "He was left-handed and wrote in mirror script"
+            ]
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-forsyth",
+            "name": "Frederick Forsyth",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Frederick McCarthy Forsyth was an English novelist and journalist. He was best known for thrillers such as The Day of the Jackal, The Odessa File, The Fourth Protocol, The Dogs of War, The Devil's",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ashford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Forsyth",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "george-washington-carver",
+          "yao-ming",
+          "leonardo-da-vinci",
+          "frederick-forsyth"
+        ]
+      },
+      "correctAnswer": [
+        "leonardo-da-vinci",
+        "george-washington-carver",
+        "frederick-forsyth",
+        "yao-ming"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "christopher-wren",
+            "name": "Christopher Wren",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+            "categories": [
+              "architect",
+              "scientist",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Knoyle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmy-noether",
+            "name": "Emmy Noether",
+            "birthYear": 1882,
+            "deathYear": 1935,
+            "description": "Amalie Emmy Noether was a German mathematician who made many important contributions to abstract algebra.",
+            "categories": [
+              "mathematician",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmy_Noether",
+            "interestingFacts": []
+          },
+          {
+            "id": "harry-s-truman",
+            "name": "Harry S. Truman",
+            "birthYear": 1884,
+            "deathYear": 1972,
+            "description": "Harry S. Truman was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lamar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+            "interestingFacts": []
+          },
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "christopher-wren",
+          "name": "Christopher Wren",
+          "birthYear": 1632,
+          "deathYear": 1723,
+          "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+          "categories": [
+            "architect",
+            "scientist",
+            "astronomer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "East Knoyle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmy-noether",
+            "name": "Emmy Noether",
+            "birthYear": 1882,
+            "deathYear": 1935,
+            "description": "Amalie Emmy Noether was a German mathematician who made many important contributions to abstract algebra.",
+            "categories": [
+              "mathematician",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Erlangen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmy_Noether",
+            "interestingFacts": []
+          },
+          {
+            "id": "harry-s-truman",
+            "name": "Harry S. Truman",
+            "birthYear": 1884,
+            "deathYear": 1972,
+            "description": "Harry S. Truman was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt in April.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lamar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harry_S._Truman",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1877,
+        "usedPeopleIds": [
+          "christopher-wren",
+          "emmy-noether",
+          "harry-s-truman",
+          "sun-yat-sen"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "narendra-modi",
+          "name": "Narendra Modi",
+          "birthYear": 1950,
+          "deathYear": null,
+          "description": "Narendra Damodardas Modi is an Indian politician who has served as the prime minister of India since 26 May 2014.",
+          "categories": [
+            "politician",
+            "prime_minister"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Vadnagar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Narendra_Modi",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "william-wordsworth",
+            "name": "William Wordsworth",
+            "birthYear": 1770,
+            "deathYear": 1850,
+            "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cockermouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+            "interestingFacts": []
+          },
+          {
+            "id": "mehmed-ii",
+            "name": "Mehmed II",
+            "birthYear": 1432,
+            "deathYear": 1481,
+            "description": "Mehmed II, commonly known as Mehmed the Conqueror, was the sultan of the Ottoman Empire twice, from August 1444 to September 1446 and again from February 1451 to May 1481.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "conqueror",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edirne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mehmed_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "thurgood-marshall",
+              "name": "Thurgood Marshall",
+              "birthYear": 1908,
+              "deathYear": 1993,
+              "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+              "categories": [
+                "lawyer",
+                "judge",
+                "civil_rights_activist",
+                "jurist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Baltimore",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 43
+          },
+          {
+            "person": {
+              "id": "william-wordsworth",
+              "name": "William Wordsworth",
+              "birthYear": 1770,
+              "deathYear": 1850,
+              "description": "William Wordsworth was an English Romantic poet who, with Samuel Taylor Coleridge, helped to launch the Romantic Age in English literature with their joint publication Lyrical Ballads (1798).",
+              "categories": [
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Cockermouth",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Wordsworth",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "mehmed-ii",
+              "name": "Mehmed II",
+              "birthYear": 1432,
+              "deathYear": 1481,
+              "description": "Mehmed II, commonly known as Mehmed the Conqueror, was the sultan of the Ottoman Empire twice, from August 1444 to September 1446 and again from February 1451 to May 1481.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "conqueror",
+                "Ottoman_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edirne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mehmed_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "narendra-modi",
+          "william-wordsworth",
+          "mehmed-ii",
+          "thurgood-marshall"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "wolfgang-amadeus-mozart",
+          "name": "Wolfgang Amadeus Mozart",
+          "birthYear": 1756,
+          "deathYear": 1791,
+          "description": "Wolfgang Amadeus Mozart was a Classical composer and musician. He completed more than 800 works in his life—including outstanding examples of most of the genres of his time: symphonies, concertos,",
+          "categories": [
+            "composer",
+            "musician",
+            "classical_music"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Salzburg",
+          "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "morarji-desai",
+            "name": "Morarji Desai",
+            "birthYear": 1896,
+            "deathYear": 1995,
+            "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Valsad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-constable",
+            "name": "John Constable",
+            "birthYear": 1776,
+            "deathYear": 1837,
+            "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+            "categories": [
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Bergholt",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "john-constable",
+              "name": "John Constable",
+              "birthYear": 1776,
+              "deathYear": 1837,
+              "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+              "categories": [
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "East Bergholt",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 20
+          },
+          {
+            "person": {
+              "id": "morarji-desai",
+              "name": "Morarji Desai",
+              "birthYear": 1896,
+              "deathYear": 1995,
+              "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Valsad district",
+              "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 140
+          },
+          {
+            "person": {
+              "id": "r-k-laxman",
+              "name": "R. K. Laxman",
+              "birthYear": 1924,
+              "deathYear": 2015,
+              "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+              "categories": [
+                "artist",
+                "cartoonist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mysore",
+              "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 168
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "john-constable",
+          "name": "John Constable",
+          "birthYear": 1776,
+          "deathYear": 1837,
+          "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+          "categories": [
+            "painter"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "East Bergholt",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "wolfgang-amadeus-mozart",
+          "morarji-desai",
+          "john-constable",
+          "r-k-laxman"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "sarojini-naidu",
+            "name": "Sarojini Naidu",
+            "birthYear": 1879,
+            "deathYear": 1949,
+            "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+            "categories": [
+              "poet",
+              "politician",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+            "interestingFacts": []
+          },
+          {
+            "id": "miguel-de-cervantes",
+            "name": "Miguel de Cervantes",
+            "birthYear": 1547,
+            "deathYear": 1616,
+            "description": "Miguel de Cervantes Saavedra was a Spanish writer widely regarded as the greatest writer in the Spanish language and one of the world's pre-eminent novelists.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Spanish_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alcalá de Henares",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-baden-powell",
+            "name": "Robert Baden-Powell",
+            "birthYear": 1857,
+            "deathYear": 1941,
+            "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+            "categories": [
+              "soldier",
+              "adventurer",
+              "writer",
+              "founder_of_scouting"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paddington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+            "interestingFacts": []
+          },
+          {
+            "id": "adam-smith",
+            "name": "Adam Smith",
+            "birthYear": 1723,
+            "deathYear": 1790,
+            "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+            "categories": [
+              "economist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kirkcaldy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "miguel-de-cervantes",
+            "name": "Miguel de Cervantes",
+            "birthYear": 1547,
+            "deathYear": 1616,
+            "description": "Miguel de Cervantes Saavedra was a Spanish writer widely regarded as the greatest writer in the Spanish language and one of the world's pre-eminent novelists.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Spanish_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alcalá de Henares",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+            "interestingFacts": []
+          },
+          {
+            "id": "adam-smith",
+            "name": "Adam Smith",
+            "birthYear": 1723,
+            "deathYear": 1790,
+            "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+            "categories": [
+              "economist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kirkcaldy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-baden-powell",
+            "name": "Robert Baden-Powell",
+            "birthYear": 1857,
+            "deathYear": 1941,
+            "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+            "categories": [
+              "soldier",
+              "adventurer",
+              "writer",
+              "founder_of_scouting"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paddington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+            "interestingFacts": []
+          },
+          {
+            "id": "sarojini-naidu",
+            "name": "Sarojini Naidu",
+            "birthYear": 1879,
+            "deathYear": 1949,
+            "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+            "categories": [
+              "poet",
+              "politician",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "adam-smith",
+          "robert-baden-powell",
+          "sarojini-naidu",
+          "miguel-de-cervantes"
+        ]
+      },
+      "correctAnswer": [
+        "miguel-de-cervantes",
+        "adam-smith",
+        "robert-baden-powell",
+        "sarojini-naidu"
+      ]
+    }
+  ]
+}

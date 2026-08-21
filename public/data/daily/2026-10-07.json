@@ -1,0 +1,802 @@
+{
+  "puzzle_id": "2026-10-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "george-mallory",
+              "name": "George Mallory",
+              "birthYear": 1886,
+              "deathYear": 1924,
+              "description": "George Herbert Leigh-Mallory was an English mountaineer who participated in the first three British Mount Everest expeditions from the early to mid-1920s.",
+              "categories": [
+                "mountaineer",
+                "explorer",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mobberley",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Mallory",
+              "interestingFacts": []
+            },
+            {
+              "id": "roger-milla",
+              "name": "Roger_Milla",
+              "birthYear": 1952,
+              "deathYear": null,
+              "description": "Albert Roger Miller, known as Roger Milla, is a Cameroonian former professional footballer who played as a forward.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Cameroon"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Yaoundé",
+              "wikipedia": "https://en.wikipedia.org/wiki/Roger_Milla",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "olusegun-obasanjo",
+              "name": "Olusegun_Obasanjo",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+              "categories": [
+                "politician",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Abeokuta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+              "interestingFacts": []
+            },
+            {
+              "id": "neil-armstrong",
+              "name": "Neil Armstrong",
+              "birthYear": 1930,
+              "deathYear": 2012,
+              "description": "Neil Alden Armstrong was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon.",
+              "categories": [
+                "astronaut",
+                "engineer",
+                "test_pilot"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Wapakoneta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "stephen-sondheim",
+              "name": "Stephen Sondheim",
+              "birthYear": 1930,
+              "deathYear": 2021,
+              "description": "Stephen Joshua Sondheim was an American composer and lyricist. Regarded as one of the most important figures in 20th-century theater, he is credited with reinventing the American musical.",
+              "categories": [
+                "composer",
+                "lyricist",
+                "musical_theater"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Sondheim",
+              "interestingFacts": []
+            },
+            {
+              "id": "claude-debussy",
+              "name": "Claude Debussy",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+              "categories": [
+                "composer",
+                "classical_music",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saint-Germain-en-Laye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "shah-rukh-khan",
+              "name": "Shah Rukh Khan",
+              "birthYear": 1965,
+              "deathYear": null,
+              "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+              "categories": [
+                "actor",
+                "film",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New Delhi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+              "interestingFacts": []
+            },
+            {
+              "id": "emmy-noether",
+              "name": "Emmy Noether",
+              "birthYear": 1882,
+              "deathYear": 1935,
+              "description": "Amalie Emmy Noether was a German mathematician who made many important contributions to abstract algebra.",
+              "categories": [
+                "mathematician",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Erlangen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emmy_Noether",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "neil-armstrong",
+            "name": "Neil Armstrong",
+            "birthYear": 1930,
+            "deathYear": 2012,
+            "description": "Neil Alden Armstrong was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "test_pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wapakoneta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "george-mallory",
+          "roger-milla",
+          "olusegun-obasanjo",
+          "neil-armstrong",
+          "stephen-sondheim",
+          "claude-debussy",
+          "shah-rukh-khan",
+          "emmy-noether"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "malala-yousafzai",
+            "name": "Malala Yousafzai",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Malala Yousafzai is a Pakistani female education activist, and producer of film and television. She is the youngest Nobel Prize laureate in history, receiving the Peace Prize in 2014 at age 17, and",
+            "categories": [
+              "activist",
+              "education_advocate",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mingora",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malala_Yousafzai",
+            "interestingFacts": []
+          },
+          {
+            "id": "jagadish-chandra-bose",
+            "name": "Jagadish Chandra Bose",
+            "birthYear": 1858,
+            "deathYear": 1937,
+            "description": "Sir Jagadish Chandra Bose was a polymath with interests in biology, physics and writing science fiction.",
+            "categories": [
+              "scientist",
+              "physicist",
+              "biologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bikrampur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-felipe-vi",
+            "name": "King Felipe VI",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Felipe VI is King of Spain, having reigned since 19 June 2014.",
+            "categories": [
+              "king",
+              "monarch",
+              "Spain"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Madrid",
+            "wikipedia": "https://en.wikipedia.org/wiki/Felipe_VI",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "jagadish-chandra-bose",
+            "name": "Jagadish Chandra Bose",
+            "birthYear": 1858,
+            "deathYear": 1937,
+            "description": "Sir Jagadish Chandra Bose was a polymath with interests in biology, physics and writing science fiction.",
+            "categories": [
+              "scientist",
+              "physicist",
+              "biologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bikrampur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-felipe-vi",
+            "name": "King Felipe VI",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Felipe VI is King of Spain, having reigned since 19 June 2014.",
+            "categories": [
+              "king",
+              "monarch",
+              "Spain"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Madrid",
+            "wikipedia": "https://en.wikipedia.org/wiki/Felipe_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "malala-yousafzai",
+            "name": "Malala Yousafzai",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Malala Yousafzai is a Pakistani female education activist, and producer of film and television. She is the youngest Nobel Prize laureate in history, receiving the Peace Prize in 2014 at age 17, and",
+            "categories": [
+              "activist",
+              "education_advocate",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mingora",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malala_Yousafzai",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "malala-yousafzai",
+          "king-felipe-vi",
+          "steve-biko",
+          "jagadish-chandra-bose"
+        ]
+      },
+      "correctAnswer": [
+        "jagadish-chandra-bose",
+        "steve-biko",
+        "king-felipe-vi",
+        "malala-yousafzai"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "prince-william",
+            "name": "Prince William",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "William, Prince of Wales, is the heir apparent to the British throne. He is the elder son of King Charles III and Diana, Princess of Wales.",
+            "categories": [
+              "royal",
+              "British_Royal_Family",
+              "heir_apparent"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St Mary's Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Prince_of_Wales",
+            "interestingFacts": []
+          },
+          {
+            "id": "erik-erikson",
+            "name": "Erik Erikson",
+            "birthYear": 1902,
+            "deathYear": 1994,
+            "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+            "categories": [
+              "psychologist",
+              "psychoanalyst",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "avicenna",
+            "name": "Avicenna",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Ibn Sina, commonly known in the West as Avicenna, was a preeminent philosopher and physician of the Muslim world.",
+            "categories": [
+              "physician",
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Afshona",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "erik-erikson",
+            "name": "Erik Erikson",
+            "birthYear": 1902,
+            "deathYear": 1994,
+            "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+            "categories": [
+              "psychologist",
+              "psychoanalyst",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 24,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 24
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 56
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 80
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 922
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 946
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 1002
+          }
+        ],
+        "usedPeopleIds": [
+          "prince-william",
+          "erik-erikson",
+          "harper-lee",
+          "avicenna"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "kanshi-ram",
+          "name": "Kanshi Ram",
+          "birthYear": 1934,
+          "deathYear": 2006,
+          "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+          "categories": [
+            "politician",
+            "social_reformer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Rupnagar district",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "lebron-james",
+            "name": "LeBron James",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "LeBron Raymone James Sr. is an American professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA).",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akron",
+            "wikipedia": "https://en.wikipedia.org/wiki/LeBron_James",
+            "interestingFacts": []
+          },
+          {
+            "id": "gamal-abdel-nasser",
+            "name": "Gamal_Abdel_Nasser",
+            "birthYear": 1918,
+            "deathYear": 1970,
+            "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "pan_Africanist",
+              "Arab_nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bakos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "gamal-abdel-nasser",
+              "name": "Gamal_Abdel_Nasser",
+              "birthYear": 1918,
+              "deathYear": 1970,
+              "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+              "categories": [
+                "politician",
+                "military_leader",
+                "pan_Africanist",
+                "Arab_nationalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bakos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 16
+          },
+          {
+            "person": {
+              "id": "lebron-james",
+              "name": "LeBron James",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "LeBron Raymone James Sr. is an American professional basketball player for the Philadelphia 76ers of the National Basketball Association (NBA).",
+              "categories": [
+                "basketball_player",
+                "athlete",
+                "businessman",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Akron",
+              "wikipedia": "https://en.wikipedia.org/wiki/LeBron_James",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 50
+          },
+          {
+            "person": {
+              "id": "shah-jahan",
+              "name": "Shah Jahan",
+              "birthYear": 1592,
+              "deathYear": 1666,
+              "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Mughal_Empire",
+                "patron_of_architecture"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lahore Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 342
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "gamal-abdel-nasser",
+          "name": "Gamal_Abdel_Nasser",
+          "birthYear": 1918,
+          "deathYear": 1970,
+          "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+          "categories": [
+            "politician",
+            "military_leader",
+            "pan_Africanist",
+            "Arab_nationalist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bakos",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "kanshi-ram",
+          "shah-jahan",
+          "lebron-james",
+          "gamal-abdel-nasser"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "linus-torvalds",
+            "name": "Linus Torvalds",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Linus Benedict Torvalds is a Finnish software engineer who is the creator and lead developer of the Linux kernel since 1991. He also created the distributed version control system Git.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Linux"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Helsinki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+            "interestingFacts": []
+          },
+          {
+            "id": "virat-kohli",
+            "name": "Virat Kohli",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Virat Kohli is an Indian international cricketer and former all-format captain of the Indian national cricket team. He is a right-handed batter and an occasional right-arm medium-pace bowler.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virat_Kohli",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1933,
+            2026
+          ],
+          [
+            1945,
+            1978
+          ],
+          [
+            2031,
+            2064
+          ],
+          [
+            1988,
+            2021
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1988,
+          2021
+        ],
+        "usedPeopleIds": [
+          "linus-torvalds",
+          "virat-kohli",
+          "wilbur-smith"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "puzzle_id": "2027-05-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          },
+          {
+            "id": "buzz-aldrin",
+            "name": "Buzz Aldrin",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Buzz Aldrin is an American former astronaut, aeronautical engineer, and fighter pilot. He was the second person to walk on the Moon after mission commander Neil Armstrong.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mountainside Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+            "interestingFacts": []
+          },
+          {
+            "id": "yayoi-kusama",
+            "name": "Yayoi Kusama",
+            "birthYear": 1929,
+            "deathYear": null,
+            "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Matsumoto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+            "interestingFacts": []
+          },
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "plato",
+          "name": "Plato",
+          "birthYear": -428,
+          "deathYear": -348,
+          "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+          "categories": [
+            "Philosophers"
+          ],
+          "region": "Ancient Greece",
+          "difficulty": "easy",
+          "birthPlace": "Athens, Greece",
+          "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+          "interestingFacts": [
+            "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+            "The Academy he founded continued to operate for nearly 900 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          },
+          {
+            "id": "yayoi-kusama",
+            "name": "Yayoi Kusama",
+            "birthYear": 1929,
+            "deathYear": null,
+            "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Matsumoto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+            "interestingFacts": []
+          },
+          {
+            "id": "buzz-aldrin",
+            "name": "Buzz Aldrin",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Buzz Aldrin is an American former astronaut, aeronautical engineer, and fighter pilot. He was the second person to walk on the Moon after mission commander Neil Armstrong.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mountainside Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1917,
+        "usedPeopleIds": [
+          "bessie-coleman",
+          "buzz-aldrin",
+          "yayoi-kusama",
+          "plato"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "terence-tao",
+            "name": "Terence Tao",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Adelaide",
+            "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-pepys",
+            "name": "Samuel Pepys",
+            "birthYear": 1633,
+            "deathYear": 1703,
+            "description": "Samuel Pepys was an English writer and Tory politician. He served as an official in the Navy Board and Member of Parliament, but is now most renowned for the diary he kept for almost a decade, first",
+            "categories": [
+              "writer",
+              "diarist",
+              "naval_administrator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Pepys",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-pepys",
+            "name": "Samuel Pepys",
+            "birthYear": 1633,
+            "deathYear": 1703,
+            "description": "Samuel Pepys was an English writer and Tory politician. He served as an official in the Navy Board and Member of Parliament, but is now most renowned for the diary he kept for almost a decade, first",
+            "categories": [
+              "writer",
+              "diarist",
+              "naval_administrator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Pepys",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          },
+          {
+            "id": "terence-tao",
+            "name": "Terence Tao",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Adelaide",
+            "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "terence-tao",
+          "samuel-pepys",
+          "king-sejong-the-great",
+          "grace-hopper"
+        ]
+      },
+      "correctAnswer": [
+        "king-sejong-the-great",
+        "samuel-pepys",
+        "grace-hopper",
+        "terence-tao"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "ranjit-singh",
+            "name": "Ranjit Singh",
+            "birthYear": 1780,
+            "deathYear": 1839,
+            "description": "Ranjit Singh was the founder and the first maharaja of the Sikh Empire, ruling from 1801 until his death in 1839.",
+            "categories": [
+              "maharaja",
+              "monarch",
+              "military_leader",
+              "Sikh_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gujranwala",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ranjit_Singh",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-bacon",
+            "name": "Francis Bacon",
+            "birthYear": 1561,
+            "deathYear": 1626,
+            "description": "Francis Bacon, 1st Viscount St Alban was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I.",
+            "categories": [
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Bacon",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "queen-margrethe-ii",
+            "name": "Queen Margrethe II",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Margrethe II is a member of the Danish royal family who reigned as Queen of Denmark from 14 January 1972 until her abdication on 14 January 2024.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Denmark"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margrethe_II_of_Denmark",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 6,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 6
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 154
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 160
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 219
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 373
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 379
+          }
+        ],
+        "usedPeopleIds": [
+          "ranjit-singh",
+          "queen-margrethe-ii",
+          "francis-bacon",
+          "kanshi-ram"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-abdullah-ii",
+          "name": "King Abdullah II",
+          "birthYear": 1962,
+          "deathYear": null,
+          "description": "Abdullah II is the King of Jordan, having ascended the throne on 7 February 1999. He is a member of the Hashemites, who have been the reigning royal family of Jordan since 1921, and is traditionally",
+          "categories": [
+            "king",
+            "monarch",
+            "statesman",
+            "Jordan"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Amman",
+          "wikipedia": "https://en.wikipedia.org/wiki/Abdullah_II_of_Jordan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "demis-hassabis",
+            "name": "Demis Hassabis",
+            "birthYear": 1976,
+            "deathYear": null,
+            "description": "Sir Demis Hassabis is a British artificial intelligence (AI) researcher and entrepreneur. He is the chairman and co-founder of Google DeepMind and the chief scientist of Alphabet, as well as the",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+            "interestingFacts": []
+          },
+          {
+            "id": "victor-hugo",
+            "name": "Victor Hugo",
+            "birthYear": 1802,
+            "deathYear": 1885,
+            "description": "Victor-Marie Hugo, vicomte Hugo was a French Romantic author, poet, essayist, playwright, journalist, human rights activist and politician.",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet",
+              "French_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Besançon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Victor_Hugo",
+            "interestingFacts": []
+          },
+          {
+            "id": "anish-kapoor",
+            "name": "Anish Kapoor",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Sir Anish Mikhail Kapoor is a British Indian sculptor specializing in installation art and conceptual art.",
+            "categories": [
+              "sculptor",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anish_Kapoor",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "anish-kapoor",
+              "name": "Anish Kapoor",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Sir Anish Mikhail Kapoor is a British Indian sculptor specializing in installation art and conceptual art.",
+              "categories": [
+                "sculptor",
+                "artist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Anish_Kapoor",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 64
+          },
+          {
+            "person": {
+              "id": "demis-hassabis",
+              "name": "Demis Hassabis",
+              "birthYear": 1976,
+              "deathYear": null,
+              "description": "Sir Demis Hassabis is a British artificial intelligence (AI) researcher and entrepreneur. He is the chairman and co-founder of Google DeepMind and the chief scientist of Alphabet, as well as the",
+              "categories": [
+                "computer_scientist",
+                "artificial_intelligence",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "victor-hugo",
+              "name": "Victor Hugo",
+              "birthYear": 1802,
+              "deathYear": 1885,
+              "description": "Victor-Marie Hugo, vicomte Hugo was a French Romantic author, poet, essayist, playwright, journalist, human rights activist and politician.",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet",
+                "French_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Besançon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Victor_Hugo",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "king-abdullah-ii",
+          "demis-hassabis",
+          "victor-hugo",
+          "anish-kapoor"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          },
+          {
+            "id": "hypatia",
+            "name": "Hypatia",
+            "birthYear": 360,
+            "deathYear": 415,
+            "description": "Alexandrian mathematician, astronomer, and philosopher, one of the first notable women in mathematics",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hypatia",
+            "interestingFacts": [
+              "She was murdered by a Christian mob, possibly for her pagan philosophical views",
+              "She edited Ptolemy's Almagest and Euclid's Elements"
+            ]
+          },
+          {
+            "id": "mansa-musa",
+            "name": "Mansa Musa",
+            "birthYear": 1280,
+            "deathYear": 1337,
+            "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "Mali Empire, West Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+            "interestingFacts": [
+              "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+              "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+            ]
+          },
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "hypatia",
+            "name": "Hypatia",
+            "birthYear": 360,
+            "deathYear": 415,
+            "description": "Alexandrian mathematician, astronomer, and philosopher, one of the first notable women in mathematics",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hypatia",
+            "interestingFacts": [
+              "She was murdered by a Christian mob, possibly for her pagan philosophical views",
+              "She edited Ptolemy's Almagest and Euclid's Elements"
+            ]
+          },
+          {
+            "id": "mansa-musa",
+            "name": "Mansa Musa",
+            "birthYear": 1280,
+            "deathYear": 1337,
+            "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "Mali Empire, West Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+            "interestingFacts": [
+              "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+              "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+            ]
+          },
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-fleming",
+          "jack-kerouac",
+          "mansa-musa",
+          "hypatia"
+        ]
+      },
+      "correctAnswer": [
+        "hypatia",
+        "mansa-musa",
+        "alexander-fleming",
+        "jack-kerouac"
+      ]
+    }
+  ]
+}

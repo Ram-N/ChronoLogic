@@ -1,0 +1,732 @@
+{
+  "puzzle_id": "2027-06-05",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "satyendra-nath-bose",
+            "name": "Satyendra Nath Bose",
+            "birthYear": 1894,
+            "deathYear": 1974,
+            "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+            "categories": [
+              "scientist",
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-wu-of-han",
+            "name": "Emperor Wu of Han",
+            "birthYear": -155,
+            "deathYear": -86,
+            "description": "Emperor Wu of Han, personal name Liu Che and courtesy name Tong, was the seventh emperor of the Han dynasty from 141 to 87 BC.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Han_dynasty",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han",
+            "interestingFacts": []
+          },
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-piaget",
+            "name": "Jean Piaget",
+            "birthYear": 1896,
+            "deathYear": 1980,
+            "description": "Jean William Fritz Piaget was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology.",
+            "categories": [
+              "psychologist",
+              "educator",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Neuchâtel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean_Piaget",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "emperor-wu-of-han",
+          "name": "Emperor Wu of Han",
+          "birthYear": -155,
+          "deathYear": -86,
+          "description": "Emperor Wu of Han, personal name Liu Che and courtesy name Tong, was the seventh emperor of the Han dynasty from 141 to 87 BC.",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Han_dynasty",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Chang'an",
+          "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyendra-nath-bose",
+            "name": "Satyendra Nath Bose",
+            "birthYear": 1894,
+            "deathYear": 1974,
+            "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+            "categories": [
+              "scientist",
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-piaget",
+            "name": "Jean Piaget",
+            "birthYear": 1896,
+            "deathYear": 1980,
+            "description": "Jean William Fritz Piaget was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology.",
+            "categories": [
+              "psychologist",
+              "educator",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Neuchâtel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean_Piaget",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1892,
+        "usedPeopleIds": [
+          "satyendra-nath-bose",
+          "emperor-wu-of-han",
+          "chiang-kai-shek",
+          "jean-piaget"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "friedrich-nietzsche",
+              "name": "Friedrich Nietzsche",
+              "birthYear": 1844,
+              "deathYear": 1900,
+              "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+              "categories": [
+                "philosopher",
+                "writer",
+                "cultural_critic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Röcken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+              "interestingFacts": []
+            },
+            {
+              "id": "richard-wagner",
+              "name": "Richard Wagner",
+              "birthYear": 1813,
+              "deathYear": 1883,
+              "description": "Wilhelm Richard Wagner was a German composer, theatre director, essayist, and conductor, best known for his operas, although his mature works are often referred to as music dramas.",
+              "categories": [
+                "composer",
+                "conductor",
+                "opera"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Leipzig",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Wagner",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "pope-john-paul-ii",
+              "name": "Pope John Paul II",
+              "birthYear": 1920,
+              "deathYear": 2005,
+              "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+              "categories": [
+                "pope",
+                "religious_leader",
+                "Catholicism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Wadowice",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-henry-iv",
+              "name": "King Henry IV",
+              "birthYear": 1367,
+              "deathYear": 1413,
+              "description": "Henry IV, also known as Henry Bolingbroke, was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine.",
+              "categories": [
+                "monarch",
+                "king",
+                "Lancaster"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bolingbroke Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "alfred-nobel",
+              "name": "Alfred Nobel",
+              "birthYear": 1833,
+              "deathYear": 1896,
+              "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+              "categories": [
+                "inventor",
+                "chemist",
+                "businessman",
+                "Nobel_Prize"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jakob and Johannes parish",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+              "interestingFacts": []
+            },
+            {
+              "id": "wolfgang-amadeus-mozart",
+              "name": "Wolfgang Amadeus Mozart",
+              "birthYear": 1756,
+              "deathYear": 1791,
+              "description": "Wolfgang Amadeus Mozart was a Classical composer and musician. He completed more than 800 works in his life—including outstanding examples of most of the genres of his time: symphonies, concertos,",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Salzburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "eleanor-roosevelt",
+              "name": "Eleanor Roosevelt",
+              "birthYear": 1884,
+              "deathYear": 1962,
+              "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+              "categories": [
+                "activist",
+                "diplomat",
+                "writer",
+                "first_lady",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+              "interestingFacts": []
+            },
+            {
+              "id": "carl-linnaeus",
+              "name": "Carl Linnaeus",
+              "birthYear": 1707,
+              "deathYear": 1778,
+              "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+              "categories": [
+                "botanist",
+                "zoologist",
+                "taxonomy"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Råshult",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-wagner",
+            "name": "Richard Wagner",
+            "birthYear": 1813,
+            "deathYear": 1883,
+            "description": "Wilhelm Richard Wagner was a German composer, theatre director, essayist, and conductor, best known for his operas, although his mature works are often referred to as music dramas.",
+            "categories": [
+              "composer",
+              "conductor",
+              "opera"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Leipzig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Wagner",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "friedrich-nietzsche",
+          "richard-wagner",
+          "pope-john-paul-ii",
+          "king-henry-iv",
+          "alfred-nobel",
+          "wolfgang-amadeus-mozart",
+          "eleanor-roosevelt",
+          "carl-linnaeus"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bhagat-singh",
+          "name": "Bhagat Singh",
+          "birthYear": 1907,
+          "deathYear": 1931,
+          "description": "Bhagat Singh was an Indian anti-colonial revolutionary who participated in the mistaken murder of a junior British police officer in December 1928 in what was intended to be retaliation for the death",
+          "categories": [
+            "revolutionary",
+            "independence_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "British Raj",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "amrita-sher-gil",
+            "name": "Amrita Sher-Gil",
+            "birthYear": 1913,
+            "deathYear": 1941,
+            "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+            "interestingFacts": []
+          },
+          {
+            "id": "caravaggio",
+            "name": "Caravaggio",
+            "birthYear": 1571,
+            "deathYear": 1610,
+            "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+            "categories": [
+              "Artists"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Milan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "amrita-sher-gil",
+              "name": "Amrita Sher-Gil",
+              "birthYear": 1913,
+              "deathYear": 1941,
+              "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+              "categories": [
+                "artist",
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Budapest",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "george-washington-carver",
+              "name": "George Washington Carver",
+              "birthYear": 1864,
+              "deathYear": 1943,
+              "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+              "categories": [
+                "scientist",
+                "botanist",
+                "inventor",
+                "educator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "United States",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 43
+          },
+          {
+            "person": {
+              "id": "caravaggio",
+              "name": "Caravaggio",
+              "birthYear": 1571,
+              "deathYear": 1610,
+              "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+              "categories": [
+                "Artists"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Milan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 336
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "amrita-sher-gil",
+          "name": "Amrita Sher-Gil",
+          "birthYear": 1913,
+          "deathYear": 1941,
+          "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+          "categories": [
+            "artist",
+            "painter"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Budapest",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "bhagat-singh",
+          "george-washington-carver",
+          "amrita-sher-gil",
+          "caravaggio"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "birthYear": 1987,
+          "deathYear": null,
+          "description": "Lionel Andrés \"Leo\" Messi is an Argentine professional footballer who plays as a forward for and captains both Major League Soccer (MLS) club Inter Miami and the Argentina national team.",
+          "categories": [
+            "athlete",
+            "footballer",
+            "Argentine_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Rosario",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lionel_Messi",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-george-i",
+            "name": "King George I",
+            "birthYear": 1660,
+            "deathYear": 1727,
+            "description": "George I was King of Great Britain and Ireland from 1 August 1714 and ruler of the Electorate of Hanover within the Holy Roman Empire from 23 January 1698 until his death in 1727.",
+            "categories": [
+              "monarch",
+              "king",
+              "Hanover"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain",
+            "interestingFacts": []
+          },
+          {
+            "id": "habib-bourguiba",
+            "name": "Habib_Bourguiba",
+            "birthYear": 1903,
+            "deathYear": 2000,
+            "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monastir",
+            "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+            "interestingFacts": []
+          },
+          {
+            "id": "otto-von-bismarck",
+            "name": "Otto von Bismarck",
+            "birthYear": 1815,
+            "deathYear": 1898,
+            "description": "Prussian statesman who unified Germany and served as its first Chancellor",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Schönhausen, Prussia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+            "interestingFacts": [
+              "He engineered three wars in eight years to unify Germany",
+              "He introduced the world's first welfare state, including health insurance and pensions"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "habib-bourguiba",
+              "name": "Habib_Bourguiba",
+              "birthYear": 1903,
+              "deathYear": 2000,
+              "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Monastir",
+              "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 13
+          },
+          {
+            "person": {
+              "id": "king-george-i",
+              "name": "King George I",
+              "birthYear": 1660,
+              "deathYear": 1727,
+              "description": "George I was King of Great Britain and Ireland from 1 August 1714 and ruler of the Electorate of Hanover within the Holy Roman Empire from 23 January 1698 until his death in 1727.",
+              "categories": [
+                "monarch",
+                "king",
+                "Hanover"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hanover",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "otto-von-bismarck",
+              "name": "Otto von Bismarck",
+              "birthYear": 1815,
+              "deathYear": 1898,
+              "description": "Prussian statesman who unified Germany and served as its first Chancellor",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Schönhausen, Prussia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+              "interestingFacts": [
+                "He engineered three wars in eight years to unify Germany",
+                "He introduced the world's first welfare state, including health insurance and pensions"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "lionel-messi",
+          "king-george-i",
+          "habib-bourguiba",
+          "otto-von-bismarck"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "quentin-tarantino",
+          "name": "Quentin Tarantino",
+          "birthYear": 1963,
+          "deathYear": null,
+          "description": "Quentin Jerome Tarantino is an American filmmaker, actor, and author. His films are characterized by graphic violence, extended dialogue often featuring much profanity, and references to popular",
+          "categories": [
+            "film_director",
+            "screenwriter",
+            "actor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Knoxville",
+          "wikipedia": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "covid-19-pandemic",
+          "name": "COVID-19 Pandemic",
+          "startYear": 2020,
+          "endYear": 2023,
+          "description": "Global pandemic caused by the SARS-CoV-2 virus",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 57,
+        "ageOptions": [
+          57,
+          28,
+          72,
+          86
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "quentin-tarantino"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

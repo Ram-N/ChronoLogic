@@ -1,0 +1,748 @@
+{
+  "puzzle_id": "2027-02-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "brad-pitt",
+            "name": "Brad Pitt",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "William Bradley Pitt is an American actor and film producer. In a film career spanning more than thirty-five years, Pitt has received numerous accolades, including two Academy Awards, two British",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shawnee",
+            "wikipedia": "https://en.wikipedia.org/wiki/Brad_Pitt",
+            "interestingFacts": []
+          },
+          {
+            "id": "adele",
+            "name": "Adele",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tottenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+            "interestingFacts": []
+          },
+          {
+            "id": "suleiman-the-magnificent",
+            "name": "Suleiman the Magnificent",
+            "birthYear": 1494,
+            "deathYear": 1566,
+            "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Trabzon, Turkey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+            "interestingFacts": [
+              "He personally led 13 major military campaigns",
+              "He was also known as 'The Lawgiver' for his extensive legal reforms"
+            ]
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "suleiman-the-magnificent",
+            "name": "Suleiman the Magnificent",
+            "birthYear": 1494,
+            "deathYear": 1566,
+            "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Trabzon, Turkey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+            "interestingFacts": [
+              "He personally led 13 major military campaigns",
+              "He was also known as 'The Lawgiver' for his extensive legal reforms"
+            ]
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          },
+          {
+            "id": "brad-pitt",
+            "name": "Brad Pitt",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "William Bradley Pitt is an American actor and film producer. In a film career spanning more than thirty-five years, Pitt has received numerous accolades, including two Academy Awards, two British",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shawnee",
+            "wikipedia": "https://en.wikipedia.org/wiki/Brad_Pitt",
+            "interestingFacts": []
+          },
+          {
+            "id": "adele",
+            "name": "Adele",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Adele Laurie Blue Adkins, known mononymously as Adele, is an English singer and songwriter. Regarded as a British cultural icon, she is known for her mezzo-soprano vocals and sentimental songwriting.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tottenham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "brad-pitt",
+          "suleiman-the-magnificent",
+          "adele",
+          "gabriel-garcia-marquez"
+        ]
+      },
+      "correctAnswer": [
+        "suleiman-the-magnificent",
+        "gabriel-garcia-marquez",
+        "brad-pitt",
+        "adele"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "marco-polo",
+              "name": "Marco Polo",
+              "birthYear": 1254,
+              "deathYear": 1324,
+              "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "easy",
+              "birthPlace": "Venice, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+              "interestingFacts": [
+                "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+                "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+              ]
+            },
+            {
+              "id": "emperor-akihito",
+              "name": "Emperor Akihito",
+              "birthYear": 1933,
+              "deathYear": null,
+              "description": "Akihito is a member of the Imperial House of Japan who reigned as the 125th emperor of Japan from 7 January 1989 until his abdication on 30 April 2019.",
+              "categories": [
+                "emperor",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tokyo Imperial Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akihito",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "orson-welles",
+              "name": "Orson Welles",
+              "birthYear": 1915,
+              "deathYear": 1985,
+              "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+              "categories": [
+                "actor",
+                "film_director",
+                "writer",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kenosha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+              "interestingFacts": []
+            },
+            {
+              "id": "hannibal",
+              "name": "Hannibal",
+              "birthYear": -246,
+              "deathYear": -182,
+              "description": "Hannibal was a Carthaginian general and statesman who commanded the forces of Carthage in their battle against the Roman Republic during the Second Punic War.",
+              "categories": [
+                "military_leader",
+                "Carthage",
+                "ancient_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Carthage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "erik-erikson",
+              "name": "Erik Erikson",
+              "birthYear": 1902,
+              "deathYear": 1994,
+              "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+              "categories": [
+                "psychologist",
+                "psychoanalyst",
+                "developmental_psychology"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Frankfurt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+              "interestingFacts": []
+            },
+            {
+              "id": "jiddu-krishnamurti",
+              "name": "Jiddu Krishnamurti",
+              "birthYear": 1895,
+              "deathYear": 1986,
+              "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+              "categories": [
+                "philosopher",
+                "spiritual_teacher",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madanapalle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "harald-hardrada",
+              "name": "Harald Hardrada",
+              "birthYear": 1015,
+              "deathYear": 1066,
+              "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+              "categories": [
+                "king",
+                "monarch",
+                "Viking",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ringerike",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+              "interestingFacts": []
+            },
+            {
+              "id": "abdus-salam",
+              "name": "Abdus Salam",
+              "birthYear": 1926,
+              "deathYear": 1996,
+              "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jhang",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "erik-erikson",
+            "name": "Erik Erikson",
+            "birthYear": 1902,
+            "deathYear": 1994,
+            "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+            "categories": [
+              "psychologist",
+              "psychoanalyst",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+            "interestingFacts": []
+          },
+          {
+            "id": "jiddu-krishnamurti",
+            "name": "Jiddu Krishnamurti",
+            "birthYear": 1895,
+            "deathYear": 1986,
+            "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+            "categories": [
+              "philosopher",
+              "spiritual_teacher",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madanapalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "marco-polo",
+          "emperor-akihito",
+          "orson-welles",
+          "hannibal",
+          "erik-erikson",
+          "jiddu-krishnamurti",
+          "harald-hardrada",
+          "abdus-salam"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nicolas-bouvier",
+          "name": "Nicolas Bouvier",
+          "birthYear": 1929,
+          "deathYear": 1998,
+          "description": "Nicolas Bouvier was a 20th-century Swiss traveller, writer, picture editor and photographer. He studied in Geneva in the 1950s and lived there later between his travels.",
+          "categories": [
+            "writer",
+            "traveler",
+            "photographer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Lancy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicolas_Bouvier",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          },
+          {
+            "id": "karl-marx",
+            "name": "Karl Marx",
+            "birthYear": 1818,
+            "deathYear": 1883,
+            "description": "Karl Marx was a German philosopher, social and political theorist, economist, and revolutionary socialist.",
+            "categories": [
+              "philosopher",
+              "economist",
+              "political_theorist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Trier",
+            "wikipedia": "https://en.wikipedia.org/wiki/Karl_Marx",
+            "interestingFacts": []
+          },
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "steve-biko",
+              "name": "Steve_Biko",
+              "birthYear": 1946,
+              "deathYear": 1977,
+              "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+              "categories": [
+                "activist",
+                "anti_apartheid_activist",
+                "political_thinker"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tarkastad",
+              "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 31
+          },
+          {
+            "person": {
+              "id": "karl-marx",
+              "name": "Karl Marx",
+              "birthYear": 1818,
+              "deathYear": 1883,
+              "description": "Karl Marx was a German philosopher, social and political theorist, economist, and revolutionary socialist.",
+              "categories": [
+                "philosopher",
+                "economist",
+                "political_theorist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Trier",
+              "wikipedia": "https://en.wikipedia.org/wiki/Karl_Marx",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "gustav-klimt",
+              "name": "Gustav Klimt",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+              "categories": [
+                "painter",
+                "artist",
+                "symbolism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Baumgarten",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "nicolas-bouvier",
+          "steve-biko",
+          "karl-marx",
+          "gustav-klimt"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "neil-gaiman",
+            "name": "Neil Gaiman",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+            "categories": [
+              "writer",
+              "novelist",
+              "comic_book_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Portchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+            "interestingFacts": []
+          },
+          {
+            "id": "donald-trump",
+            "name": "Donald Trump",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman",
+              "television_personality"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamaica Hospital Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump",
+            "interestingFacts": []
+          },
+          {
+            "id": "xu-guangqi",
+            "name": "Xu Guangqi",
+            "birthYear": 1562,
+            "deathYear": 1633,
+            "description": "Chinese agronomist, astronomer, and mathematician who bridged Eastern and Western science",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Ancient China",
+            "difficulty": "expert",
+            "birthPlace": "Shanghai, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xu_Guangqi",
+            "interestingFacts": [
+              "He translated Euclid's Elements into Chinese with Jesuit missionary Matteo Ricci",
+              "His agricultural encyclopedia helped improve farming practices across China"
+            ]
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "neil-gaiman",
+            "name": "Neil Gaiman",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+            "categories": [
+              "writer",
+              "novelist",
+              "comic_book_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Portchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+            "interestingFacts": []
+          },
+          {
+            "id": "donald-trump",
+            "name": "Donald Trump",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman",
+              "television_personality"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamaica Hospital Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 14,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 14
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 40
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 54
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 344
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 384
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 398
+          }
+        ],
+        "usedPeopleIds": [
+          "king-faisal-of-saudi-arabia",
+          "neil-gaiman",
+          "donald-trump",
+          "xu-guangqi"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "bill-gates",
+          "name": "Bill Gates",
+          "birthYear": 1955,
+          "deathYear": null,
+          "description": "William Henry Gates III is an American businessman and philanthropist. A pioneer of the microcomputer revolution of the 1970s and 1980s, he co-founded the software company Microsoft in 1975 with his",
+          "categories": [
+            "entrepreneur",
+            "businessman",
+            "philanthropist",
+            "programmer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Seattle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "war-on-terror",
+          "name": "War on Terror",
+          "startYear": 2001,
+          "endYear": 2021,
+          "description": "Global military campaign against terrorist organizations following the September 11 attacks",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 46,
+        "ageOptions": [
+          23,
+          61,
+          69,
+          46
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "bill-gates"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

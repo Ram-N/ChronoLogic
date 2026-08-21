@@ -1,0 +1,808 @@
+{
+  "puzzle_id": "2027-04-22",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "boudica",
+            "name": "Boudica",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "queen",
+              "rebel_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-taizong-of-tang",
+            "name": "Emperor Taizong of Tang",
+            "birthYear": 598,
+            "deathYear": 649,
+            "description": "Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Tang_dynasty",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wugong County",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Taizong_of_Tang",
+            "interestingFacts": []
+          },
+          {
+            "id": "bahadur-shah-zafar",
+            "name": "Bahadur Shah Zafar",
+            "birthYear": 1775,
+            "deathYear": 1862,
+            "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "poet",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-eliot",
+            "name": "George Eliot",
+            "birthYear": 1819,
+            "deathYear": 1880,
+            "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nuneaton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "boudica",
+            "name": "Boudica",
+            "birthYear": 30,
+            "deathYear": 61,
+            "description": "Boudica or Boudicca was a queen of the ancient British Iceni tribe, who led a failed uprising against the conquering forces of the Roman Empire in AD 60 or 61.",
+            "categories": [
+              "queen",
+              "rebel_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Roman Britain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boudica",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-taizong-of-tang",
+            "name": "Emperor Taizong of Tang",
+            "birthYear": 598,
+            "deathYear": 649,
+            "description": "Emperor Taizong of Tang, previously Prince of Qin, personal name Li Shimin, was the second emperor of the Tang dynasty of China, ruling from 626 to 649.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Tang_dynasty",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wugong County",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Taizong_of_Tang",
+            "interestingFacts": []
+          },
+          {
+            "id": "bahadur-shah-zafar",
+            "name": "Bahadur Shah Zafar",
+            "birthYear": 1775,
+            "deathYear": 1862,
+            "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "poet",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-eliot",
+            "name": "George Eliot",
+            "birthYear": 1819,
+            "deathYear": 1880,
+            "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nuneaton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "george-eliot",
+          "boudica",
+          "bahadur-shah-zafar",
+          "emperor-taizong-of-tang"
+        ]
+      },
+      "correctAnswer": [
+        "boudica",
+        "emperor-taizong-of-tang",
+        "bahadur-shah-zafar",
+        "george-eliot"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          },
+          {
+            "id": "wu-zetian",
+            "name": "Empress Wu Zetian",
+            "birthYear": 624,
+            "deathYear": 705,
+            "description": "The only woman in Chinese history to assume the title of Empress Regnant, ruling the Tang Dynasty",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "expert",
+            "birthPlace": "Lizhou, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wu_Zetian",
+            "interestingFacts": [
+              "She was the only woman in Chinese history to hold the title of Emperor",
+              "She established the world's first civil service examination system"
+            ]
+          },
+          {
+            "id": "andy-warhol",
+            "name": "Andy Warhol",
+            "birthYear": 1928,
+            "deathYear": 1987,
+            "description": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting,",
+            "categories": [
+              "artist",
+              "painter",
+              "filmmaker",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pittsburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "wu-zetian",
+          "name": "Empress Wu Zetian",
+          "birthYear": 624,
+          "deathYear": 705,
+          "description": "The only woman in Chinese history to assume the title of Empress Regnant, ruling the Tang Dynasty",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Ancient China",
+          "difficulty": "expert",
+          "birthPlace": "Lizhou, China",
+          "wikipedia": "https://en.wikipedia.org/wiki/Wu_Zetian",
+          "interestingFacts": [
+            "She was the only woman in Chinese history to hold the title of Emperor",
+            "She established the world's first civil service examination system"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "andy-warhol",
+            "name": "Andy Warhol",
+            "birthYear": 1928,
+            "deathYear": 1987,
+            "description": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting,",
+            "categories": [
+              "artist",
+              "painter",
+              "filmmaker",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pittsburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1908,
+        "usedPeopleIds": [
+          "king-sobhuza-ii",
+          "katherine-blodgett",
+          "wu-zetian",
+          "andy-warhol"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "agatha-christie",
+          "name": "Agatha Christie",
+          "birthYear": 1890,
+          "deathYear": 1976,
+          "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+          "categories": [
+            "novelist",
+            "playwright"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Ashfield",
+          "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          },
+          {
+            "id": "letsile-tebogo",
+            "name": "Letsile_Tebogo",
+            "birthYear": 2003,
+            "deathYear": null,
+            "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+            "categories": [
+              "athlete",
+              "sprinter",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kanye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+            "interestingFacts": []
+          },
+          {
+            "id": "xerxes-i",
+            "name": "Xerxes I",
+            "birthYear": -518,
+            "deathYear": -464,
+            "description": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC. He was the son of Darius the Great and Atossa.",
+            "categories": [
+              "king",
+              "monarch",
+              "Achaemenid_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Achaemenid Empire",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xerxes_I",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "hirohito",
+              "name": "Hirohito",
+              "birthYear": 1901,
+              "deathYear": 1989,
+              "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+              "categories": [
+                "emperor",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Akasaka Estate",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 11
+          },
+          {
+            "person": {
+              "id": "letsile-tebogo",
+              "name": "Letsile_Tebogo",
+              "birthYear": 2003,
+              "deathYear": null,
+              "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+              "categories": [
+                "athlete",
+                "sprinter",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kanye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 113
+          },
+          {
+            "person": {
+              "id": "xerxes-i",
+              "name": "Xerxes I",
+              "birthYear": -518,
+              "deathYear": -464,
+              "description": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC. He was the son of Darius the Great and Atossa.",
+              "categories": [
+                "king",
+                "monarch",
+                "Achaemenid_Empire",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Achaemenid Empire",
+              "wikipedia": "https://en.wikipedia.org/wiki/Xerxes_I",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 2408
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "hirohito",
+          "name": "Hirohito",
+          "birthYear": 1901,
+          "deathYear": 1989,
+          "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+          "categories": [
+            "emperor",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Akasaka Estate",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "agatha-christie",
+          "hirohito",
+          "letsile-tebogo",
+          "xerxes-i"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "lech-waesa",
+          "name": "Lech Wałęsa",
+          "birthYear": 1943,
+          "deathYear": null,
+          "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+          "categories": [
+            "politician",
+            "activist",
+            "labor_leader",
+            "Poland"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Popowo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-rothko",
+            "name": "Mark Rothko",
+            "birthYear": 1903,
+            "deathYear": 1970,
+            "description": "Mark Rothko was a Latvian-born American abstract painter. He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from",
+            "categories": [
+              "painter",
+              "artist",
+              "abstract_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Daugavpils",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Rothko",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "albert-sabin",
+              "name": "Albert Sabin",
+              "birthYear": 1906,
+              "deathYear": 1993,
+              "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+              "categories": [
+                "virologist",
+                "polio_vaccine",
+                "medical_researcher"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Białystok",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "king-faisal-of-saudi-arabia",
+              "name": "King Faisal of Saudi Arabia",
+              "birthYear": 1906,
+              "deathYear": 1975,
+              "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Saudi_Arabia"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Riyadh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "mark-rothko",
+              "name": "Mark Rothko",
+              "birthYear": 1903,
+              "deathYear": 1970,
+              "description": "Mark Rothko was a Latvian-born American abstract painter. He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from",
+              "categories": [
+                "painter",
+                "artist",
+                "abstract_expressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Daugavpils",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mark_Rothko",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 27
+          }
+        ],
+        "usedPeopleIds": [
+          "lech-waesa",
+          "king-faisal-of-saudi-arabia",
+          "albert-sabin",
+          "mark-rothko"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          },
+          {
+            "id": "naguib-mahfouz",
+            "name": "Naguib Mahfouz",
+            "birthYear": 1911,
+            "deathYear": 2006,
+            "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Al-Jamāliyah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-kelly",
+            "name": "Grace Kelly",
+            "birthYear": 1929,
+            "deathYear": 1982,
+            "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+            "categories": [
+              "princess",
+              "actor",
+              "royal",
+              "Monaco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+            "interestingFacts": []
+          },
+          {
+            "id": "amelia-earhart",
+            "name": "Amelia Earhart",
+            "birthYear": 1897,
+            "deathYear": 1937,
+            "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atchison, Kansas, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+            "interestingFacts": [
+              "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+              "She set numerous aviation records before her disappearance at age 39"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "amelia-earhart",
+            "name": "Amelia Earhart",
+            "birthYear": 1897,
+            "deathYear": 1937,
+            "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atchison, Kansas, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+            "interestingFacts": [
+              "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+              "She set numerous aviation records before her disappearance at age 39"
+            ]
+          },
+          {
+            "id": "grace-kelly",
+            "name": "Grace Kelly",
+            "birthYear": 1929,
+            "deathYear": 1982,
+            "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+            "categories": [
+              "princess",
+              "actor",
+              "royal",
+              "Monaco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-hodgkin",
+            "name": "Dorothy Hodgkin",
+            "birthYear": 1910,
+            "deathYear": 1994,
+            "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+            "categories": [
+              "chemist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cairo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+            "interestingFacts": []
+          },
+          {
+            "id": "naguib-mahfouz",
+            "name": "Naguib Mahfouz",
+            "birthYear": 1911,
+            "deathYear": 2006,
+            "description": "Naguib Mahfouz Abdelaziz Ibrahim Ahmed Al-Basha was an Egyptian writer who won the 1988 Nobel Prize in Literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Al-Jamāliyah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "amelia-earhart",
+          "naguib-mahfouz",
+          "dorothy-hodgkin",
+          "grace-kelly"
+        ]
+      },
+      "correctAnswer": [
+        "amelia-earhart",
+        "grace-kelly",
+        "dorothy-hodgkin",
+        "naguib-mahfouz"
+      ]
+    }
+  ]
+}

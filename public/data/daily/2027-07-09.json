@@ -1,0 +1,864 @@
+{
+  "puzzle_id": "2027-07-09",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-louis-ix",
+            "name": "King Louis IX",
+            "birthYear": 1214,
+            "deathYear": 1270,
+            "description": "Louis IX, also known as Saint Louis, was King of France from 1226 until his death in 1270. He is widely recognized as the most distinguished of the Direct Capetians, is the sole king of France to be",
+            "categories": [
+              "monarch",
+              "king",
+              "saint",
+              "crusader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Poissy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_IX_of_France",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-rajagopalachari",
+            "name": "C. Rajagopalachari",
+            "birthYear": 1878,
+            "deathYear": 1972,
+            "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+            "categories": [
+              "politician",
+              "statesman",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Thorapalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-de-gaulle",
+            "name": "Charles de Gaulle",
+            "birthYear": 1890,
+            "deathYear": 1970,
+            "description": "Charles André Joseph Marie de Gaulle was a French general and statesman who led the Free French Forces against Nazi Germany and Vichy France in World War II and chaired the Provisional Government of",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman",
+              "French_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "king-louis-ix",
+          "name": "King Louis IX",
+          "birthYear": 1214,
+          "deathYear": 1270,
+          "description": "Louis IX, also known as Saint Louis, was King of France from 1226 until his death in 1270. He is widely recognized as the most distinguished of the Direct Capetians, is the sole king of France to be",
+          "categories": [
+            "monarch",
+            "king",
+            "saint",
+            "crusader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Poissy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Louis_IX_of_France",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "c-rajagopalachari",
+            "name": "C. Rajagopalachari",
+            "birthYear": 1878,
+            "deathYear": 1972,
+            "description": "Chakravarti Rajagopalachari, popularly known as Rajaji or C.R., also known as Mootharignar Rajaji, was an Indian statesman, writer, lawyer, and Indian independence activist.",
+            "categories": [
+              "politician",
+              "statesman",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Thorapalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._Rajagopalachari",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-de-gaulle",
+            "name": "Charles de Gaulle",
+            "birthYear": 1890,
+            "deathYear": 1970,
+            "description": "Charles André Joseph Marie de Gaulle was a French general and statesman who led the Free French Forces against Nazi Germany and Vichy France in World War II and chaired the Provisional Government of",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman",
+              "French_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1882,
+        "usedPeopleIds": [
+          "king-louis-ix",
+          "c-rajagopalachari",
+          "joseph-stalin",
+          "charles-de-gaulle"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "henry-morton-stanley",
+              "name": "Henry Morton Stanley",
+              "birthYear": 1841,
+              "deathYear": 1904,
+              "description": "Sir Henry Morton Stanley was a Welsh-American explorer, journalist, soldier, colonial administrator, author, and politician famous for his exploration of Central Africa and search for missionary and",
+              "categories": [
+                "explorer",
+                "journalist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Denbigh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley",
+              "interestingFacts": []
+            },
+            {
+              "id": "cyrus-the-great",
+              "name": "Cyrus the Great",
+              "birthYear": -600,
+              "deathYear": -530,
+              "description": "Founder of the Achaemenid Empire, the first Persian Empire, and author of the Cyrus Cylinder on human rights",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Anshan, Persia (modern Iran)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+              "interestingFacts": [
+                "The Cyrus Cylinder is sometimes considered the first declaration of human rights",
+                "He freed the Jews from Babylonian captivity, earning praise in the Hebrew Bible"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "marie-curie",
+              "name": "Marie Curie",
+              "birthYear": 1867,
+              "deathYear": 1934,
+              "description": "Polish-French physicist and chemist who conducted pioneering research on radioactivity",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Warsaw, Poland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marie_Curie",
+              "interestingFacts": [
+                "She was the first person to win Nobel Prizes in two different sciences",
+                "Her personal belongings are still radioactive and kept in lead-lined boxes"
+              ]
+            },
+            {
+              "id": "woodrow-wilson",
+              "name": "Woodrow Wilson",
+              "birthYear": 1856,
+              "deathYear": 1924,
+              "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+              "categories": [
+                "president",
+                "politician",
+                "academic",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Staunton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "daniel-defoe",
+              "name": "Daniel Defoe",
+              "birthYear": 1660,
+              "deathYear": 1731,
+              "description": "Daniel Defoe was an English writer, journalist, merchant and spy. He is famous for his novels Robinson Crusoe (1719), Moll Flanders (1722) and Roxana: The Fortunate Mistress (1724).",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+              "interestingFacts": []
+            },
+            {
+              "id": "james-gosling",
+              "name": "James Gosling",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "James Arthur Gosling is a Canadian computer scientist, best known as the founder and lead designer behind the Java programming language.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "Java"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Calgary",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Gosling",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "c-v-raman",
+              "name": "C. V. Raman",
+              "birthYear": 1888,
+              "deathYear": 1970,
+              "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+              "categories": [
+                "scientist",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tiruchirappalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+              "interestingFacts": []
+            },
+            {
+              "id": "tiger-woods",
+              "name": "Tiger Woods",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Eldrick Tont \"Tiger\" Woods is an American professional golfer. He is widely regarded as one of the greatest golfers of all time and as one of the most famous athletes in modern history.",
+              "categories": [
+                "golfer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cypress",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "marie-curie",
+            "name": "Marie Curie",
+            "birthYear": 1867,
+            "deathYear": 1934,
+            "description": "Polish-French physicist and chemist who conducted pioneering research on radioactivity",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Warsaw, Poland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marie_Curie",
+            "interestingFacts": [
+              "She was the first person to win Nobel Prizes in two different sciences",
+              "Her personal belongings are still radioactive and kept in lead-lined boxes"
+            ]
+          },
+          {
+            "id": "woodrow-wilson",
+            "name": "Woodrow Wilson",
+            "birthYear": 1856,
+            "deathYear": 1924,
+            "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+            "categories": [
+              "president",
+              "politician",
+              "academic",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Staunton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "henry-morton-stanley",
+          "cyrus-the-great",
+          "marie-curie",
+          "woodrow-wilson",
+          "daniel-defoe",
+          "james-gosling",
+          "c-v-raman",
+          "tiger-woods"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mohammed-bin-salman",
+          "name": "Mohammed bin Salman",
+          "birthYear": 1985,
+          "deathYear": null,
+          "description": "Mohammed bin Salman Al Saud, also known as MbS, is the de facto ruler of the Kingdom of Saudi Arabia, formally serving as Crown Prince and Prime Minister.",
+          "categories": [
+            "crown_prince",
+            "royal",
+            "politician",
+            "Saudi_Arabia"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Riyadh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "raja-ravi-varma",
+            "name": "Raja Ravi Varma",
+            "birthYear": 1848,
+            "deathYear": 1906,
+            "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kilimanoor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+            "interestingFacts": []
+          },
+          {
+            "id": "oda-nobunaga",
+            "name": "Oda Nobunaga",
+            "birthYear": 1534,
+            "deathYear": 1582,
+            "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+            "categories": [
+              "military_leader",
+              "daimyo",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shobata Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-hussein-of-jordan",
+            "name": "King Hussein of Jordan",
+            "birthYear": 1935,
+            "deathYear": 1999,
+            "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Jordan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amman",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-hussein-of-jordan",
+              "name": "King Hussein of Jordan",
+              "birthYear": 1935,
+              "deathYear": 1999,
+              "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Jordan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amman",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 14
+          },
+          {
+            "person": {
+              "id": "raja-ravi-varma",
+              "name": "Raja Ravi Varma",
+              "birthYear": 1848,
+              "deathYear": 1906,
+              "description": "Raja Ravi Varma was an Indian painter. His works are one of the best examples of the fusion of European academic art with a purely Indian sensibility and iconography.",
+              "categories": [
+                "artist",
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kilimanoor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Raja_Ravi_Varma",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "oda-nobunaga",
+              "name": "Oda Nobunaga",
+              "birthYear": 1534,
+              "deathYear": 1582,
+              "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+              "categories": [
+                "military_leader",
+                "daimyo",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shobata Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "mohammed-bin-salman",
+          "raja-ravi-varma",
+          "oda-nobunaga",
+          "king-hussein-of-jordan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          },
+          {
+            "id": "satyendra-nath-bose",
+            "name": "Satyendra Nath Bose",
+            "birthYear": 1894,
+            "deathYear": 1974,
+            "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+            "categories": [
+              "scientist",
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "alessandro-volta",
+            "name": "Alessandro Volta",
+            "birthYear": 1745,
+            "deathYear": 1827,
+            "description": "Alessandro Giuseppe Antonio Anastasio Volta was an Italian chemist and physicist who was a pioneer of electricity and power, and is credited as the inventor of the electric battery and the discoverer",
+            "categories": [
+              "physicist",
+              "inventor",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Como",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+            "interestingFacts": []
+          },
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "satyendra-nath-bose",
+            "name": "Satyendra Nath Bose",
+            "birthYear": 1894,
+            "deathYear": 1974,
+            "description": "Satyendra Nath Bose was an Indian theoretical physicist and mathematician. He is best known for his work on quantum mechanics in the early 1920s, in developing the foundation for Bose–Einstein",
+            "categories": [
+              "scientist",
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "w-e-b-du-bois",
+            "name": "W. E. B. Du Bois",
+            "birthYear": 1868,
+            "deathYear": 1963,
+            "description": "William Edward Burghardt Du Bois was an American sociologist, writer, historian, and Pan-Africanist civil rights activist.",
+            "categories": [
+              "sociologist",
+              "writer",
+              "civil_rights_activist",
+              "historian",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Great Barrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 26,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 26
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 123
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 149
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 270
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 393
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 419
+          }
+        ],
+        "usedPeopleIds": [
+          "michelangelo",
+          "satyendra-nath-bose",
+          "alessandro-volta",
+          "w-e-b-du-bois"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "teresa-of-avila",
+            "name": "Teresa of Ávila",
+            "birthYear": 1515,
+            "deathYear": 1582,
+            "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+            "categories": [
+              "saint",
+              "mystic",
+              "writer",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ávila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+            "interestingFacts": []
+          },
+          {
+            "id": "antonie-van-leeuwenhoek",
+            "name": "Antonie van Leeuwenhoek",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+            "categories": [
+              "microscopist",
+              "biologist",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delft",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-jung",
+            "name": "Carl Jung",
+            "birthYear": 1875,
+            "deathYear": 1961,
+            "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+            "categories": [
+              "psychologist",
+              "psychiatrist",
+              "analytical_psychology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kesswil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-hobbes",
+            "name": "Thomas Hobbes",
+            "birthYear": 1588,
+            "deathYear": 1679,
+            "description": "Thomas Hobbes was an English philosopher and political theorist, best known for his 1651 book Leviathan, in which he expounds an influential formulation of social contract theory.",
+            "categories": [
+              "philosopher",
+              "political_theorist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Westport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "teresa-of-avila",
+            "name": "Teresa of Ávila",
+            "birthYear": 1515,
+            "deathYear": 1582,
+            "description": "Teresa of Ávila, religious name Teresa of Jesus, was a Carmelite nun, prominent Spanish mystic and spiritual reformer.",
+            "categories": [
+              "saint",
+              "mystic",
+              "writer",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ávila",
+            "wikipedia": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-hobbes",
+            "name": "Thomas Hobbes",
+            "birthYear": 1588,
+            "deathYear": 1679,
+            "description": "Thomas Hobbes was an English philosopher and political theorist, best known for his 1651 book Leviathan, in which he expounds an influential formulation of social contract theory.",
+            "categories": [
+              "philosopher",
+              "political_theorist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Westport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+            "interestingFacts": []
+          },
+          {
+            "id": "antonie-van-leeuwenhoek",
+            "name": "Antonie van Leeuwenhoek",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+            "categories": [
+              "microscopist",
+              "biologist",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delft",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-jung",
+            "name": "Carl Jung",
+            "birthYear": 1875,
+            "deathYear": 1961,
+            "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+            "categories": [
+              "psychologist",
+              "psychiatrist",
+              "analytical_psychology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kesswil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "carl-jung",
+          "thomas-hobbes",
+          "antonie-van-leeuwenhoek",
+          "teresa-of-avila"
+        ]
+      },
+      "correctAnswer": [
+        "teresa-of-avila",
+        "thomas-hobbes",
+        "antonie-van-leeuwenhoek",
+        "carl-jung"
+      ]
+    }
+  ]
+}

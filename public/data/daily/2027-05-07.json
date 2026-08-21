@@ -1,0 +1,795 @@
+{
+  "puzzle_id": "2027-05-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "michael-jackson",
+              "name": "Michael Jackson",
+              "birthYear": 1958,
+              "deathYear": 2009,
+              "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+              "categories": [
+                "musician",
+                "singer",
+                "dancer",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gary",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-elizabeth-i",
+              "name": "Elizabeth I",
+              "birthYear": 1533,
+              "deathYear": 1603,
+              "description": "Queen of England and Ireland whose reign is known as the Elizabethan era, a period of English cultural flourishing",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Greenwich, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I",
+              "interestingFacts": [
+                "She never married and was known as the 'Virgin Queen'",
+                "She survived several assassination attempts and an attempted invasion by the Spanish Armada"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "george-gordon-byron",
+              "name": "George Gordon Byron",
+              "birthYear": 1788,
+              "deathYear": 1824,
+              "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+              "categories": [
+                "poet",
+                "writer",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "City of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Gordon_Byron",
+              "interestingFacts": []
+            },
+            {
+              "id": "gerald-ford",
+              "name": "Gerald Ford",
+              "birthYear": 1913,
+              "deathYear": 2006,
+              "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Omaha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "haile-gebrselassie",
+              "name": "Haile_Gebrselassie",
+              "birthYear": 1973,
+              "deathYear": null,
+              "description": "Haile Gebrselassie is an Ethiopian former long-distance track, road running athlete, and businessman. He won two Olympic gold medals and four World Championship titles over the 10,000 metres and won",
+              "categories": [
+                "athlete",
+                "long_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Assela",
+              "wikipedia": "https://en.wikipedia.org/wiki/Haile_Gebrselassie",
+              "interestingFacts": []
+            },
+            {
+              "id": "drew-weissman",
+              "name": "Drew Weissman",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Drew Weissman is a Nobel Prize winning American physician and immunologist known for his contributions to RNA biology.\nWeissman is the inaugural Roberts Family Professor in Vaccine Research, director",
+              "categories": [
+                "immunologist",
+                "mRNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Lexington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Drew_Weissman",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "rudolf-clausius",
+              "name": "Rudolf Clausius",
+              "birthYear": 1822,
+              "deathYear": 1888,
+              "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+              "categories": [
+                "physicist",
+                "thermodynamics",
+                "mathematics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Koszalin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+              "interestingFacts": []
+            },
+            {
+              "id": "j-robert-oppenheimer",
+              "name": "J. Robert Oppenheimer",
+              "birthYear": 1904,
+              "deathYear": 1967,
+              "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+              "categories": [
+                "physicist",
+                "nuclear_physics",
+                "Manhattan_Project"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "haile-gebrselassie",
+            "name": "Haile_Gebrselassie",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Haile Gebrselassie is an Ethiopian former long-distance track, road running athlete, and businessman. He won two Olympic gold medals and four World Championship titles over the 10,000 metres and won",
+            "categories": [
+              "athlete",
+              "long_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Assela",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Gebrselassie",
+            "interestingFacts": []
+          },
+          {
+            "id": "drew-weissman",
+            "name": "Drew Weissman",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Drew Weissman is a Nobel Prize winning American physician and immunologist known for his contributions to RNA biology.\nWeissman is the inaugural Roberts Family Professor in Vaccine Research, director",
+            "categories": [
+              "immunologist",
+              "mRNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lexington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Drew_Weissman",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "michael-jackson",
+          "queen-elizabeth-i",
+          "george-gordon-byron",
+          "gerald-ford",
+          "haile-gebrselassie",
+          "drew-weissman",
+          "rudolf-clausius",
+          "j-robert-oppenheimer"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "cheikh-anta-diop",
+            "name": "Cheikh_Anta_Diop",
+            "birthYear": 1923,
+            "deathYear": 1986,
+            "description": "Cheikh Anta Diop was a Senegalese historian, anthropologist, physicist, and politician who studied the human race's origins and pre-colonial African culture.",
+            "categories": [
+              "historian",
+              "anthropologist",
+              "scientist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Diourbel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-norodom-sihanouk",
+            "name": "King Norodom Sihanouk",
+            "birthYear": 1922,
+            "deathYear": 2012,
+            "description": "Norodom Sihanouk was King, Chief of State and Prime Minister of Cambodia. He is known as Samdech Euv or by his nickname The Pink Prince.",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Cambodia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Phnom Penh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "robert-e-howard",
+            "name": "Robert E. Howard",
+            "birthYear": 1906,
+            "deathYear": 1936,
+            "description": "Robert Ervin Howard was an American author, known for writing pulp fiction in a diverse range of genres.",
+            "categories": [
+              "writer",
+              "novelist",
+              "fantasy",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peaster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_E._Howard",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "robert-e-howard",
+            "name": "Robert E. Howard",
+            "birthYear": 1906,
+            "deathYear": 1936,
+            "description": "Robert Ervin Howard was an American author, known for writing pulp fiction in a diverse range of genres.",
+            "categories": [
+              "writer",
+              "novelist",
+              "fantasy",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peaster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_E._Howard",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-norodom-sihanouk",
+            "name": "King Norodom Sihanouk",
+            "birthYear": 1922,
+            "deathYear": 2012,
+            "description": "Norodom Sihanouk was King, Chief of State and Prime Minister of Cambodia. He is known as Samdech Euv or by his nickname The Pink Prince.",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Cambodia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Phnom Penh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+            "interestingFacts": []
+          },
+          {
+            "id": "cheikh-anta-diop",
+            "name": "Cheikh_Anta_Diop",
+            "birthYear": 1923,
+            "deathYear": 1986,
+            "description": "Cheikh Anta Diop was a Senegalese historian, anthropologist, physicist, and politician who studied the human race's origins and pre-colonial African culture.",
+            "categories": [
+              "historian",
+              "anthropologist",
+              "scientist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Diourbel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "cheikh-anta-diop",
+          "alexander-the-great",
+          "king-norodom-sihanouk",
+          "robert-e-howard"
+        ]
+      },
+      "correctAnswer": [
+        "alexander-the-great",
+        "robert-e-howard",
+        "king-norodom-sihanouk",
+        "cheikh-anta-diop"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "marie-curie",
+          "name": "Marie Curie",
+          "birthYear": 1867,
+          "deathYear": 1934,
+          "description": "Polish-French physicist and chemist who conducted pioneering research on radioactivity",
+          "categories": [
+            "Scientists"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "easy",
+          "birthPlace": "Warsaw, Poland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marie_Curie",
+          "interestingFacts": [
+            "She was the first person to win Nobel Prizes in two different sciences",
+            "Her personal belongings are still radioactive and kept in lead-lined boxes"
+          ]
+        },
+        "options": [
+          {
+            "id": "ayi-kwei-armah",
+            "name": "Ayi_Kwei_Armah",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sekondi-Takoradi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+            "interestingFacts": []
+          },
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-meiji",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor Meiji was Emperor of Japan from 30 January 1867 until his death in 1912. The Meiji Restoration proclaimed the Empire of Japan in 1868, beginning the Meiji era.",
+            "categories": [
+              "emperor",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Site of the Nakayama Residence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "emperor-meiji",
+              "name": "Emperor Meiji",
+              "birthYear": 1852,
+              "deathYear": 1912,
+              "description": "Emperor Meiji was Emperor of Japan from 30 January 1867 until his death in 1912. The Meiji Restoration proclaimed the Empire of Japan in 1868, beginning the Meiji era.",
+              "categories": [
+                "emperor",
+                "statesman",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Site of the Nakayama Residence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 45
+          },
+          {
+            "person": {
+              "id": "oginga-odinga",
+              "name": "Oginga_Odinga",
+              "birthYear": 1911,
+              "deathYear": 1994,
+              "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bondo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 23
+          },
+          {
+            "person": {
+              "id": "ayi-kwei-armah",
+              "name": "Ayi_Kwei_Armah",
+              "birthYear": 1939,
+              "deathYear": null,
+              "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sekondi-Takoradi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "marie-curie",
+          "ayi-kwei-armah",
+          "oginga-odinga",
+          "emperor-meiji"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "asha-bhosle",
+            "name": "Asha Bhosle",
+            "birthYear": 1933,
+            "deathYear": 2026,
+            "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sangli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+            "interestingFacts": []
+          },
+          {
+            "id": "kwame-nkrumah",
+            "name": "Kwame Nkrumah",
+            "birthYear": 1909,
+            "deathYear": 1972,
+            "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nkroful",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-austen",
+            "name": "Jane Austen",
+            "birthYear": 1775,
+            "deathYear": 1817,
+            "description": "English novelist known for her social commentary and wit, author of Pride and Prejudice",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Steventon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
+            "interestingFacts": [
+              "All her novels were published anonymously during her lifetime, credited only to 'A Lady'",
+              "She died at 41 of an unknown illness, possibly Addison's disease"
+            ]
+          },
+          {
+            "id": "fyodor-dostoevsky",
+            "name": "Fyodor Dostoevsky",
+            "birthYear": 1821,
+            "deathYear": 1881,
+            "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mariinsky Hospital for the Poor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "asha-bhosle",
+            "name": "Asha Bhosle",
+            "birthYear": 1933,
+            "deathYear": 2026,
+            "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sangli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+            "interestingFacts": []
+          },
+          {
+            "id": "kwame-nkrumah",
+            "name": "Kwame Nkrumah",
+            "birthYear": 1909,
+            "deathYear": 1972,
+            "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nkroful",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 24,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 24
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 88
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 112
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 134
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 158
+          }
+        ],
+        "usedPeopleIds": [
+          "asha-bhosle",
+          "kwame-nkrumah",
+          "jane-austen",
+          "fyodor-dostoevsky"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          },
+          {
+            "id": "buzz-aldrin",
+            "name": "Buzz Aldrin",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Buzz Aldrin is an American former astronaut, aeronautical engineer, and fighter pilot. He was the second person to walk on the Moon after mission commander Neil Armstrong.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mountainside Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1971,
+            2002
+          ],
+          [
+            1889,
+            1920
+          ],
+          [
+            1930,
+            1961
+          ],
+          [
+            1925,
+            2026
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1930,
+          1961
+        ],
+        "usedPeopleIds": [
+          "patrice-lumumba",
+          "buzz-aldrin",
+          "yuan-longping"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

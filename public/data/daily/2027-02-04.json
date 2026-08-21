@@ -1,0 +1,852 @@
+{
+  "puzzle_id": "2027-02-04",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "ben-okri",
+            "name": "Ben_Okri",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Minna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+            "interestingFacts": []
+          },
+          {
+            "id": "antoine-lavoisier",
+            "name": "Antoine Lavoisier",
+            "birthYear": 1743,
+            "deathYear": 1794,
+            "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+            "categories": [
+              "chemist",
+              "scientist",
+              "father_of_modern_chemistry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          },
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "antoine-lavoisier",
+          "name": "Antoine Lavoisier",
+          "birthYear": 1743,
+          "deathYear": 1794,
+          "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+          "categories": [
+            "chemist",
+            "scientist",
+            "father_of_modern_chemistry"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Paris",
+          "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          },
+          {
+            "id": "ben-okri",
+            "name": "Ben_Okri",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Minna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1953,
+        "usedPeopleIds": [
+          "ben-okri",
+          "antoine-lavoisier",
+          "jackie-chan",
+          "geoffrey-hinton"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "queen-elizabeth-ii",
+              "name": "Queen Elizabeth II",
+              "birthYear": 1926,
+              "deathYear": 2022,
+              "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+              "categories": [
+                "monarch",
+                "queen"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "17 Bruton Street, Mayfair",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-f-kennedy",
+              "name": "John F. Kennedy",
+              "birthYear": 1917,
+              "deathYear": 1963,
+              "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brookline",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "alexander-graham-bell",
+              "name": "Alexander Graham Bell",
+              "birthYear": 1847,
+              "deathYear": 1922,
+              "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+              "categories": [
+                "inventor",
+                "scientist",
+                "engineer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+              "interestingFacts": []
+            },
+            {
+              "id": "plato",
+              "name": "Plato",
+              "birthYear": -428,
+              "deathYear": -348,
+              "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+              "categories": [
+                "Philosophers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Athens, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+              "interestingFacts": [
+                "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+                "The Academy he founded continued to operate for nearly 900 years"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "edgar-allan-poe",
+              "name": "Edgar Allan Poe",
+              "birthYear": 1809,
+              "deathYear": 1849,
+              "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+              "categories": [
+                "writer",
+                "poet",
+                "novelist",
+                "literary_critic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Boston",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+              "interestingFacts": []
+            },
+            {
+              "id": "martin-luther-king",
+              "name": "Martin Luther King Jr.",
+              "birthYear": 1929,
+              "deathYear": 1968,
+              "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+              "categories": [
+                "Political Leaders",
+                "Religious Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Atlanta, Georgia, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+              "interestingFacts": [
+                "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+                "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "thomas-jefferson",
+              "name": "Thomas Jefferson",
+              "birthYear": 1743,
+              "deathYear": 1826,
+              "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801.",
+              "categories": [
+                "president",
+                "politician",
+                "founding_father",
+                "writer",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shadwell",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+              "interestingFacts": []
+            },
+            {
+              "id": "emperor-kangxi",
+              "name": "Emperor Kangxi",
+              "birthYear": 1654,
+              "deathYear": 1722,
+              "description": "The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Qing_dynasty"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "queen-elizabeth-ii",
+            "name": "Queen Elizabeth II",
+            "birthYear": 1926,
+            "deathYear": 2022,
+            "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "17 Bruton Street, Mayfair",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "queen-elizabeth-ii",
+          "john-f-kennedy",
+          "alexander-graham-bell",
+          "plato",
+          "edgar-allan-poe",
+          "martin-luther-king",
+          "thomas-jefferson",
+          "emperor-kangxi"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "adolf-hitler",
+          "name": "Adolf Hitler",
+          "birthYear": 1889,
+          "deathYear": 1945,
+          "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+          "categories": [
+            "politician",
+            "dictator",
+            "Nazi_Germany",
+            "World_War_II"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Braunau am Inn",
+          "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "nursultan-nazarbayev",
+            "name": "Nursultan Nazarbayev",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shamalgan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-zuckerberg",
+            "name": "Mark Zuckerberg",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Mark Elliot Zuckerberg is an American businessman and programmer who co-founded the social media service Facebook and its parent company Meta Platforms.",
+            "categories": [
+              "entrepreneur",
+              "programmer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Plains",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-camus",
+            "name": "Albert Camus",
+            "birthYear": 1913,
+            "deathYear": 1960,
+            "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "Nobel_laureate",
+              "existentialism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dréan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "albert-camus",
+              "name": "Albert Camus",
+              "birthYear": 1913,
+              "deathYear": 1960,
+              "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+              "categories": [
+                "writer",
+                "philosopher",
+                "Nobel_laureate",
+                "existentialism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dréan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "nursultan-nazarbayev",
+              "name": "Nursultan Nazarbayev",
+              "birthYear": 1940,
+              "deathYear": null,
+              "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+              "categories": [
+                "politician",
+                "president",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Shamalgan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 5
+          },
+          {
+            "person": {
+              "id": "mark-zuckerberg",
+              "name": "Mark Zuckerberg",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "Mark Elliot Zuckerberg is an American businessman and programmer who co-founded the social media service Facebook and its parent company Meta Platforms.",
+              "categories": [
+                "entrepreneur",
+                "programmer",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "White Plains",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "adolf-hitler",
+          "nursultan-nazarbayev",
+          "mark-zuckerberg",
+          "albert-camus"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "xi-jinping",
+          "name": "Xi Jinping",
+          "birthYear": 1953,
+          "deathYear": null,
+          "description": "Xi Jinping is a Chinese politician who is the paramount leader of China. He has served as the general secretary of the Chinese Communist Party (CCP) and chairman of the Party Central Military",
+          "categories": [
+            "politician",
+            "statesman",
+            "president"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Beijing",
+          "wikipedia": "https://en.wikipedia.org/wiki/Xi_Jinping",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "shohei-ohtani",
+            "name": "Shohei Ohtani",
+            "birthYear": 1994,
+            "deathYear": null,
+            "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+            "categories": [
+              "baseball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mizusawa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "hugh-masekela",
+              "name": "Hugh_Masekela",
+              "birthYear": 1939,
+              "deathYear": 2018,
+              "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+              "categories": [
+                "musician",
+                "trumpeter",
+                "jazz"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Witbank",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 14
+          },
+          {
+            "person": {
+              "id": "shohei-ohtani",
+              "name": "Shohei Ohtani",
+              "birthYear": 1994,
+              "deathYear": null,
+              "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+              "categories": [
+                "baseball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mizusawa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 41
+          },
+          {
+            "person": {
+              "id": "c-v-raman",
+              "name": "C. V. Raman",
+              "birthYear": 1888,
+              "deathYear": 1970,
+              "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+              "categories": [
+                "scientist",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tiruchirappalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 65
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "hugh-masekela",
+          "name": "Hugh_Masekela",
+          "birthYear": 1939,
+          "deathYear": 2018,
+          "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+          "categories": [
+            "musician",
+            "trumpeter",
+            "jazz"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Witbank",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "xi-jinping",
+          "hugh-masekela",
+          "shohei-ohtani",
+          "c-v-raman"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "katherine-johnson",
+            "name": "Katherine Johnson",
+            "birthYear": 1918,
+            "deathYear": 2020,
+            "description": "Creola Katherine Johnson was an American mathematician and human computer whose calculations of orbital mechanics as a NASA employee were critical to the success of the first and subsequent U.S.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "engineer",
+              "space_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Sulphur Springs",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-david-thoreau",
+            "name": "Henry David Thoreau",
+            "birthYear": 1817,
+            "deathYear": 1862,
+            "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+            "categories": [
+              "writer",
+              "philosopher",
+              "naturalist",
+              "transcendentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Concord",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+            "interestingFacts": []
+          },
+          {
+            "id": "mozart",
+            "name": "Wolfgang Amadeus Mozart",
+            "birthYear": 1756,
+            "deathYear": 1791,
+            "description": "Austrian composer who produced over 800 works in his short life, influencing Western classical music profoundly",
+            "categories": [
+              "Musicians"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Salzburg, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+            "interestingFacts": [
+              "He composed his first piece at age 5 and his first symphony at age 8",
+              "He died at 35 and was buried in a common grave — its exact location is unknown"
+            ]
+          },
+          {
+            "id": "james-joyce",
+            "name": "James Joyce",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "mozart",
+            "name": "Wolfgang Amadeus Mozart",
+            "birthYear": 1756,
+            "deathYear": 1791,
+            "description": "Austrian composer who produced over 800 works in his short life, influencing Western classical music profoundly",
+            "categories": [
+              "Musicians"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Salzburg, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+            "interestingFacts": [
+              "He composed his first piece at age 5 and his first symphony at age 8",
+              "He died at 35 and was buried in a common grave — its exact location is unknown"
+            ]
+          },
+          {
+            "id": "henry-david-thoreau",
+            "name": "Henry David Thoreau",
+            "birthYear": 1817,
+            "deathYear": 1862,
+            "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+            "categories": [
+              "writer",
+              "philosopher",
+              "naturalist",
+              "transcendentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Concord",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-joyce",
+            "name": "James Joyce",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-johnson",
+            "name": "Katherine Johnson",
+            "birthYear": 1918,
+            "deathYear": 2020,
+            "description": "Creola Katherine Johnson was an American mathematician and human computer whose calculations of orbital mechanics as a NASA employee were critical to the success of the first and subsequent U.S.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "engineer",
+              "space_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Sulphur Springs",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mozart",
+          "henry-david-thoreau",
+          "james-joyce",
+          "katherine-johnson"
+        ]
+      },
+      "correctAnswer": [
+        "mozart",
+        "henry-david-thoreau",
+        "james-joyce",
+        "katherine-johnson"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "puzzle_id": "2026-11-09",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-bardeen",
+            "name": "John Bardeen",
+            "birthYear": 1908,
+            "deathYear": 1991,
+            "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+            "categories": [
+              "physicist",
+              "electrical_engineer",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madison",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-v",
+            "name": "King James V",
+            "birthYear": 1512,
+            "deathYear": 1542,
+            "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-james-v",
+          "name": "King James V",
+          "birthYear": 1512,
+          "deathYear": 1542,
+          "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+          "categories": [
+            "monarch",
+            "king",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Linlithgow Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "john-bardeen",
+            "name": "John Bardeen",
+            "birthYear": 1908,
+            "deathYear": 1991,
+            "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+            "categories": [
+              "physicist",
+              "electrical_engineer",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madison",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1919,
+        "usedPeopleIds": [
+          "jack-kerouac",
+          "robert-noyce",
+          "john-bardeen",
+          "king-james-v"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "thucydides",
+            "name": "Thucydides",
+            "birthYear": -460,
+            "deathYear": -400,
+            "description": "Athenian historian and general who wrote the History of the Peloponnesian War",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thucydides",
+            "interestingFacts": [
+              "He is considered the father of 'scientific history' for his strict standards of evidence-gathering",
+              "He was exiled from Athens for 20 years after a military failure"
+            ]
+          },
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "ibn-battuta",
+            "name": "Ibn Battuta",
+            "birthYear": 1304,
+            "deathYear": 1369,
+            "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tangier, Morocco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+            "interestingFacts": [
+              "He traveled more than 70,000 miles — three times farther than Marco Polo",
+              "He visited the equivalent of 44 modern countries over 29 years"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "thucydides",
+            "name": "Thucydides",
+            "birthYear": -460,
+            "deathYear": -400,
+            "description": "Athenian historian and general who wrote the History of the Peloponnesian War",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thucydides",
+            "interestingFacts": [
+              "He is considered the father of 'scientific history' for his strict standards of evidence-gathering",
+              "He was exiled from Athens for 20 years after a military failure"
+            ]
+          },
+          {
+            "id": "ibn-battuta",
+            "name": "Ibn Battuta",
+            "birthYear": 1304,
+            "deathYear": 1369,
+            "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tangier, Morocco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+            "interestingFacts": [
+              "He traveled more than 70,000 miles — three times farther than Marco Polo",
+              "He visited the equivalent of 44 modern countries over 29 years"
+            ]
+          },
+          {
+            "id": "hugh-masekela",
+            "name": "Hugh_Masekela",
+            "birthYear": 1939,
+            "deathYear": 2018,
+            "description": "Hugh Ramapolo Masekela was a South African trumpeter, flugelhornist, cornetist, singer and composer who was described as \"the father of South African jazz\".",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Witbank",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Masekela",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-lee",
+            "name": "Bruce Lee",
+            "birthYear": 1940,
+            "deathYear": 1973,
+            "description": "Bruce Lee was a Hong Kong and American martial artist, actor, and filmmaker. He was the founder of Jeet Kune Do, a hybrid martial arts philosophy, which was formed from his experiences in unarmed",
+            "categories": [
+              "martial_artist",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco Chinese Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Lee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ibn-battuta",
+          "bruce-lee",
+          "hugh-masekela",
+          "thucydides"
+        ]
+      },
+      "correctAnswer": [
+        "thucydides",
+        "ibn-battuta",
+        "hugh-masekela",
+        "bruce-lee"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "stanislaw-ulam",
+          "name": "Stanislaw Ulam",
+          "birthYear": 1909,
+          "deathYear": 1984,
+          "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+          "categories": [
+            "mathematician",
+            "computer_scientist",
+            "nuclear_physics"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Lviv",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "xi-jinping",
+            "name": "Xi Jinping",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Xi Jinping is a Chinese politician who is the paramount leader of China. He has served as the general secretary of the Chinese Communist Party (CCP) and chairman of the Party Central Military",
+            "categories": [
+              "politician",
+              "statesman",
+              "president"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xi_Jinping",
+            "interestingFacts": []
+          },
+          {
+            "id": "abhijit-banerjee",
+            "name": "Abhijit Banerjee",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Abhijit Vinayak Banerjee is an Indian American economist who is currently the Ford Foundation International Professor of Economics at the Massachusetts Institute of Technology.",
+            "categories": [
+              "economist",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abhijit_Banerjee",
+            "interestingFacts": []
+          },
+          {
+            "id": "adam-smith",
+            "name": "Adam Smith",
+            "birthYear": 1723,
+            "deathYear": 1790,
+            "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+            "categories": [
+              "economist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kirkcaldy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "xi-jinping",
+              "name": "Xi Jinping",
+              "birthYear": 1953,
+              "deathYear": null,
+              "description": "Xi Jinping is a Chinese politician who is the paramount leader of China. He has served as the general secretary of the Chinese Communist Party (CCP) and chairman of the Party Central Military",
+              "categories": [
+                "politician",
+                "statesman",
+                "president"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Xi_Jinping",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 31
+          },
+          {
+            "person": {
+              "id": "abhijit-banerjee",
+              "name": "Abhijit Banerjee",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Abhijit Vinayak Banerjee is an Indian American economist who is currently the Ford Foundation International Professor of Economics at the Massachusetts Institute of Technology.",
+              "categories": [
+                "economist",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abhijit_Banerjee",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 23
+          },
+          {
+            "person": {
+              "id": "adam-smith",
+              "name": "Adam Smith",
+              "birthYear": 1723,
+              "deathYear": 1790,
+              "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+              "categories": [
+                "economist",
+                "philosopher"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kirkcaldy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "stanislaw-ulam",
+          "xi-jinping",
+          "abhijit-banerjee",
+          "adam-smith"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "keir-starmer",
+          "name": "Keir Starmer",
+          "birthYear": 1962,
+          "deathYear": null,
+          "description": "Sir Keir Rodney Starmer is a British politician and former lawyer who served as Prime Minister of the United Kingdom from 2024 to 2026.",
+          "categories": [
+            "politician",
+            "prime_minister",
+            "lawyer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Southwark",
+          "wikipedia": "https://en.wikipedia.org/wiki/Keir_Starmer",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "dean-kamen",
+            "name": "Dean Kamen",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-eliot",
+            "name": "George Eliot",
+            "birthYear": 1819,
+            "deathYear": 1880,
+            "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nuneaton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+            "interestingFacts": []
+          },
+          {
+            "id": "charaka",
+            "name": "Charaka",
+            "birthYear": 50,
+            "deathYear": null,
+            "description": "Charaka was one of the principal contributors to Ayurveda, a system of medicine and lifestyle developed in ancient India.",
+            "categories": [
+              "physician",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charaka",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dean-kamen",
+              "name": "Dean Kamen",
+              "birthYear": 1951,
+              "deathYear": null,
+              "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+              "categories": [
+                "inventor",
+                "engineer",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Long Island",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 11
+          },
+          {
+            "person": {
+              "id": "george-eliot",
+              "name": "George Eliot",
+              "birthYear": 1819,
+              "deathYear": 1880,
+              "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+              "categories": [
+                "novelist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nuneaton",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 143
+          },
+          {
+            "person": {
+              "id": "charaka",
+              "name": "Charaka",
+              "birthYear": 50,
+              "deathYear": null,
+              "description": "Charaka was one of the principal contributors to Ayurveda, a system of medicine and lifestyle developed in ancient India.",
+              "categories": [
+                "physician",
+                "scholar"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charaka",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 1912
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "dean-kamen",
+          "name": "Dean Kamen",
+          "birthYear": 1951,
+          "deathYear": null,
+          "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+          "categories": [
+            "inventor",
+            "engineer",
+            "entrepreneur"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Long Island",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "keir-starmer",
+          "dean-kamen",
+          "george-eliot",
+          "charaka"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "bertolt-brecht",
+            "name": "Bertolt Brecht",
+            "birthYear": 1898,
+            "deathYear": 1956,
+            "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+            "categories": [
+              "playwright",
+              "poet",
+              "theater_director"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Augsburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-steinbeck",
+            "name": "John Steinbeck",
+            "birthYear": 1902,
+            "deathYear": 1968,
+            "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salinas",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+            "interestingFacts": []
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1966,
+            1976
+          ],
+          [
+            1946,
+            1956
+          ],
+          [
+            1926,
+            1936
+          ],
+          [
+            1898,
+            1991
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1946,
+          1956
+        ],
+        "usedPeopleIds": [
+          "bertolt-brecht",
+          "john-steinbeck",
+          "freddie-mercury"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

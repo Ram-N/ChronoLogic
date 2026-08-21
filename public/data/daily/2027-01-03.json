@@ -1,0 +1,698 @@
+{
+  "puzzle_id": "2027-01-03",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "r-l-stevenson",
+            "name": "R. L. Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-mary-i-of-scotland",
+            "name": "Queen Mary I of Scotland",
+            "birthYear": 1542,
+            "deathYear": 1587,
+            "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+            "categories": [
+              "monarch",
+              "queen",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Linlithgow Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "maulana-abul-kalam-azad",
+            "name": "Maulana Abul Kalam Azad",
+            "birthYear": 1888,
+            "deathYear": 1958,
+            "description": "Abul Kalam Ghulam Muhiyuddin, better known as Maulana Azad and sometimes referred to as Abul Kalam Azad, was an Indian writer, activist of the Indian independence movement and statesman.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mecca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abul_Kalam_Azad",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "queen-mary-i-of-scotland",
+          "name": "Queen Mary I of Scotland",
+          "birthYear": 1542,
+          "deathYear": 1587,
+          "description": "Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+          "categories": [
+            "monarch",
+            "queen",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Linlithgow Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mary_I_of_Scotland",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "r-l-stevenson",
+            "name": "R. L. Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          },
+          {
+            "id": "maulana-abul-kalam-azad",
+            "name": "Maulana Abul Kalam Azad",
+            "birthYear": 1888,
+            "deathYear": 1958,
+            "description": "Abul Kalam Ghulam Muhiyuddin, better known as Maulana Azad and sometimes referred to as Abul Kalam Azad, was an Indian writer, activist of the Indian independence movement and statesman.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mecca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abul_Kalam_Azad",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1867,
+        "usedPeopleIds": [
+          "r-l-stevenson",
+          "claude-debussy",
+          "queen-mary-i-of-scotland",
+          "maulana-abul-kalam-azad"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          },
+          {
+            "id": "samuel-johnson",
+            "name": "Samuel Johnson",
+            "birthYear": 1709,
+            "deathYear": 1784,
+            "description": "Samuel Johnson, often called Dr Johnson, was an English writer and polymath who made lasting contributions as a poet, playwright, essayist, moralist, literary critic, sermonist, biographer, editor,",
+            "categories": [
+              "writer",
+              "lexicographer",
+              "poet",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lichfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "mohammed-bin-salman",
+            "name": "Mohammed bin Salman",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Mohammed bin Salman Al Saud, also known as MbS, is the de facto ruler of the Kingdom of Saudi Arabia, formally serving as Crown Prince and Prime Minister.",
+            "categories": [
+              "crown_prince",
+              "royal",
+              "politician",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman",
+            "interestingFacts": []
+          },
+          {
+            "id": "matsuo-basho",
+            "name": "Matsuo Basho",
+            "birthYear": 1644,
+            "deathYear": 1694,
+            "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+            "categories": [
+              "poet",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bashō's birth house",
+            "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          },
+          {
+            "id": "matsuo-basho",
+            "name": "Matsuo Basho",
+            "birthYear": 1644,
+            "deathYear": 1694,
+            "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+            "categories": [
+              "poet",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bashō's birth house",
+            "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-johnson",
+            "name": "Samuel Johnson",
+            "birthYear": 1709,
+            "deathYear": 1784,
+            "description": "Samuel Johnson, often called Dr Johnson, was an English writer and polymath who made lasting contributions as a poet, playwright, essayist, moralist, literary critic, sermonist, biographer, editor,",
+            "categories": [
+              "writer",
+              "lexicographer",
+              "poet",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lichfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "mohammed-bin-salman",
+            "name": "Mohammed bin Salman",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Mohammed bin Salman Al Saud, also known as MbS, is the de facto ruler of the Kingdom of Saudi Arabia, formally serving as Crown Prince and Prime Minister.",
+            "categories": [
+              "crown_prince",
+              "royal",
+              "politician",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "matsuo-basho",
+          "mohammed-bin-salman",
+          "laozi",
+          "samuel-johnson"
+        ]
+      },
+      "correctAnswer": [
+        "laozi",
+        "matsuo-basho",
+        "samuel-johnson",
+        "mohammed-bin-salman"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "caravaggio",
+          "name": "Caravaggio",
+          "birthYear": 1571,
+          "deathYear": 1610,
+          "description": "Michelangelo Merisi da Caravaggio, known mononymously as Caravaggio, was an Italian painter active in Rome for a significant portion of his artistic life.",
+          "categories": [
+            "Artists"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Milan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Caravaggio",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "francis-bacon",
+            "name": "Francis Bacon",
+            "birthYear": 1561,
+            "deathYear": 1626,
+            "description": "Francis Bacon, 1st Viscount St Alban was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I.",
+            "categories": [
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Bacon",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikolai-gogol",
+            "name": "Nikolai Gogol",
+            "birthYear": 1809,
+            "deathYear": 1852,
+            "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+            "categories": [
+              "writer",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Velyki Sorochyntsi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+            "interestingFacts": []
+          },
+          {
+            "id": "harald-hardrada",
+            "name": "Harald Hardrada",
+            "birthYear": 1015,
+            "deathYear": 1066,
+            "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ringerike",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "francis-bacon",
+              "name": "Francis Bacon",
+              "birthYear": 1561,
+              "deathYear": 1626,
+              "description": "Francis Bacon, 1st Viscount St Alban was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I.",
+              "categories": [
+                "philosopher",
+                "scientist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Bacon",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 10
+          },
+          {
+            "person": {
+              "id": "nikolai-gogol",
+              "name": "Nikolai Gogol",
+              "birthYear": 1809,
+              "deathYear": 1852,
+              "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+              "categories": [
+                "writer",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Velyki Sorochyntsi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 238
+          },
+          {
+            "person": {
+              "id": "harald-hardrada",
+              "name": "Harald Hardrada",
+              "birthYear": 1015,
+              "deathYear": 1066,
+              "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+              "categories": [
+                "king",
+                "monarch",
+                "Viking",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ringerike",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 556
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "francis-bacon",
+          "name": "Francis Bacon",
+          "birthYear": 1561,
+          "deathYear": 1626,
+          "description": "Francis Bacon, 1st Viscount St Alban was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I.",
+          "categories": [
+            "philosopher",
+            "scientist",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Francis_Bacon",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "caravaggio",
+          "francis-bacon",
+          "nikolai-gogol",
+          "harald-hardrada"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mo-farah",
+          "name": "Mo Farah",
+          "birthYear": 1983,
+          "deathYear": null,
+          "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+          "categories": [
+            "long_distance_runner",
+            "athlete"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Gobalka Gabiley",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "guglielmo-marconi",
+            "name": "Guglielmo Marconi",
+            "birthYear": 1874,
+            "deathYear": 1937,
+            "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "radio",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bologna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+            "interestingFacts": []
+          },
+          {
+            "id": "woodrow-wilson",
+            "name": "Woodrow Wilson",
+            "birthYear": 1856,
+            "deathYear": 1924,
+            "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+            "categories": [
+              "president",
+              "politician",
+              "academic",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Staunton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+            "interestingFacts": []
+          },
+          {
+            "id": "davido",
+            "name": "Davido",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "David Adedeji Adeleke, known professionally as Davido, is a Nigerian-American singer, songwriter, and record producer. Davido was born in Atlanta, U.S, and raised in Lagos, Nigeria.",
+            "categories": [
+              "singer",
+              "musician",
+              "Afrobeats"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Davido",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "davido",
+              "name": "Davido",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "David Adedeji Adeleke, known professionally as Davido, is a Nigerian-American singer, songwriter, and record producer. Davido was born in Atlanta, U.S, and raised in Lagos, Nigeria.",
+              "categories": [
+                "singer",
+                "musician",
+                "Afrobeats"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Davido",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 34
+          },
+          {
+            "person": {
+              "id": "guglielmo-marconi",
+              "name": "Guglielmo Marconi",
+              "birthYear": 1874,
+              "deathYear": 1937,
+              "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "radio",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bologna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "woodrow-wilson",
+              "name": "Woodrow Wilson",
+              "birthYear": 1856,
+              "deathYear": 1924,
+              "description": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the",
+              "categories": [
+                "president",
+                "politician",
+                "academic",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Staunton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "mo-farah",
+          "guglielmo-marconi",
+          "woodrow-wilson",
+          "davido"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "john-bardeen",
+          "name": "John Bardeen",
+          "birthYear": 1908,
+          "deathYear": 1991,
+          "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+          "categories": [
+            "physicist",
+            "electrical_engineer",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Madison",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-2",
+          "name": "World War II",
+          "startYear": 1939,
+          "endYear": 1945,
+          "description": "Global conflict between the Allies and the Axis powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 31,
+        "ageOptions": [
+          47,
+          46,
+          15,
+          31
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "john-bardeen"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

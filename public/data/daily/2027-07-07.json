@@ -1,0 +1,785 @@
+{
+  "puzzle_id": "2027-07-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "yann-lecun",
+              "name": "Yann LeCun",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Yann André Le Cun is a French-American computer scientist working in the fields of artificial intelligence, machine learning, computer vision, robotics and image compression. He is the Jacob T.",
+              "categories": [
+                "computer_scientist",
+                "artificial_intelligence",
+                "deep_learning"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Soisy-sous-Montmorency",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yann_LeCun",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-henry-vi",
+              "name": "King Henry VI",
+              "birthYear": 1421,
+              "deathYear": 1471,
+              "description": "Henry VI was King of England from 1422 to 1461 and again from 1470 to 1471, and claimant to the French throne from 1422 to 1453 under the terms of the Treaty of Troyes.",
+              "categories": [
+                "monarch",
+                "king",
+                "Lancaster"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Windsor Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_VI_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "tokugawa-ieyasu",
+              "name": "Tokugawa Ieyasu",
+              "birthYear": 1543,
+              "deathYear": 1616,
+              "description": "Founder and first shogun of the Tokugawa shogunate, which ruled Japan for over 250 years",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Japan",
+              "difficulty": "medium",
+              "birthPlace": "Okazaki, Japan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+              "interestingFacts": [
+                "He waited patiently for decades while rivals fought, then seized power when the time was right",
+                "He died in the same year as Shakespeare and Cervantes"
+              ]
+            },
+            {
+              "id": "bob-dylan",
+              "name": "Bob Dylan",
+              "birthYear": 1941,
+              "deathYear": null,
+              "description": "Bob Dylan is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "poet",
+                "artist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Duluth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bob_Dylan",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "george-w-bush",
+              "name": "George W. Bush",
+              "birthYear": 1946,
+              "deathYear": null,
+              "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+              "categories": [
+                "president",
+                "politician",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New Haven",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+              "interestingFacts": []
+            },
+            {
+              "id": "ray-kurzweil",
+              "name": "Ray Kurzweil",
+              "birthYear": 1948,
+              "deathYear": null,
+              "description": "Raymond Kurzweil is an American computer scientist, author, entrepreneur, futurist, and inventor. He is involved in fields such as optical character recognition (OCR), text-to-speech synthesis,",
+              "categories": [
+                "inventor",
+                "computer_scientist",
+                "futurist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Queens",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "donatello",
+              "name": "Donatello",
+              "birthYear": 1386,
+              "deathYear": 1466,
+              "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+              "categories": [
+                "sculptor",
+                "artist",
+                "renaissance"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Florence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+              "interestingFacts": []
+            },
+            {
+              "id": "rabindranath-tagore",
+              "name": "Rabindranath Tagore",
+              "birthYear": 1861,
+              "deathYear": 1941,
+              "description": "Bengali polymath who became the first non-European to win the Nobel Prize in Literature",
+              "categories": [
+                "Writers",
+                "Musicians"
+              ],
+              "region": "India",
+              "difficulty": "medium",
+              "birthPlace": "Kolkata, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+              "interestingFacts": [
+                "He composed the national anthems of both India and Bangladesh",
+                "He renounced his knighthood after the Jallianwala Bagh massacre"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          },
+          {
+            "id": "ray-kurzweil",
+            "name": "Ray Kurzweil",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "Raymond Kurzweil is an American computer scientist, author, entrepreneur, futurist, and inventor. He is involved in fields such as optical character recognition (OCR), text-to-speech synthesis,",
+            "categories": [
+              "inventor",
+              "computer_scientist",
+              "futurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "yann-lecun",
+          "king-henry-vi",
+          "tokugawa-ieyasu",
+          "bob-dylan",
+          "george-w-bush",
+          "ray-kurzweil",
+          "donatello",
+          "rabindranath-tagore"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "yoko-ono",
+            "name": "Yoko Ono",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+            "categories": [
+              "artist",
+              "musician",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-bardeen",
+            "name": "John Bardeen",
+            "birthYear": 1908,
+            "deathYear": 1991,
+            "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+            "categories": [
+              "physicist",
+              "electrical_engineer",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madison",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+            "interestingFacts": []
+          },
+          {
+            "id": "joan-of-arc",
+            "name": "Joan of Arc",
+            "birthYear": 1412,
+            "deathYear": 1431,
+            "description": "French peasant girl who led the French army to several victories during the Hundred Years' War",
+            "categories": [
+              "Military Leaders",
+              "Religious Leaders"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "easy",
+            "birthPlace": "Domrémy, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+            "interestingFacts": [
+              "She was only 17 when she led the French army and was burned at the stake at 19",
+              "She was canonized as a saint by the Catholic Church nearly 500 years after her death"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "joan-of-arc",
+          "name": "Joan of Arc",
+          "birthYear": 1412,
+          "deathYear": 1431,
+          "description": "French peasant girl who led the French army to several victories during the Hundred Years' War",
+          "categories": [
+            "Military Leaders",
+            "Religious Leaders"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "easy",
+          "birthPlace": "Domrémy, France",
+          "wikipedia": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+          "interestingFacts": [
+            "She was only 17 when she led the French army and was burned at the stake at 19",
+            "She was canonized as a saint by the Catholic Church nearly 500 years after her death"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-bardeen",
+            "name": "John Bardeen",
+            "birthYear": 1908,
+            "deathYear": 1991,
+            "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+            "categories": [
+              "physicist",
+              "electrical_engineer",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madison",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+            "interestingFacts": []
+          },
+          {
+            "id": "yoko-ono",
+            "name": "Yoko Ono",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+            "categories": [
+              "artist",
+              "musician",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1915,
+        "usedPeopleIds": [
+          "yoko-ono",
+          "pablo-neruda",
+          "john-bardeen",
+          "joan-of-arc"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nicholas-ii",
+          "name": "Nicholas II",
+          "birthYear": 1868,
+          "deathYear": 1918,
+          "description": "Nicholas II was Emperor of Russia from 1 November 1894 until his abdication in 1917. He was the last Russian monarch before the Russian Revolution and oversaw the Russian Empire's participation in",
+          "categories": [
+            "emperor",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Pushkin",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_II",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "andy-warhol",
+            "name": "Andy Warhol",
+            "birthYear": 1928,
+            "deathYear": 1987,
+            "description": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting,",
+            "categories": [
+              "artist",
+              "painter",
+              "filmmaker",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pittsburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+            "interestingFacts": []
+          },
+          {
+            "id": "tamerlane",
+            "name": "Tamerlane",
+            "birthYear": 1336,
+            "deathYear": 1405,
+            "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+            "categories": [
+              "conqueror",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shahrisabz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-eliot",
+            "name": "George Eliot",
+            "birthYear": 1819,
+            "deathYear": 1880,
+            "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nuneaton",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "george-eliot",
+              "name": "George Eliot",
+              "birthYear": 1819,
+              "deathYear": 1880,
+              "description": "Mary Ann Evans, known by her pen name George Eliot, was an English novelist, poet, journalist, translator, and one of the leading writers of the Victorian era.",
+              "categories": [
+                "novelist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nuneaton",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Eliot",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 12
+          },
+          {
+            "person": {
+              "id": "andy-warhol",
+              "name": "Andy Warhol",
+              "birthYear": 1928,
+              "deathYear": 1987,
+              "description": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting,",
+              "categories": [
+                "artist",
+                "painter",
+                "filmmaker",
+                "pop_art"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pittsburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "tamerlane",
+              "name": "Tamerlane",
+              "birthYear": 1336,
+              "deathYear": 1405,
+              "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+              "categories": [
+                "conqueror",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shahrisabz",
+              "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "nicholas-ii",
+          "andy-warhol",
+          "tamerlane",
+          "george-eliot"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "letsile-tebogo",
+            "name": "Letsile_Tebogo",
+            "birthYear": 2003,
+            "deathYear": null,
+            "description": "Letsile Tebogo is a Botswana sprinter. He won the gold medal at the 2024 Summer Olympics in the 200 metres event, with his win earning the first-ever Olympic gold medal for Botswana.",
+            "categories": [
+              "athlete",
+              "sprinter",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kanye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Letsile_Tebogo",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-il-sung",
+            "name": "Kim Il Sung",
+            "birthYear": 1912,
+            "deathYear": 1994,
+            "description": "Kim Il Sung was a North Korean communist revolutionary, military officer, politician, and dictator who founded the Democratic People's Republic of Korea (DPRK), also known as North Korea, in 1948,",
+            "categories": [
+              "politician",
+              "dictator",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mangyongdae District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+            "interestingFacts": []
+          },
+          {
+            "id": "vijay-mallya",
+            "name": "Vijay Mallya",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+            "categories": [
+              "businessperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+            "interestingFacts": []
+          },
+          {
+            "id": "cyrus-the-great",
+            "name": "Cyrus the Great",
+            "birthYear": -600,
+            "deathYear": -530,
+            "description": "Founder of the Achaemenid Empire, the first Persian Empire, and author of the Cyrus Cylinder on human rights",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Anshan, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+            "interestingFacts": [
+              "The Cyrus Cylinder is sometimes considered the first declaration of human rights",
+              "He freed the Jews from Babylonian captivity, earning praise in the Hebrew Bible"
+            ]
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "kim-il-sung",
+            "name": "Kim Il Sung",
+            "birthYear": 1912,
+            "deathYear": 1994,
+            "description": "Kim Il Sung was a North Korean communist revolutionary, military officer, politician, and dictator who founded the Democratic People's Republic of Korea (DPRK), also known as North Korea, in 1948,",
+            "categories": [
+              "politician",
+              "dictator",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mangyongdae District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+            "interestingFacts": []
+          },
+          {
+            "id": "vijay-mallya",
+            "name": "Vijay Mallya",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Vijay Vittal Mallya is an Indian businessman and a former politician. He is the subject of an extradition effort by the Indian Government to bring him back from the UK to face charges of financial",
+            "categories": [
+              "businessperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 43,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 43
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 48
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 91
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 2512
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 2555
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2603
+          }
+        ],
+        "usedPeopleIds": [
+          "letsile-tebogo",
+          "kim-il-sung",
+          "vijay-mallya",
+          "cyrus-the-great"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1861,
+            1907
+          ],
+          [
+            1917,
+            1963
+          ],
+          [
+            1868,
+            2004
+          ],
+          [
+            1973,
+            2019
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1917,
+          1963
+        ],
+        "usedPeopleIds": [
+          "maurice-wilkins",
+          "john-f-kennedy",
+          "alexandra-david-neel"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

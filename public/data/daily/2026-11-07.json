@@ -1,0 +1,801 @@
+{
+  "puzzle_id": "2026-11-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          },
+          {
+            "id": "rudolf-clausius",
+            "name": "Rudolf Clausius",
+            "birthYear": 1822,
+            "deathYear": 1888,
+            "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "mathematics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Koszalin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+            "interestingFacts": []
+          },
+          {
+            "id": "simón-bolívar",
+            "name": "Simón Bolívar",
+            "birthYear": 1783,
+            "deathYear": 1830,
+            "description": "Venezuelan military and political leader who led the independence of six South American countries from Spain",
+            "categories": [
+              "Military Leaders",
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Caracas, Venezuela",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+            "interestingFacts": [
+              "He is called 'El Libertador' and has countries (Bolivia), cities, and currencies named after him",
+              "He dreamed of a united South American republic but died disillusioned at age 47"
+            ]
+          },
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "simón-bolívar",
+            "name": "Simón Bolívar",
+            "birthYear": 1783,
+            "deathYear": 1830,
+            "description": "Venezuelan military and political leader who led the independence of six South American countries from Spain",
+            "categories": [
+              "Military Leaders",
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Caracas, Venezuela",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+            "interestingFacts": [
+              "He is called 'El Libertador' and has countries (Bolivia), cities, and currencies named after him",
+              "He dreamed of a united South American republic but died disillusioned at age 47"
+            ]
+          },
+          {
+            "id": "rudolf-clausius",
+            "name": "Rudolf Clausius",
+            "birthYear": 1822,
+            "deathYear": 1888,
+            "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "mathematics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Koszalin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+            "interestingFacts": []
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-the-great",
+          "virginia-woolf",
+          "rudolf-clausius",
+          "simón-bolívar"
+        ]
+      },
+      "correctAnswer": [
+        "alexander-the-great",
+        "simón-bolívar",
+        "rudolf-clausius",
+        "virginia-woolf"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "leif-erikson",
+            "name": "Leif Erikson",
+            "birthYear": 970,
+            "deathYear": 1020,
+            "description": "Norse explorer generally considered the first European to reach North America, about 500 years before Columbus",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "medium",
+            "birthPlace": "Iceland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leif_Erikson",
+            "interestingFacts": [
+              "He established a settlement at Vinland, in modern-day Newfoundland, Canada",
+              "His father was Erik the Red, who founded the first Norse settlement in Greenland"
+            ]
+          },
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "leif-erikson",
+          "name": "Leif Erikson",
+          "birthYear": 970,
+          "deathYear": 1020,
+          "description": "Norse explorer generally considered the first European to reach North America, about 500 years before Columbus",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "medium",
+          "birthPlace": "Iceland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Leif_Erikson",
+          "interestingFacts": [
+            "He established a settlement at Vinland, in modern-day Newfoundland, Canada",
+            "His father was Erik the Red, who founded the first Norse settlement in Greenland"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1907,
+        "usedPeopleIds": [
+          "leif-erikson",
+          "nikita-khrushchev",
+          "roy-lichtenstein",
+          "evelyn-waugh"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "v-s-naipaul",
+          "name": "V. S. Naipaul",
+          "birthYear": 1932,
+          "deathYear": 2018,
+          "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+          "categories": [
+            "writer",
+            "novelist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Chaguanas",
+          "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "yayoi-kusama",
+            "name": "Yayoi Kusama",
+            "birthYear": 1929,
+            "deathYear": null,
+            "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Matsumoto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+            "interestingFacts": []
+          },
+          {
+            "id": "amitabh-bachchan",
+            "name": "Amitabh Bachchan",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+            "interestingFacts": []
+          },
+          {
+            "id": "empress-maria-theresa",
+            "name": "Empress Maria Theresa",
+            "birthYear": 1717,
+            "deathYear": 1780,
+            "description": "Maria Theresa was the ruler of the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right.",
+            "categories": [
+              "empress",
+              "monarch",
+              "Habsburg"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hofburg Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maria_Theresa",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "yayoi-kusama",
+              "name": "Yayoi Kusama",
+              "birthYear": 1929,
+              "deathYear": null,
+              "description": "Yayoi Kusama  is a Japanese contemporary artist who works primarily in sculpture and installation. She is also active in painting, performance, video art, fashion, poetry, fiction, and other arts.",
+              "categories": [
+                "artist",
+                "sculptor",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Matsumoto",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 86
+          },
+          {
+            "person": {
+              "id": "amitabh-bachchan",
+              "name": "Amitabh Bachchan",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 76
+          },
+          {
+            "person": {
+              "id": "empress-maria-theresa",
+              "name": "Empress Maria Theresa",
+              "birthYear": 1717,
+              "deathYear": 1780,
+              "description": "Maria Theresa was the ruler of the Habsburg monarchy from 1740 until her death in 1780, and the only woman to hold the position in her own right.",
+              "categories": [
+                "empress",
+                "monarch",
+                "Habsburg"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hofburg Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maria_Theresa",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "v-s-naipaul",
+          "yayoi-kusama",
+          "amitabh-bachchan",
+          "empress-maria-theresa"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "eddie-murphy",
+          "name": "Eddie Murphy",
+          "birthYear": 1961,
+          "deathYear": null,
+          "description": "Edward Regan Murphy is an American comedian, actor, and singer. He is widely recognized as one of the most influential Black artists in the entertainment industry, and one of the greatest comedians",
+          "categories": [
+            "comedian",
+            "actor",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Brooklyn",
+          "wikipedia": "https://en.wikipedia.org/wiki/Eddie_Murphy",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "oda-nobunaga",
+            "name": "Oda Nobunaga",
+            "birthYear": 1534,
+            "deathYear": 1582,
+            "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+            "categories": [
+              "military_leader",
+              "daimyo",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shobata Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+            "interestingFacts": []
+          },
+          {
+            "id": "lady-gaga",
+            "name": "Lady Gaga",
+            "birthYear": 1986,
+            "deathYear": null,
+            "description": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lenox Hill Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lady_Gaga",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "lady-gaga",
+              "name": "Lady Gaga",
+              "birthYear": 1986,
+              "deathYear": null,
+              "description": "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lenox Hill Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lady_Gaga",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 40
+          },
+          {
+            "person": {
+              "id": "katherine-blodgett",
+              "name": "Katherine Blodgett",
+              "birthYear": 1898,
+              "deathYear": 1979,
+              "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+              "categories": [
+                "physicist",
+                "inventor",
+                "chemist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Schenectady",
+              "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 18
+          },
+          {
+            "person": {
+              "id": "oda-nobunaga",
+              "name": "Oda Nobunaga",
+              "birthYear": 1534,
+              "deathYear": 1582,
+              "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+              "categories": [
+                "military_leader",
+                "daimyo",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shobata Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "eddie-murphy",
+          "oda-nobunaga",
+          "lady-gaga",
+          "katherine-blodgett"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "mohammed-rafi",
+            "name": "Mohammed Rafi",
+            "birthYear": 1924,
+            "deathYear": 1980,
+            "description": "Mohammed Rafi was an Indian playback singer. He is considered to have been one of the greatest and most influential singers of the Indian subcontinent.",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kotla Sultan Singh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_Rafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "whitney-houston",
+            "name": "Whitney Houston",
+            "birthYear": 1963,
+            "deathYear": 2012,
+            "description": "Whitney Elizabeth Houston was an American singer, actress, film producer, and record producer. Commonly referred to as \"the Voice\", she is one of the most awarded entertainers of all time.",
+            "categories": [
+              "singer",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Whitney_Houston",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-twain",
+            "name": "Mark Twain",
+            "birthYear": 1835,
+            "deathYear": 1910,
+            "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Florida, Missouri, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+            "interestingFacts": [
+              "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+              "He lost most of his fortune investing in a typesetting machine that never worked"
+            ]
+          },
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "mark-twain",
+            "name": "Mark Twain",
+            "birthYear": 1835,
+            "deathYear": 1910,
+            "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Florida, Missouri, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+            "interestingFacts": [
+              "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+              "He lost most of his fortune investing in a typesetting machine that never worked"
+            ]
+          },
+          {
+            "id": "mohammed-rafi",
+            "name": "Mohammed Rafi",
+            "birthYear": 1924,
+            "deathYear": 1980,
+            "description": "Mohammed Rafi was an Indian playback singer. He is considered to have been one of the greatest and most influential singers of the Indian subcontinent.",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kotla Sultan Singh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_Rafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "whitney-houston",
+            "name": "Whitney Houston",
+            "birthYear": 1963,
+            "deathYear": 2012,
+            "description": "Whitney Elizabeth Houston was an American singer, actress, film producer, and record producer. Commonly referred to as \"the Voice\", she is one of the most awarded entertainers of all time.",
+            "categories": [
+              "singer",
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Whitney_Houston",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mohammed-rafi",
+          "mark-twain",
+          "whitney-houston",
+          "shah-jahan"
+        ]
+      },
+      "correctAnswer": [
+        "shah-jahan",
+        "mark-twain",
+        "mohammed-rafi",
+        "whitney-houston"
+      ]
+    }
+  ]
+}

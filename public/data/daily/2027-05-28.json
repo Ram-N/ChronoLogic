@@ -1,0 +1,823 @@
+{
+  "puzzle_id": "2027-05-28",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-koch",
+            "name": "Robert Koch",
+            "birthYear": 1843,
+            "deathYear": 1910,
+            "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+            "categories": [
+              "scientist",
+              "physician",
+              "microbiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clausthal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-darwin",
+            "name": "Charles Darwin",
+            "birthYear": 1809,
+            "deathYear": 1882,
+            "description": "English naturalist who formulated the theory of evolution by natural selection",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Shrewsbury, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Darwin",
+            "interestingFacts": [
+              "He spent five years on HMS Beagle, but suffered from seasickness the entire voyage",
+              "He waited 20 years to publish his theory, afraid of the controversy it would cause"
+            ]
+          },
+          {
+            "id": "john-muir",
+            "name": "John Muir",
+            "birthYear": 1838,
+            "deathYear": 1914,
+            "description": "John Muir, also known as \"John of the Mountains\" and \"Father of the National Parks\", was a Scottish-born American naturalist, author, environmental philosopher, botanist, zoologist, glaciologist, and",
+            "categories": [
+              "explorer",
+              "naturalist",
+              "writer",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dunbar",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Muir",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "michelangelo",
+          "name": "Michelangelo",
+          "birthYear": 1475,
+          "deathYear": 1564,
+          "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+          "categories": [
+            "Artists"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "easy",
+          "birthPlace": "Caprese, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+          "interestingFacts": [
+            "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+            "He wrote a poem complaining about the neck pain from painting the ceiling"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "charles-darwin",
+            "name": "Charles Darwin",
+            "birthYear": 1809,
+            "deathYear": 1882,
+            "description": "English naturalist who formulated the theory of evolution by natural selection",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Shrewsbury, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Darwin",
+            "interestingFacts": [
+              "He spent five years on HMS Beagle, but suffered from seasickness the entire voyage",
+              "He waited 20 years to publish his theory, afraid of the controversy it would cause"
+            ]
+          },
+          {
+            "id": "john-muir",
+            "name": "John Muir",
+            "birthYear": 1838,
+            "deathYear": 1914,
+            "description": "John Muir, also known as \"John of the Mountains\" and \"Father of the National Parks\", was a Scottish-born American naturalist, author, environmental philosopher, botanist, zoologist, glaciologist, and",
+            "categories": [
+              "explorer",
+              "naturalist",
+              "writer",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dunbar",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Muir",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-koch",
+            "name": "Robert Koch",
+            "birthYear": 1843,
+            "deathYear": 1910,
+            "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+            "categories": [
+              "scientist",
+              "physician",
+              "microbiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clausthal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1830,
+        "usedPeopleIds": [
+          "robert-koch",
+          "charles-darwin",
+          "john-muir",
+          "michelangelo"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "ashoka",
+            "name": "Ashoka the Great",
+            "birthYear": -304,
+            "deathYear": -232,
+            "description": "Indian emperor of the Maurya Dynasty who converted to Buddhism and spread it across Asia",
+            "categories": [
+              "Rulers",
+              "Religious Leaders"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ashoka",
+            "interestingFacts": [
+              "After the bloody Kalinga War, he renounced violence and embraced Buddhism",
+              "The Ashoka Chakra on India's flag is named after him"
+            ]
+          },
+          {
+            "id": "pico-iyer",
+            "name": "Pico Iyer",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Siddharth Pico Raghavan Iyer, known as Pico Iyer, is an English-born essayist and novelist known chiefly for his travel writing.",
+            "categories": [
+              "writer",
+              "traveler",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Oxford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pico_Iyer",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          },
+          {
+            "id": "rachel-carson",
+            "name": "Rachel Carson",
+            "birthYear": 1907,
+            "deathYear": 1964,
+            "description": "Rachel Louise Carson was an American marine biologist, writer, and conservationist whose sea trilogy (1941–1955) and book Silent Spring (1962) are credited with advancing marine conservation and the",
+            "categories": [
+              "biologist",
+              "writer",
+              "conservationist",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rachel Carson Homestead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rachel_Carson",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ashoka",
+            "name": "Ashoka the Great",
+            "birthYear": -304,
+            "deathYear": -232,
+            "description": "Indian emperor of the Maurya Dynasty who converted to Buddhism and spread it across Asia",
+            "categories": [
+              "Rulers",
+              "Religious Leaders"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ashoka",
+            "interestingFacts": [
+              "After the bloody Kalinga War, he renounced violence and embraced Buddhism",
+              "The Ashoka Chakra on India's flag is named after him"
+            ]
+          },
+          {
+            "id": "rachel-carson",
+            "name": "Rachel Carson",
+            "birthYear": 1907,
+            "deathYear": 1964,
+            "description": "Rachel Louise Carson was an American marine biologist, writer, and conservationist whose sea trilogy (1941–1955) and book Silent Spring (1962) are credited with advancing marine conservation and the",
+            "categories": [
+              "biologist",
+              "writer",
+              "conservationist",
+              "environmentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rachel Carson Homestead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rachel_Carson",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          },
+          {
+            "id": "pico-iyer",
+            "name": "Pico Iyer",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Siddharth Pico Raghavan Iyer, known as Pico Iyer, is an English-born essayist and novelist known chiefly for his travel writing.",
+            "categories": [
+              "writer",
+              "traveler",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Oxford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pico_Iyer",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ashoka",
+          "rachel-carson",
+          "pico-iyer",
+          "wangari-maathai"
+        ]
+      },
+      "correctAnswer": [
+        "ashoka",
+        "rachel-carson",
+        "wangari-maathai",
+        "pico-iyer"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "shohei-ohtani",
+          "name": "Shohei Ohtani",
+          "birthYear": 1994,
+          "deathYear": null,
+          "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+          "categories": [
+            "baseball_player",
+            "athlete"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mizusawa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "james-boswell",
+            "name": "James Boswell",
+            "birthYear": 1740,
+            "deathYear": 1795,
+            "description": "James Boswell, 9th Laird of Auchinleck, was a Scottish biographer, diarist, and lawyer, born in Edinburgh.",
+            "categories": [
+              "writer",
+              "biographer",
+              "diarist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Boswell",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-hockney",
+            "name": "David Hockney",
+            "birthYear": 1937,
+            "deathYear": 2026,
+            "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+            "categories": [
+              "painter",
+              "photographer",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Q22905",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+            "interestingFacts": []
+          },
+          {
+            "id": "toni-morrison",
+            "name": "Toni Morrison",
+            "birthYear": 1931,
+            "deathYear": 2019,
+            "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+            "categories": [
+              "writer",
+              "novelist",
+              "editor",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lorain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "david-hockney",
+              "name": "David Hockney",
+              "birthYear": 1937,
+              "deathYear": 2026,
+              "description": "David Hockney was a British painter, stage designer and photographer. As an important contributor to the pop art movement of the 1960s, he is considered one of the most influential British artists of",
+              "categories": [
+                "painter",
+                "photographer",
+                "artist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Q22905",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Hockney",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "toni-morrison",
+              "name": "Toni Morrison",
+              "birthYear": 1931,
+              "deathYear": 2019,
+              "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+              "categories": [
+                "writer",
+                "novelist",
+                "editor",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lorain",
+              "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 25
+          },
+          {
+            "person": {
+              "id": "james-boswell",
+              "name": "James Boswell",
+              "birthYear": 1740,
+              "deathYear": 1795,
+              "description": "James Boswell, 9th Laird of Auchinleck, was a Scottish biographer, diarist, and lawyer, born in Edinburgh.",
+              "categories": [
+                "writer",
+                "biographer",
+                "diarist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Boswell",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "shohei-ohtani",
+          "james-boswell",
+          "david-hockney",
+          "toni-morrison"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "nicole-kidman",
+            "name": "Nicole Kidman",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Honolulu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 7,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 7
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 21
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 73
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 80
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 94
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 101
+          }
+        ],
+        "usedPeopleIds": [
+          "erwin-schrodinger",
+          "nicole-kidman",
+          "h-g-wells",
+          "emperor-naruhito"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "joseph-conrad",
+            "name": "Joseph Conrad",
+            "birthYear": 1857,
+            "deathYear": 1924,
+            "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+            "categories": [
+              "writer",
+              "novelist",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Terekhove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+            "interestingFacts": []
+          },
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "catherine-the-great",
+            "name": "Catherine the Great",
+            "birthYear": 1729,
+            "deathYear": 1796,
+            "description": "Empress of Russia who expanded the Russian Empire and modernized the country along Western European lines",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Stettin, Prussia (modern Poland)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_the_Great",
+            "interestingFacts": [
+              "She was born a German princess and learned Russian after moving to Russia at age 15",
+              "She corresponded with Voltaire and other Enlightenment thinkers for decades"
+            ]
+          },
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-conrad",
+            "name": "Joseph Conrad",
+            "birthYear": 1857,
+            "deathYear": 1924,
+            "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+            "categories": [
+              "writer",
+              "novelist",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Terekhove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+            "interestingFacts": []
+          },
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "chiang-kai-shek",
+          "joseph-conrad",
+          "catherine-the-great",
+          "claude-debussy"
+        ]
+      },
+      "correctAnswer": [
+        "catherine-the-great",
+        "claude-debussy",
+        "joseph-conrad",
+        "chiang-kai-shek"
+      ]
+    }
+  ]
+}

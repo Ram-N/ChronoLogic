@@ -1,0 +1,729 @@
+{
+  "puzzle_id": "2026-10-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "buzz-aldrin",
+            "name": "Buzz Aldrin",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Buzz Aldrin is an American former astronaut, aeronautical engineer, and fighter pilot. He was the second person to walk on the Moon after mission commander Neil Armstrong.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mountainside Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+            "interestingFacts": []
+          },
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          },
+          {
+            "id": "rumi",
+            "name": "Rumi",
+            "birthYear": 1207,
+            "deathYear": 1273,
+            "description": "13th-century Persian poet, scholar, and Sufi mystic whose poetry is among the most widely read in the world",
+            "categories": [
+              "Writers",
+              "Religious Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Balkh (modern Afghanistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rumi",
+            "interestingFacts": [
+              "He is the best-selling poet in the United States",
+              "His followers founded the Mevlevi Order, famous for the Whirling Dervishes"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "rumi",
+          "name": "Rumi",
+          "birthYear": 1207,
+          "deathYear": 1273,
+          "description": "13th-century Persian poet, scholar, and Sufi mystic whose poetry is among the most widely read in the world",
+          "categories": [
+            "Writers",
+            "Religious Leaders"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "medium",
+          "birthPlace": "Balkh (modern Afghanistan)",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rumi",
+          "interestingFacts": [
+            "He is the best-selling poet in the United States",
+            "His followers founded the Mevlevi Order, famous for the Whirling Dervishes"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          },
+          {
+            "id": "buzz-aldrin",
+            "name": "Buzz Aldrin",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Buzz Aldrin is an American former astronaut, aeronautical engineer, and fighter pilot. He was the second person to walk on the Moon after mission commander Neil Armstrong.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mountainside Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1914,
+        "usedPeopleIds": [
+          "meghnad-saha",
+          "buzz-aldrin",
+          "nelson-mandela",
+          "rumi"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "davido",
+            "name": "Davido",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "David Adedeji Adeleke, known professionally as Davido, is a Nigerian-American singer, songwriter, and record producer. Davido was born in Atlanta, U.S, and raised in Lagos, Nigeria.",
+            "categories": [
+              "singer",
+              "musician",
+              "Afrobeats"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Davido",
+            "interestingFacts": []
+          },
+          {
+            "id": "wolfgang-amadeus-mozart",
+            "name": "Wolfgang Amadeus Mozart",
+            "birthYear": 1756,
+            "deathYear": 1791,
+            "description": "Wolfgang Amadeus Mozart was a Classical composer and musician. He completed more than 800 works in his life—including outstanding examples of most of the genres of his time: symphonies, concertos,",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salzburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+            "interestingFacts": []
+          },
+          {
+            "id": "son-heung-min",
+            "name": "Son Heung-min",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Son Heung-min is a South Korean professional footballer who plays as a left winger for Major League Soccer club Los Angeles FC and captains the South Korea national team.",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chuncheon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Son_Heung-min",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-gordon-byron",
+            "name": "George Gordon Byron",
+            "birthYear": 1788,
+            "deathYear": 1824,
+            "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+            "categories": [
+              "poet",
+              "writer",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "City of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Gordon_Byron",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "wolfgang-amadeus-mozart",
+            "name": "Wolfgang Amadeus Mozart",
+            "birthYear": 1756,
+            "deathYear": 1791,
+            "description": "Wolfgang Amadeus Mozart was a Classical composer and musician. He completed more than 800 works in his life—including outstanding examples of most of the genres of his time: symphonies, concertos,",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salzburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-gordon-byron",
+            "name": "George Gordon Byron",
+            "birthYear": 1788,
+            "deathYear": 1824,
+            "description": "George Noel Gordon Byron, 6th Baron Byron, was a British poet. He was one of the major figures of the Romantic movement, and is regarded as being among the greatest British poets.",
+            "categories": [
+              "poet",
+              "writer",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "City of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Gordon_Byron",
+            "interestingFacts": []
+          },
+          {
+            "id": "son-heung-min",
+            "name": "Son Heung-min",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Son Heung-min is a South Korean professional footballer who plays as a left winger for Major League Soccer club Los Angeles FC and captains the South Korea national team.",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chuncheon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Son_Heung-min",
+            "interestingFacts": []
+          },
+          {
+            "id": "davido",
+            "name": "Davido",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "David Adedeji Adeleke, known professionally as Davido, is a Nigerian-American singer, songwriter, and record producer. Davido was born in Atlanta, U.S, and raised in Lagos, Nigeria.",
+            "categories": [
+              "singer",
+              "musician",
+              "Afrobeats"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Davido",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "son-heung-min",
+          "wolfgang-amadeus-mozart",
+          "george-gordon-byron",
+          "davido"
+        ]
+      },
+      "correctAnswer": [
+        "wolfgang-amadeus-mozart",
+        "george-gordon-byron",
+        "son-heung-min",
+        "davido"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jiddu-krishnamurti",
+          "name": "Jiddu Krishnamurti",
+          "birthYear": 1895,
+          "deathYear": 1986,
+          "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+          "categories": [
+            "philosopher",
+            "spiritual_teacher",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Madanapalle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          },
+          {
+            "id": "tirunesh-dibaba",
+            "name": "Tirunesh_Dibaba",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Tirunesh Dibaba is an Ethiopian long-distance runner athlete who competes in long-distance track events and international road races.",
+            "categories": [
+              "athlete",
+              "long_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bekoji",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tirunesh_Dibaba",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "clement-attlee",
+              "name": "Clement Attlee",
+              "birthYear": 1883,
+              "deathYear": 1967,
+              "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Putney",
+              "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "yao-ming",
+              "name": "Yao Ming",
+              "birthYear": 1980,
+              "deathYear": null,
+              "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+              "categories": [
+                "basketball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shanghai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 85
+          },
+          {
+            "person": {
+              "id": "tirunesh-dibaba",
+              "name": "Tirunesh_Dibaba",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Tirunesh Dibaba is an Ethiopian long-distance runner athlete who competes in long-distance track events and international road races.",
+              "categories": [
+                "athlete",
+                "long_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bekoji",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tirunesh_Dibaba",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 90
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "clement-attlee",
+          "name": "Clement Attlee",
+          "birthYear": 1883,
+          "deathYear": 1967,
+          "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+          "categories": [
+            "politician",
+            "prime_minister"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Putney",
+          "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "jiddu-krishnamurti",
+          "clement-attlee",
+          "tirunesh-dibaba",
+          "yao-ming"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "abdulrazak-gurnah",
+          "name": "Abdulrazak_Gurnah",
+          "birthYear": 1948,
+          "deathYear": null,
+          "description": "Abdulrazak Gurnah is a Tanzanian novelist and academic of Yemeni origin. He was born in the Sultanate of Zanzibar and moved to the United Kingdom in the 1960s as a refugee during the Zanzibar",
+          "categories": [
+            "writer",
+            "novelist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Zanzibar City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lupita-nyong-o",
+            "name": "Lupita_Nyong'o",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mexico City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+            "interestingFacts": []
+          },
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          },
+          {
+            "id": "edward-viii",
+            "name": "Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "lupita-nyong-o",
+              "name": "Lupita_Nyong'o",
+              "birthYear": 1983,
+              "deathYear": null,
+              "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "Academy_Award_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mexico City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 43
+          },
+          {
+            "person": {
+              "id": "elvis-presley",
+              "name": "Elvis Presley",
+              "birthYear": 1935,
+              "deathYear": 1977,
+              "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+              "categories": [
+                "musician",
+                "singer",
+                "actor",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tupelo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 29
+          },
+          {
+            "person": {
+              "id": "edward-viii",
+              "name": "Edward VIII",
+              "birthYear": 1894,
+              "deathYear": 1972,
+              "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "White Lodge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 24
+          }
+        ],
+        "usedPeopleIds": [
+          "abdulrazak-gurnah",
+          "lupita-nyong-o",
+          "elvis-presley",
+          "edward-viii"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "salif-keita",
+            "name": "Salif_Keita",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Salif Keïta is a Malian singer-songwriter, referred to as the \"Golden Voice of Africa\". He is a member of the Keita royal family of Mali.",
+            "categories": [
+              "singer",
+              "musician",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Djoliba",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salif_Keita",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-qadeer-khan",
+            "name": "Abdul Qadeer Khan",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Abdul Qadeer Khan was a Pakistani nuclear physicist and metallurgical engineer. He is colloquially known as the \"father of Pakistan's atomic weapons program\".",
+            "categories": [
+              "scientist",
+              "nuclear_engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bhopal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "faith-kipyegon",
+            "name": "Faith_Kipyegon",
+            "birthYear": 1994,
+            "deathYear": null,
+            "description": "Faith Chepngetich Kipyegon is a Kenyan middle and long-distance runner. Kipyegon is the world record holder for the 1500 metres and the mile, and she is the former world record holder for the 5000",
+            "categories": [
+              "athlete",
+              "middle_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bomet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faith_Kipyegon",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1957,
+            1984
+          ],
+          [
+            1936,
+            2026
+          ],
+          [
+            1994,
+            2021
+          ],
+          [
+            2031,
+            2058
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1994,
+          2021
+        ],
+        "usedPeopleIds": [
+          "salif-keita",
+          "abdul-qadeer-khan",
+          "faith-kipyegon"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

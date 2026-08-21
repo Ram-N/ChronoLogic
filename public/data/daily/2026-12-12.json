@@ -1,0 +1,778 @@
+{
+  "puzzle_id": "2026-12-12",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "henry-viii",
+            "name": "Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "haruki-murakami",
+            "name": "Haruki Murakami",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Haruki Murakami  is a Japanese writer. His novels, essays, and short stories have been best-sellers in Japan and internationally, with his work translated into 50 languages and having sold millions",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fushimi-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+            "interestingFacts": []
+          },
+          {
+            "id": "kamal-haasan",
+            "name": "Kamal Haasan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Kamal Haasan is an Indian filmmaker and politician, currently serving as a Member of Parliament, Rajya Sabha for Tamil Nadu.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paramakudi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kamal_Haasan",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "henry-viii",
+          "name": "Henry VIII",
+          "birthYear": 1491,
+          "deathYear": 1547,
+          "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+          "categories": [
+            "monarch",
+            "king"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "haruki-murakami",
+            "name": "Haruki Murakami",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Haruki Murakami  is a Japanese writer. His novels, essays, and short stories have been best-sellers in Japan and internationally, with his work translated into 50 languages and having sold millions",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fushimi-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+            "interestingFacts": []
+          },
+          {
+            "id": "kamal-haasan",
+            "name": "Kamal Haasan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Kamal Haasan is an Indian filmmaker and politician, currently serving as a Member of Parliament, Rajya Sabha for Tamil Nadu.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paramakudi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kamal_Haasan",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1948,
+        "usedPeopleIds": [
+          "henry-viii",
+          "muammar-gaddafi",
+          "haruki-murakami",
+          "kamal-haasan"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "menelik-ii",
+              "name": "Menelik_II",
+              "birthYear": 1844,
+              "deathYear": 1913,
+              "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+              "categories": [
+                "emperor",
+                "military_leader",
+                "Ethiopian_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ankober",
+              "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+              "interestingFacts": []
+            },
+            {
+              "id": "dorothy-vaughan",
+              "name": "Dorothy Vaughan",
+              "birthYear": 1910,
+              "deathYear": 2008,
+              "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "NASA"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kansas City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sri-aurobindo",
+              "name": "Sri Aurobindo",
+              "birthYear": 1872,
+              "deathYear": 1950,
+              "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+              "categories": [
+                "philosopher",
+                "writer",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sri Aurobindo Bhawan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+              "interestingFacts": []
+            },
+            {
+              "id": "gwanggaeto-the-great",
+              "name": "Gwanggaeto the Great",
+              "birthYear": 374,
+              "deathYear": 413,
+              "description": "Gwanggaeto the Great was the nineteenth monarch of Goguryeo. His full posthumous name means \"Entombed in Gukgangsang, Broad Expander of Domain, Peacemaker, Supreme King\", sometimes abbreviated to",
+              "categories": [
+                "king",
+                "monarch",
+                "military_leader",
+                "Korea"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Gungnae",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "walter-sisulu",
+              "name": "Walter_Sisulu",
+              "birthYear": 1912,
+              "deathYear": 2003,
+              "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Transkei",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+              "interestingFacts": []
+            },
+            {
+              "id": "harsha",
+              "name": "Harsha",
+              "birthYear": 590,
+              "deathYear": 647,
+              "description": "Harshavardhana was the emperor of Kannauj from April 606 until his death in 647. He was the king of Thanesar who had defeated the Alchon Huns, and the younger brother of Rajyavardhana, son of",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Indian_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Thanesar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harsha",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "simone-de-beauvoir",
+              "name": "Simone de Beauvoir",
+              "birthYear": 1908,
+              "deathYear": 1986,
+              "description": "French existentialist philosopher and feminist whose work The Second Sex became a foundational text of feminism",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Paris, France",
+              "wikipedia": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+              "interestingFacts": [
+                "She and Jean-Paul Sartre maintained a lifelong intellectual partnership but never married",
+                "The Second Sex was placed on the Vatican's list of prohibited books"
+              ]
+            },
+            {
+              "id": "marcus-aurelius",
+              "name": "Marcus Aurelius",
+              "birthYear": 121,
+              "deathYear": 180,
+              "description": "Marcus Aurelius Antoninus was Roman emperor from 161 to 180 and a Stoic philosopher. He was a member of the Nerva–Antonine dynasty, the last of the rulers later known as the Five Good Emperors and",
+              "categories": [
+                "emperor",
+                "philosopher",
+                "Roman_history",
+                "Stoicism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rome",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "menelik-ii",
+          "dorothy-vaughan",
+          "sri-aurobindo",
+          "gwanggaeto-the-great",
+          "walter-sisulu",
+          "harsha",
+          "simone-de-beauvoir",
+          "marcus-aurelius"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "dean-kamen",
+            "name": "Dean Kamen",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-weah",
+            "name": "George_Weah",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "George Manneh Oppong Weah is a Liberian politician and former professional footballer who served as the 25th president of Liberia from 2018 to 2024.",
+            "categories": [
+              "politician",
+              "footballer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Weah",
+            "interestingFacts": []
+          },
+          {
+            "id": "jonathan-swift",
+            "name": "Jonathan Swift",
+            "birthYear": 1667,
+            "deathYear": 1745,
+            "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+            "categories": [
+              "writer",
+              "satirist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "maria-montessori",
+            "name": "Maria Montessori",
+            "birthYear": 1870,
+            "deathYear": 1952,
+            "description": "Maria Tecla Artemisia Montessori was an Italian physician and educator best known for her philosophy of education and her writing on scientific pedagogy.",
+            "categories": [
+              "educator",
+              "physician",
+              "education_reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chiaravalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maria_Montessori",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "dean-kamen",
+            "name": "Dean Kamen",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-weah",
+            "name": "George_Weah",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "George Manneh Oppong Weah is a Liberian politician and former professional footballer who served as the 25th president of Liberia from 2018 to 2024.",
+            "categories": [
+              "politician",
+              "footballer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Weah",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 15,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 15
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 81
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 96
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 203
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 284
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 299
+          }
+        ],
+        "usedPeopleIds": [
+          "dean-kamen",
+          "george-weah",
+          "jonathan-swift",
+          "maria-montessori"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "kofi-annan",
+          "name": "Kofi_Annan",
+          "birthYear": 1938,
+          "deathYear": 2018,
+          "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+          "categories": [
+            "diplomat",
+            "UN_secretary_general",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kumasi",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "alessandro-volta",
+            "name": "Alessandro Volta",
+            "birthYear": 1745,
+            "deathYear": 1827,
+            "description": "Alessandro Giuseppe Antonio Anastasio Volta was an Italian chemist and physicist who was a pioneer of electricity and power, and is credited as the inventor of the electric battery and the discoverer",
+            "categories": [
+              "physicist",
+              "inventor",
+              "electricity"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Como",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-kom",
+            "name": "Mary Kom",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "Mangte Chungneijang \"Mary\" Kom is an Indian Olympic boxer, politician, and former Member of Rajya Sabha.",
+            "categories": [
+              "boxer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manipur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kom",
+            "interestingFacts": []
+          },
+          {
+            "id": "susan-b-anthony",
+            "name": "Susan B. Anthony",
+            "birthYear": 1820,
+            "deathYear": 1906,
+            "description": "Susan B. Anthony was an American social reformer and women's rights activist who played a pivotal role in the women's suffrage movement.",
+            "categories": [
+              "womens_rights_activist",
+              "abolitionist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Adams",
+            "wikipedia": "https://en.wikipedia.org/wiki/Susan_B._Anthony",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "mary-kom",
+              "name": "Mary Kom",
+              "birthYear": 1982,
+              "deathYear": null,
+              "description": "Mangte Chungneijang \"Mary\" Kom is an Indian Olympic boxer, politician, and former Member of Rajya Sabha.",
+              "categories": [
+                "boxer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manipur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Kom",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "alessandro-volta",
+              "name": "Alessandro Volta",
+              "birthYear": 1745,
+              "deathYear": 1827,
+              "description": "Alessandro Giuseppe Antonio Anastasio Volta was an Italian chemist and physicist who was a pioneer of electricity and power, and is credited as the inventor of the electric battery and the discoverer",
+              "categories": [
+                "physicist",
+                "inventor",
+                "electricity"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Como",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "susan-b-anthony",
+              "name": "Susan B. Anthony",
+              "birthYear": 1820,
+              "deathYear": 1906,
+              "description": "Susan B. Anthony was an American social reformer and women's rights activist who played a pivotal role in the women's suffrage movement.",
+              "categories": [
+                "womens_rights_activist",
+                "abolitionist",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Adams",
+              "wikipedia": "https://en.wikipedia.org/wiki/Susan_B._Anthony",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "kofi-annan",
+          "alessandro-volta",
+          "mary-kom",
+          "susan-b-anthony"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "martin-luther-king",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+            "categories": [
+              "Political Leaders",
+              "Religious Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta, Georgia, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": [
+              "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+              "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+            ]
+          },
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-michel-basquiat",
+            "name": "Jean-Michel Basquiat",
+            "birthYear": 1960,
+            "deathYear": 1988,
+            "description": "Jean-Michel Basquiat was an American artist who rose to success during the 1980s as part of the Neo-expressionism movement.",
+            "categories": [
+              "painter",
+              "artist",
+              "neo_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1978,
+            1981
+          ],
+          [
+            1929,
+            2026
+          ],
+          [
+            1965,
+            1968
+          ],
+          [
+            1952,
+            1955
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1965,
+          1968
+        ],
+        "usedPeopleIds": [
+          "martin-luther-king",
+          "shah-rukh-khan",
+          "jean-michel-basquiat"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

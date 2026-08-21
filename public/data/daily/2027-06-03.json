@@ -1,0 +1,752 @@
+{
+  "puzzle_id": "2027-06-03",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "raphael",
+            "name": "Raphael",
+            "birthYear": 1483,
+            "deathYear": 1520,
+            "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+            "categories": [
+              "painter",
+              "artist",
+              "architect",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Urbino",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+            "interestingFacts": []
+          },
+          {
+            "id": "boris-johnson",
+            "name": "Boris Johnson",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "taharqa",
+            "name": "Taharqa",
+            "birthYear": -720,
+            "deathYear": -663,
+            "description": "Taharqa, also spelled Taharka or Taharqo, was a pharaoh of the Twenty-fifth Dynasty of Egypt and qore (king) of the Kingdom of Kush from 690 to 664 BC.",
+            "categories": [
+              "king",
+              "Kush",
+              "ancient_history"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taharqa",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "taharqa",
+            "name": "Taharqa",
+            "birthYear": -720,
+            "deathYear": -663,
+            "description": "Taharqa, also spelled Taharka or Taharqo, was a pharaoh of the Twenty-fifth Dynasty of Egypt and qore (king) of the Kingdom of Kush from 690 to 664 BC.",
+            "categories": [
+              "king",
+              "Kush",
+              "ancient_history"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taharqa",
+            "interestingFacts": []
+          },
+          {
+            "id": "raphael",
+            "name": "Raphael",
+            "birthYear": 1483,
+            "deathYear": 1520,
+            "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+            "categories": [
+              "painter",
+              "artist",
+              "architect",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Urbino",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+            "interestingFacts": []
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "boris-johnson",
+            "name": "Boris Johnson",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Alexander Boris de Pfeffel Johnson is a British politician and writer who was Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Boris_Johnson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "thurgood-marshall",
+          "taharqa",
+          "boris-johnson",
+          "raphael"
+        ]
+      },
+      "correctAnswer": [
+        "taharqa",
+        "raphael",
+        "thurgood-marshall",
+        "boris-johnson"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "john-keats",
+              "name": "John Keats",
+              "birthYear": 1795,
+              "deathYear": 1821,
+              "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+              "categories": [
+                "poet",
+                "writer",
+                "romanticism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+              "interestingFacts": []
+            },
+            {
+              "id": "alexander-von-humboldt",
+              "name": "Alexander von Humboldt",
+              "birthYear": 1769,
+              "deathYear": 1859,
+              "description": "Friedrich Wilhelm Heinrich Alexander von Humboldt was a German polymath, geographer, naturalist, explorer, and proponent of Romantic philosophy and science.",
+              "categories": [
+                "naturalist",
+                "explorer",
+                "geographer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Berlin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "asha-bhosle",
+              "name": "Asha Bhosle",
+              "birthYear": 1933,
+              "deathYear": 2026,
+              "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+              "categories": [
+                "singer",
+                "musician",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Sangli",
+              "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+              "interestingFacts": []
+            },
+            {
+              "id": "euclid",
+              "name": "Euclid",
+              "birthYear": -325,
+              "deathYear": -265,
+              "description": "Greek mathematician often referred to as the father of geometry, author of Elements",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Euclid",
+              "interestingFacts": [
+                "His Elements was used as a mathematics textbook for over 2,000 years",
+                "When asked if there was a shorter way to learn geometry, he reportedly said 'There is no royal road'"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "bach",
+              "name": "Johann Sebastian Bach",
+              "birthYear": 1685,
+              "deathYear": 1750,
+              "description": "German composer and musician of the Baroque period, widely regarded as one of the greatest composers of all time",
+              "categories": [
+                "Musicians"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Eisenach, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+              "interestingFacts": [
+                "He had 20 children, and several became famous composers themselves",
+                "His music was largely forgotten until Felix Mendelssohn revived interest in it 80 years after his death"
+              ]
+            },
+            {
+              "id": "queen-isabella-i",
+              "name": "Queen Isabella I",
+              "birthYear": 1451,
+              "deathYear": 1504,
+              "description": "Isabella I, also known as Isabella the Catholic, was Queen of Castile and León from 1474 until her death in 1504.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Spanish_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monasterio de Nuestra Señora de Gracia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "empress-elisabeth-of-austria",
+              "name": "Empress Elisabeth of Austria",
+              "birthYear": 1837,
+              "deathYear": 1898,
+              "description": "Elisabeth, nicknamed Sisi, was Empress of Austria and Queen of Hungary from her marriage to Franz Joseph I on 24 April 1854 until her assassination in 1898.",
+              "categories": [
+                "empress",
+                "royal",
+                "Habsburg"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Munich",
+              "wikipedia": "https://en.wikipedia.org/wiki/Empress_Elisabeth_of_Austria",
+              "interestingFacts": []
+            },
+            {
+              "id": "ruth-bader-ginsburg",
+              "name": "Ruth Bader Ginsburg",
+              "birthYear": 1933,
+              "deathYear": 2020,
+              "description": "Joan Ruth Bader Ginsburg was an American lawyer and jurist who served as an associate justice of the Supreme Court of the United States from 1993 until her death in 2020.",
+              "categories": [
+                "judge",
+                "lawyer",
+                "jurist",
+                "womens_rights_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brooklyn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "john-keats",
+            "name": "John Keats",
+            "birthYear": 1795,
+            "deathYear": 1821,
+            "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+            "categories": [
+              "poet",
+              "writer",
+              "romanticism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-von-humboldt",
+            "name": "Alexander von Humboldt",
+            "birthYear": 1769,
+            "deathYear": 1859,
+            "description": "Friedrich Wilhelm Heinrich Alexander von Humboldt was a German polymath, geographer, naturalist, explorer, and proponent of Romantic philosophy and science.",
+            "categories": [
+              "naturalist",
+              "explorer",
+              "geographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Berlin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "john-keats",
+          "alexander-von-humboldt",
+          "asha-bhosle",
+          "euclid",
+          "bach",
+          "queen-isabella-i",
+          "empress-elisabeth-of-austria",
+          "ruth-bader-ginsburg"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "salman-rushdie",
+            "name": "Salman Rushdie",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Ahmed Salman Rushdie is an Indian-born British and American novelist. His work often combines magical realism with historical fiction and primarily deals with connections, disruptions, and",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_Rushdie",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali",
+            "name": "Muhammad Ali",
+            "birthYear": 1942,
+            "deathYear": 2016,
+            "description": "Muhammad Ali was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time.",
+            "categories": [
+              "boxer",
+              "athlete",
+              "activist",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Louisville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "montezuma-ii",
+            "name": "Montezuma II",
+            "birthYear": 1466,
+            "deathYear": 1520,
+            "description": "Ninth ruler of the Aztec Empire who presided over its fall during the Spanish conquest",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Tenochtitlan, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Moctezuma_II",
+            "interestingFacts": [
+              "His empire had a population of 5-6 million people",
+              "He reportedly drank 50 cups of chocolate a day from golden goblets"
+            ]
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "salman-rushdie",
+            "name": "Salman Rushdie",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Ahmed Salman Rushdie is an Indian-born British and American novelist. His work often combines magical realism with historical fiction and primarily deals with connections, disruptions, and",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_Rushdie",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali",
+            "name": "Muhammad Ali",
+            "birthYear": 1942,
+            "deathYear": 2016,
+            "description": "Muhammad Ali was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time.",
+            "categories": [
+              "boxer",
+              "athlete",
+              "activist",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Louisville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 5,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 5
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 15
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 20
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 476
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 481
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 496
+          }
+        ],
+        "usedPeopleIds": [
+          "shinya-yamanaka",
+          "salman-rushdie",
+          "muhammad-ali",
+          "montezuma-ii"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "robert-baden-powell",
+          "name": "Robert Baden-Powell",
+          "birthYear": 1857,
+          "deathYear": 1941,
+          "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+          "categories": [
+            "soldier",
+            "adventurer",
+            "writer",
+            "founder_of_scouting"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Paddington",
+          "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "garibaldi",
+            "name": "Garibaldi",
+            "birthYear": 1807,
+            "deathYear": 1882,
+            "description": "Giuseppe Maria Garibaldi was an Italian general, revolutionary and republican. He contributed to the Unification of Italy (Risorgimento) and the creation of the Kingdom of Italy.",
+            "categories": [
+              "revolutionary",
+              "military_leader",
+              "Italian_unification"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi",
+            "interestingFacts": []
+          },
+          {
+            "id": "bjorn-borg",
+            "name": "Björn Borg",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Björn Rune Borg is a Swedish former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 109 weeks.",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Swedish_sport"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Stockholm",
+            "wikipedia": "https://en.wikipedia.org/wiki/Björn_Borg",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "garibaldi",
+              "name": "Garibaldi",
+              "birthYear": 1807,
+              "deathYear": 1882,
+              "description": "Giuseppe Maria Garibaldi was an Italian general, revolutionary and republican. He contributed to the Unification of Italy (Risorgimento) and the creation of the Kingdom of Italy.",
+              "categories": [
+                "revolutionary",
+                "military_leader",
+                "Italian_unification"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nice",
+              "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 25
+          },
+          {
+            "person": {
+              "id": "patrice-lumumba",
+              "name": "Patrice Lumumba",
+              "birthYear": 1925,
+              "deathYear": 1961,
+              "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist",
+                "nationalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Katakokombe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 16
+          },
+          {
+            "person": {
+              "id": "bjorn-borg",
+              "name": "Björn Borg",
+              "birthYear": 1956,
+              "deathYear": null,
+              "description": "Björn Rune Borg is a Swedish former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 109 weeks.",
+              "categories": [
+                "athlete",
+                "tennis",
+                "Swedish_sport"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Stockholm",
+              "wikipedia": "https://en.wikipedia.org/wiki/Björn_Borg",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "robert-baden-powell",
+          "garibaldi",
+          "bjorn-borg",
+          "patrice-lumumba"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "sitting-bull",
+          "name": "Sitting Bull",
+          "birthYear": 1831,
+          "deathYear": 1890,
+          "description": "Hunkpapa Lakota leader who led his people during years of resistance against US government policies",
+          "categories": [
+            "Political Leaders",
+            "Military Leaders"
+          ],
+          "region": "Americas",
+          "difficulty": "medium",
+          "birthPlace": "Grand River, South Dakota, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull",
+          "interestingFacts": [
+            "He led the combined Lakota-Cheyenne forces at the Battle of Little Bighorn",
+            "He briefly performed in Buffalo Bill's Wild West show"
+          ]
+        },
+        "event": {
+          "id": "american-civil-war",
+          "name": "American Civil War",
+          "startYear": 1861,
+          "endYear": 1865,
+          "description": "War between the Union and Confederate states over slavery and states' rights",
+          "categories": [
+            "war"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 30,
+        "ageOptions": [
+          30,
+          15,
+          45,
+          55
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "sitting-bull"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "puzzle_id": "2027-07-25",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "kim-jong-il",
+            "name": "Kim Jong Il",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+            "categories": [
+              "politician",
+              "dictator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vyatskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-graham-bell",
+            "name": "Alexander Graham Bell",
+            "birthYear": 1847,
+            "deathYear": 1922,
+            "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+            "categories": [
+              "inventor",
+              "scientist",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-ferdinand-ii",
+            "name": "King Ferdinand II",
+            "birthYear": 1452,
+            "deathYear": 1516,
+            "description": "Ferdinand II was King of Aragon from 1479 until his death in 1516. As the husband and co-ruler of Queen Isabella I of Castile, he was also King of Castile from 1475 to 1504.",
+            "categories": [
+              "monarch",
+              "king",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palacio de los Sada",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-ferdinand-ii",
+            "name": "King Ferdinand II",
+            "birthYear": 1452,
+            "deathYear": 1516,
+            "description": "Ferdinand II was King of Aragon from 1479 until his death in 1516. As the husband and co-ruler of Queen Isabella I of Castile, he was also King of Castile from 1475 to 1504.",
+            "categories": [
+              "monarch",
+              "king",
+              "Spanish_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palacio de los Sada",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-graham-bell",
+            "name": "Alexander Graham Bell",
+            "birthYear": 1847,
+            "deathYear": 1922,
+            "description": "Alexander Graham Bell was a Scottish-born Canadian-American inventor, scientist, and engineer who is credited with patenting the first practical telephone.",
+            "categories": [
+              "inventor",
+              "scientist",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-jong-il",
+            "name": "Kim Jong Il",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+            "categories": [
+              "politician",
+              "dictator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vyatskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "lawrence-durrell",
+          "kim-jong-il",
+          "alexander-graham-bell",
+          "king-ferdinand-ii"
+        ]
+      },
+      "correctAnswer": [
+        "king-ferdinand-ii",
+        "alexander-graham-bell",
+        "lawrence-durrell",
+        "kim-jong-il"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-viii",
+            "name": "Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "henry-viii",
+          "name": "Henry VIII",
+          "birthYear": 1491,
+          "deathYear": 1547,
+          "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+          "categories": [
+            "monarch",
+            "king"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "king-george-vi",
+            "name": "King George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king",
+              "wartime_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1907,
+        "usedPeopleIds": [
+          "francis-crick",
+          "king-george-vi",
+          "aruna-asaf-ali",
+          "henry-viii"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "anthony-bourdain",
+          "name": "Anthony Bourdain",
+          "birthYear": 1956,
+          "deathYear": 2018,
+          "description": "Anthony Michael Bourdain was an American celebrity chef, author, and travel documentarian. He starred in programs focusing on the exploration of international culture, cuisine, and the human",
+          "categories": [
+            "writer",
+            "chef",
+            "traveler",
+            "television_presenter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "frederick-william-i-of-prussia",
+            "name": "Frederick William I of Prussia",
+            "birthYear": 1688,
+            "deathYear": 1740,
+            "description": "Frederick William I, known as the Soldier King, was King in Prussia and Elector of Brandenburg from 1713 until his death in 1740, as well as Prince of Neuchâtel.",
+            "categories": [
+              "king",
+              "monarch",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Berlin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_William_I_of_Prussia",
+            "interestingFacts": []
+          },
+          {
+            "id": "harriet-tubman",
+            "name": "Harriet Tubman",
+            "birthYear": 1822,
+            "deathYear": 1913,
+            "description": "American abolitionist who escaped slavery and led hundreds of others to freedom via the Underground Railroad",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Dorchester County, Maryland, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+            "interestingFacts": [
+              "She made 13 rescue missions, freeing approximately 70 enslaved people",
+              "She served as a spy for the Union Army during the Civil War"
+            ]
+          },
+          {
+            "id": "colin-powell",
+            "name": "Colin Powell",
+            "birthYear": 1937,
+            "deathYear": 2021,
+            "description": "Colin Luther Powell was an American U.S. Army general, diplomat, and statesman who served as the 65th United States secretary of state from 2001 to 2005, being the first Black American to hold the",
+            "categories": [
+              "general",
+              "diplomat",
+              "statesman",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Colin_Powell",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "colin-powell",
+              "name": "Colin Powell",
+              "birthYear": 1937,
+              "deathYear": 2021,
+              "description": "Colin Luther Powell was an American U.S. Army general, diplomat, and statesman who served as the 65th United States secretary of state from 2001 to 2005, being the first Black American to hold the",
+              "categories": [
+                "general",
+                "diplomat",
+                "statesman",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Colin_Powell",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 19
+          },
+          {
+            "person": {
+              "id": "harriet-tubman",
+              "name": "Harriet Tubman",
+              "birthYear": 1822,
+              "deathYear": 1913,
+              "description": "American abolitionist who escaped slavery and led hundreds of others to freedom via the Underground Railroad",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Dorchester County, Maryland, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+              "interestingFacts": [
+                "She made 13 rescue missions, freeing approximately 70 enslaved people",
+                "She served as a spy for the Union Army during the Civil War"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 134
+          },
+          {
+            "person": {
+              "id": "frederick-william-i-of-prussia",
+              "name": "Frederick William I of Prussia",
+              "birthYear": 1688,
+              "deathYear": 1740,
+              "description": "Frederick William I, known as the Soldier King, was King in Prussia and Elector of Brandenburg from 1713 until his death in 1740, as well as Prince of Neuchâtel.",
+              "categories": [
+                "king",
+                "monarch",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Berlin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_William_I_of_Prussia",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 268
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "colin-powell",
+          "name": "Colin Powell",
+          "birthYear": 1937,
+          "deathYear": 2021,
+          "description": "Colin Luther Powell was an American U.S. Army general, diplomat, and statesman who served as the 65th United States secretary of state from 2001 to 2005, being the first Black American to hold the",
+          "categories": [
+            "general",
+            "diplomat",
+            "statesman",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Colin_Powell",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "anthony-bourdain",
+          "frederick-william-i-of-prussia",
+          "harriet-tubman",
+          "colin-powell"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "beyonce",
+          "name": "Beyoncé",
+          "birthYear": 1981,
+          "deathYear": null,
+          "description": "Beyoncé Giselle Knowles-Carter is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one",
+          "categories": [
+            "singer",
+            "songwriter",
+            "actress",
+            "producer",
+            "entrepreneur"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Houston",
+          "wikipedia": "https://en.wikipedia.org/wiki/Beyoncé",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "johann-sebastian-bach",
+            "name": "Johann Sebastian Bach",
+            "birthYear": 1685,
+            "deathYear": 1750,
+            "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Eisenach",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+            "interestingFacts": []
+          },
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-wollstonecraft",
+            "name": "Mary Wollstonecraft",
+            "birthYear": 1759,
+            "deathYear": 1797,
+            "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "expert",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+            "interestingFacts": [
+              "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+              "Her work is considered one of the earliest works of feminist philosophy"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "buchi-emecheta",
+              "name": "Buchi_Emecheta",
+              "birthYear": 1944,
+              "deathYear": 2017,
+              "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+              "categories": [
+                "writer",
+                "novelist",
+                "feminist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Lagos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 36
+          },
+          {
+            "person": {
+              "id": "johann-sebastian-bach",
+              "name": "Johann Sebastian Bach",
+              "birthYear": 1685,
+              "deathYear": 1750,
+              "description": "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Eisenach",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "mary-wollstonecraft",
+              "name": "Mary Wollstonecraft",
+              "birthYear": 1759,
+              "deathYear": 1797,
+              "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "expert",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+              "interestingFacts": [
+                "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+                "Her work is considered one of the earliest works of feminist philosophy"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "beyonce",
+          "johann-sebastian-bach",
+          "buchi-emecheta",
+          "mary-wollstonecraft"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          },
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "h-g-wells",
+            "name": "H. G. Wells",
+            "birthYear": 1866,
+            "deathYear": 1946,
+            "description": "Herbert George Wells was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bromley",
+            "wikipedia": "https://en.wikipedia.org/wiki/H._G._Wells",
+            "interestingFacts": []
+          },
+          {
+            "id": "edwin-hubble",
+            "name": "Edwin Hubble",
+            "birthYear": 1889,
+            "deathYear": 1953,
+            "description": "Edwin Powell Hubble was an American astronomer. He played a crucial role in establishing the fields of extragalactic astronomy and observational cosmology.",
+            "categories": [
+              "astronomer",
+              "cosmologist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marshfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+            "interestingFacts": []
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ronald-reagan",
+          "edwin-hubble",
+          "freddie-mercury",
+          "h-g-wells"
+        ]
+      },
+      "correctAnswer": [
+        "h-g-wells",
+        "edwin-hubble",
+        "freddie-mercury",
+        "ronald-reagan"
+      ]
+    }
+  ]
+}

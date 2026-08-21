@@ -1,0 +1,838 @@
+{
+  "puzzle_id": "2027-05-13",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "henri-poincare",
+            "name": "Henri Poincaré",
+            "birthYear": 1854,
+            "deathYear": 1912,
+            "description": "Jules Henri Poincaré was a French mathematician, theoretical physicist, engineer, and philosopher of science.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Nancy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Poincaré",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          },
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-ii",
+            "name": "King Richard II",
+            "birthYear": 1367,
+            "deathYear": 1400,
+            "description": "Richard II, also known as Richard of Bordeaux, was King of England from 1377 until he was deposed in 1399. He was the son of Edward the Black Prince and Joan of Kent.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bordeaux",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-richard-ii",
+          "name": "King Richard II",
+          "birthYear": 1367,
+          "deathYear": 1400,
+          "description": "Richard II, also known as Richard of Bordeaux, was King of England from 1377 until he was deposed in 1399. He was the son of Edward the Black Prince and Joan of Kent.",
+          "categories": [
+            "monarch",
+            "king",
+            "Plantagenet"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Bordeaux",
+          "wikipedia": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "henri-poincare",
+            "name": "Henri Poincaré",
+            "birthYear": 1854,
+            "deathYear": 1912,
+            "description": "Jules Henri Poincaré was a French mathematician, theoretical physicist, engineer, and philosopher of science.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Nancy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henri_Poincaré",
+            "interestingFacts": []
+          },
+          {
+            "id": "gustav-klimt",
+            "name": "Gustav Klimt",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+            "categories": [
+              "painter",
+              "artist",
+              "symbolism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baumgarten",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1864,
+        "usedPeopleIds": [
+          "henri-poincare",
+          "jack-london",
+          "gustav-klimt",
+          "king-richard-ii"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "donald-trump",
+              "name": "Donald Trump",
+              "birthYear": 1946,
+              "deathYear": null,
+              "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States.",
+              "categories": [
+                "president",
+                "politician",
+                "businessman",
+                "television_personality"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jamaica Hospital Medical Center",
+              "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-juliana",
+              "name": "Queen Juliana",
+              "birthYear": 1909,
+              "deathYear": 2004,
+              "description": "Juliana was Queen of the Netherlands from 1948 until her abdication in 1980.",
+              "categories": [
+                "queen",
+                "monarch",
+                "Netherlands"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "The Hague",
+              "wikipedia": "https://en.wikipedia.org/wiki/Juliana_of_the_Netherlands",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "robert-koch",
+              "name": "Robert Koch",
+              "birthYear": 1843,
+              "deathYear": 1910,
+              "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+              "categories": [
+                "scientist",
+                "physician",
+                "microbiologist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Clausthal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+              "interestingFacts": []
+            },
+            {
+              "id": "sappho",
+              "name": "Sappho",
+              "birthYear": -630,
+              "deathYear": -570,
+              "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "expert",
+              "birthPlace": "Lesbos, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+              "interestingFacts": [
+                "Plato called her 'the tenth Muse'",
+                "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "chandragupta-maurya",
+              "name": "Chandragupta Maurya",
+              "birthYear": -340,
+              "deathYear": -298,
+              "description": "Founder of the Maurya Empire, the first empire to unify most of the Indian subcontinent",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "India",
+              "difficulty": "expert",
+              "birthPlace": "Pataliputra, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+              "interestingFacts": [
+                "He overthrew the Nanda dynasty with the help of his advisor Chanakya",
+                "According to Jain tradition, he abdicated his throne and fasted to death as a Jain monk"
+              ]
+            },
+            {
+              "id": "jesse-owens",
+              "name": "Jesse Owens",
+              "birthYear": 1913,
+              "deathYear": 1980,
+              "description": "James Cleveland \"Jesse\" Owens was an American track and field athlete who made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus",
+              "categories": [
+                "track_and_field_athlete",
+                "athlete",
+                "civil_rights_figure"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oakville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ibn-khaldun",
+              "name": "Ibn Khaldun",
+              "birthYear": 1332,
+              "deathYear": 1406,
+              "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Tunis, Tunisia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+              "interestingFacts": [
+                "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+                "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+              ]
+            },
+            {
+              "id": "emperor-qin-shi-huang",
+              "name": "Emperor Qin Shi Huang",
+              "birthYear": -258,
+              "deathYear": -209,
+              "description": "Qin Shi Huang was the founder of the Qin dynasty and the first emperor of China. He invented the title huángdì rather than reuse the existing title for \"king\" ; the new title was used by monarchs in",
+              "categories": [
+                "emperor",
+                "monarch",
+                "China",
+                "unifier"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Handan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "donald-trump",
+            "name": "Donald Trump",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman",
+              "television_personality"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamaica Hospital Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-juliana",
+            "name": "Queen Juliana",
+            "birthYear": 1909,
+            "deathYear": 2004,
+            "description": "Juliana was Queen of the Netherlands from 1948 until her abdication in 1980.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Netherlands"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "The Hague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Juliana_of_the_Netherlands",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "donald-trump",
+          "queen-juliana",
+          "robert-koch",
+          "sappho",
+          "chandragupta-maurya",
+          "jesse-owens",
+          "ibn-khaldun",
+          "emperor-qin-shi-huang"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "max-planck",
+          "name": "Max Planck",
+          "birthYear": 1858,
+          "deathYear": 1947,
+          "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+          "categories": [
+            "physicist",
+            "Nobel_laureate",
+            "quantum_physics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kiel",
+          "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-charles-ii",
+            "name": "King Charles II",
+            "birthYear": 1630,
+            "deathYear": 1685,
+            "description": "Charles II was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart",
+              "Restoration"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St James's Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "neil-gaiman",
+            "name": "Neil Gaiman",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+            "categories": [
+              "writer",
+              "novelist",
+              "comic_book_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Portchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "maurice-wilkins",
+              "name": "Maurice Wilkins",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+              "categories": [
+                "molecular_biologist",
+                "DNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pongaroa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 31
+          },
+          {
+            "person": {
+              "id": "king-charles-ii",
+              "name": "King Charles II",
+              "birthYear": 1630,
+              "deathYear": 1685,
+              "description": "Charles II was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart",
+                "Restoration"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "St James's Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charles_II_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "neil-gaiman",
+              "name": "Neil Gaiman",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Neil Richard MacKinnon Gaiman is an English author of short fiction, novels, comic books, audio theatre, and screenplays.",
+              "categories": [
+                "writer",
+                "novelist",
+                "comic_book_writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Portchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "max-planck",
+          "maurice-wilkins",
+          "king-charles-ii",
+          "neil-gaiman"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "amitabh-bachchan",
+          "name": "Amitabh Bachchan",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+          "categories": [
+            "actor",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Prayagraj",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "nikola-tesla",
+            "name": "Nikola Tesla",
+            "birthYear": 1856,
+            "deathYear": 1943,
+            "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Smiljan, Croatia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+            "interestingFacts": [
+              "He could visualize inventions completely in his head before building them",
+              "He held over 300 patents and died nearly penniless in a New York hotel room"
+            ]
+          },
+          {
+            "id": "king-george-ii",
+            "name": "King George II",
+            "birthYear": 1683,
+            "deathYear": 1760,
+            "description": "George II was King of Great Britain and Ireland, Duke of Brunswick-Lüneburg (Hanover) and a prince-elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_II_of_Great_Britain",
+            "interestingFacts": []
+          },
+          {
+            "id": "sophocles",
+            "name": "Sophocles",
+            "birthYear": -495,
+            "deathYear": -405,
+            "description": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+            "categories": [
+              "playwright",
+              "poet",
+              "ancient_Greece"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Colonus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sophocles",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nikola-tesla",
+              "name": "Nikola Tesla",
+              "birthYear": 1856,
+              "deathYear": 1943,
+              "description": "Serbian-American inventor and electrical engineer who designed the modern alternating current electricity supply system",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Smiljan, Croatia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+              "interestingFacts": [
+                "He could visualize inventions completely in his head before building them",
+                "He held over 300 patents and died nearly penniless in a New York hotel room"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 1
+          },
+          {
+            "person": {
+              "id": "king-george-ii",
+              "name": "King George II",
+              "birthYear": 1683,
+              "deathYear": 1760,
+              "description": "George II was King of Great Britain and Ireland, Duke of Brunswick-Lüneburg (Hanover) and a prince-elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hanover",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_II_of_Great_Britain",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "sophocles",
+              "name": "Sophocles",
+              "birthYear": -495,
+              "deathYear": -405,
+              "description": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+              "categories": [
+                "playwright",
+                "poet",
+                "ancient_Greece"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Colonus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sophocles",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "amitabh-bachchan",
+          "nikola-tesla",
+          "king-george-ii",
+          "sophocles"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "m-s-swaminathan",
+            "name": "M. S. Swaminathan",
+            "birthYear": 1925,
+            "deathYear": 2023,
+            "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+            "categories": [
+              "scientist",
+              "agricultural_scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kudanthaiyan",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+            "interestingFacts": []
+          },
+          {
+            "id": "barbara-mcclintock",
+            "name": "Barbara McClintock",
+            "birthYear": 1902,
+            "deathYear": 1992,
+            "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+            "categories": [
+              "geneticist",
+              "cytogenetics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hartford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-v",
+            "name": "King Edward V",
+            "birthYear": 1470,
+            "deathYear": 1483,
+            "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "edgar-allan-poe",
+            "name": "Edgar Allan Poe",
+            "birthYear": 1809,
+            "deathYear": 1849,
+            "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+            "categories": [
+              "writer",
+              "poet",
+              "novelist",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-edward-v",
+            "name": "King Edward V",
+            "birthYear": 1470,
+            "deathYear": 1483,
+            "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "edgar-allan-poe",
+            "name": "Edgar Allan Poe",
+            "birthYear": 1809,
+            "deathYear": 1849,
+            "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+            "categories": [
+              "writer",
+              "poet",
+              "novelist",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+            "interestingFacts": []
+          },
+          {
+            "id": "barbara-mcclintock",
+            "name": "Barbara McClintock",
+            "birthYear": 1902,
+            "deathYear": 1992,
+            "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+            "categories": [
+              "geneticist",
+              "cytogenetics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hartford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-s-swaminathan",
+            "name": "M. S. Swaminathan",
+            "birthYear": 1925,
+            "deathYear": 2023,
+            "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+            "categories": [
+              "scientist",
+              "agricultural_scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kudanthaiyan",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "edgar-allan-poe",
+          "barbara-mcclintock",
+          "m-s-swaminathan",
+          "king-edward-v"
+        ]
+      },
+      "correctAnswer": [
+        "king-edward-v",
+        "edgar-allan-poe",
+        "barbara-mcclintock",
+        "m-s-swaminathan"
+      ]
+    }
+  ]
+}

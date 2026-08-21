@@ -1,0 +1,731 @@
+{
+  "puzzle_id": "2027-03-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "m-f-husain",
+            "name": "M. F. Husain",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandharpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+            "interestingFacts": []
+          },
+          {
+            "id": "dwight-d-eisenhower",
+            "name": "Dwight D. Eisenhower",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+            "categories": [
+              "president",
+              "general",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+            "interestingFacts": []
+          },
+          {
+            "id": "frida-kahlo",
+            "name": "Frida Kahlo",
+            "birthYear": 1907,
+            "deathYear": 1954,
+            "description": "Mexican painter known for her self-portraits and works inspired by Mexican folk art and surrealism",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Coyoacán, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+            "interestingFacts": [
+              "She began painting while recovering from a devastating bus accident at age 18",
+              "55 of her 143 paintings are self-portraits"
+            ]
+          },
+          {
+            "id": "ignatius-of-loyola",
+            "name": "Ignatius of Loyola",
+            "birthYear": 1491,
+            "deathYear": 1556,
+            "description": "Ignatius of Loyola, venerated as Saint Ignatius of Loyola, was a Spanish Basque Catholic priest and theologian, who, with six companions, founded the religious order of the Society of Jesus",
+            "categories": [
+              "religious_leader",
+              "theologian",
+              "Jesuits"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Oratory of the Holy House of Loyola",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "ignatius-of-loyola",
+          "name": "Ignatius of Loyola",
+          "birthYear": 1491,
+          "deathYear": 1556,
+          "description": "Ignatius of Loyola, venerated as Saint Ignatius of Loyola, was a Spanish Basque Catholic priest and theologian, who, with six companions, founded the religious order of the Society of Jesus",
+          "categories": [
+            "religious_leader",
+            "theologian",
+            "Jesuits"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Oratory of the Holy House of Loyola",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "dwight-d-eisenhower",
+            "name": "Dwight D. Eisenhower",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+            "categories": [
+              "president",
+              "general",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+            "interestingFacts": []
+          },
+          {
+            "id": "frida-kahlo",
+            "name": "Frida Kahlo",
+            "birthYear": 1907,
+            "deathYear": 1954,
+            "description": "Mexican painter known for her self-portraits and works inspired by Mexican folk art and surrealism",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Coyoacán, Mexico",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+            "interestingFacts": [
+              "She began painting while recovering from a devastating bus accident at age 18",
+              "55 of her 143 paintings are self-portraits"
+            ]
+          },
+          {
+            "id": "m-f-husain",
+            "name": "M. F. Husain",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Maqbool Fida Husain was an Indian painter and film director who painted narrative paintings in a modified Cubist style.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandharpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._F._Husain",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1904,
+        "usedPeopleIds": [
+          "m-f-husain",
+          "dwight-d-eisenhower",
+          "frida-kahlo",
+          "ignatius-of-loyola"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "amitabh-bachchan",
+            "name": "Amitabh Bachchan",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          },
+          {
+            "id": "amitabh-bachchan",
+            "name": "Amitabh Bachchan",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "stephanie-kwolek",
+          "kanshi-ram",
+          "mary-seacole",
+          "amitabh-bachchan"
+        ]
+      },
+      "correctAnswer": [
+        "mary-seacole",
+        "stephanie-kwolek",
+        "kanshi-ram",
+        "amitabh-bachchan"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-harald-v",
+          "name": "King Harald V",
+          "birthYear": 1937,
+          "deathYear": null,
+          "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+          "categories": [
+            "king",
+            "monarch",
+            "Norway"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Skaugum",
+          "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "al-khwarizmi",
+            "name": "Al-Khwarizmi",
+            "birthYear": 780,
+            "deathYear": 850,
+            "description": "Persian mathematician and astronomer, considered the father of algebra",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Khwarezm (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+            "interestingFacts": [
+              "The word 'algorithm' is derived from the Latin form of his name",
+              "The word 'algebra' comes from the title of his most famous book"
+            ]
+          },
+          {
+            "id": "desmond-tutu",
+            "name": "Desmond_Tutu",
+            "birthYear": 1931,
+            "deathYear": 2021,
+            "description": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist.",
+            "categories": [
+              "cleric",
+              "anti_apartheid_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Munsieville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "desmond-tutu",
+              "name": "Desmond_Tutu",
+              "birthYear": 1931,
+              "deathYear": 2021,
+              "description": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist.",
+              "categories": [
+                "cleric",
+                "anti_apartheid_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Munsieville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "king-edward-viii",
+              "name": "King Edward VIII",
+              "birthYear": 1894,
+              "deathYear": 1972,
+              "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+              "categories": [
+                "monarch",
+                "king",
+                "abdication"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "White Lodge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 43
+          },
+          {
+            "person": {
+              "id": "al-khwarizmi",
+              "name": "Al-Khwarizmi",
+              "birthYear": 780,
+              "deathYear": 850,
+              "description": "Persian mathematician and astronomer, considered the father of algebra",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Khwarezm (modern Uzbekistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+              "interestingFacts": [
+                "The word 'algorithm' is derived from the Latin form of his name",
+                "The word 'algebra' comes from the title of his most famous book"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 1157
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "desmond-tutu",
+          "name": "Desmond_Tutu",
+          "birthYear": 1931,
+          "deathYear": 2021,
+          "description": "Desmond Mpilo Tutu was a South African Anglican bishop and theologian, known for his work as an anti-apartheid and human rights activist.",
+          "categories": [
+            "cleric",
+            "anti_apartheid_activist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Munsieville",
+          "wikipedia": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "king-harald-v",
+          "king-edward-viii",
+          "al-khwarizmi",
+          "desmond-tutu"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "toni-morrison",
+          "name": "Toni Morrison",
+          "birthYear": 1931,
+          "deathYear": 2019,
+          "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+          "categories": [
+            "writer",
+            "novelist",
+            "editor",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lorain",
+          "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "angelique-kidjo",
+            "name": "Angélique_Kidjo",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Angélique Kpasseloko Hinto Hounsinou Kandjo Manta Zogbin Kidjo is a French-Beninese musician, actress, and activist. Kidjo has won five Grammy Awards and a Polar Music Prize.",
+            "categories": [
+              "singer",
+              "musician",
+              "activist",
+              "Grammy_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ouidah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angélique_Kidjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "ed-sheeran",
+            "name": "Ed Sheeran",
+            "birthYear": 1991,
+            "deathYear": null,
+            "description": "Edward Christopher Sheeran is an English singer-songwriter. Born in Halifax, West Yorkshire, and raised in Framlingham, Suffolk, he began writing songs around the age of eleven.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Halifax",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+            "interestingFacts": []
+          },
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "angelique-kidjo",
+              "name": "Angélique_Kidjo",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Angélique Kpasseloko Hinto Hounsinou Kandjo Manta Zogbin Kidjo is a French-Beninese musician, actress, and activist. Kidjo has won five Grammy Awards and a Polar Music Prize.",
+              "categories": [
+                "singer",
+                "musician",
+                "activist",
+                "Grammy_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ouidah",
+              "wikipedia": "https://en.wikipedia.org/wiki/Angélique_Kidjo",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 59
+          },
+          {
+            "person": {
+              "id": "ed-sheeran",
+              "name": "Ed Sheeran",
+              "birthYear": 1991,
+              "deathYear": null,
+              "description": "Edward Christopher Sheeran is an English singer-songwriter. Born in Halifax, West Yorkshire, and raised in Framlingham, Suffolk, he began writing songs around the age of eleven.",
+              "categories": [
+                "singer",
+                "songwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Halifax",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 28
+          },
+          {
+            "person": {
+              "id": "bessie-coleman",
+              "name": "Bessie Coleman",
+              "birthYear": 1892,
+              "deathYear": 1926,
+              "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+              "categories": [
+                "aviator",
+                "explorer",
+                "pioneer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "toni-morrison",
+          "angelique-kidjo",
+          "ed-sheeran",
+          "bessie-coleman"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "erik-erikson",
+            "name": "Erik Erikson",
+            "birthYear": 1902,
+            "deathYear": 1994,
+            "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+            "categories": [
+              "psychologist",
+              "psychoanalyst",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+            "interestingFacts": []
+          },
+          {
+            "id": "niels-bohr",
+            "name": "Niels Bohr",
+            "birthYear": 1885,
+            "deathYear": 1962,
+            "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+            "categories": [
+              "scientist",
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-cendrars",
+            "name": "Blaise Cendrars",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+            "categories": [
+              "writer",
+              "poet",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "La Chaux-de-Fonds",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1833,
+            1892
+          ],
+          [
+            1902,
+            1961
+          ],
+          [
+            1885,
+            1994
+          ],
+          [
+            1971,
+            2030
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1902,
+          1961
+        ],
+        "usedPeopleIds": [
+          "erik-erikson",
+          "niels-bohr",
+          "blaise-cendrars"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

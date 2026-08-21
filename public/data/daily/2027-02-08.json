@@ -1,0 +1,836 @@
+{
+  "puzzle_id": "2027-02-08",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "queen-victoria",
+              "name": "Queen Victoria",
+              "birthYear": 1819,
+              "deathYear": 1901,
+              "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+              "interestingFacts": [
+                "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+                "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+              ]
+            },
+            {
+              "id": "george-washington-carver",
+              "name": "George Washington Carver",
+              "birthYear": 1864,
+              "deathYear": 1943,
+              "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+              "categories": [
+                "scientist",
+                "botanist",
+                "inventor",
+                "educator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "United States",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "haruki-murakami",
+              "name": "Haruki Murakami",
+              "birthYear": 1949,
+              "deathYear": null,
+              "description": "Haruki Murakami  is a Japanese writer. His novels, essays, and short stories have been best-sellers in Japan and internationally, with his work translated into 50 languages and having sold millions",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fushimi-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+              "interestingFacts": []
+            },
+            {
+              "id": "rudolf-clausius",
+              "name": "Rudolf Clausius",
+              "birthYear": 1822,
+              "deathYear": 1888,
+              "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+              "categories": [
+                "physicist",
+                "thermodynamics",
+                "mathematics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Koszalin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "j-robert-oppenheimer",
+              "name": "J. Robert Oppenheimer",
+              "birthYear": 1904,
+              "deathYear": 1967,
+              "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+              "categories": [
+                "physicist",
+                "nuclear_physics",
+                "Manhattan_Project"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+              "interestingFacts": []
+            },
+            {
+              "id": "ibn-khaldun",
+              "name": "Ibn Khaldun",
+              "birthYear": 1332,
+              "deathYear": 1406,
+              "description": "Arab historian and philosopher, considered one of the founders of modern sociology and historiography",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "expert",
+              "birthPlace": "Tunis, Tunisia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+              "interestingFacts": [
+                "His Muqaddimah anticipated many ideas of modern economics and sociology by centuries",
+                "He met Tamerlane during the siege of Damascus and wrote about the encounter"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "gamal-abdel-nasser",
+              "name": "Gamal_Abdel_Nasser",
+              "birthYear": 1918,
+              "deathYear": 1970,
+              "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+              "categories": [
+                "politician",
+                "military_leader",
+                "pan_Africanist",
+                "Arab_nationalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bakos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+              "interestingFacts": []
+            },
+            {
+              "id": "burna-boy",
+              "name": "Burna_Boy",
+              "birthYear": 1991,
+              "deathYear": null,
+              "description": "Damini Ebunoluwa Ogulu, known professionally as Burna Boy, is a Nigerian singer, songwriter, and record producer.",
+              "categories": [
+                "singer",
+                "musician",
+                "Afrobeats",
+                "Grammy_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Port Harcourt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Burna_Boy",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "queen-victoria",
+            "name": "Queen Victoria",
+            "birthYear": 1819,
+            "deathYear": 1901,
+            "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+            "interestingFacts": [
+              "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+              "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+            ]
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "queen-victoria",
+          "george-washington-carver",
+          "haruki-murakami",
+          "rudolf-clausius",
+          "j-robert-oppenheimer",
+          "ibn-khaldun",
+          "gamal-abdel-nasser",
+          "burna-boy"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-oppenheimer",
+            "name": "Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "military_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "harriet-tubman",
+            "name": "Harriet Tubman",
+            "birthYear": 1822,
+            "deathYear": 1913,
+            "description": "American abolitionist who escaped slavery and led hundreds of others to freedom via the Underground Railroad",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Dorchester County, Maryland, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+            "interestingFacts": [
+              "She made 13 rescue missions, freeing approximately 70 enslaved people",
+              "She served as a spy for the Union Army during the Civil War"
+            ]
+          },
+          {
+            "id": "brahmagupta",
+            "name": "Brahmagupta",
+            "birthYear": 598,
+            "deathYear": 670,
+            "description": "Brahmagupta was an Indian mathematician and astronomer who is credited as the first person to understand and formalize the concept of the number zero for nothing in mathematics.",
+            "categories": [
+              "scientist",
+              "mathematician",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Bhinmal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Brahmagupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "vint-cerf",
+            "name": "Vint Cerf",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Vinton Gray Cerf is an American Internet pioneer and is recognized as one of \"the fathers of the Internet\", sharing this title with TCP/IP co-developer Robert Kahn.",
+            "categories": [
+              "computer_scientist",
+              "internet_pioneer",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vint_Cerf",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "brahmagupta",
+            "name": "Brahmagupta",
+            "birthYear": 598,
+            "deathYear": 670,
+            "description": "Brahmagupta was an Indian mathematician and astronomer who is credited as the first person to understand and formalize the concept of the number zero for nothing in mathematics.",
+            "categories": [
+              "scientist",
+              "mathematician",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Bhinmal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Brahmagupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "harriet-tubman",
+            "name": "Harriet Tubman",
+            "birthYear": 1822,
+            "deathYear": 1913,
+            "description": "American abolitionist who escaped slavery and led hundreds of others to freedom via the Underground Railroad",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Dorchester County, Maryland, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+            "interestingFacts": [
+              "She made 13 rescue missions, freeing approximately 70 enslaved people",
+              "She served as a spy for the Union Army during the Civil War"
+            ]
+          },
+          {
+            "id": "robert-oppenheimer",
+            "name": "Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "military_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "vint-cerf",
+            "name": "Vint Cerf",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Vinton Gray Cerf is an American Internet pioneer and is recognized as one of \"the fathers of the Internet\", sharing this title with TCP/IP co-developer Robert Kahn.",
+            "categories": [
+              "computer_scientist",
+              "internet_pioneer",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vint_Cerf",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "harriet-tubman",
+          "robert-oppenheimer",
+          "brahmagupta",
+          "vint-cerf"
+        ]
+      },
+      "correctAnswer": [
+        "brahmagupta",
+        "harriet-tubman",
+        "robert-oppenheimer",
+        "vint-cerf"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-letsie-iii",
+          "name": "King Letsie III",
+          "birthYear": 1963,
+          "deathYear": null,
+          "description": "Letsie III is King of Lesotho. He succeeded his father, Bereng Seeiso Moshoeshoe II, who was forced into exile in 1990.",
+          "categories": [
+            "king",
+            "monarch",
+            "Lesotho"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Morija",
+          "wikipedia": "https://en.wikipedia.org/wiki/Letsie_III",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "edward-jenner",
+            "name": "Edward Jenner",
+            "birthYear": 1749,
+            "deathYear": 1823,
+            "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+            "categories": [
+              "physician",
+              "vaccination",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Berkeley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+            "interestingFacts": []
+          },
+          {
+            "id": "walt-whitman",
+            "name": "Walt Whitman",
+            "birthYear": 1819,
+            "deathYear": 1892,
+            "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+            "interestingFacts": []
+          },
+          {
+            "id": "angela-merkel",
+            "name": "Angela Merkel",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+            "categories": [
+              "politician",
+              "statesman",
+              "German_history",
+              "chancellor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Elim hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "angela-merkel",
+              "name": "Angela Merkel",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+              "categories": [
+                "politician",
+                "statesman",
+                "German_history",
+                "chancellor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Elim hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 63
+          },
+          {
+            "person": {
+              "id": "edward-jenner",
+              "name": "Edward Jenner",
+              "birthYear": 1749,
+              "deathYear": 1823,
+              "description": "Edward Jenner was an English physician and scientist who pioneered the concept of vaccines and created the smallpox vaccine, the world's first vaccine.",
+              "categories": [
+                "physician",
+                "vaccination",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berkeley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_Jenner",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "walt-whitman",
+              "name": "Walt Whitman",
+              "birthYear": 1819,
+              "deathYear": 1892,
+              "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+              "categories": [
+                "poet",
+                "writer",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Long Island",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "king-letsie-iii",
+          "edward-jenner",
+          "walt-whitman",
+          "angela-merkel"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mukesh-ambani",
+          "name": "Mukesh Ambani",
+          "birthYear": 1957,
+          "deathYear": null,
+          "description": "Mukesh Dhirubhai Ambani is an Indian businessman. He is the chairman and managing director of Reliance Industries, the largest public company in India by market capitalisation in 2025.",
+          "categories": [
+            "businessperson",
+            "industrialist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Aden",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mukesh_Ambani",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          },
+          {
+            "id": "faith-kipyegon",
+            "name": "Faith_Kipyegon",
+            "birthYear": 1994,
+            "deathYear": null,
+            "description": "Faith Chepngetich Kipyegon is a Kenyan middle and long-distance runner. Kipyegon is the world record holder for the 1500 metres and the mile, and she is the former world record holder for the 5000",
+            "categories": [
+              "athlete",
+              "middle_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bomet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faith_Kipyegon",
+            "interestingFacts": []
+          },
+          {
+            "id": "kapil-dev",
+            "name": "Kapil Dev",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Kapildev Ramlal Nikhanj is an Indian former cricket team captain. Regarded as one of the greatest all-rounders in the history of cricket, he was a fast-medium bowler and a hard-hitting middle-order",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chandigarh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kapil_Dev",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "kapil-dev",
+              "name": "Kapil Dev",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Kapildev Ramlal Nikhanj is an Indian former cricket team captain. Regarded as one of the greatest all-rounders in the history of cricket, he was a fast-medium bowler and a hard-hitting middle-order",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chandigarh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kapil_Dev",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 67
+          },
+          {
+            "person": {
+              "id": "faith-kipyegon",
+              "name": "Faith_Kipyegon",
+              "birthYear": 1994,
+              "deathYear": null,
+              "description": "Faith Chepngetich Kipyegon is a Kenyan middle and long-distance runner. Kipyegon is the world record holder for the 1500 metres and the mile, and she is the former world record holder for the 5000",
+              "categories": [
+                "athlete",
+                "middle_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bomet",
+              "wikipedia": "https://en.wikipedia.org/wiki/Faith_Kipyegon",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "robert-falcon-scott",
+              "name": "Robert Falcon Scott",
+              "birthYear": 1868,
+              "deathYear": 1912,
+              "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+              "categories": [
+                "explorer",
+                "naval_officer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Plymouth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "mukesh-ambani",
+          "robert-falcon-scott",
+          "faith-kipyegon",
+          "kapil-dev"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          },
+          {
+            "id": "john-stuart-mill",
+            "name": "John Stuart Mill",
+            "birthYear": 1806,
+            "deathYear": 1873,
+            "description": "John Stuart Mill was an English philosopher, political economist, and politician. He was a paradigmatic philosopher of liberalism and has been described as \"the most influential English-speaking",
+            "categories": [
+              "philosopher",
+              "political_economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London Borough of Islington",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-piaget",
+            "name": "Jean Piaget",
+            "birthYear": 1896,
+            "deathYear": 1980,
+            "description": "Jean William Fritz Piaget was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology.",
+            "categories": [
+              "psychologist",
+              "educator",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Neuchâtel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean_Piaget",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-joyce",
+            "name": "James Joyce",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          },
+          {
+            "id": "john-stuart-mill",
+            "name": "John Stuart Mill",
+            "birthYear": 1806,
+            "deathYear": 1873,
+            "description": "John Stuart Mill was an English philosopher, political economist, and politician. He was a paradigmatic philosopher of liberalism and has been described as \"the most influential English-speaking",
+            "categories": [
+              "philosopher",
+              "political_economist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London Borough of Islington",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-joyce",
+            "name": "James Joyce",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "James Augustine Aloysius Joyce was an Irish novelist, poet, and literary critic. He contributed to the modernist movement and is regarded among the most influential and important writers of the 20th",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Joyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-piaget",
+            "name": "Jean Piaget",
+            "birthYear": 1896,
+            "deathYear": 1980,
+            "description": "Jean William Fritz Piaget was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology.",
+            "categories": [
+              "psychologist",
+              "educator",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Neuchâtel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean_Piaget",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jean-piaget",
+          "james-joyce",
+          "john-stuart-mill",
+          "michelangelo"
+        ]
+      },
+      "correctAnswer": [
+        "michelangelo",
+        "john-stuart-mill",
+        "james-joyce",
+        "jean-piaget"
+      ]
+    }
+  ]
+}

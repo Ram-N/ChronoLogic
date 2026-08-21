@@ -1,0 +1,858 @@
+{
+  "puzzle_id": "2027-04-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "bjorn-borg",
+            "name": "Björn Borg",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Björn Rune Borg is a Swedish former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 109 weeks.",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Swedish_sport"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Stockholm",
+            "wikipedia": "https://en.wikipedia.org/wiki/Björn_Borg",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "kublai-khan",
+            "name": "Kublai Khan",
+            "birthYear": 1215,
+            "deathYear": 1294,
+            "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+            "interestingFacts": [
+              "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+              "He hosted Marco Polo at his court for 17 years"
+            ]
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "bjorn-borg",
+            "name": "Björn Borg",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Björn Rune Borg is a Swedish former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 109 weeks.",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Swedish_sport"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Stockholm",
+            "wikipedia": "https://en.wikipedia.org/wiki/Björn_Borg",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "bjorn-borg",
+          "booker-t-washington",
+          "igor-stravinsky",
+          "kublai-khan"
+        ]
+      },
+      "correctAnswer": [
+        "kublai-khan",
+        "booker-t-washington",
+        "igor-stravinsky",
+        "bjorn-borg"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "humayun",
+              "name": "Humayun",
+              "birthYear": 1508,
+              "deathYear": 1556,
+              "description": "Nasir al-Din Muhammad, commonly known by his regnal name Humayun, was the second Mughal emperor, who ruled much of what is now eastern Afghanistan, Bangladesh, Northern India, and Pakistan from 1530",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Mughal_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kabul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Humayun",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-hussein-of-jordan",
+              "name": "King Hussein of Jordan",
+              "birthYear": 1935,
+              "deathYear": 1999,
+              "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Jordan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amman",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "albert-luthuli",
+              "name": "Albert_Luthuli",
+              "birthYear": 1898,
+              "deathYear": 1967,
+              "description": "Albert John Luthuli was a South African anti-apartheid activist, traditional leader, and politician who served as the President-General of the African National Congress from 1952 until his murder in",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bulawayo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Lutuli",
+              "interestingFacts": []
+            },
+            {
+              "id": "mary-seacole",
+              "name": "Mary Seacole",
+              "birthYear": 1805,
+              "deathYear": 1881,
+              "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+              "categories": [
+                "nurse",
+                "businesswoman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kingston",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "emmanuel-macron",
+              "name": "Emmanuel Macron",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Emmanuel Jean-Michel Frédéric Macron is a French politician who has served as President of France since 2017. He has been a member of Renaissance since founding the party in 2016.",
+              "categories": [
+                "politician",
+                "statesman",
+                "French_politics",
+                "president"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amiens",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+              "interestingFacts": []
+            },
+            {
+              "id": "stephen-king",
+              "name": "Stephen King",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Stephen Edwin King is an American author. Dubbed the \"King of Horror\", he is widely known for his horror fiction and has also explored other genres, among them suspense, crime, science-fiction,",
+              "categories": [
+                "writer",
+                "novelist",
+                "screenwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Portland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephen_King",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "homi-j-bhabha",
+              "name": "Homi J. Bhabha",
+              "birthYear": 1909,
+              "deathYear": 1966,
+              "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+              "categories": [
+                "scientist",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+              "interestingFacts": []
+            },
+            {
+              "id": "suleiman-the-magnificent",
+              "name": "Suleiman the Magnificent",
+              "birthYear": 1494,
+              "deathYear": 1566,
+              "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Trabzon, Turkey",
+              "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+              "interestingFacts": [
+                "He personally led 13 major military campaigns",
+                "He was also known as 'The Lawgiver' for his extensive legal reforms"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "emmanuel-macron",
+            "name": "Emmanuel Macron",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Emmanuel Jean-Michel Frédéric Macron is a French politician who has served as President of France since 2017. He has been a member of Renaissance since founding the party in 2016.",
+            "categories": [
+              "politician",
+              "statesman",
+              "French_politics",
+              "president"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amiens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephen-king",
+            "name": "Stephen King",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Stephen Edwin King is an American author. Dubbed the \"King of Horror\", he is widely known for his horror fiction and has also explored other genres, among them suspense, crime, science-fiction,",
+            "categories": [
+              "writer",
+              "novelist",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Portland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_King",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "humayun",
+          "king-hussein-of-jordan",
+          "albert-luthuli",
+          "mary-seacole",
+          "emmanuel-macron",
+          "stephen-king",
+          "homi-j-bhabha",
+          "suleiman-the-magnificent"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "walter-sisulu",
+          "name": "Walter_Sisulu",
+          "birthYear": 1912,
+          "deathYear": 2003,
+          "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+          "categories": [
+            "politician",
+            "anti_apartheid_activist",
+            "ANC_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Transkei",
+          "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "tiger-woods",
+            "name": "Tiger Woods",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Eldrick Tont \"Tiger\" Woods is an American professional golfer. He is widely regarded as one of the greatest golfers of all time and as one of the most famous athletes in modern history.",
+            "categories": [
+              "golfer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cypress",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods",
+            "interestingFacts": []
+          },
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "frank-sinatra",
+            "name": "Frank Sinatra",
+            "birthYear": 1915,
+            "deathYear": 1998,
+            "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+            "categories": [
+              "singer",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hoboken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "frank-sinatra",
+              "name": "Frank Sinatra",
+              "birthYear": 1915,
+              "deathYear": 1998,
+              "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+              "categories": [
+                "singer",
+                "actor",
+                "entertainer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hoboken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 3
+          },
+          {
+            "person": {
+              "id": "tiger-woods",
+              "name": "Tiger Woods",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Eldrick Tont \"Tiger\" Woods is an American professional golfer. He is widely regarded as one of the greatest golfers of all time and as one of the most famous athletes in modern history.",
+              "categories": [
+                "golfer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cypress",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 63
+          },
+          {
+            "person": {
+              "id": "genghis-khan",
+              "name": "Genghis Khan",
+              "birthYear": 1162,
+              "deathYear": 1227,
+              "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "easy",
+              "birthPlace": "Khentii, Mongolia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+              "interestingFacts": [
+                "About 0.5% of the world's male population may be descended from him",
+                "His empire had a postal system that could deliver messages across Asia in days"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 750
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "frank-sinatra",
+          "name": "Frank Sinatra",
+          "birthYear": 1915,
+          "deathYear": 1998,
+          "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+          "categories": [
+            "singer",
+            "actor",
+            "entertainer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hoboken",
+          "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "walter-sisulu",
+          "tiger-woods",
+          "genghis-khan",
+          "frank-sinatra"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dev-anand",
+          "name": "Dev Anand",
+          "birthYear": 1923,
+          "deathYear": 2011,
+          "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+          "categories": [
+            "actor",
+            "film",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Shakargarh Tehsil",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-william-iii",
+            "name": "King William III",
+            "birthYear": 1650,
+            "deathYear": 1702,
+            "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Binnenhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "euclid",
+            "name": "Euclid",
+            "birthYear": -325,
+            "deathYear": -265,
+            "description": "Greek mathematician often referred to as the father of geometry, author of Elements",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Euclid",
+            "interestingFacts": [
+              "His Elements was used as a mathematics textbook for over 2,000 years",
+              "When asked if there was a shorter way to learn geometry, he reportedly said 'There is no royal road'"
+            ]
+          },
+          {
+            "id": "mohamed-salah",
+            "name": "Mohamed_Salah",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+            "categories": [
+              "footballer",
+              "athlete",
+              "Egypt"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagrig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "mohamed-salah",
+              "name": "Mohamed_Salah",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Mohamed Salah Hamed Mahrous Ghaly is an Egyptian professional footballer who plays as a right winger for Süper Lig club Trabzonspor and captains the Egypt national team.",
+              "categories": [
+                "footballer",
+                "athlete",
+                "Egypt"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nagrig",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 19
+          },
+          {
+            "person": {
+              "id": "king-william-iii",
+              "name": "King William III",
+              "birthYear": 1650,
+              "deathYear": 1702,
+              "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Binnenhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "euclid",
+              "name": "Euclid",
+              "birthYear": -325,
+              "deathYear": -265,
+              "description": "Greek mathematician often referred to as the father of geometry, author of Elements",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Euclid",
+              "interestingFacts": [
+                "His Elements was used as a mathematics textbook for over 2,000 years",
+                "When asked if there was a shorter way to learn geometry, he reportedly said 'There is no royal road'"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dev-anand",
+          "king-william-iii",
+          "euclid",
+          "mohamed-salah"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "christopher-wren",
+            "name": "Christopher Wren",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+            "categories": [
+              "architect",
+              "scientist",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Knoyle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "christopher-wren",
+            "name": "Christopher Wren",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+            "categories": [
+              "architect",
+              "scientist",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Knoyle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-sobhuza-ii",
+          "kanshi-ram",
+          "george-washington",
+          "christopher-wren"
+        ]
+      },
+      "correctAnswer": [
+        "christopher-wren",
+        "george-washington",
+        "king-sobhuza-ii",
+        "kanshi-ram"
+      ]
+    }
+  ]
+}

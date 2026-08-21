@@ -1,0 +1,747 @@
+{
+  "puzzle_id": "2027-08-02",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "m-s-swaminathan",
+            "name": "M. S. Swaminathan",
+            "birthYear": 1925,
+            "deathYear": 2023,
+            "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+            "categories": [
+              "scientist",
+              "agricultural_scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kudanthaiyan",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+            "interestingFacts": []
+          },
+          {
+            "id": "mansa-musa",
+            "name": "Mansa Musa",
+            "birthYear": 1280,
+            "deathYear": 1337,
+            "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "Mali Empire, West Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+            "interestingFacts": [
+              "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+              "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+            ]
+          },
+          {
+            "id": "steve-martin",
+            "name": "Steve Martin",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Waco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "mansa-musa",
+          "name": "Mansa Musa",
+          "birthYear": 1280,
+          "deathYear": 1337,
+          "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Africa",
+          "difficulty": "medium",
+          "birthPlace": "Mali Empire, West Africa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+          "interestingFacts": [
+            "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+            "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-s-swaminathan",
+            "name": "M. S. Swaminathan",
+            "birthYear": 1925,
+            "deathYear": 2023,
+            "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+            "categories": [
+              "scientist",
+              "agricultural_scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kudanthaiyan",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-martin",
+            "name": "Steve Martin",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Waco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1927,
+        "usedPeopleIds": [
+          "m-s-swaminathan",
+          "mansa-musa",
+          "steve-martin",
+          "ronald-reagan"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "alexander-hamilton",
+              "name": "Alexander Hamilton",
+              "birthYear": 1757,
+              "deathYear": 1804,
+              "description": "Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.",
+              "categories": [
+                "founding_father",
+                "politician",
+                "statesman",
+                "economist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Charlestown",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+              "interestingFacts": []
+            },
+            {
+              "id": "winnie-mandela",
+              "name": "Winnie_Mandela",
+              "birthYear": 1936,
+              "deathYear": 2018,
+              "description": "Nomzamo Winifred Zanyiwe Madikizela-Mandela, also known as Winnie Mandela, was a South African politician, anti-apartheid activist, and second wife of Nelson Mandela.",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bizana",
+              "wikipedia": "https://en.wikipedia.org/wiki/Winnie_Madikizela-Mandela",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "rudyard-kipling",
+              "name": "Rudyard Kipling",
+              "birthYear": 1865,
+              "deathYear": 1936,
+              "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+              "categories": [
+                "writer",
+                "poet",
+                "journalist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+              "interestingFacts": []
+            },
+            {
+              "id": "george-washington-carver",
+              "name": "George Washington Carver",
+              "birthYear": 1864,
+              "deathYear": 1943,
+              "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+              "categories": [
+                "scientist",
+                "botanist",
+                "inventor",
+                "educator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "United States",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "annie-besant",
+              "name": "Annie Besant",
+              "birthYear": 1847,
+              "deathYear": 1933,
+              "description": "Annie Besant was an English socialist, theosophist, freemason, women's rights and activist, educationist, involved in women's rights, Home Rule, and Indian nationalism.",
+              "categories": [
+                "politician",
+                "social_reformer",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Clapham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+              "interestingFacts": []
+            },
+            {
+              "id": "emperor-kangxi",
+              "name": "Emperor Kangxi",
+              "birthYear": 1654,
+              "deathYear": 1722,
+              "description": "The Kangxi Emperor, also known by his temple name Emperor Shengzu of Qing, personal name Xuanye, was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Qing_dynasty"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kangxi_Emperor",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-henry-i",
+              "name": "King Henry I",
+              "birthYear": 1068,
+              "deathYear": 1135,
+              "description": "Henry I, also known as Henry Beauclerc, was King of England from 1100 to his death in 1135. He was the fourth son of William the Conqueror and was educated in Latin and the liberal arts.",
+              "categories": [
+                "monarch",
+                "king",
+                "Norman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Selby",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_I_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "xu-guangqi",
+              "name": "Xu Guangqi",
+              "birthYear": 1562,
+              "deathYear": 1633,
+              "description": "Chinese agronomist, astronomer, and mathematician who bridged Eastern and Western science",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient China",
+              "difficulty": "expert",
+              "birthPlace": "Shanghai, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Xu_Guangqi",
+              "interestingFacts": [
+                "He translated Euclid's Elements into Chinese with Jesuit missionary Matteo Ricci",
+                "His agricultural encyclopedia helped improve farming practices across China"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "rudyard-kipling",
+            "name": "Rudyard Kipling",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+            "categories": [
+              "writer",
+              "poet",
+              "journalist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-hamilton",
+          "winnie-mandela",
+          "rudyard-kipling",
+          "george-washington-carver",
+          "annie-besant",
+          "emperor-kangxi",
+          "king-henry-i",
+          "xu-guangqi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "yao-ming",
+          "name": "Yao Ming",
+          "birthYear": 1980,
+          "deathYear": null,
+          "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+          "categories": [
+            "basketball_player",
+            "athlete"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shanghai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-james-ii",
+            "name": "King James II",
+            "birthYear": 1633,
+            "deathYear": 1701,
+            "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "lech-waesa",
+            "name": "Lech Wałęsa",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+            "categories": [
+              "politician",
+              "activist",
+              "labor_leader",
+              "Poland"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Popowo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "lech-waesa",
+              "name": "Lech Wałęsa",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+              "categories": [
+                "politician",
+                "activist",
+                "labor_leader",
+                "Poland"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Popowo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 46
+          },
+          {
+            "person": {
+              "id": "king-james-ii",
+              "name": "King James II",
+              "birthYear": 1633,
+              "deathYear": 1701,
+              "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "muhammad-ali-jinnah",
+              "name": "Muhammad Ali Jinnah",
+              "birthYear": 1876,
+              "deathYear": 1948,
+              "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Karachi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "yao-ming",
+          "king-james-ii",
+          "lech-waesa",
+          "muhammad-ali-jinnah"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "benjamin-harrison",
+          "name": "Benjamin Harrison",
+          "birthYear": 1833,
+          "deathYear": 1901,
+          "description": "Benjamin Harrison was the 23rd president of the United States, serving from 1889 to 1893. He was a member of the Harrison family of Virginia—a grandson of the ninth president, William Henry Harrison,",
+          "categories": [
+            "president",
+            "politician",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "North Bend",
+          "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Harrison",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "meiji-emperor",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor of Japan who presided over the Meiji Restoration, transforming Japan into a modern industrial power",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": [
+              "Under his reign, Japan went from a feudal society to an industrialized world power in one generation",
+              "He composed over 100,000 poems during his lifetime"
+            ]
+          },
+          {
+            "id": "steve-jobs",
+            "name": "Steve Jobs",
+            "birthYear": 1955,
+            "deathYear": 2011,
+            "description": "Steven Paul Jobs was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Inc.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "inventor",
+              "technology_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+            "interestingFacts": []
+          },
+          {
+            "id": "kamal-haasan",
+            "name": "Kamal Haasan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Kamal Haasan is an Indian filmmaker and politician, currently serving as a Member of Parliament, Rajya Sabha for Tamil Nadu.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paramakudi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kamal_Haasan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "meiji-emperor",
+              "name": "Emperor Meiji",
+              "birthYear": 1852,
+              "deathYear": 1912,
+              "description": "Emperor of Japan who presided over the Meiji Restoration, transforming Japan into a modern industrial power",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Japan",
+              "difficulty": "medium",
+              "birthPlace": "Kyoto, Japan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+              "interestingFacts": [
+                "Under his reign, Japan went from a feudal society to an industrialized world power in one generation",
+                "He composed over 100,000 poems during his lifetime"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 19
+          },
+          {
+            "person": {
+              "id": "kamal-haasan",
+              "name": "Kamal Haasan",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Kamal Haasan is an Indian filmmaker and politician, currently serving as a Member of Parliament, Rajya Sabha for Tamil Nadu.",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Paramakudi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kamal_Haasan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 121
+          },
+          {
+            "person": {
+              "id": "steve-jobs",
+              "name": "Steve Jobs",
+              "birthYear": 1955,
+              "deathYear": 2011,
+              "description": "Steven Paul Jobs was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Inc.",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "inventor",
+                "technology_pioneer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 122
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "meiji-emperor",
+          "name": "Emperor Meiji",
+          "birthYear": 1852,
+          "deathYear": 1912,
+          "description": "Emperor of Japan who presided over the Meiji Restoration, transforming Japan into a modern industrial power",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Japan",
+          "difficulty": "medium",
+          "birthPlace": "Kyoto, Japan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+          "interestingFacts": [
+            "Under his reign, Japan went from a feudal society to an industrialized world power in one generation",
+            "He composed over 100,000 poems during his lifetime"
+          ]
+        },
+        "usedPeopleIds": [
+          "benjamin-harrison",
+          "meiji-emperor",
+          "steve-jobs",
+          "kamal-haasan"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "bach",
+          "name": "Johann Sebastian Bach",
+          "birthYear": 1685,
+          "deathYear": 1750,
+          "description": "German composer and musician of the Baroque period, widely regarded as one of the greatest composers of all time",
+          "categories": [
+            "Musicians"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "easy",
+          "birthPlace": "Eisenach, Germany",
+          "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+          "interestingFacts": [
+            "He had 20 children, and several became famous composers themselves",
+            "His music was largely forgotten until Felix Mendelssohn revived interest in it 80 years after his death"
+          ]
+        },
+        "event": {
+          "id": "glorious-revolution",
+          "name": "Glorious Revolution",
+          "startYear": 1688,
+          "endYear": 1689,
+          "description": "Overthrow of King James II of England by William of Orange",
+          "categories": [
+            "revolution"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 3,
+        "ageOptions": [
+          18,
+          5,
+          3,
+          1
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "bach"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

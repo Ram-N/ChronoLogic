@@ -1,0 +1,751 @@
+{
+  "puzzle_id": "2027-06-10",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "robert-baden-powell",
+            "name": "Robert Baden-Powell",
+            "birthYear": 1857,
+            "deathYear": 1941,
+            "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+            "categories": [
+              "soldier",
+              "adventurer",
+              "writer",
+              "founder_of_scouting"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paddington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+            "interestingFacts": []
+          },
+          {
+            "id": "vasco-da-gama",
+            "name": "Vasco da Gama",
+            "birthYear": 1460,
+            "deathYear": 1525,
+            "description": "Vasco da Gama was a Portuguese mariner, explorer and nobleman. His discovery of the first direct maritime route between Europe and India via the Cape of Good Hope and across the Indian Ocean from",
+            "categories": [
+              "explorer",
+              "navigator",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          },
+          {
+            "id": "marcel-proust",
+            "name": "Marcel Proust",
+            "birthYear": 1871,
+            "deathYear": 1922,
+            "description": "Valentin Louis Georges Eugène Marcel Proust was a French novelist, literary critic, and essayist best known for his novel À la recherche du temps perdu, which was published in seven volumes between",
+            "categories": [
+              "writer",
+              "novelist",
+              "French_literature",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "16th arrondissement of Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marcel_Proust",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "vasco-da-gama",
+          "name": "Vasco da Gama",
+          "birthYear": 1460,
+          "deathYear": 1525,
+          "description": "Vasco da Gama was a Portuguese mariner, explorer and nobleman. His discovery of the first direct maritime route between Europe and India via the Cape of Good Hope and across the Indian Ocean from",
+          "categories": [
+            "explorer",
+            "navigator",
+            "sailor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Sines",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "robert-baden-powell",
+            "name": "Robert Baden-Powell",
+            "birthYear": 1857,
+            "deathYear": 1941,
+            "description": "\nLieutenant-General Robert Stephenson Smyth Baden-Powell, 1st Baron Baden-Powell, was a British Army officer, writer, founder of The Boy Scouts Association and its first Chief Scout, and founder,",
+            "categories": [
+              "soldier",
+              "adventurer",
+              "writer",
+              "founder_of_scouting"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paddington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Baden-Powell",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexandra-david-neel",
+            "name": "Alexandra David-Néel",
+            "birthYear": 1868,
+            "deathYear": 1969,
+            "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "spiritualist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint-Mandé",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+            "interestingFacts": []
+          },
+          {
+            "id": "marcel-proust",
+            "name": "Marcel Proust",
+            "birthYear": 1871,
+            "deathYear": 1922,
+            "description": "Valentin Louis Georges Eugène Marcel Proust was a French novelist, literary critic, and essayist best known for his novel À la recherche du temps perdu, which was published in seven volumes between",
+            "categories": [
+              "writer",
+              "novelist",
+              "French_literature",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "16th arrondissement of Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marcel_Proust",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1865,
+        "usedPeopleIds": [
+          "robert-baden-powell",
+          "vasco-da-gama",
+          "alexandra-david-neel",
+          "marcel-proust"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "anton-chekhov",
+              "name": "Anton Chekhov",
+              "birthYear": 1860,
+              "deathYear": 1904,
+              "description": "Anton Pavlovich Chekhov was a Russian playwright and short story writer. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best",
+              "categories": [
+                "writer",
+                "playwright",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Taganrog",
+              "wikipedia": "https://en.wikipedia.org/wiki/Anton_Chekhov",
+              "interestingFacts": []
+            },
+            {
+              "id": "frederick-douglass",
+              "name": "Frederick Douglass",
+              "birthYear": 1818,
+              "deathYear": 1895,
+              "description": "American social reformer, abolitionist, and writer who escaped slavery and became a national leader",
+              "categories": [
+                "Political Leaders",
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "medium",
+              "birthPlace": "Talbot County, Maryland, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+              "interestingFacts": [
+                "He taught himself to read and write, which was illegal for enslaved people",
+                "He was the most photographed American of the 19th century"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "ibn-battuta",
+              "name": "Ibn Battuta",
+              "birthYear": 1304,
+              "deathYear": 1369,
+              "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Tangier, Morocco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+              "interestingFacts": [
+                "He traveled more than 70,000 miles — three times farther than Marco Polo",
+                "He visited the equivalent of 44 modern countries over 29 years"
+              ]
+            },
+            {
+              "id": "thomas-aquinas",
+              "name": "Thomas Aquinas",
+              "birthYear": 1225,
+              "deathYear": 1274,
+              "description": "Italian Dominican friar and philosopher whose Summa Theologica is a cornerstone of Catholic theology",
+              "categories": [
+                "Philosophers",
+                "Religious Leaders"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "expert",
+              "birthPlace": "Roccasecca, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+              "interestingFacts": [
+                "His classmates called him 'the dumb ox' because of his large build and quiet demeanor",
+                "He synthesized Aristotelian philosophy with Christian theology"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "george-stephenson",
+              "name": "George Stephenson",
+              "birthYear": 1781,
+              "deathYear": 1848,
+              "description": "George Stephenson was an English civil engineer and mechanical engineer. Renowned as the \"Father of Railways\", Stephenson was considered by the Victorians as a great example of diligent application",
+              "categories": [
+                "engineer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Northumberland",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Stephenson",
+              "interestingFacts": []
+            },
+            {
+              "id": "emperor-hirohito",
+              "name": "Emperor Hirohito",
+              "birthYear": 1901,
+              "deathYear": 1989,
+              "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Japan",
+                "World_War_II"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Akasaka Estate",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sri-aurobindo",
+              "name": "Sri Aurobindo",
+              "birthYear": 1872,
+              "deathYear": 1950,
+              "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+              "categories": [
+                "philosopher",
+                "writer",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sri Aurobindo Bhawan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+              "interestingFacts": []
+            },
+            {
+              "id": "buddha",
+              "name": "Siddhartha Gautama (Buddha)",
+              "birthYear": -563,
+              "deathYear": -483,
+              "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+              "categories": [
+                "Religious Leaders",
+                "Philosophers"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini, Nepal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": [
+                "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+                "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "anton-chekhov",
+            "name": "Anton Chekhov",
+            "birthYear": 1860,
+            "deathYear": 1904,
+            "description": "Anton Pavlovich Chekhov was a Russian playwright and short story writer. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best",
+            "categories": [
+              "writer",
+              "playwright",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Taganrog",
+            "wikipedia": "https://en.wikipedia.org/wiki/Anton_Chekhov",
+            "interestingFacts": []
+          },
+          {
+            "id": "frederick-douglass",
+            "name": "Frederick Douglass",
+            "birthYear": 1818,
+            "deathYear": 1895,
+            "description": "American social reformer, abolitionist, and writer who escaped slavery and became a national leader",
+            "categories": [
+              "Political Leaders",
+              "Writers"
+            ],
+            "region": "Americas",
+            "difficulty": "medium",
+            "birthPlace": "Talbot County, Maryland, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+            "interestingFacts": [
+              "He taught himself to read and write, which was illegal for enslaved people",
+              "He was the most photographed American of the 19th century"
+            ]
+          }
+        ],
+        "usedPeopleIds": [
+          "anton-chekhov",
+          "frederick-douglass",
+          "ibn-battuta",
+          "thomas-aquinas",
+          "george-stephenson",
+          "emperor-hirohito",
+          "sri-aurobindo",
+          "buddha"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "rosalind-franklin",
+          "name": "Rosalind Franklin",
+          "birthYear": 1920,
+          "deathYear": 1958,
+          "description": "Rosalind Elsie Franklin was an English chemist and X-ray crystallographer. Her work was central to the understanding of the molecular structures of DNA, RNA, viruses, coal, and graphite.",
+          "categories": [
+            "chemist",
+            "x_ray_crystallographer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Notting Hill",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          },
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "king-constantine-ii",
+            "name": "King Constantine II",
+            "birthYear": 1940,
+            "deathYear": 2023,
+            "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+            "categories": [
+              "king",
+              "monarch",
+              "Greece"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Psychiko palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "king-constantine-ii",
+              "name": "King Constantine II",
+              "birthYear": 1940,
+              "deathYear": 2023,
+              "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+              "categories": [
+                "king",
+                "monarch",
+                "Greece"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Psychiko palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 20
+          },
+          {
+            "person": {
+              "id": "alexander-the-great",
+              "name": "Alexander the Great",
+              "birthYear": -356,
+              "deathYear": -323,
+              "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Pella, Macedon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+              "interestingFacts": [
+                "He never lost a single battle in 15 years of conquest",
+                "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 2276
+          },
+          {
+            "person": {
+              "id": "plato",
+              "name": "Plato",
+              "birthYear": -428,
+              "deathYear": -348,
+              "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+              "categories": [
+                "Philosophers"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Athens, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+              "interestingFacts": [
+                "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+                "The Academy he founded continued to operate for nearly 900 years"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 2348
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "king-constantine-ii",
+          "name": "King Constantine II",
+          "birthYear": 1940,
+          "deathYear": 2023,
+          "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+          "categories": [
+            "king",
+            "monarch",
+            "Greece"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Psychiko palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "rosalind-franklin",
+          "plato",
+          "alexander-the-great",
+          "king-constantine-ii"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "albert-einstein",
+          "name": "Albert Einstein",
+          "birthYear": 1879,
+          "deathYear": 1955,
+          "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+          "categories": [
+            "Scientists"
+          ],
+          "region": "Modern Europe",
+          "difficulty": "easy",
+          "birthPlace": "Ulm, Germany",
+          "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+          "interestingFacts": [
+            "He published four groundbreaking papers in 1905, his 'miracle year'",
+            "His brain was removed and preserved after his death without his family's permission"
+          ]
+        },
+        "options": [
+          {
+            "id": "kazuo-ishiguro",
+            "name": "Kazuo Ishiguro",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagasaki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "fyodor-dostoevsky",
+            "name": "Fyodor Dostoevsky",
+            "birthYear": 1821,
+            "deathYear": 1881,
+            "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Russian_literature"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mariinsky Hospital for the Poor",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "harper-lee",
+              "name": "Harper Lee",
+              "birthYear": 1926,
+              "deathYear": 2016,
+              "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monroeville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 29
+          },
+          {
+            "person": {
+              "id": "fyodor-dostoevsky",
+              "name": "Fyodor Dostoevsky",
+              "birthYear": 1821,
+              "deathYear": 1881,
+              "description": "Fyodor Mikhailovich Dostoevsky was a Russian philosopher, novelist, short-story writer, essayist and journalist.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mariinsky Hospital for the Poor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 2
+          },
+          {
+            "person": {
+              "id": "kazuo-ishiguro",
+              "name": "Kazuo Ishiguro",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+              "categories": [
+                "writer",
+                "novelist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nagasaki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 1
+          }
+        ],
+        "usedPeopleIds": [
+          "albert-einstein",
+          "kazuo-ishiguro",
+          "harper-lee",
+          "fyodor-dostoevsky"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "king-rama-v",
+          "name": "King Rama V",
+          "birthYear": 1853,
+          "deathYear": 1910,
+          "description": "Chulalongkorn, posthumously honoured as King Chulalongkorn the Great, was the fifth king of Siam from the Chakri dynasty, titled Rama V.",
+          "categories": [
+            "king",
+            "monarch",
+            "reformer",
+            "Thailand"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bangkok",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chulalongkorn",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "construction-eiffel-tower",
+          "name": "Construction of the Eiffel Tower",
+          "startYear": 1887,
+          "endYear": 1889,
+          "description": "Building of the iconic iron lattice tower in Paris for the 1889 World's Fair",
+          "categories": [
+            "construction"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 34,
+        "ageOptions": [
+          17,
+          49,
+          34,
+          51
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "king-rama-v"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

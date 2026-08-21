@@ -1,0 +1,814 @@
+{
+  "puzzle_id": "2027-06-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "lee-kuan-yew",
+            "name": "Lee Kuan Yew",
+            "birthYear": 1923,
+            "deathYear": 2015,
+            "description": "Lee Kuan Yew, also known as LKY, was a Singaporean politician and barrister who served as the first prime minister of Singapore from 1959 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Singapore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lee_Kuan_Yew",
+            "interestingFacts": []
+          },
+          {
+            "id": "wu-zetian",
+            "name": "Empress Wu Zetian",
+            "birthYear": 624,
+            "deathYear": 705,
+            "description": "The only woman in Chinese history to assume the title of Empress Regnant, ruling the Tang Dynasty",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "expert",
+            "birthPlace": "Lizhou, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wu_Zetian",
+            "interestingFacts": [
+              "She was the only woman in Chinese history to hold the title of Emperor",
+              "She established the world's first civil service examination system"
+            ]
+          },
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          },
+          {
+            "id": "ho-chi-minh",
+            "name": "Ho Chi Minh",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kim Liên",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "wu-zetian",
+          "name": "Empress Wu Zetian",
+          "birthYear": 624,
+          "deathYear": 705,
+          "description": "The only woman in Chinese history to assume the title of Empress Regnant, ruling the Tang Dynasty",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Ancient China",
+          "difficulty": "expert",
+          "birthPlace": "Lizhou, China",
+          "wikipedia": "https://en.wikipedia.org/wiki/Wu_Zetian",
+          "interestingFacts": [
+            "She was the only woman in Chinese history to hold the title of Emperor",
+            "She established the world's first civil service examination system"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "ho-chi-minh",
+            "name": "Ho Chi Minh",
+            "birthYear": 1890,
+            "deathYear": 1969,
+            "description": "Hồ Chí Minh, colloquially known as Uncle Ho among other aliases and sobriquets, was a Vietnamese revolutionary and statesman who founded the Democratic Republic of Vietnam in 1945.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kim Liên",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ho_Chi_Minh",
+            "interestingFacts": []
+          },
+          {
+            "id": "lee-kuan-yew",
+            "name": "Lee Kuan Yew",
+            "birthYear": 1923,
+            "deathYear": 2015,
+            "description": "Lee Kuan Yew, also known as LKY, was a Singaporean politician and barrister who served as the first prime minister of Singapore from 1959 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Singapore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lee_Kuan_Yew",
+            "interestingFacts": []
+          },
+          {
+            "id": "jan-morris",
+            "name": "Jan Morris",
+            "birthYear": 1926,
+            "deathYear": 2020,
+            "description": "Catharine Jan Morris was a Welsh historian, author and travel writer. She was known particularly for the Pax Britannica trilogy (1968–1978), a history of the British Empire, and for portraits of",
+            "categories": [
+              "writer",
+              "traveler",
+              "historian",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cleveland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jan_Morris",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1913,
+        "usedPeopleIds": [
+          "lee-kuan-yew",
+          "wu-zetian",
+          "jan-morris",
+          "ho-chi-minh"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jesse-owens",
+            "name": "Jesse Owens",
+            "birthYear": 1913,
+            "deathYear": 1980,
+            "description": "James Cleveland \"Jesse\" Owens was an American track and field athlete who made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus",
+            "categories": [
+              "track_and_field_athlete",
+              "athlete",
+              "civil_rights_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oakville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens",
+            "interestingFacts": []
+          },
+          {
+            "id": "homer",
+            "name": "Homer",
+            "birthYear": -900,
+            "deathYear": -800,
+            "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "epic_poetry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+            "interestingFacts": []
+          },
+          {
+            "id": "eli-whitney",
+            "name": "Eli Whitney",
+            "birthYear": 1765,
+            "deathYear": 1825,
+            "description": "Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "cotton_gin"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Westborough",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eli_Whitney",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-vii",
+            "name": "Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "homer",
+            "name": "Homer",
+            "birthYear": -900,
+            "deathYear": -800,
+            "description": "Homer was an ancient Greek poet who is traditionally credited as the author of the Iliad and the Odyssey, two epic poems that are foundational works of ancient Greek literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "epic_poetry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/dbadc66b44302b169ac66dbcd2b3c98a",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-vii",
+            "name": "Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "eli-whitney",
+            "name": "Eli Whitney",
+            "birthYear": 1765,
+            "deathYear": 1825,
+            "description": "Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "cotton_gin"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Westborough",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eli_Whitney",
+            "interestingFacts": []
+          },
+          {
+            "id": "jesse-owens",
+            "name": "Jesse Owens",
+            "birthYear": 1913,
+            "deathYear": 1980,
+            "description": "James Cleveland \"Jesse\" Owens was an American track and field athlete who made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus",
+            "categories": [
+              "track_and_field_athlete",
+              "athlete",
+              "civil_rights_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oakville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "homer",
+          "henry-vii",
+          "jesse-owens",
+          "eli-whitney"
+        ]
+      },
+      "correctAnswer": [
+        "homer",
+        "henry-vii",
+        "eli-whitney",
+        "jesse-owens"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "walt-whitman",
+          "name": "Walt Whitman",
+          "birthYear": 1819,
+          "deathYear": 1892,
+          "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+          "categories": [
+            "poet",
+            "writer",
+            "journalist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Long Island",
+          "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "didier-drogba",
+            "name": "Didier_Drogba",
+            "birthYear": 1978,
+            "deathYear": null,
+            "description": "Didier Yves Drogba Tébily is an Ivorian former professional footballer who played as a striker. He is the all-time top scorer and former captain of the Ivory Coast national team.",
+            "categories": [
+              "footballer",
+              "activist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abidjan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Didier_Drogba",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-mohammed-vi",
+            "name": "King Mohammed VI",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Mohammed VI is King of Morocco. A member of the Alawi dynasty, he has reigned since 1999. Mohammed was born during the reign of his father, King Hassan II.",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Morocco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rabat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_VI_of_Morocco",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-bell",
+            "name": "Gertrude Bell",
+            "birthYear": 1868,
+            "deathYear": 1926,
+            "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+            "categories": [
+              "explorer",
+              "writer",
+              "archaeologist",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "gertrude-bell",
+              "name": "Gertrude Bell",
+              "birthYear": 1868,
+              "deathYear": 1926,
+              "description": "Gertrude Margaret Lowthian Bell was an English writer, traveller, political officer, administrator, and archaeologist.",
+              "categories": [
+                "explorer",
+                "writer",
+                "archaeologist",
+                "diplomat"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Washington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 24
+          },
+          {
+            "person": {
+              "id": "didier-drogba",
+              "name": "Didier_Drogba",
+              "birthYear": 1978,
+              "deathYear": null,
+              "description": "Didier Yves Drogba Tébily is an Ivorian former professional footballer who played as a striker. He is the all-time top scorer and former captain of the Ivory Coast national team.",
+              "categories": [
+                "footballer",
+                "activist",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Abidjan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Didier_Drogba",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "king-mohammed-vi",
+              "name": "King Mohammed VI",
+              "birthYear": 1963,
+              "deathYear": null,
+              "description": "Mohammed VI is King of Morocco. A member of the Alawi dynasty, he has reigned since 1999. Mohammed was born during the reign of his father, King Hassan II.",
+              "categories": [
+                "king",
+                "monarch",
+                "statesman",
+                "Morocco"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rabat",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_VI_of_Morocco",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "walt-whitman",
+          "didier-drogba",
+          "king-mohammed-vi",
+          "gertrude-bell"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "martin-luther-king",
+          "name": "Martin Luther King Jr.",
+          "birthYear": 1929,
+          "deathYear": 1968,
+          "description": "American Baptist minister and civil rights activist who advanced civil rights through nonviolence",
+          "categories": [
+            "Political Leaders",
+            "Religious Leaders"
+          ],
+          "region": "Americas",
+          "difficulty": "easy",
+          "birthPlace": "Atlanta, Georgia, USA",
+          "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+          "interestingFacts": [
+            "His 'I Have a Dream' speech was partly improvised — the dream section wasn't in his prepared text",
+            "He was the youngest person to win the Nobel Peace Prize at the time, at age 35"
+          ]
+        },
+        "options": [
+          {
+            "id": "ali-mazrui",
+            "name": "Ali_Mazrui",
+            "birthYear": 1933,
+            "deathYear": 2014,
+            "description": "Ali Al'amin Mazrui, was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya.",
+            "categories": [
+              "academic",
+              "political_scientist",
+              "writer",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mombasa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ali_Mazrui",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-koch",
+            "name": "Robert Koch",
+            "birthYear": 1843,
+            "deathYear": 1910,
+            "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+            "categories": [
+              "scientist",
+              "physician",
+              "microbiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clausthal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+            "interestingFacts": []
+          },
+          {
+            "id": "montesquieu",
+            "name": "Montesquieu",
+            "birthYear": 1689,
+            "deathYear": 1755,
+            "description": "Charles Louis de Secondat, baron de La Brède et de Montesquieu, generally referred to as simply Montesquieu, was a French jurist, historian, and political philosopher.",
+            "categories": [
+              "Writers",
+              "Political Leaders",
+              "Philosophers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Château de la Brède",
+            "wikipedia": "https://en.wikipedia.org/wiki/Montesquieu",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ali-mazrui",
+              "name": "Ali_Mazrui",
+              "birthYear": 1933,
+              "deathYear": 2014,
+              "description": "Ali Al'amin Mazrui, was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya.",
+              "categories": [
+                "academic",
+                "political_scientist",
+                "writer",
+                "pan_Africanist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mombasa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ali_Mazrui",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 4
+          },
+          {
+            "person": {
+              "id": "robert-koch",
+              "name": "Robert Koch",
+              "birthYear": 1843,
+              "deathYear": 1910,
+              "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+              "categories": [
+                "scientist",
+                "physician",
+                "microbiologist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Clausthal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 86
+          },
+          {
+            "person": {
+              "id": "montesquieu",
+              "name": "Montesquieu",
+              "birthYear": 1689,
+              "deathYear": 1755,
+              "description": "Charles Louis de Secondat, baron de La Brède et de Montesquieu, generally referred to as simply Montesquieu, was a French jurist, historian, and political philosopher.",
+              "categories": [
+                "Writers",
+                "Political Leaders",
+                "Philosophers"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Château de la Brède",
+              "wikipedia": "https://en.wikipedia.org/wiki/Montesquieu",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 240
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "ali-mazrui",
+          "name": "Ali_Mazrui",
+          "birthYear": 1933,
+          "deathYear": 2014,
+          "description": "Ali Al'amin Mazrui, was a Kenyan-born American academic, professor, and political writer on African and Islamic studies, and North-South relations. He was born in Mombasa, Kenya.",
+          "categories": [
+            "academic",
+            "political_scientist",
+            "writer",
+            "pan_Africanist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mombasa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ali_Mazrui",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "martin-luther-king",
+          "ali-mazrui",
+          "robert-koch",
+          "montesquieu"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-ii",
+            "name": "King Edward II",
+            "birthYear": 1284,
+            "deathYear": 1327,
+            "description": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Caernarfon Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-edward-ii",
+            "name": "King Edward II",
+            "birthYear": 1284,
+            "deathYear": 1327,
+            "description": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Caernarfon Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mao-zedong",
+          "richard-iii",
+          "miles-davis",
+          "king-edward-ii"
+        ]
+      },
+      "correctAnswer": [
+        "king-edward-ii",
+        "richard-iii",
+        "mao-zedong",
+        "miles-davis"
+      ]
+    }
+  ]
+}

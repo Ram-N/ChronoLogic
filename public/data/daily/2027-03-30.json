@@ -1,0 +1,763 @@
+{
+  "puzzle_id": "2027-03-30",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "david-livingstone",
+              "name": "David Livingstone",
+              "birthYear": 1813,
+              "deathYear": 1873,
+              "description": " David Livingstone was a Scottish doctor, Congregationalist, pioneer Christian missionary with the London Missionary Society, and an explorer in Africa.",
+              "categories": [
+                "explorer",
+                "missionary"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Blantyre",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Livingstone",
+              "interestingFacts": []
+            },
+            {
+              "id": "mao-zedong",
+              "name": "Mao Zedong",
+              "birthYear": 1893,
+              "deathYear": 1976,
+              "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shaoshan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ada-lovelace",
+              "name": "Ada Lovelace",
+              "birthYear": 1815,
+              "deathYear": 1852,
+              "description": "English mathematician, often regarded as the first computer programmer for her work on Babbage's Analytical Engine",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+              "interestingFacts": [
+                "She was the daughter of the poet Lord Byron, whom she never met",
+                "She envisioned that computing machines could go beyond pure calculation to create music and art"
+              ]
+            },
+            {
+              "id": "wright-brothers",
+              "name": "Wilbur Wright",
+              "birthYear": 1867,
+              "deathYear": 1912,
+              "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+              "categories": [
+                "Inventors"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Millville, Indiana, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+              "interestingFacts": [
+                "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+                "Neither brother ever married — they devoted their lives to aviation"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "francis-crick",
+              "name": "Francis Crick",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+              "categories": [
+                "biologist",
+                "biophysicist",
+                "neuroscientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Northampton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+              "interestingFacts": []
+            },
+            {
+              "id": "oda-nobunaga",
+              "name": "Oda Nobunaga",
+              "birthYear": 1534,
+              "deathYear": 1582,
+              "description": "Oda Nobunaga  was a Japanese samurai and daimyō and one of the leading figures of the Sengoku and Azuchi-Momoyama periods. He was the Tenka-bito  and regarded as the first \"Great Unifier\" of Japan.",
+              "categories": [
+                "military_leader",
+                "daimyo",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shobata Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "grace-hopper",
+              "name": "Grace Hopper",
+              "birthYear": 1906,
+              "deathYear": 1992,
+              "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+              "interestingFacts": []
+            },
+            {
+              "id": "alexander-solzhenitsyn",
+              "name": "Alexander Solzhenitsyn",
+              "birthYear": 1918,
+              "deathYear": 2008,
+              "description": "Aleksandr Isayevich Solzhenitsyn was a Soviet and Russian author and dissident who helped to raise global awareness of political repression in the Soviet Union, especially the Gulag prison system.",
+              "categories": [
+                "writer",
+                "dissident",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kislovodsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Solzhenitsyn",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-solzhenitsyn",
+            "name": "Alexander Solzhenitsyn",
+            "birthYear": 1918,
+            "deathYear": 2008,
+            "description": "Aleksandr Isayevich Solzhenitsyn was a Soviet and Russian author and dissident who helped to raise global awareness of political repression in the Soviet Union, especially the Gulag prison system.",
+            "categories": [
+              "writer",
+              "dissident",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kislovodsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Solzhenitsyn",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "david-livingstone",
+          "mao-zedong",
+          "ada-lovelace",
+          "wright-brothers",
+          "francis-crick",
+          "oda-nobunaga",
+          "grace-hopper",
+          "alexander-solzhenitsyn"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-henry-viii",
+            "name": "King Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-v",
+            "name": "King Rama V",
+            "birthYear": 1853,
+            "deathYear": 1910,
+            "description": "Chulalongkorn, posthumously honoured as King Chulalongkorn the Great, was the fifth king of Siam from the Chakri dynasty, titled Rama V.",
+            "categories": [
+              "king",
+              "monarch",
+              "reformer",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bangkok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chulalongkorn",
+            "interestingFacts": []
+          },
+          {
+            "id": "niels-bohr",
+            "name": "Niels Bohr",
+            "birthYear": 1885,
+            "deathYear": 1962,
+            "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+            "categories": [
+              "scientist",
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+            "interestingFacts": []
+          },
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "king-henry-viii",
+          "name": "King Henry VIII",
+          "birthYear": 1491,
+          "deathYear": 1547,
+          "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+          "categories": [
+            "monarch",
+            "king",
+            "Tudor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "king-rama-v",
+            "name": "King Rama V",
+            "birthYear": 1853,
+            "deathYear": 1910,
+            "description": "Chulalongkorn, posthumously honoured as King Chulalongkorn the Great, was the fifth king of Siam from the Chakri dynasty, titled Rama V.",
+            "categories": [
+              "king",
+              "monarch",
+              "reformer",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bangkok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chulalongkorn",
+            "interestingFacts": []
+          },
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          },
+          {
+            "id": "niels-bohr",
+            "name": "Niels Bohr",
+            "birthYear": 1885,
+            "deathYear": 1962,
+            "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+            "categories": [
+              "scientist",
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1874,
+        "usedPeopleIds": [
+          "king-henry-viii",
+          "king-rama-v",
+          "niels-bohr",
+          "franz-kafka"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alfred-hitchcock",
+          "name": "Alfred Hitchcock",
+          "birthYear": 1899,
+          "deathYear": 1980,
+          "description": "Sir Alfred Joseph Hitchcock was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema.",
+          "categories": [
+            "filmmaker",
+            "director",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Leytonstone",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "m-s-swaminathan",
+            "name": "M. S. Swaminathan",
+            "birthYear": 1925,
+            "deathYear": 2023,
+            "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+            "categories": [
+              "scientist",
+              "agricultural_scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kudanthaiyan",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+            "interestingFacts": []
+          },
+          {
+            "id": "xu-guangqi",
+            "name": "Xu Guangqi",
+            "birthYear": 1562,
+            "deathYear": 1633,
+            "description": "Chinese agronomist, astronomer, and mathematician who bridged Eastern and Western science",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Ancient China",
+            "difficulty": "expert",
+            "birthPlace": "Shanghai, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xu_Guangqi",
+            "interestingFacts": [
+              "He translated Euclid's Elements into Chinese with Jesuit missionary Matteo Ricci",
+              "His agricultural encyclopedia helped improve farming practices across China"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "m-s-swaminathan",
+              "name": "M. S. Swaminathan",
+              "birthYear": 1925,
+              "deathYear": 2023,
+              "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+              "categories": [
+                "scientist",
+                "agricultural_scientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kudanthaiyan",
+              "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 55
+          },
+          {
+            "person": {
+              "id": "tomiris",
+              "name": "Tomyris",
+              "birthYear": -570,
+              "deathYear": -520,
+              "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "expert",
+              "birthPlace": "Central Asia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+              "interestingFacts": [
+                "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+                "She is one of the earliest known female military leaders in history"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "xu-guangqi",
+              "name": "Xu Guangqi",
+              "birthYear": 1562,
+              "deathYear": 1633,
+              "description": "Chinese agronomist, astronomer, and mathematician who bridged Eastern and Western science",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient China",
+              "difficulty": "expert",
+              "birthPlace": "Shanghai, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Xu_Guangqi",
+              "interestingFacts": [
+                "He translated Euclid's Elements into Chinese with Jesuit missionary Matteo Ricci",
+                "His agricultural encyclopedia helped improve farming practices across China"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "alfred-hitchcock",
+          "tomiris",
+          "m-s-swaminathan",
+          "xu-guangqi"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "thabo-mbeki",
+          "name": "Thabo_Mbeki",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Thabo Mvuyelwa Mbeki is a South African politician and economist who served as the president of South Africa from 14 June 1999 to 24 September 2008, when he resigned at the request of his party, the",
+          "categories": [
+            "politician",
+            "statesman",
+            "pan_Africanist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mbewuleni",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thabo_Mbeki",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "kim-jong-un",
+            "name": "Kim Jong Un",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "\n\nKim Jong Un is a North Korean politician and dictator who is currently serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il.",
+            "categories": [
+              "politician",
+              "dictator",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wonsan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-iv",
+            "name": "King James IV",
+            "birthYear": 1473,
+            "deathYear": 1513,
+            "description": "James IV was King of Scotland from 11 June 1488 until his death at the Battle of Flodden in 1513. He inherited the throne at the age of fifteen on the death of his father, James III, at the Battle of",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Holyrood Abbey",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_IV_of_Scotland",
+            "interestingFacts": []
+          },
+          {
+            "id": "guglielmo-marconi",
+            "name": "Guglielmo Marconi",
+            "birthYear": 1874,
+            "deathYear": 1937,
+            "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "radio",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bologna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "kim-jong-un",
+              "name": "Kim Jong Un",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "\n\nKim Jong Un is a North Korean politician and dictator who is currently serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il.",
+              "categories": [
+                "politician",
+                "dictator",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Wonsan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 42
+          },
+          {
+            "person": {
+              "id": "king-james-iv",
+              "name": "King James IV",
+              "birthYear": 1473,
+              "deathYear": 1513,
+              "description": "James IV was King of Scotland from 11 June 1488 until his death at the Battle of Flodden in 1513. He inherited the throne at the age of fifteen on the death of his father, James III, at the Battle of",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Holyrood Abbey",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_IV_of_Scotland",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "guglielmo-marconi",
+              "name": "Guglielmo Marconi",
+              "birthYear": 1874,
+              "deathYear": 1937,
+              "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "radio",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bologna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "thabo-mbeki",
+          "kim-jong-un",
+          "king-james-iv",
+          "guglielmo-marconi"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "shohei-ohtani",
+            "name": "Shohei Ohtani",
+            "birthYear": 1994,
+            "deathYear": null,
+            "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+            "categories": [
+              "baseball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mizusawa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+            "interestingFacts": []
+          },
+          {
+            "id": "venkatraman-radhakrishnan",
+            "name": "Venkatraman Radhakrishnan",
+            "birthYear": 1929,
+            "deathYear": 2011,
+            "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+            "interestingFacts": []
+          },
+          {
+            "id": "dennis-ritchie",
+            "name": "Dennis Ritchie",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Dennis MacAlistair Ritchie was an American computer scientist. He created, together with long-time colleague Ken Thompson, the Unix operating system, C programming language, and B programming",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Unix"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bronxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1967,
+            1984
+          ],
+          [
+            1994,
+            2011
+          ],
+          [
+            1929,
+            2026
+          ],
+          [
+            2021,
+            2038
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1994,
+          2011
+        ],
+        "usedPeopleIds": [
+          "shohei-ohtani",
+          "venkatraman-radhakrishnan",
+          "dennis-ritchie"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

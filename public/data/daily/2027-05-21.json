@@ -1,0 +1,836 @@
+{
+  "puzzle_id": "2027-05-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "t-e-lawrence",
+            "name": "T. E. Lawrence",
+            "birthYear": 1888,
+            "deathYear": 1935,
+            "description": "Thomas Edward Lawrence was a British Army officer, archaeologist, diplomat and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the",
+            "categories": [
+              "military_officer",
+              "archaeologist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tremadog",
+            "wikipedia": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-watson",
+            "name": "James Watson",
+            "birthYear": 1928,
+            "deathYear": 2025,
+            "description": "James Dewey Watson was an American molecular biologist, geneticist, and zoologist. In 1953, he and Francis Crick co-authored an academic paper in Nature proposing the double helix structure of the",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Watson",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-cabot",
+            "name": "John Cabot",
+            "birthYear": 1450,
+            "deathYear": 1498,
+            "description": "John Cabot was an Italian navigator and explorer. His 1497 voyage to the coast of North America under the commission of Henry VII, King of England is the earliest known European exploration of",
+            "categories": [
+              "explorer",
+              "navigator",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Gaeta",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Cabot",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "john-cabot",
+          "name": "John Cabot",
+          "birthYear": 1450,
+          "deathYear": 1498,
+          "description": "John Cabot was an Italian navigator and explorer. His 1497 voyage to the coast of North America under the commission of Henry VII, King of England is the earliest known European exploration of",
+          "categories": [
+            "explorer",
+            "navigator",
+            "sailor"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Gaeta",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Cabot",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "t-e-lawrence",
+            "name": "T. E. Lawrence",
+            "birthYear": 1888,
+            "deathYear": 1935,
+            "description": "Thomas Edward Lawrence was a British Army officer, archaeologist, diplomat and writer known for his role during the Arab Revolt and Sinai and Palestine campaign against the Ottoman Empire in the",
+            "categories": [
+              "military_officer",
+              "archaeologist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tremadog",
+            "wikipedia": "https://en.wikipedia.org/wiki/T._E._Lawrence",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-watson",
+            "name": "James Watson",
+            "birthYear": 1928,
+            "deathYear": 2025,
+            "description": "James Dewey Watson was an American molecular biologist, geneticist, and zoologist. In 1953, he and Francis Crick co-authored an academic paper in Nature proposing the double helix structure of the",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chicago",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Watson",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1907,
+        "usedPeopleIds": [
+          "t-e-lawrence",
+          "james-watson",
+          "john-cabot",
+          "nnamdi-azikiwe"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "lewis-hamilton",
+            "name": "Lewis Hamilton",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+            "categories": [
+              "racing_driver",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stevenage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-sagan",
+            "name": "Carl Sagan",
+            "birthYear": 1934,
+            "deathYear": 1996,
+            "description": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan",
+            "categories": [
+              "astronomer",
+              "scientist",
+              "author",
+              "science_communicator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Sagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "bram-stoker",
+            "name": "Bram Stoker",
+            "birthYear": 1847,
+            "deathYear": 1912,
+            "description": "Abraham Stoker was an Irish writer, barrister, literary critic, and theatre manager. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count",
+            "categories": [
+              "writer",
+              "novelist",
+              "gothic_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Clontarf",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bram_Stoker",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilfred-thesiger",
+            "name": "Wilfred Thesiger",
+            "birthYear": 1910,
+            "deathYear": 2003,
+            "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Addis Ababa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "bram-stoker",
+            "name": "Bram Stoker",
+            "birthYear": 1847,
+            "deathYear": 1912,
+            "description": "Abraham Stoker was an Irish writer, barrister, literary critic, and theatre manager. He was the author of the Gothic horror novel Dracula (1897) and the creator of the fictional character Count",
+            "categories": [
+              "writer",
+              "novelist",
+              "gothic_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Clontarf",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bram_Stoker",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilfred-thesiger",
+            "name": "Wilfred Thesiger",
+            "birthYear": 1910,
+            "deathYear": 2003,
+            "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Addis Ababa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-sagan",
+            "name": "Carl Sagan",
+            "birthYear": 1934,
+            "deathYear": 1996,
+            "description": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan",
+            "categories": [
+              "astronomer",
+              "scientist",
+              "author",
+              "science_communicator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Sagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "lewis-hamilton",
+            "name": "Lewis Hamilton",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+            "categories": [
+              "racing_driver",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stevenage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "wilfred-thesiger",
+          "carl-sagan",
+          "lewis-hamilton",
+          "bram-stoker"
+        ]
+      },
+      "correctAnswer": [
+        "bram-stoker",
+        "wilfred-thesiger",
+        "carl-sagan",
+        "lewis-hamilton"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bertolt-brecht",
+          "name": "Bertolt Brecht",
+          "birthYear": 1898,
+          "deathYear": 1956,
+          "description": "Eugen Berthold Friedrich Brecht, known as Bertolt Brecht and Bert Brecht, was a German theatre practitioner, playwright, and poet.",
+          "categories": [
+            "playwright",
+            "poet",
+            "theater_director"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Augsburg",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          },
+          {
+            "id": "rihanna",
+            "name": "Rihanna",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Robyn Rihanna Fenty is a Barbadian singer, songwriter, businesswoman, and actress. An influential figure in popular culture, she is known for her multifaceted career, artistic reinventions, and",
+            "categories": [
+              "singer",
+              "songwriter",
+              "businesswoman",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint Michael",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rihanna",
+            "interestingFacts": []
+          },
+          {
+            "id": "daisuke-matsuzaka",
+            "name": "Daisuke Matsuzaka",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Daisuke Matsuzaka   is a Japanese former professional baseball pitcher, who pitched professionally for 23 seasons, 16 of them in NPB, 7 in MLB.",
+            "categories": [
+              "baseball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daisuke_Matsuzaka",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "richard-feynman",
+              "name": "Richard Feynman",
+              "birthYear": 1918,
+              "deathYear": 1988,
+              "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+              "categories": [
+                "physicist",
+                "scientist",
+                "academic",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Far Rockaway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 20
+          },
+          {
+            "person": {
+              "id": "daisuke-matsuzaka",
+              "name": "Daisuke Matsuzaka",
+              "birthYear": 1980,
+              "deathYear": null,
+              "description": "Daisuke Matsuzaka   is a Japanese former professional baseball pitcher, who pitched professionally for 23 seasons, 16 of them in NPB, 7 in MLB.",
+              "categories": [
+                "baseball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daisuke_Matsuzaka",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 82
+          },
+          {
+            "person": {
+              "id": "rihanna",
+              "name": "Rihanna",
+              "birthYear": 1988,
+              "deathYear": null,
+              "description": "Robyn Rihanna Fenty is a Barbadian singer, songwriter, businesswoman, and actress. An influential figure in popular culture, she is known for her multifaceted career, artistic reinventions, and",
+              "categories": [
+                "singer",
+                "songwriter",
+                "businesswoman",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saint Michael",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rihanna",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 90
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "richard-feynman",
+          "name": "Richard Feynman",
+          "birthYear": 1918,
+          "deathYear": 1988,
+          "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+          "categories": [
+            "physicist",
+            "scientist",
+            "academic",
+            "author"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Far Rockaway",
+          "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "bertolt-brecht",
+          "richard-feynman",
+          "rihanna",
+          "daisuke-matsuzaka"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          },
+          {
+            "id": "maya-angelou",
+            "name": "Maya Angelou",
+            "birthYear": 1928,
+            "deathYear": 2014,
+            "description": "Maya Angelou was an American memoirist, essayist, poet, and civil rights activist. She published seven autobiographies, three books of essays, several books of poetry, and is credited with a list of",
+            "categories": [
+              "writer",
+              "poet",
+              "activist",
+              "memoirist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St. Louis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maya_Angelou",
+            "interestingFacts": []
+          },
+          {
+            "id": "mencius",
+            "name": "Mencius",
+            "birthYear": -371,
+            "deathYear": -288,
+            "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+            "categories": [
+              "philosopher",
+              "thinker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zhu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-hobbes",
+            "name": "Thomas Hobbes",
+            "birthYear": 1588,
+            "deathYear": 1679,
+            "description": "Thomas Hobbes was an English philosopher and political theorist, best known for his 1651 book Leviathan, in which he expounds an influential formulation of social contract theory.",
+            "categories": [
+              "philosopher",
+              "political_theorist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Westport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          },
+          {
+            "id": "maya-angelou",
+            "name": "Maya Angelou",
+            "birthYear": 1928,
+            "deathYear": 2014,
+            "description": "Maya Angelou was an American memoirist, essayist, poet, and civil rights activist. She published seven autobiographies, three books of essays, several books of poetry, and is credited with a list of",
+            "categories": [
+              "writer",
+              "poet",
+              "activist",
+              "memoirist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St. Louis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maya_Angelou",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 18,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 18
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 340
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 358
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1959
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 2299
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 2317
+          }
+        ],
+        "usedPeopleIds": [
+          "george-w-bush",
+          "maya-angelou",
+          "mencius",
+          "thomas-hobbes"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-ii",
+            "name": "King Henry II",
+            "birthYear": 1133,
+            "deathYear": 1189,
+            "description": "Henry II was a French King of England from 1154 until his death in 1189. During his reign he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Mans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-henry-ii",
+            "name": "King Henry II",
+            "birthYear": 1133,
+            "deathYear": 1189,
+            "description": "Henry II was a French King of England from 1154 until his death in 1189. During his reign he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called",
+            "categories": [
+              "monarch",
+              "king",
+              "Plantagenet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Le Mans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-faisal-of-saudi-arabia",
+          "king-henry-ii",
+          "booker-t-washington",
+          "toyotomi-hideyoshi"
+        ]
+      },
+      "correctAnswer": [
+        "king-henry-ii",
+        "toyotomi-hideyoshi",
+        "booker-t-washington",
+        "king-faisal-of-saudi-arabia"
+      ]
+    }
+  ]
+}

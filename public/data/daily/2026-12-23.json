@@ -1,0 +1,883 @@
+{
+  "puzzle_id": "2026-12-23",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "edgar-allan-poe",
+            "name": "Edgar Allan Poe",
+            "birthYear": 1809,
+            "deathYear": 1849,
+            "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+            "categories": [
+              "writer",
+              "poet",
+              "novelist",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-i-of-russia",
+            "name": "Alexander I of Russia",
+            "birthYear": 1777,
+            "deathYear": 1825,
+            "description": "Alexander I of Russia, nicknamed \"the Blessed\", was Emperor of Russia from 1801, the first King of Congress Poland from 1815, and the Grand Duke of Finland from 1809 to his death in 1825.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint Petersburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          },
+          {
+            "id": "queen-ranavalona-i",
+            "name": "Queen Ranavalona I",
+            "birthYear": 1788,
+            "deathYear": 1861,
+            "description": "Ranavalona I, also known as Ramavo or Ranavalo-Manjaka I or Ranavalona reniny, was the sovereign of the Kingdom of Madagascar from 1828 to 1861.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Madagascar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ambatomanoina",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ranavalona_I",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "julius-caesar",
+          "name": "Julius Caesar",
+          "birthYear": -100,
+          "deathYear": -44,
+          "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "Ancient Rome",
+          "difficulty": "easy",
+          "birthPlace": "Rome, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+          "interestingFacts": [
+            "He was kidnapped by pirates and reportedly joked with them about his ransom",
+            "The month of July is named after him"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "alexander-i-of-russia",
+            "name": "Alexander I of Russia",
+            "birthYear": 1777,
+            "deathYear": 1825,
+            "description": "Alexander I of Russia, nicknamed \"the Blessed\", was Emperor of Russia from 1801, the first King of Congress Poland from 1815, and the Grand Duke of Finland from 1809 to his death in 1825.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Saint Petersburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-ranavalona-i",
+            "name": "Queen Ranavalona I",
+            "birthYear": 1788,
+            "deathYear": 1861,
+            "description": "Ranavalona I, also known as Ramavo or Ranavalo-Manjaka I or Ranavalona reniny, was the sovereign of the Kingdom of Madagascar from 1828 to 1861.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Madagascar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ambatomanoina",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ranavalona_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "edgar-allan-poe",
+            "name": "Edgar Allan Poe",
+            "birthYear": 1809,
+            "deathYear": 1849,
+            "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+            "categories": [
+              "writer",
+              "poet",
+              "novelist",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1791,
+        "usedPeopleIds": [
+          "edgar-allan-poe",
+          "alexander-i-of-russia",
+          "julius-caesar",
+          "queen-ranavalona-i"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "king-juan-carlos-i",
+              "name": "King Juan Carlos I",
+              "birthYear": 1938,
+              "deathYear": null,
+              "description": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
+              "categories": [
+                "king",
+                "monarch",
+                "Spain",
+                "democratization"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rome",
+              "wikipedia": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-keats",
+              "name": "John Keats",
+              "birthYear": 1795,
+              "deathYear": 1821,
+              "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+              "categories": [
+                "poet",
+                "writer",
+                "romanticism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "samori-ture",
+              "name": "Samori_Ture",
+              "birthYear": 1830,
+              "deathYear": 1900,
+              "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+              "categories": [
+                "military_leader",
+                "anti_colonial_leader",
+                "West_African_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manyambaladugu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-richard-i",
+              "name": "King Richard I",
+              "birthYear": 1157,
+              "deathYear": 1199,
+              "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Beaumont Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "serena-williams",
+              "name": "Serena Williams",
+              "birthYear": 1981,
+              "deathYear": null,
+              "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+              "categories": [
+                "tennis_player",
+                "athlete",
+                "businesswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Saginaw",
+              "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+              "interestingFacts": []
+            },
+            {
+              "id": "f-w-de-klerk",
+              "name": "F._W._de_Klerk",
+              "birthYear": 1936,
+              "deathYear": 2021,
+              "description": "Frederik Willem de Klerk was a South African politician who served as the final state president of South Africa from 1989 to 1994 and as deputy president from 1994 to 1996.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Johannesburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/F._W._de_Klerk",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "nicole-kidman",
+              "name": "Nicole Kidman",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "Nicole Mary Kidman is an Australian and American actress and producer. Known for her work in blockbusters and independent films across many genres, she has consistently ranked among the world's",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Honolulu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+              "interestingFacts": []
+            },
+            {
+              "id": "marco-polo",
+              "name": "Marco Polo",
+              "birthYear": 1254,
+              "deathYear": 1324,
+              "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "easy",
+              "birthPlace": "Venice, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+              "interestingFacts": [
+                "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+                "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "serena-williams",
+            "name": "Serena Williams",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Serena Jameka Williams is an American professional tennis player. She was ranked as the world No. 1 in women's singles by the Women's Tennis Association (WTA) for 319 weeks, and finished as the",
+            "categories": [
+              "tennis_player",
+              "athlete",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saginaw",
+            "wikipedia": "https://en.wikipedia.org/wiki/Serena_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "f-w-de-klerk",
+            "name": "F._W._de_Klerk",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Frederik Willem de Klerk was a South African politician who served as the final state president of South Africa from 1989 to 1994 and as deputy president from 1994 to 1996.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/F._W._de_Klerk",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-juan-carlos-i",
+          "john-keats",
+          "samori-ture",
+          "king-richard-i",
+          "serena-williams",
+          "f-w-de-klerk",
+          "nicole-kidman",
+          "marco-polo"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "walter-brattain",
+            "name": "Walter Brattain",
+            "birthYear": 1902,
+            "deathYear": 1987,
+            "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Xiamen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+            "interestingFacts": []
+          },
+          {
+            "id": "sarojini-naidu",
+            "name": "Sarojini Naidu",
+            "birthYear": 1879,
+            "deathYear": 1949,
+            "description": "Sarojini Naidu  was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence.",
+            "categories": [
+              "poet",
+              "politician",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hyderabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+            "interestingFacts": []
+          },
+          {
+            "id": "enrico-fermi",
+            "name": "Enrico Fermi",
+            "birthYear": 1901,
+            "deathYear": 1954,
+            "description": "Enrico Fermi was an Italian-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-locke",
+            "name": "John Locke",
+            "birthYear": 1632,
+            "deathYear": 1704,
+            "description": "John Locke was an English philosopher and physician, widely regarded as one of the most influential of the Enlightenment thinkers and commonly known as the \"father of liberalism\".",
+            "categories": [
+              "philosopher",
+              "physician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wrington",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Locke",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "walter-brattain",
+            "name": "Walter Brattain",
+            "birthYear": 1902,
+            "deathYear": 1987,
+            "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Xiamen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+            "interestingFacts": []
+          },
+          {
+            "id": "enrico-fermi",
+            "name": "Enrico Fermi",
+            "birthYear": 1901,
+            "deathYear": 1954,
+            "description": "Enrico Fermi was an Italian-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "nuclear_physics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 1,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 1
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 23
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 247
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 269
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 270
+          }
+        ],
+        "usedPeopleIds": [
+          "walter-brattain",
+          "sarojini-naidu",
+          "enrico-fermi",
+          "john-locke"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mukesh-ambani",
+          "name": "Mukesh Ambani",
+          "birthYear": 1957,
+          "deathYear": null,
+          "description": "Mukesh Dhirubhai Ambani is an Indian businessman. He is the chairman and managing director of Reliance Industries, the largest public company in India by market capitalisation in 2025.",
+          "categories": [
+            "businessperson",
+            "industrialist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Aden",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mukesh_Ambani",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sejong-the-great",
+            "name": "King Sejong the Great",
+            "birthYear": 1397,
+            "deathYear": 1450,
+            "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+            "categories": [
+              "king",
+              "monarch",
+              "scholar",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tongin-dong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jomo-kenyatta",
+              "name": "Jomo_Kenyatta",
+              "birthYear": 1893,
+              "deathYear": 1978,
+              "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gatundu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 64
+          },
+          {
+            "person": {
+              "id": "dmitri-mendeleev",
+              "name": "Dmitri Mendeleev",
+              "birthYear": 1834,
+              "deathYear": 1907,
+              "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+              "categories": [
+                "scientist",
+                "chemist",
+                "periodic_table"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tobolsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 123
+          },
+          {
+            "person": {
+              "id": "king-sejong-the-great",
+              "name": "King Sejong the Great",
+              "birthYear": 1397,
+              "deathYear": 1450,
+              "description": "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon. He ruled from 1418 to his death in 1450.",
+              "categories": [
+                "king",
+                "monarch",
+                "scholar",
+                "Korea"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tongin-dong",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 560
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "jomo-kenyatta",
+          "name": "Jomo_Kenyatta",
+          "birthYear": 1893,
+          "deathYear": 1978,
+          "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Gatundu",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "mukesh-ambani",
+          "dmitri-mendeleev",
+          "jomo-kenyatta",
+          "king-sejong-the-great"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "ibn-sina",
+            "name": "Ibn Sina (Avicenna)",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Persian polymath regarded as the father of early modern medicine, author of The Canon of Medicine",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Afshana, Bukhara (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": [
+              "His Canon of Medicine was used as a textbook in European universities until the 17th century",
+              "He memorized the Quran by age 10 and was a practicing physician by age 16"
+            ]
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "v-s-naipaul",
+            "name": "V. S. Naipaul",
+            "birthYear": 1932,
+            "deathYear": 2018,
+            "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chaguanas",
+            "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-victoria",
+            "name": "Queen Victoria",
+            "birthYear": 1819,
+            "deathYear": 1901,
+            "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+            "interestingFacts": [
+              "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+              "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ibn-sina",
+            "name": "Ibn Sina (Avicenna)",
+            "birthYear": 980,
+            "deathYear": 1037,
+            "description": "Persian polymath regarded as the father of early modern medicine, author of The Canon of Medicine",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Afshana, Bukhara (modern Uzbekistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Avicenna",
+            "interestingFacts": [
+              "His Canon of Medicine was used as a textbook in European universities until the 17th century",
+              "He memorized the Quran by age 10 and was a practicing physician by age 16"
+            ]
+          },
+          {
+            "id": "queen-victoria",
+            "name": "Queen Victoria",
+            "birthYear": 1819,
+            "deathYear": 1901,
+            "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+            "interestingFacts": [
+              "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+              "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+            ]
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "v-s-naipaul",
+            "name": "V. S. Naipaul",
+            "birthYear": 1932,
+            "deathYear": 2018,
+            "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chaguanas",
+            "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "thurgood-marshall",
+          "ibn-sina",
+          "queen-victoria",
+          "v-s-naipaul"
+        ]
+      },
+      "correctAnswer": [
+        "ibn-sina",
+        "queen-victoria",
+        "thurgood-marshall",
+        "v-s-naipaul"
+      ]
+    }
+  ]
+}

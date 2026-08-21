@@ -1,0 +1,785 @@
+{
+  "puzzle_id": "2027-03-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "j-d-salinger",
+            "name": "J. D. Salinger",
+            "birthYear": 1919,
+            "deathYear": 2010,
+            "description": "Jerome David Salinger was an American author best known for his 1951 novel The Catcher in the Rye. Salinger published several short stories in Story magazine in 1940, before serving in World War II.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._D._Salinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-k-prahalad",
+            "name": "C. K. Prahalad",
+            "birthYear": 1941,
+            "deathYear": 2010,
+            "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+            "categories": [
+              "businessperson",
+              "scholar",
+              "management"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Coimbatore",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+            "interestingFacts": []
+          },
+          {
+            "id": "samori-ture",
+            "name": "Samori_Ture",
+            "birthYear": 1830,
+            "deathYear": 1900,
+            "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+            "categories": [
+              "military_leader",
+              "anti_colonial_leader",
+              "West_African_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manyambaladugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "samori-ture",
+            "name": "Samori_Ture",
+            "birthYear": 1830,
+            "deathYear": 1900,
+            "description": "Samori Ture, also known as Samori Toure, Samory Touré, or Almamy Samore Lafiya Toure, was a Malinke Muslim cleric, military strategist, and founder of an empire that stretched across present-day",
+            "categories": [
+              "military_leader",
+              "anti_colonial_leader",
+              "West_African_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manyambaladugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samori_Ture",
+            "interestingFacts": []
+          },
+          {
+            "id": "lyndon-b-johnson",
+            "name": "Lyndon B. Johnson",
+            "birthYear": 1908,
+            "deathYear": 1973,
+            "description": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States from 1963 to 1969. Johnson was vice president under John F.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stonewall",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-d-salinger",
+            "name": "J. D. Salinger",
+            "birthYear": 1919,
+            "deathYear": 2010,
+            "description": "Jerome David Salinger was an American author best known for his 1951 novel The Catcher in the Rye. Salinger published several short stories in Story magazine in 1940, before serving in World War II.",
+            "categories": [
+              "writer",
+              "novelist",
+              "short_story_writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._D._Salinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-k-prahalad",
+            "name": "C. K. Prahalad",
+            "birthYear": 1941,
+            "deathYear": 2010,
+            "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+            "categories": [
+              "businessperson",
+              "scholar",
+              "management"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Coimbatore",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "j-d-salinger",
+          "samori-ture",
+          "c-k-prahalad",
+          "lyndon-b-johnson"
+        ]
+      },
+      "correctAnswer": [
+        "samori-ture",
+        "lyndon-b-johnson",
+        "j-d-salinger",
+        "c-k-prahalad"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "pele",
+              "name": "Pelé",
+              "birthYear": 1940,
+              "deathYear": 2022,
+              "description": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Brazilian_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Três Corações",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pelé",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-cabot",
+              "name": "John Cabot",
+              "birthYear": 1450,
+              "deathYear": 1498,
+              "description": "John Cabot was an Italian navigator and explorer. His 1497 voyage to the coast of North America under the commission of Henry VII, King of England is the earliest known European exploration of",
+              "categories": [
+                "explorer",
+                "navigator",
+                "sailor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Gaeta",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Cabot",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "nnamdi-azikiwe",
+              "name": "Nnamdi_Azikiwe",
+              "birthYear": 1904,
+              "deathYear": 1996,
+              "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zungeru",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+              "interestingFacts": []
+            },
+            {
+              "id": "pyotr-ilyich-tchaikovsky",
+              "name": "Pyotr Ilyich Tchaikovsky",
+              "birthYear": 1840,
+              "deathYear": 1893,
+              "description": "Pyotr Ilyich Tchaikovsky was a Russian composer of the Romantic period. He was the first Russian composer whose music made a lasting impression internationally.",
+              "categories": [
+                "composer",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Votkinsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "harriet-tubman",
+              "name": "Harriet Tubman",
+              "birthYear": 1822,
+              "deathYear": 1913,
+              "description": "American abolitionist who escaped slavery and led hundreds of others to freedom via the Underground Railroad",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Dorchester County, Maryland, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+              "interestingFacts": [
+                "She made 13 rescue missions, freeing approximately 70 enslaved people",
+                "She served as a spy for the Union Army during the Civil War"
+              ]
+            },
+            {
+              "id": "alfred-nobel",
+              "name": "Alfred Nobel",
+              "birthYear": 1833,
+              "deathYear": 1896,
+              "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+              "categories": [
+                "inventor",
+                "chemist",
+                "businessman",
+                "Nobel_Prize"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jakob and Johannes parish",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "akbar",
+              "name": "Akbar",
+              "birthYear": 1542,
+              "deathYear": 1605,
+              "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+              "categories": [
+                "emperor",
+                "statesman",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Umarkot Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+              "interestingFacts": []
+            },
+            {
+              "id": "lao-she",
+              "name": "Lao She",
+              "birthYear": 1899,
+              "deathYear": 1966,
+              "description": "Shu Qingchun, known by his pen name Lao She, was a Chinese writer of Manchu ethnicity, known for his vivid portrayal of urban life and his colorful use of the Beijing dialect, such as in the novel",
+              "categories": [
+                "Writers"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beijing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lao_She",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "harriet-tubman",
+            "name": "Harriet Tubman",
+            "birthYear": 1822,
+            "deathYear": 1913,
+            "description": "American abolitionist who escaped slavery and led hundreds of others to freedom via the Underground Railroad",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Dorchester County, Maryland, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+            "interestingFacts": [
+              "She made 13 rescue missions, freeing approximately 70 enslaved people",
+              "She served as a spy for the Union Army during the Civil War"
+            ]
+          },
+          {
+            "id": "alfred-nobel",
+            "name": "Alfred Nobel",
+            "birthYear": 1833,
+            "deathYear": 1896,
+            "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+            "categories": [
+              "inventor",
+              "chemist",
+              "businessman",
+              "Nobel_Prize"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jakob and Johannes parish",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "pele",
+          "john-cabot",
+          "nnamdi-azikiwe",
+          "pyotr-ilyich-tchaikovsky",
+          "harriet-tubman",
+          "alfred-nobel",
+          "akbar",
+          "lao-she"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "abdulrazak-gurnah",
+          "name": "Abdulrazak_Gurnah",
+          "birthYear": 1948,
+          "deathYear": null,
+          "description": "Abdulrazak Gurnah is a Tanzanian novelist and academic of Yemeni origin. He was born in the Sultanate of Zanzibar and moved to the United Kingdom in the 1960s as a refugee during the Zanzibar",
+          "categories": [
+            "writer",
+            "novelist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Zanzibar City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          },
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "bruce-chatwin",
+            "name": "Bruce Chatwin",
+            "birthYear": 1940,
+            "deathYear": 1989,
+            "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+            "categories": [
+              "writer",
+              "traveler",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sheffield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bruce-chatwin",
+              "name": "Bruce Chatwin",
+              "birthYear": 1940,
+              "deathYear": 1989,
+              "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+              "categories": [
+                "writer",
+                "traveler",
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sheffield",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 41
+          },
+          {
+            "person": {
+              "id": "elvis-presley",
+              "name": "Elvis Presley",
+              "birthYear": 1935,
+              "deathYear": 1977,
+              "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+              "categories": [
+                "musician",
+                "singer",
+                "actor",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tupelo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 29
+          },
+          {
+            "person": {
+              "id": "tomiris",
+              "name": "Tomyris",
+              "birthYear": -570,
+              "deathYear": -520,
+              "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "expert",
+              "birthPlace": "Central Asia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+              "interestingFacts": [
+                "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+                "She is one of the earliest known female military leaders in history"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "abdulrazak-gurnah",
+          "elvis-presley",
+          "tomiris",
+          "bruce-chatwin"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "wizkid",
+          "name": "Wizkid",
+          "birthYear": 1990,
+          "deathYear": null,
+          "description": "Ayodeji Ibrahim Balogun, known professionally as Wizkid, is a Nigerian singer and songwriter. Born in the Ojuelegba suburb of Surulere, Lagos, Wizkid is a voice in the emerging Afrobeats movement.",
+          "categories": [
+            "singer",
+            "musician",
+            "Afrobeats"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lagos",
+          "wikipedia": "https://en.wikipedia.org/wiki/Wizkid",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "prince-william",
+            "name": "Prince William",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "William, Prince of Wales, is the heir apparent to the British throne. He is the elder son of King Charles III and Diana, Princess of Wales.",
+            "categories": [
+              "royal",
+              "British_Royal_Family",
+              "heir_apparent"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St Mary's Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Prince_of_Wales",
+            "interestingFacts": []
+          },
+          {
+            "id": "lise-meitner",
+            "name": "Lise Meitner",
+            "birthYear": 1878,
+            "deathYear": 1968,
+            "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "fission"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "prince-william",
+              "name": "Prince William",
+              "birthYear": 1982,
+              "deathYear": null,
+              "description": "William, Prince of Wales, is the heir apparent to the British throne. He is the elder son of King Charles III and Diana, Princess of Wales.",
+              "categories": [
+                "royal",
+                "British_Royal_Family",
+                "heir_apparent"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "St Mary's Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Prince_of_Wales",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 8
+          },
+          {
+            "person": {
+              "id": "lise-meitner",
+              "name": "Lise Meitner",
+              "birthYear": 1878,
+              "deathYear": 1968,
+              "description": "Elise \"Lise\" Meitner was an Austrian and Swedish nuclear physicist who was instrumental in the discovery of nuclear fission.",
+              "categories": [
+                "physicist",
+                "nuclear_physics",
+                "fission"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Vienna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lise_Meitner",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 112
+          },
+          {
+            "person": {
+              "id": "joseph-stalin",
+              "name": "Joseph Stalin",
+              "birthYear": 1878,
+              "deathYear": 1953,
+              "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+              "categories": [
+                "politician",
+                "dictator",
+                "communism",
+                "Soviet_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gori",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 112
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "prince-william",
+          "name": "Prince William",
+          "birthYear": 1982,
+          "deathYear": null,
+          "description": "William, Prince of Wales, is the heir apparent to the British throne. He is the elder son of King Charles III and Diana, Princess of Wales.",
+          "categories": [
+            "royal",
+            "British_Royal_Family",
+            "heir_apparent"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "St Mary's Hospital",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_Prince_of_Wales",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "wizkid",
+          "prince-william",
+          "lise-meitner",
+          "joseph-stalin"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "gordon-moore",
+            "name": "Gordon Moore",
+            "birthYear": 1929,
+            "deathYear": 2023,
+            "description": "Gordon Earle Moore was an American businessman, scientist, engineer, and the co-founder and emeritus chairman of Intel Corporation.",
+            "categories": [
+              "engineer",
+              "entrepreneur",
+              "microprocessor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Moore",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-k-rowling",
+            "name": "J. K. Rowling",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Joanne Rowling, better known by her pen name J. K. Rowling, is a British author, philanthropist, producer, and screenwriter.",
+            "categories": [
+              "novelist",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yate",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._K._Rowling",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1897,
+            1955
+          ],
+          [
+            1929,
+            2026
+          ],
+          [
+            2033,
+            2091
+          ],
+          [
+            1965,
+            2023
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1965,
+          2023
+        ],
+        "usedPeopleIds": [
+          "gordon-moore",
+          "j-k-rowling",
+          "bruce-springsteen"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

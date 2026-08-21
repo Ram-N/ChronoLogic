@@ -1,0 +1,854 @@
+{
+  "puzzle_id": "2026-10-26",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "james-watson",
+              "name": "James Watson",
+              "birthYear": 1928,
+              "deathYear": 2025,
+              "description": "James Dewey Watson was an American molecular biologist, geneticist, and zoologist. In 1953, he and Francis Crick co-authored an academic paper in Nature proposing the double helix structure of the",
+              "categories": [
+                "molecular_biologist",
+                "DNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chicago",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Watson",
+              "interestingFacts": []
+            },
+            {
+              "id": "robert-burns",
+              "name": "Robert Burns",
+              "birthYear": 1759,
+              "deathYear": 1796,
+              "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+              "categories": [
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Alloway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "nikolai-gogol",
+              "name": "Nikolai Gogol",
+              "birthYear": 1809,
+              "deathYear": 1852,
+              "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+              "categories": [
+                "writer",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Velyki Sorochyntsi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+              "interestingFacts": []
+            },
+            {
+              "id": "bear-grylls",
+              "name": "Bear Grylls",
+              "birthYear": 1974,
+              "deathYear": null,
+              "description": "Edward Michael \"Bear\" Grylls is a British adventurer, television presenter and former SAS trooper. He holds several world records in hostile environments, and appeared in numerous wilderness survival",
+              "categories": [
+                "adventurer",
+                "television_presenter",
+                "writer",
+                "survivalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bear_Grylls",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "niccolo-machiavelli",
+              "name": "Niccolò Machiavelli",
+              "birthYear": 1469,
+              "deathYear": 1527,
+              "description": "Niccolò di Bernardo dei Machiavelli was a Florentine diplomat, author, philosopher, and historian who lived during the Italian Renaissance.",
+              "categories": [
+                "political_theorist",
+                "writer",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Florence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Niccolò_Machiavelli",
+              "interestingFacts": []
+            },
+            {
+              "id": "james-cook",
+              "name": "James Cook",
+              "birthYear": 1728,
+              "deathYear": 1779,
+              "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "cartographer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marton",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "julius-nyerere",
+              "name": "Julius Nyerere",
+              "birthYear": 1922,
+              "deathYear": 1999,
+              "description": "Julius Kambarage Nyerere was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Butiama",
+              "wikipedia": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+              "interestingFacts": []
+            },
+            {
+              "id": "edmund-hillary",
+              "name": "Edmund Hillary",
+              "birthYear": 1919,
+              "deathYear": 2008,
+              "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+              "categories": [
+                "mountaineer",
+                "explorer",
+                "humanitarian",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Auckland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "julius-nyerere",
+            "name": "Julius Nyerere",
+            "birthYear": 1922,
+            "deathYear": 1999,
+            "description": "Julius Kambarage Nyerere was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Butiama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+            "interestingFacts": []
+          },
+          {
+            "id": "edmund-hillary",
+            "name": "Edmund Hillary",
+            "birthYear": 1919,
+            "deathYear": 2008,
+            "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "humanitarian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Auckland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "james-watson",
+          "robert-burns",
+          "nikolai-gogol",
+          "bear-grylls",
+          "niccolo-machiavelli",
+          "james-cook",
+          "julius-nyerere",
+          "edmund-hillary"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "rudolf-clausius",
+            "name": "Rudolf Clausius",
+            "birthYear": 1822,
+            "deathYear": 1888,
+            "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "mathematics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Koszalin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+            "interestingFacts": []
+          },
+          {
+            "id": "lech-waesa",
+            "name": "Lech Wałęsa",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+            "categories": [
+              "politician",
+              "activist",
+              "labor_leader",
+              "Poland"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Popowo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+            "interestingFacts": []
+          },
+          {
+            "id": "jacob-zuma",
+            "name": "Jacob_Zuma",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+            "categories": [
+              "politician",
+              "statesman",
+              "South_African_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkandla",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+            "interestingFacts": []
+          },
+          {
+            "id": "maya-angelou",
+            "name": "Maya Angelou",
+            "birthYear": 1928,
+            "deathYear": 2014,
+            "description": "Maya Angelou was an American memoirist, essayist, poet, and civil rights activist. She published seven autobiographies, three books of essays, several books of poetry, and is credited with a list of",
+            "categories": [
+              "writer",
+              "poet",
+              "activist",
+              "memoirist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St. Louis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maya_Angelou",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "rudolf-clausius",
+            "name": "Rudolf Clausius",
+            "birthYear": 1822,
+            "deathYear": 1888,
+            "description": "Rudolf Julius Emanuel Clausius was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "mathematics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Koszalin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+            "interestingFacts": []
+          },
+          {
+            "id": "maya-angelou",
+            "name": "Maya Angelou",
+            "birthYear": 1928,
+            "deathYear": 2014,
+            "description": "Maya Angelou was an American memoirist, essayist, poet, and civil rights activist. She published seven autobiographies, three books of essays, several books of poetry, and is credited with a list of",
+            "categories": [
+              "writer",
+              "poet",
+              "activist",
+              "memoirist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "St. Louis",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maya_Angelou",
+            "interestingFacts": []
+          },
+          {
+            "id": "jacob-zuma",
+            "name": "Jacob_Zuma",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+            "categories": [
+              "politician",
+              "statesman",
+              "South_African_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkandla",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+            "interestingFacts": []
+          },
+          {
+            "id": "lech-waesa",
+            "name": "Lech Wałęsa",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+            "categories": [
+              "politician",
+              "activist",
+              "labor_leader",
+              "Poland"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Popowo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jacob-zuma",
+          "maya-angelou",
+          "rudolf-clausius",
+          "lech-waesa"
+        ]
+      },
+      "correctAnswer": [
+        "rudolf-clausius",
+        "maya-angelou",
+        "jacob-zuma",
+        "lech-waesa"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "wizkid",
+          "name": "Wizkid",
+          "birthYear": 1990,
+          "deathYear": null,
+          "description": "Ayodeji Ibrahim Balogun, known professionally as Wizkid, is a Nigerian singer and songwriter. Born in the Ojuelegba suburb of Surulere, Lagos, Wizkid is a voice in the emerging Afrobeats movement.",
+          "categories": [
+            "singer",
+            "musician",
+            "Afrobeats"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lagos",
+          "wikipedia": "https://en.wikipedia.org/wiki/Wizkid",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "mother-teresa",
+            "name": "Mother Teresa",
+            "birthYear": 1910,
+            "deathYear": 1997,
+            "description": "Anjezë Gonxhe Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa of Calcutta, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
+            "categories": [
+              "humanitarian",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skopje",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mother_Teresa",
+            "interestingFacts": []
+          },
+          {
+            "id": "mustafa-ii",
+            "name": "Mustafa II",
+            "birthYear": 1664,
+            "deathYear": 1703,
+            "description": "Mustafa II was the ruling sultan of the Ottoman Empire from 1695 to 1703.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edirne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "patrick-leigh-fermor",
+              "name": "Patrick Leigh Fermor",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+              "categories": [
+                "writer",
+                "traveler",
+                "soldier",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 21
+          },
+          {
+            "person": {
+              "id": "mother-teresa",
+              "name": "Mother Teresa",
+              "birthYear": 1910,
+              "deathYear": 1997,
+              "description": "Anjezë Gonxhe Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa of Calcutta, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
+              "categories": [
+                "humanitarian",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Skopje",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mother_Teresa",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 7
+          },
+          {
+            "person": {
+              "id": "mustafa-ii",
+              "name": "Mustafa II",
+              "birthYear": 1664,
+              "deathYear": 1703,
+              "description": "Mustafa II was the ruling sultan of the Ottoman Empire from 1695 to 1703.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "Ottoman_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Edirne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "wizkid",
+          "mother-teresa",
+          "mustafa-ii",
+          "patrick-leigh-fermor"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "ernest-rutherford",
+            "name": "Ernest Rutherford",
+            "birthYear": 1871,
+            "deathYear": 1937,
+            "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+            "categories": [
+              "physicist",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Spring Grove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+            "interestingFacts": []
+          },
+          {
+            "id": "barbara-mcclintock",
+            "name": "Barbara McClintock",
+            "birthYear": 1902,
+            "deathYear": 1992,
+            "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+            "categories": [
+              "geneticist",
+              "cytogenetics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hartford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+            "interestingFacts": []
+          },
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "jomo-kenyatta",
+            "name": "Jomo_Kenyatta",
+            "birthYear": 1893,
+            "deathYear": 1978,
+            "description": "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gatundu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "barbara-mcclintock",
+            "name": "Barbara McClintock",
+            "birthYear": 1902,
+            "deathYear": 1992,
+            "description": "Barbara McClintock was an American scientist and cytogeneticist who was awarded the 1983 Nobel Prize in Physiology or Medicine. McClintock received her PhD in botany from Cornell University in 1927.",
+            "categories": [
+              "geneticist",
+              "cytogenetics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hartford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+            "interestingFacts": []
+          },
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 7,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 7
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 9
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 16
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 31
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 38
+          }
+        ],
+        "usedPeopleIds": [
+          "ernest-rutherford",
+          "barbara-mcclintock",
+          "aruna-asaf-ali",
+          "jomo-kenyatta"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          },
+          {
+            "id": "oliver-tambo",
+            "name": "Oliver_Tambo",
+            "birthYear": 1917,
+            "deathYear": 1993,
+            "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkantolo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+            "interestingFacts": []
+          },
+          {
+            "id": "indira-gandhi",
+            "name": "Indira Gandhi",
+            "birthYear": 1917,
+            "deathYear": 1984,
+            "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-hume",
+            "name": "David Hume",
+            "birthYear": 1711,
+            "deathYear": 1776,
+            "description": "David Hume was a Scottish philosopher, historian, economist and essayist who is known for his highly influential system of empiricism, philosophical scepticism and metaphysical naturalism.",
+            "categories": [
+              "philosopher",
+              "economist",
+              "historian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hume",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "plato",
+            "name": "Plato",
+            "birthYear": -428,
+            "deathYear": -348,
+            "description": "Athenian philosopher, student of Socrates, founder of the Academy in Athens",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+            "interestingFacts": [
+              "His real name may have been Aristocles — 'Plato' was likely a nickname meaning 'broad'",
+              "The Academy he founded continued to operate for nearly 900 years"
+            ]
+          },
+          {
+            "id": "david-hume",
+            "name": "David Hume",
+            "birthYear": 1711,
+            "deathYear": 1776,
+            "description": "David Hume was a Scottish philosopher, historian, economist and essayist who is known for his highly influential system of empiricism, philosophical scepticism and metaphysical naturalism.",
+            "categories": [
+              "philosopher",
+              "economist",
+              "historian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hume",
+            "interestingFacts": []
+          },
+          {
+            "id": "indira-gandhi",
+            "name": "Indira Gandhi",
+            "birthYear": 1917,
+            "deathYear": 1984,
+            "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+            "interestingFacts": []
+          },
+          {
+            "id": "oliver-tambo",
+            "name": "Oliver_Tambo",
+            "birthYear": 1917,
+            "deathYear": 1993,
+            "description": "Oliver Reginald Kaizana Tambo was a South African anti-apartheid politician, activist, and revolutionary who served as President of the African National Congress (ANC) from 1967 to 1991.",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkantolo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Tambo",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "plato",
+          "indira-gandhi",
+          "david-hume",
+          "oliver-tambo"
+        ]
+      },
+      "correctAnswer": [
+        "plato",
+        "david-hume",
+        "indira-gandhi",
+        "oliver-tambo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "puzzle_id": "2027-05-16",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "al-pacino",
+            "name": "Al Pacino",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Alfredo James Pacino is an American actor. Known for his intense performances on stage and screen, Pacino is widely regarded as one of the greatest actors of all time.",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al_Pacino",
+            "interestingFacts": []
+          },
+          {
+            "id": "jimmy-carter",
+            "name": "Jimmy Carter",
+            "birthYear": 1924,
+            "deathYear": 2024,
+            "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+            "categories": [
+              "president",
+              "politician",
+              "humanitarian",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lillian G. Carter Nursing Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "king-faisal-of-saudi-arabia",
+            "name": "King Faisal of Saudi Arabia",
+            "birthYear": 1906,
+            "deathYear": 1975,
+            "description": "Faisal bin Abdulaziz Al Saud was King of Saudi Arabia from 1964 until his assassination in 1975. Before his ascension, he served as Crown Prince of Saudi Arabia from 1953 to 1964, and he was briefly",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "jimmy-carter",
+            "name": "Jimmy Carter",
+            "birthYear": 1924,
+            "deathYear": 2024,
+            "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+            "categories": [
+              "president",
+              "politician",
+              "humanitarian",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lillian G. Carter Nursing Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+            "interestingFacts": []
+          },
+          {
+            "id": "al-pacino",
+            "name": "Al Pacino",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Alfredo James Pacino is an American actor. Known for his intense performances on stage and screen, Pacino is widely regarded as one of the greatest actors of all time.",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al_Pacino",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-berners-lee",
+            "name": "Tim Berners-Lee",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP.",
+            "categories": [
+              "computer_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "al-pacino",
+          "tim-berners-lee",
+          "king-faisal-of-saudi-arabia",
+          "jimmy-carter"
+        ]
+      },
+      "correctAnswer": [
+        "king-faisal-of-saudi-arabia",
+        "jimmy-carter",
+        "al-pacino",
+        "tim-berners-lee"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-henry-v",
+            "name": "King Henry V",
+            "birthYear": 1386,
+            "deathYear": 1422,
+            "description": "Henry V, also called Henry of Monmouth, was King of England, Lord of Ireland, and Duke of Aquitaine from 1413 until his death in 1422.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monmouth Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_V_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicolas-bouvier",
+            "name": "Nicolas Bouvier",
+            "birthYear": 1929,
+            "deathYear": 1998,
+            "description": "Nicolas Bouvier was a 20th-century Swiss traveller, writer, picture editor and photographer. He studied in Geneva in the 1950s and lived there later between his travels.",
+            "categories": [
+              "writer",
+              "traveler",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lancy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolas_Bouvier",
+            "interestingFacts": []
+          },
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "king-henry-v",
+          "name": "King Henry V",
+          "birthYear": 1386,
+          "deathYear": 1422,
+          "description": "Henry V, also called Henry of Monmouth, was King of England, Lord of Ireland, and Duke of Aquitaine from 1413 until his death in 1422.",
+          "categories": [
+            "monarch",
+            "king",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Monmouth Castle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Henry_V_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "duchess-anastasia",
+            "name": "Duchess Anastasia",
+            "birthYear": 1901,
+            "deathYear": 1918,
+            "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+            "categories": [
+              "royal",
+              "Romanov",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Peterhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicolas-bouvier",
+            "name": "Nicolas Bouvier",
+            "birthYear": 1929,
+            "deathYear": 1998,
+            "description": "Nicolas Bouvier was a 20th-century Swiss traveller, writer, picture editor and photographer. He studied in Geneva in the 1950s and lived there later between his travels.",
+            "categories": [
+              "writer",
+              "traveler",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lancy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolas_Bouvier",
+            "interestingFacts": []
+          },
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1921,
+        "usedPeopleIds": [
+          "king-henry-v",
+          "duchess-anastasia",
+          "nicolas-bouvier",
+          "dhirubhai-ambani"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "a-r-rahman",
+          "name": "A. R. Rahman",
+          "birthYear": 1966,
+          "deathYear": null,
+          "description": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly",
+          "categories": [
+            "musician",
+            "composer",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chennai",
+          "wikipedia": "https://en.wikipedia.org/wiki/A._R._Rahman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "william-the-silent",
+            "name": "William the Silent",
+            "birthYear": 1533,
+            "deathYear": 1584,
+            "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+            "categories": [
+              "prince",
+              "monarch",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dillenburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+            "interestingFacts": []
+          },
+          {
+            "id": "cleopatra",
+            "name": "Cleopatra VII",
+            "birthYear": -69,
+            "deathYear": -30,
+            "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "easy",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+            "interestingFacts": [
+              "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+              "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+            ]
+          },
+          {
+            "id": "cristiano-ronaldo",
+            "name": "Cristiano Ronaldo",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Portuguese_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Funchal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "cristiano-ronaldo",
+              "name": "Cristiano Ronaldo",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Portuguese_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Funchal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 19
+          },
+          {
+            "person": {
+              "id": "william-the-silent",
+              "name": "William the Silent",
+              "birthYear": 1533,
+              "deathYear": 1584,
+              "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+              "categories": [
+                "prince",
+                "monarch",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Dillenburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 433
+          },
+          {
+            "person": {
+              "id": "cleopatra",
+              "name": "Cleopatra VII",
+              "birthYear": -69,
+              "deathYear": -30,
+              "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "easy",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+              "interestingFacts": [
+                "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+                "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 2035
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "cristiano-ronaldo",
+          "name": "Cristiano Ronaldo",
+          "birthYear": 1985,
+          "deathYear": null,
+          "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+          "categories": [
+            "athlete",
+            "footballer",
+            "Portuguese_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Funchal",
+          "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "a-r-rahman",
+          "william-the-silent",
+          "cleopatra",
+          "cristiano-ronaldo"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bessie-coleman",
+          "name": "Bessie Coleman",
+          "birthYear": 1892,
+          "deathYear": 1926,
+          "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+          "categories": [
+            "aviator",
+            "explorer",
+            "pioneer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Atlanta",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "vikram-sarabhai",
+            "name": "Vikram Sarabhai",
+            "birthYear": 1919,
+            "deathYear": 1971,
+            "description": "Vikram Ambalal Sarabhai was an Indian physicist and astronomer who initiated space research and helped to develop nuclear power in India.",
+            "categories": [
+              "scientist",
+              "physicist",
+              "space_program"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ahmedabad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+            "interestingFacts": []
+          },
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          },
+          {
+            "id": "eliud-kipchoge",
+            "name": "Eliud_Kipchoge",
+            "birthYear": 1984,
+            "deathYear": null,
+            "description": "Eliud Kipchoge is a Kenyan long-distance runner who competes in the marathon and formerly specialized in the 5000 metres.",
+            "categories": [
+              "athlete",
+              "long_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapsisiywa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "benito-mussolini",
+              "name": "Benito Mussolini",
+              "birthYear": 1883,
+              "deathYear": 1945,
+              "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+              "categories": [
+                "politician",
+                "dictator",
+                "fascism",
+                "Italian_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Predappio",
+              "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 34
+          },
+          {
+            "person": {
+              "id": "vikram-sarabhai",
+              "name": "Vikram Sarabhai",
+              "birthYear": 1919,
+              "deathYear": 1971,
+              "description": "Vikram Ambalal Sarabhai was an Indian physicist and astronomer who initiated space research and helped to develop nuclear power in India.",
+              "categories": [
+                "scientist",
+                "physicist",
+                "space_program"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ahmedabad",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 7
+          },
+          {
+            "person": {
+              "id": "eliud-kipchoge",
+              "name": "Eliud_Kipchoge",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "Eliud Kipchoge is a Kenyan long-distance runner who competes in the marathon and formerly specialized in the 5000 metres.",
+              "categories": [
+                "athlete",
+                "long_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kapsisiywa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "bessie-coleman",
+          "vikram-sarabhai",
+          "benito-mussolini",
+          "eliud-kipchoge"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          },
+          {
+            "id": "voltaire",
+            "name": "Voltaire",
+            "birthYear": 1694,
+            "deathYear": 1778,
+            "description": "French Enlightenment writer and philosopher known for his wit, criticism of Christianity, and advocacy of civil liberties",
+            "categories": [
+              "Writers",
+              "Philosophers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Paris, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Voltaire",
+            "interestingFacts": [
+              "He drank 40 cups of coffee a day mixed with chocolate",
+              "He wrote over 20,000 letters and 2,000 books and pamphlets"
+            ]
+          },
+          {
+            "id": "gerald-ford",
+            "name": "Gerald Ford",
+            "birthYear": 1913,
+            "deathYear": 2006,
+            "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "voltaire",
+            "name": "Voltaire",
+            "birthYear": 1694,
+            "deathYear": 1778,
+            "description": "French Enlightenment writer and philosopher known for his wit, criticism of Christianity, and advocacy of civil liberties",
+            "categories": [
+              "Writers",
+              "Philosophers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Paris, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Voltaire",
+            "interestingFacts": [
+              "He drank 40 cups of coffee a day mixed with chocolate",
+              "He wrote over 20,000 letters and 2,000 books and pamphlets"
+            ]
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          },
+          {
+            "id": "gerald-ford",
+            "name": "Gerald Ford",
+            "birthYear": 1913,
+            "deathYear": 2006,
+            "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jack-kerouac",
+          "gerald-ford",
+          "evelyn-waugh",
+          "voltaire"
+        ]
+      },
+      "correctAnswer": [
+        "voltaire",
+        "evelyn-waugh",
+        "jack-kerouac",
+        "gerald-ford"
+      ]
+    }
+  ]
+}

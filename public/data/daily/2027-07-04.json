@@ -1,0 +1,737 @@
+{
+  "puzzle_id": "2027-07-04",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          },
+          {
+            "id": "barack-obama",
+            "name": "Barack Obama",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Barack Hussein Obama II is an American former politician who served as the 44th president of the United States from 2009 to 2017.",
+            "categories": [
+              "president",
+              "politician",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapiolani Medical Center for Women and Children",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barack_Obama",
+            "interestingFacts": []
+          },
+          {
+            "id": "moliere",
+            "name": "Molière",
+            "birthYear": 1622,
+            "deathYear": 1673,
+            "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+            "categories": [
+              "playwright",
+              "actor",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "moliere",
+          "name": "Molière",
+          "birthYear": 1622,
+          "deathYear": 1673,
+          "description": "Jean-Baptiste Poquelin, known by his stage name Molière, was a French playwright, actor, and poet, widely regarded as one of the great writers in the French language and world literature.",
+          "categories": [
+            "playwright",
+            "actor",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Paris",
+          "wikipedia": "https://en.wikipedia.org/wiki/Molière",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          },
+          {
+            "id": "geoffrey-hinton",
+            "name": "Geoffrey Hinton",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Geoffrey Everest Hinton is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned",
+            "categories": [
+              "computer_scientist",
+              "artificial_intelligence",
+              "deep_learning"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wimbledon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "barack-obama",
+            "name": "Barack Obama",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Barack Hussein Obama II is an American former politician who served as the 44th president of the United States from 2009 to 2017.",
+            "categories": [
+              "president",
+              "politician",
+              "writer",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kapiolani Medical Center for Women and Children",
+            "wikipedia": "https://en.wikipedia.org/wiki/Barack_Obama",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1943,
+        "usedPeopleIds": [
+          "geoffrey-hinton",
+          "satyajit-ray",
+          "barack-obama",
+          "moliere"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "king-edward-viii",
+              "name": "King Edward VIII",
+              "birthYear": 1894,
+              "deathYear": 1972,
+              "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+              "categories": [
+                "monarch",
+                "king",
+                "abdication"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "White Lodge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+              "interestingFacts": []
+            },
+            {
+              "id": "nicholas-ii",
+              "name": "Nicholas II",
+              "birthYear": 1868,
+              "deathYear": 1918,
+              "description": "Nicholas II was Emperor of Russia from 1 November 1894 until his abdication in 1917. He was the last Russian monarch before the Russian Revolution and oversaw the Russian Empire's participation in",
+              "categories": [
+                "emperor",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pushkin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_II",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hideki-shirakawa",
+              "name": "Hideki Shirakawa",
+              "birthYear": 1936,
+              "deathYear": null,
+              "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+              "categories": [
+                "chemist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-constable",
+              "name": "John Constable",
+              "birthYear": 1776,
+              "deathYear": 1837,
+              "description": "John Constable was an English landscape painter in the Romantic tradition. Born in Suffolk, he is known principally for revolutionising the genre of landscape painting with his pictures of Dedham",
+              "categories": [
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "East Bergholt",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Constable",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "patrick-henry",
+              "name": "Patrick Henry",
+              "birthYear": 1736,
+              "deathYear": 1799,
+              "description": "Patrick Henry was an American politician, planter and orator who declared to the Second Virginia Convention (1775): \"Give me liberty or give me death!\" A Founding Father, he served as the first and",
+              "categories": [
+                "politician",
+                "orator",
+                "founding_father",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hanover County",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Henry",
+              "interestingFacts": []
+            },
+            {
+              "id": "mirabai",
+              "name": "Mirabai",
+              "birthYear": 1498,
+              "deathYear": 1546,
+              "description": "Meera, better known as Mirabai, and venerated as Sant Meerabai, was a 16th-century Hindu mystic poet and devotee of Krishna.",
+              "categories": [
+                "poet",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Merta City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mirabai",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sojourner-truth",
+              "name": "Sojourner Truth",
+              "birthYear": 1797,
+              "deathYear": 1883,
+              "description": "Sojourner Truth was an American abolitionist and activist for African-American civil rights, women's rights, and alcohol temperance.",
+              "categories": [
+                "abolitionist",
+                "womens_rights_activist",
+                "orator",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hurley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sojourner_Truth",
+              "interestingFacts": []
+            },
+            {
+              "id": "vikram-seth",
+              "name": "Vikram Seth",
+              "birthYear": 1952,
+              "deathYear": null,
+              "description": "Vikram Seth is an Indian novelist and poet. The author of three novels and several collections of poetry, he is a recipient of the Padma Shri, a Sahitya Akademi Award, the Pravasi Bharatiya Samman,",
+              "categories": [
+                "writer",
+                "poet",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Seth",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "king-edward-viii",
+            "name": "King Edward VIII",
+            "birthYear": 1894,
+            "deathYear": 1972,
+            "description": "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+            "categories": [
+              "monarch",
+              "king",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "White Lodge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "nicholas-ii",
+            "name": "Nicholas II",
+            "birthYear": 1868,
+            "deathYear": 1918,
+            "description": "Nicholas II was Emperor of Russia from 1 November 1894 until his abdication in 1917. He was the last Russian monarch before the Russian Revolution and oversaw the Russian Empire's participation in",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pushkin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_II",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "king-edward-viii",
+          "nicholas-ii",
+          "hideki-shirakawa",
+          "john-constable",
+          "patrick-henry",
+          "mirabai",
+          "sojourner-truth",
+          "vikram-seth"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bhagat-singh",
+          "name": "Bhagat Singh",
+          "birthYear": 1907,
+          "deathYear": 1931,
+          "description": "Bhagat Singh was an Indian anti-colonial revolutionary who participated in the mistaken murder of a junior British police officer in December 1928 in what was intended to be retaliation for the death",
+          "categories": [
+            "revolutionary",
+            "independence_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "British Raj",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "william-shakespeare",
+            "name": "William Shakespeare",
+            "birthYear": 1564,
+            "deathYear": 1616,
+            "description": "English playwright and poet, widely regarded as the greatest writer in the English language",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Stratford-upon-Avon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+            "interestingFacts": [
+              "He invented over 1,700 words still used in English today",
+              "He was born and died on approximately the same date: April 23"
+            ]
+          },
+          {
+            "id": "chimamanda-ngozi-adichie",
+            "name": "Chimamanda_Ngozi_Adichie",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Enugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+            "interestingFacts": []
+          },
+          {
+            "id": "amelia-earhart",
+            "name": "Amelia Earhart",
+            "birthYear": 1897,
+            "deathYear": 1937,
+            "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atchison, Kansas, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+            "interestingFacts": [
+              "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+              "She set numerous aviation records before her disappearance at age 39"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "amelia-earhart",
+              "name": "Amelia Earhart",
+              "birthYear": 1897,
+              "deathYear": 1937,
+              "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Atchison, Kansas, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+              "interestingFacts": [
+                "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+                "She set numerous aviation records before her disappearance at age 39"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 24
+          },
+          {
+            "person": {
+              "id": "william-shakespeare",
+              "name": "William Shakespeare",
+              "birthYear": 1564,
+              "deathYear": 1616,
+              "description": "English playwright and poet, widely regarded as the greatest writer in the English language",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Stratford-upon-Avon, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+              "interestingFacts": [
+                "He invented over 1,700 words still used in English today",
+                "He was born and died on approximately the same date: April 23"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "chimamanda-ngozi-adichie",
+              "name": "Chimamanda_Ngozi_Adichie",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "feminist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Enugu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "bhagat-singh",
+          "william-shakespeare",
+          "chimamanda-ngozi-adichie",
+          "amelia-earhart"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "neil-armstrong",
+            "name": "Neil Armstrong",
+            "birthYear": 1930,
+            "deathYear": 2012,
+            "description": "Neil Alden Armstrong was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "test_pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wapakoneta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "ngugi-wa-thiong-o",
+            "name": "Ngũgĩ_wa_Thiong'o",
+            "birthYear": 1938,
+            "deathYear": 2025,
+            "description": "Ngũgĩ wa Thiong'o was a Kenyan author and academic, who has been described as East Africa's leading novelist and an important figure in modern African literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "playwright",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kamirithu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ngugi_wa_Thiong'o",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-rama-v",
+            "name": "King Rama V",
+            "birthYear": 1853,
+            "deathYear": 1910,
+            "description": "Chulalongkorn, posthumously honoured as King Chulalongkorn the Great, was the fifth king of Siam from the Chakri dynasty, titled Rama V.",
+            "categories": [
+              "king",
+              "monarch",
+              "reformer",
+              "Thailand"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bangkok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chulalongkorn",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "neil-armstrong",
+            "name": "Neil Armstrong",
+            "birthYear": 1930,
+            "deathYear": 2012,
+            "description": "Neil Alden Armstrong was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "test_pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wapakoneta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 4,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 4
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 8
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 12
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 73
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 77
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 85
+          }
+        ],
+        "usedPeopleIds": [
+          "neil-armstrong",
+          "ngugi-wa-thiong-o",
+          "harper-lee",
+          "king-rama-v"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "eliud-kipchoge",
+          "name": "Eliud_Kipchoge",
+          "birthYear": 1984,
+          "deathYear": null,
+          "description": "Eliud Kipchoge is a Kenyan long-distance runner who competes in the marathon and formerly specialized in the 5000 metres.",
+          "categories": [
+            "athlete",
+            "long_distance_runner",
+            "Olympic_champion"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kapsisiywa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "dot-com-bubble",
+          "name": "Dot-com Bubble",
+          "startYear": 1995,
+          "endYear": 2001,
+          "description": "Speculative bubble in internet-related companies that burst in 2000",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 11,
+        "ageOptions": [
+          26,
+          11,
+          17,
+          5
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "eliud-kipchoge"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

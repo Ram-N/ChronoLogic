@@ -1,0 +1,770 @@
+{
+  "puzzle_id": "2026-12-28",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "emperor-wu-of-han",
+            "name": "Emperor Wu of Han",
+            "birthYear": -155,
+            "deathYear": -86,
+            "description": "Emperor Wu of Han, personal name Liu Che and courtesy name Tong, was the seventh emperor of the Han dynasty from 141 to 87 BC.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Han_dynasty",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-fenimore-cooper",
+            "name": "James Fenimore Cooper",
+            "birthYear": 1789,
+            "deathYear": 1851,
+            "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Burlington City",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+            "interestingFacts": []
+          },
+          {
+            "id": "raja-ram-mohan-roy",
+            "name": "Raja Ram Mohan Roy",
+            "birthYear": 1772,
+            "deathYear": 1833,
+            "description": "Raja Ram Mohan Roy was an Indian social reformer and writer who was one of the founders of the Brahmo Sabha in 1828, the precursor of the Brahmo Samaj, a socio-religious reform movement in the Indian",
+            "categories": [
+              "social_reformer",
+              "scholar",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Radhanagore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy",
+            "interestingFacts": []
+          },
+          {
+            "id": "antoine-lavoisier",
+            "name": "Antoine Lavoisier",
+            "birthYear": 1743,
+            "deathYear": 1794,
+            "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+            "categories": [
+              "chemist",
+              "scientist",
+              "father_of_modern_chemistry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "emperor-wu-of-han",
+          "name": "Emperor Wu of Han",
+          "birthYear": -155,
+          "deathYear": -86,
+          "description": "Emperor Wu of Han, personal name Liu Che and courtesy name Tong, was the seventh emperor of the Han dynasty from 141 to 87 BC.",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Han_dynasty",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Chang'an",
+          "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "antoine-lavoisier",
+            "name": "Antoine Lavoisier",
+            "birthYear": 1743,
+            "deathYear": 1794,
+            "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+            "categories": [
+              "chemist",
+              "scientist",
+              "father_of_modern_chemistry"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+            "interestingFacts": []
+          },
+          {
+            "id": "raja-ram-mohan-roy",
+            "name": "Raja Ram Mohan Roy",
+            "birthYear": 1772,
+            "deathYear": 1833,
+            "description": "Raja Ram Mohan Roy was an Indian social reformer and writer who was one of the founders of the Brahmo Sabha in 1828, the precursor of the Brahmo Samaj, a socio-religious reform movement in the Indian",
+            "categories": [
+              "social_reformer",
+              "scholar",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Radhanagore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-fenimore-cooper",
+            "name": "James Fenimore Cooper",
+            "birthYear": 1789,
+            "deathYear": 1851,
+            "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Burlington City",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1768,
+        "usedPeopleIds": [
+          "emperor-wu-of-han",
+          "james-fenimore-cooper",
+          "raja-ram-mohan-roy",
+          "antoine-lavoisier"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "isaac-newton",
+            "name": "Isaac Newton",
+            "birthYear": 1643,
+            "deathYear": 1727,
+            "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Woolsthorpe, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+            "interestingFacts": [
+              "He was born the same year Galileo died",
+              "He spent more time on alchemy and biblical chronology than on physics"
+            ]
+          },
+          {
+            "id": "gerald-durrell",
+            "name": "Gerald Durrell",
+            "birthYear": 1925,
+            "deathYear": 1995,
+            "description": "Gerald Malcolm Durrell was a British naturalist, writer, zookeeper, conservationist, and television presenter.",
+            "categories": [
+              "writer",
+              "naturalist",
+              "explorer",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamshedpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "attila-the-hun",
+            "name": "Attila the Hun",
+            "birthYear": 406,
+            "deathYear": 453,
+            "description": "Ruler of the Hunnic Empire who was one of the most feared enemies of the Western and Eastern Roman Empires",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Pannonia (modern Hungary)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Attila",
+            "interestingFacts": [
+              "He was called the 'Scourge of God' by the Romans",
+              "He reportedly died of a nosebleed on his wedding night"
+            ]
+          },
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "attila-the-hun",
+            "name": "Attila the Hun",
+            "birthYear": 406,
+            "deathYear": 453,
+            "description": "Ruler of the Hunnic Empire who was one of the most feared enemies of the Western and Eastern Roman Empires",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "medium",
+            "birthPlace": "Pannonia (modern Hungary)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Attila",
+            "interestingFacts": [
+              "He was called the 'Scourge of God' by the Romans",
+              "He reportedly died of a nosebleed on his wedding night"
+            ]
+          },
+          {
+            "id": "isaac-newton",
+            "name": "Isaac Newton",
+            "birthYear": 1643,
+            "deathYear": 1727,
+            "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Woolsthorpe, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+            "interestingFacts": [
+              "He was born the same year Galileo died",
+              "He spent more time on alchemy and biblical chronology than on physics"
+            ]
+          },
+          {
+            "id": "arthur-miller",
+            "name": "Arthur Miller",
+            "birthYear": 1915,
+            "deathYear": 2005,
+            "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Q189074",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+            "interestingFacts": []
+          },
+          {
+            "id": "gerald-durrell",
+            "name": "Gerald Durrell",
+            "birthYear": 1925,
+            "deathYear": 1995,
+            "description": "Gerald Malcolm Durrell was a British naturalist, writer, zookeeper, conservationist, and television presenter.",
+            "categories": [
+              "writer",
+              "naturalist",
+              "explorer",
+              "conservationist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamshedpur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Durrell",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "attila-the-hun",
+          "isaac-newton",
+          "arthur-miller",
+          "gerald-durrell"
+        ]
+      },
+      "correctAnswer": [
+        "attila-the-hun",
+        "isaac-newton",
+        "arthur-miller",
+        "gerald-durrell"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-dyson",
+            "name": "James Dyson",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cromer",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-xiv",
+            "name": "Louis XIV",
+            "birthYear": 1638,
+            "deathYear": 1715,
+            "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed",
+            "categories": [
+              "monarch",
+              "French_history",
+              "absolute_monarchy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Château de Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIV",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-dyson",
+            "name": "James Dyson",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cromer",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 2,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 2
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 41
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 43
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 268
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 309
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 311
+          }
+        ],
+        "usedPeopleIds": [
+          "bruce-springsteen",
+          "james-dyson",
+          "louis-xiv",
+          "albert-sabin"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-mswati-iii",
+          "name": "King Mswati III",
+          "birthYear": 1968,
+          "deathYear": null,
+          "description": "Mswati III is the Ngwenyama (King) of Eswatini and head of the Swazi royal family since 1986. He is the head of an absolute monarchy, holding executive authority over all branches of government and",
+          "categories": [
+            "king",
+            "monarch",
+            "Eswatini"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Manzini",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mswati_III",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "buddha",
+            "name": "Siddhartha Gautama (Buddha)",
+            "birthYear": -563,
+            "deathYear": -483,
+            "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+            "categories": [
+              "Religious Leaders",
+              "Philosophers"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Lumbini, Nepal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+            "interestingFacts": [
+              "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+              "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+            ]
+          },
+          {
+            "id": "mansa-musa",
+            "name": "Mansa Musa",
+            "birthYear": 1280,
+            "deathYear": 1337,
+            "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "medium",
+            "birthPlace": "Mali Empire, West Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+            "interestingFacts": [
+              "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+              "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+            ]
+          },
+          {
+            "id": "angela-merkel",
+            "name": "Angela Merkel",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+            "categories": [
+              "politician",
+              "statesman",
+              "German_history",
+              "chancellor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Elim hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "angela-merkel",
+              "name": "Angela Merkel",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+              "categories": [
+                "politician",
+                "statesman",
+                "German_history",
+                "chancellor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Elim hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 14
+          },
+          {
+            "person": {
+              "id": "mansa-musa",
+              "name": "Mansa Musa",
+              "birthYear": 1280,
+              "deathYear": 1337,
+              "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Africa",
+              "difficulty": "medium",
+              "birthPlace": "Mali Empire, West Africa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+              "interestingFacts": [
+                "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+                "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 688
+          },
+          {
+            "person": {
+              "id": "buddha",
+              "name": "Siddhartha Gautama (Buddha)",
+              "birthYear": -563,
+              "deathYear": -483,
+              "description": "Spiritual teacher and founder of Buddhism, born a prince who renounced wealth to seek enlightenment",
+              "categories": [
+                "Religious Leaders",
+                "Philosophers"
+              ],
+              "region": "India",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini, Nepal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": [
+                "He was a contemporary of Confucius — they lived at almost the same time on different sides of Asia",
+                "He spent six years practicing extreme asceticism before choosing a 'middle way'"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 2531
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "angela-merkel",
+          "name": "Angela Merkel",
+          "birthYear": 1954,
+          "deathYear": null,
+          "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+          "categories": [
+            "politician",
+            "statesman",
+            "German_history",
+            "chancellor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Elim hospital",
+          "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "king-mswati-iii",
+          "buddha",
+          "mansa-musa",
+          "angela-merkel"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "catherine-princess-of-wales",
+            "name": "Catherine Princess of Wales",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "Catherine, Princess of Wales is a member of the British royal family. She is married to William, Prince of Wales, the heir apparent to the British throne.",
+            "categories": [
+              "royal",
+              "British_Royal_Family"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Royal Berkshire Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Princess_of_Wales",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-k-prahalad",
+            "name": "C. K. Prahalad",
+            "birthYear": 1941,
+            "deathYear": 2010,
+            "description": "Coimbatore Krishnarao Prahalad was an Indian-American entrepreneur and author.",
+            "categories": [
+              "businessperson",
+              "scholar",
+              "management"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Coimbatore",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._K._Prahalad",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephen-colbert",
+            "name": "Stephen Colbert",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Stephen Tyrone Colbert is an American comedian, writer, producer, political commentator, actor, and television host.",
+            "categories": [
+              "comedian",
+              "television_host",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Colbert",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            2020,
+            2048
+          ],
+          [
+            1941,
+            2026
+          ],
+          [
+            1944,
+            1972
+          ],
+          [
+            1982,
+            2010
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1982,
+          2010
+        ],
+        "usedPeopleIds": [
+          "catherine-princess-of-wales",
+          "c-k-prahalad",
+          "stephen-colbert"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

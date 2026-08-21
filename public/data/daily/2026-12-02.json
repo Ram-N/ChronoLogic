@@ -1,0 +1,740 @@
+{
+  "puzzle_id": "2026-12-02",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-vii",
+            "name": "Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-k-rowling",
+            "name": "J. K. Rowling",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Joanne Rowling, better known by her pen name J. K. Rowling, is a British author, philanthropist, producer, and screenwriter.",
+            "categories": [
+              "novelist",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yate",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._K._Rowling",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "henry-vii",
+            "name": "Henry VII",
+            "birthYear": 1457,
+            "deathYear": 1509,
+            "description": "Henry VII, also known as Henry Tudor, was King of England and Lord of Ireland from his seizure of the crown on 22 August 1485 until his death in 1509. He was the first monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pembroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-k-rowling",
+            "name": "J. K. Rowling",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Joanne Rowling, better known by her pen name J. K. Rowling, is a British author, philanthropist, producer, and screenwriter.",
+            "categories": [
+              "novelist",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Yate",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._K._Rowling",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "chandrasekhara-venkata-raman",
+          "henry-vii",
+          "joseph-stalin",
+          "j-k-rowling"
+        ]
+      },
+      "correctAnswer": [
+        "henry-vii",
+        "joseph-stalin",
+        "chandrasekhara-venkata-raman",
+        "j-k-rowling"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "marcus-aurelius",
+              "name": "Marcus Aurelius",
+              "birthYear": 121,
+              "deathYear": 180,
+              "description": "Marcus Aurelius Antoninus was Roman emperor from 161 to 180 and a Stoic philosopher. He was a member of the Nerva–Antonine dynasty, the last of the rulers later known as the Five Good Emperors and",
+              "categories": [
+                "emperor",
+                "philosopher",
+                "Roman_history",
+                "Stoicism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rome",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+              "interestingFacts": []
+            },
+            {
+              "id": "dante-alighieri",
+              "name": "Dante Alighieri",
+              "birthYear": 1265,
+              "deathYear": 1321,
+              "description": "Italian poet whose Divine Comedy is considered one of the greatest works of world literature",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Florence, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+              "interestingFacts": [
+                "He wrote the Divine Comedy in Italian vernacular rather than Latin, helping establish the Italian language",
+                "He placed several popes in Hell in his poem"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "denzel-washington",
+              "name": "Denzel Washington",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+              "categories": [
+                "actor",
+                "director",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mount Vernon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+              "interestingFacts": []
+            },
+            {
+              "id": "marie-antoinette",
+              "name": "Marie Antoinette",
+              "birthYear": 1755,
+              "deathYear": 1793,
+              "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Vienna, Austria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+              "interestingFacts": [
+                "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+                "She was executed by guillotine at age 37 during the French Revolution"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "wilfred-thesiger",
+              "name": "Wilfred Thesiger",
+              "birthYear": 1910,
+              "deathYear": 2003,
+              "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+              "categories": [
+                "explorer",
+                "traveler",
+                "writer",
+                "photographer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Addis Ababa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+              "interestingFacts": []
+            },
+            {
+              "id": "jawaharlal-nehru",
+              "name": "Jawaharlal Nehru",
+              "birthYear": 1889,
+              "deathYear": 1964,
+              "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "eddie-murphy",
+              "name": "Eddie Murphy",
+              "birthYear": 1961,
+              "deathYear": null,
+              "description": "Edward Regan Murphy is an American comedian, actor, and singer. He is widely recognized as one of the most influential Black artists in the entertainment industry, and one of the greatest comedians",
+              "categories": [
+                "comedian",
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brooklyn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eddie_Murphy",
+              "interestingFacts": []
+            },
+            {
+              "id": "frederick-the-great",
+              "name": "Frederick the Great",
+              "birthYear": 1712,
+              "deathYear": 1786,
+              "description": "Frederick II was the monarch of Prussia from 1740 until his death in 1786. He was the last Hohenzollern monarch titled King in Prussia, declaring himself King of Prussia after annexing Royal Prussia",
+              "categories": [
+                "king",
+                "monarch",
+                "military_leader",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Berlin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "wilfred-thesiger",
+            "name": "Wilfred Thesiger",
+            "birthYear": 1910,
+            "deathYear": 2003,
+            "description": "Sir Wilfred Patrick Thesiger, also known as Mubarak bin Landan, was a British military officer, explorer, and writer.",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer",
+              "photographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Addis Ababa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilfred_Thesiger",
+            "interestingFacts": []
+          },
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "marcus-aurelius",
+          "dante-alighieri",
+          "denzel-washington",
+          "marie-antoinette",
+          "wilfred-thesiger",
+          "jawaharlal-nehru",
+          "eddie-murphy",
+          "frederick-the-great"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "canute-the-great",
+          "name": "Canute the Great",
+          "birthYear": 994,
+          "deathYear": 1035,
+          "description": "Cnut, also known as Canute and with the epithet the Great, was King of England from 1016, King of Denmark from 1018, and King of Norway from 1028 until his death in 1035.",
+          "categories": [
+            "king",
+            "monarch",
+            "Viking"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Denmark",
+          "wikipedia": "https://en.wikipedia.org/wiki/Canute",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "m-s-subbulakshmi",
+            "name": "M. S. Subbulakshmi",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Madurai Shanmukhavadivu Subbulakshmi was an Indian Carnatic singer. She was the first musician ever to be awarded the Bharat Ratna, India's highest civilian honour, and also the first Indian musician",
+            "categories": [
+              "singer",
+              "musician",
+              "carnatic_music"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madurai",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Subbulakshmi",
+            "interestingFacts": []
+          },
+          {
+            "id": "yaroslav-the-wise",
+            "name": "Yaroslav the Wise",
+            "birthYear": 978,
+            "deathYear": 1054,
+            "description": "Yaroslav I Vladimirovich, better known as Yaroslav the Wise, was Grand Prince of Kiev from 1019 until his death in 1054.",
+            "categories": [
+              "prince",
+              "monarch",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "yaroslav-the-wise",
+              "name": "Yaroslav the Wise",
+              "birthYear": 978,
+              "deathYear": 1054,
+              "description": "Yaroslav I Vladimirovich, better known as Yaroslav the Wise, was Grand Prince of Kiev from 1019 until his death in 1054.",
+              "categories": [
+                "prince",
+                "monarch",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kyiv",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 16
+          },
+          {
+            "person": {
+              "id": "muhammad-ali-jinnah",
+              "name": "Muhammad Ali Jinnah",
+              "birthYear": 1876,
+              "deathYear": 1948,
+              "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Karachi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 882
+          },
+          {
+            "person": {
+              "id": "m-s-subbulakshmi",
+              "name": "M. S. Subbulakshmi",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Madurai Shanmukhavadivu Subbulakshmi was an Indian Carnatic singer. She was the first musician ever to be awarded the Bharat Ratna, India's highest civilian honour, and also the first Indian musician",
+              "categories": [
+                "singer",
+                "musician",
+                "carnatic_music"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madurai",
+              "wikipedia": "https://en.wikipedia.org/wiki/M._S._Subbulakshmi",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 922
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "yaroslav-the-wise",
+          "name": "Yaroslav the Wise",
+          "birthYear": 978,
+          "deathYear": 1054,
+          "description": "Yaroslav I Vladimirovich, better known as Yaroslav the Wise, was Grand Prince of Kiev from 1019 until his death in 1054.",
+          "categories": [
+            "prince",
+            "monarch",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kyiv",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "canute-the-great",
+          "m-s-subbulakshmi",
+          "yaroslav-the-wise",
+          "muhammad-ali-jinnah"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alfred-russel-wallace",
+          "name": "Alfred_Russel_Wallace",
+          "birthYear": 1823,
+          "deathYear": 1913,
+          "description": "Alfred Russel Wallace was an English naturalist, explorer, geographer, anthropologist and illustrator.",
+          "categories": [
+            "naturalist",
+            "biologist",
+            "evolution"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Usk",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "william-blake",
+            "name": "William Blake",
+            "birthYear": 1757,
+            "deathYear": 1827,
+            "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+            "categories": [
+              "poet",
+              "artist",
+              "engraver"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          },
+          {
+            "id": "elvis-presley",
+            "name": "Elvis Presley",
+            "birthYear": 1935,
+            "deathYear": 1977,
+            "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+            "categories": [
+              "musician",
+              "singer",
+              "actor",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tupelo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "william-blake",
+              "name": "William Blake",
+              "birthYear": 1757,
+              "deathYear": 1827,
+              "description": "William Blake was an English poet, painter and printmaker. Largely unrecognised during his life, Blake has become a seminal figure in the history of the poetry and visual art of the Romantic Age.",
+              "categories": [
+                "poet",
+                "artist",
+                "engraver"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Blake",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 4
+          },
+          {
+            "person": {
+              "id": "king-harald-v",
+              "name": "King Harald V",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+              "categories": [
+                "king",
+                "monarch",
+                "Norway"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Skaugum",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "elvis-presley",
+              "name": "Elvis Presley",
+              "birthYear": 1935,
+              "deathYear": 1977,
+              "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+              "categories": [
+                "musician",
+                "singer",
+                "actor",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tupelo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "alfred-russel-wallace",
+          "william-blake",
+          "king-harald-v",
+          "elvis-presley"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "ali-farka-toure",
+          "name": "Ali_Farka_Touré",
+          "birthYear": 1939,
+          "deathYear": 2006,
+          "description": "Ali Ibrahim \"Ali Farka\" Touré was a Malian singer and multi-instrumentalist, and one of the African continent's most internationally renowned musicians.",
+          "categories": [
+            "musician",
+            "blues",
+            "guitarist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Timbuktu",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ali_Farka_Toure",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "fall-of-berlin-wall",
+          "name": "Fall of the Berlin Wall",
+          "startYear": 1989,
+          "endYear": 1989,
+          "description": "Demolition of the wall dividing East and West Berlin, symbolizing the end of the Cold War",
+          "categories": [
+            "political"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 50,
+        "ageOptions": [
+          75,
+          25,
+          50,
+          65
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "ali-farka-toure"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

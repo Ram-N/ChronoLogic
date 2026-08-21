@@ -1,0 +1,757 @@
+{
+  "puzzle_id": "2027-01-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "akbar",
+            "name": "Akbar",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+            "categories": [
+              "emperor",
+              "statesman",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Umarkot Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-vi",
+            "name": "King Edward VI",
+            "birthYear": 1537,
+            "deathYear": 1553,
+            "description": "Edward VI was King of England and Ireland from 28 January 1547 until his death in 1553. He was crowned on 20 February 1547 at the age of nine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hampton Court Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VI_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Queen of England and Ireland whose reign is known as the Elizabethan era, a period of English cultural flourishing",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Greenwich, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I",
+            "interestingFacts": [
+              "She never married and was known as the 'Virgin Queen'",
+              "She survived several assassination attempts and an attempted invasion by the Spanish Armada"
+            ]
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "emperor-naruhito",
+          "name": "Emperor Naruhito",
+          "birthYear": 1960,
+          "deathYear": null,
+          "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Japan"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Hospital of the Imperial Household",
+          "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "queen-elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Queen of England and Ireland whose reign is known as the Elizabethan era, a period of English cultural flourishing",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Greenwich, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I",
+            "interestingFacts": [
+              "She never married and was known as the 'Virgin Queen'",
+              "She survived several assassination attempts and an attempted invasion by the Spanish Armada"
+            ]
+          },
+          {
+            "id": "king-edward-vi",
+            "name": "King Edward VI",
+            "birthYear": 1537,
+            "deathYear": 1553,
+            "description": "Edward VI was King of England and Ireland from 28 January 1547 until his death in 1553. He was crowned on 20 February 1547 at the age of nine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hampton Court Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VI_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar",
+            "name": "Akbar",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+            "categories": [
+              "emperor",
+              "statesman",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Umarkot Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1537,
+        "usedPeopleIds": [
+          "akbar",
+          "king-edward-vi",
+          "emperor-naruhito",
+          "queen-elizabeth-i"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "queen-mary-ii",
+              "name": "Queen Mary II",
+              "birthYear": 1662,
+              "deathYear": 1695,
+              "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "St James's Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+              "interestingFacts": []
+            },
+            {
+              "id": "jagadish-chandra-bose",
+              "name": "Jagadish Chandra Bose",
+              "birthYear": 1858,
+              "deathYear": 1937,
+              "description": "Sir Jagadish Chandra Bose was a polymath with interests in biology, physics and writing science fiction.",
+              "categories": [
+                "scientist",
+                "physicist",
+                "biologist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bikrampur",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-harald-v",
+              "name": "King Harald V",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+              "categories": [
+                "king",
+                "monarch",
+                "Norway"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Skaugum",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+              "interestingFacts": []
+            },
+            {
+              "id": "mansa-musa",
+              "name": "Mansa Musa",
+              "birthYear": 1280,
+              "deathYear": 1337,
+              "description": "Emperor of the Mali Empire, often cited as the wealthiest person in history",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Africa",
+              "difficulty": "medium",
+              "birthPlace": "Mali Empire, West Africa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mansa_Musa",
+              "interestingFacts": [
+                "His pilgrimage to Mecca was so lavish that he destabilized the gold market in Cairo and Medina",
+                "He brought 60,000 men and 12,000 slaves on his hajj, each carrying 4 pounds of gold"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "amerigo-vespucci",
+              "name": "Amerigo Vespucci",
+              "birthYear": 1454,
+              "deathYear": 1512,
+              "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "cartographer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Florence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-simeon-ii",
+              "name": "King Simeon II",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+              "categories": [
+                "king",
+                "monarch",
+                "politician",
+                "Bulgaria"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sofia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "malcolm-x",
+              "name": "Malcolm X",
+              "birthYear": 1925,
+              "deathYear": 1965,
+              "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+              "categories": [
+                "civil_rights_leader",
+                "activist",
+                "orator",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Omaha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+              "interestingFacts": []
+            },
+            {
+              "id": "venkatraman-radhakrishnan",
+              "name": "Venkatraman Radhakrishnan",
+              "birthYear": 1929,
+              "deathYear": 2011,
+              "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          },
+          {
+            "id": "venkatraman-radhakrishnan",
+            "name": "Venkatraman Radhakrishnan",
+            "birthYear": 1929,
+            "deathYear": 2011,
+            "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "queen-mary-ii",
+          "jagadish-chandra-bose",
+          "king-harald-v",
+          "mansa-musa",
+          "amerigo-vespucci",
+          "king-simeon-ii",
+          "malcolm-x",
+          "venkatraman-radhakrishnan"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alfred-hitchcock",
+          "name": "Alfred Hitchcock",
+          "birthYear": 1899,
+          "deathYear": 1980,
+          "description": "Sir Alfred Joseph Hitchcock was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema.",
+          "categories": [
+            "filmmaker",
+            "director",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Leytonstone",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "taylor-swift",
+            "name": "Taylor Swift",
+            "birthYear": 1989,
+            "deathYear": null,
+            "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "producer",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "West Reading",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-v",
+            "name": "King Edward V",
+            "birthYear": 1470,
+            "deathYear": 1483,
+            "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nnamdi-azikiwe",
+              "name": "Nnamdi_Azikiwe",
+              "birthYear": 1904,
+              "deathYear": 1996,
+              "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zungeru",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "taylor-swift",
+              "name": "Taylor Swift",
+              "birthYear": 1989,
+              "deathYear": null,
+              "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "producer",
+                "businesswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "West Reading",
+              "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 90
+          },
+          {
+            "person": {
+              "id": "king-edward-v",
+              "name": "King Edward V",
+              "birthYear": 1470,
+              "deathYear": 1483,
+              "description": "Edward V was King of England from 9 April to 25 June 1483. He succeeded his father, Edward IV, upon the latter's death.",
+              "categories": [
+                "monarch",
+                "king",
+                "York"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_V_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 429
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "nnamdi-azikiwe",
+          "name": "Nnamdi_Azikiwe",
+          "birthYear": 1904,
+          "deathYear": 1996,
+          "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "statesman",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Zungeru",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "alfred-hitchcock",
+          "taylor-swift",
+          "nnamdi-azikiwe",
+          "king-edward-v"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-j-thomson",
+            "name": "J. J. Thomson",
+            "birthYear": 1856,
+            "deathYear": 1940,
+            "description": "Sir Joseph John Thomson was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction",
+            "categories": [
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cheetham Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._J._Thomson",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-iii-of-russia",
+            "name": "Alexander III of Russia",
+            "birthYear": 1845,
+            "deathYear": 1894,
+            "description": "Alexander III was Emperor of Russia, King of Poland and Grand Duke of Finland from 13 March 1881 until his death in 1894.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Anichkov Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_III_of_Russia",
+            "interestingFacts": []
+          },
+          {
+            "id": "daniel-defoe",
+            "name": "Daniel Defoe",
+            "birthYear": 1660,
+            "deathYear": 1731,
+            "description": "Daniel Defoe was an English writer, journalist, merchant and spy. He is famous for his novels Robinson Crusoe (1719), Moll Flanders (1722) and Roxana: The Fortunate Mistress (1724).",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "j-j-thomson",
+            "name": "J. J. Thomson",
+            "birthYear": 1856,
+            "deathYear": 1940,
+            "description": "Sir Joseph John Thomson was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction",
+            "categories": [
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cheetham Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._J._Thomson",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-iii-of-russia",
+            "name": "Alexander III of Russia",
+            "birthYear": 1845,
+            "deathYear": 1894,
+            "description": "Alexander III was Emperor of Russia, King of Poland and Grand Duke of Finland from 13 March 1881 until his death in 1894.",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Anichkov Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_III_of_Russia",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 11,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 11
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 45
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 56
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 185
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 196
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 241
+          }
+        ],
+        "usedPeopleIds": [
+          "hirohito",
+          "j-j-thomson",
+          "alexander-iii-of-russia",
+          "daniel-defoe"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "kapil-dev",
+          "name": "Kapil Dev",
+          "birthYear": 1959,
+          "deathYear": null,
+          "description": "Kapildev Ramlal Nikhanj is an Indian former cricket team captain. Regarded as one of the greatest all-rounders in the history of cricket, he was a fast-medium bowler and a hard-hitting middle-order",
+          "categories": [
+            "cricketer",
+            "sportsperson"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chandigarh",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kapil_Dev",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "falklands-war",
+          "name": "Falklands War",
+          "startYear": 1982,
+          "endYear": 1982,
+          "description": "Brief war between Argentina and the United Kingdom over the Falkland Islands",
+          "categories": [
+            "war"
+          ],
+          "region": "Americas"
+        },
+        "correctAge": 23,
+        "ageOptions": [
+          38,
+          11,
+          35,
+          23
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "kapil-dev"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

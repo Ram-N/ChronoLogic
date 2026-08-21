@@ -1,0 +1,790 @@
+{
+  "puzzle_id": "2026-12-11",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          },
+          {
+            "id": "tennessee-williams",
+            "name": "Tennessee Williams",
+            "birthYear": 1911,
+            "deathYear": 1983,
+            "description": "Thomas Lanier Williams III, known by his pen name Tennessee Williams, was an American playwright and screenwriter.",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "tennessee-williams",
+            "name": "Tennessee Williams",
+            "birthYear": 1911,
+            "deathYear": 1983,
+            "description": "Thomas Lanier Williams III, known by his pen name Tennessee Williams, was an American playwright and screenwriter.",
+            "categories": [
+              "playwright",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tennessee-williams",
+          "steve-biko",
+          "shah-jahan",
+          "king-simeon-ii"
+        ]
+      },
+      "correctAnswer": [
+        "shah-jahan",
+        "tennessee-williams",
+        "king-simeon-ii",
+        "steve-biko"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "patrick-henry",
+            "name": "Patrick Henry",
+            "birthYear": 1736,
+            "deathYear": 1799,
+            "description": "Patrick Henry was an American politician, planter and orator who declared to the Second Virginia Convention (1775): \"Give me liberty or give me death!\" A Founding Father, he served as the first and",
+            "categories": [
+              "politician",
+              "orator",
+              "founding_father",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover County",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Henry",
+            "interestingFacts": []
+          },
+          {
+            "id": "a-r-rahman",
+            "name": "A. R. Rahman",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly",
+            "categories": [
+              "musician",
+              "composer",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/A._R._Rahman",
+            "interestingFacts": []
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-nyerere",
+            "name": "Julius Nyerere",
+            "birthYear": 1922,
+            "deathYear": 1999,
+            "description": "Julius Kambarage Nyerere was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Butiama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "patrick-henry",
+          "name": "Patrick Henry",
+          "birthYear": 1736,
+          "deathYear": 1799,
+          "description": "Patrick Henry was an American politician, planter and orator who declared to the Second Virginia Convention (1775): \"Give me liberty or give me death!\" A Founding Father, he served as the first and",
+          "categories": [
+            "politician",
+            "orator",
+            "founding_father",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Hanover County",
+          "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Henry",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "julius-nyerere",
+            "name": "Julius Nyerere",
+            "birthYear": 1922,
+            "deathYear": 1999,
+            "description": "Julius Kambarage Nyerere was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Butiama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+            "interestingFacts": []
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "a-r-rahman",
+            "name": "A. R. Rahman",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly",
+            "categories": [
+              "musician",
+              "composer",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/A._R._Rahman",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1948,
+        "usedPeopleIds": [
+          "patrick-henry",
+          "a-r-rahman",
+          "masayoshi-son",
+          "julius-nyerere"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jet-li",
+          "name": "Jet Li",
+          "birthYear": 1963,
+          "deathYear": null,
+          "description": "Jet Li Lianjie is a martial artist, actor, and philanthropist. With a career spanning more than forty years, he is regarded as one of the greatest Chinese film stars and one of the greatest martial",
+          "categories": [
+            "actor",
+            "martial_artist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Beijing",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jet_Li",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "katherine-blodgett",
+            "name": "Katherine Blodgett",
+            "birthYear": 1898,
+            "deathYear": 1979,
+            "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+            "categories": [
+              "physicist",
+              "inventor",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Schenectady",
+            "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+            "interestingFacts": []
+          },
+          {
+            "id": "donatello",
+            "name": "Donatello",
+            "birthYear": 1386,
+            "deathYear": 1466,
+            "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+            "categories": [
+              "sculptor",
+              "artist",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "katherine-blodgett",
+              "name": "Katherine Blodgett",
+              "birthYear": 1898,
+              "deathYear": 1979,
+              "description": "Katharine Burr Blodgett was an American physicist and chemist known for her work on surface chemistry, in particular her invention of \"invisible\" or nonreflective glass while working at General",
+              "categories": [
+                "physicist",
+                "inventor",
+                "chemist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Schenectady",
+              "wikipedia": "https://en.wikipedia.org/wiki/Katharine_Burr_Blodgett",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 16
+          },
+          {
+            "person": {
+              "id": "vladimir-the-great",
+              "name": "Vladimir the Great",
+              "birthYear": 956,
+              "deathYear": 1015,
+              "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+              "categories": [
+                "prince",
+                "monarch",
+                "Christianization"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "donatello",
+              "name": "Donatello",
+              "birthYear": 1386,
+              "deathYear": 1466,
+              "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+              "categories": [
+                "sculptor",
+                "artist",
+                "renaissance"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Florence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "jet-li",
+          "vladimir-the-great",
+          "katherine-blodgett",
+          "donatello"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-philippe-of-belgium",
+          "name": "King Philippe of Belgium",
+          "birthYear": 1960,
+          "deathYear": null,
+          "description": "Philippe Léopold Louis Marie is King of the Belgians, and is the eldest child of King Albert II and Queen Paola.",
+          "categories": [
+            "king",
+            "monarch",
+            "Belgium"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Laeken",
+          "wikipedia": "https://en.wikipedia.org/wiki/Philippe_of_Belgium",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "albert-camus",
+            "name": "Albert Camus",
+            "birthYear": 1913,
+            "deathYear": 1960,
+            "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "Nobel_laureate",
+              "existentialism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dréan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+            "interestingFacts": []
+          },
+          {
+            "id": "vinoba-bhave",
+            "name": "Vinoba Bhave",
+            "birthYear": 1895,
+            "deathYear": 1982,
+            "description": "Vinayak Narahar Bhave, also known as Vinoba Bhave, was an Indian philosopher and an advocate of nonviolence and human rights.",
+            "categories": [
+              "social_reformer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Raigad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "grace-hopper",
+              "name": "Grace Hopper",
+              "birthYear": 1906,
+              "deathYear": 1992,
+              "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "vinoba-bhave",
+              "name": "Vinoba Bhave",
+              "birthYear": 1895,
+              "deathYear": 1982,
+              "description": "Vinayak Narahar Bhave, also known as Vinoba Bhave, was an Indian philosopher and an advocate of nonviolence and human rights.",
+              "categories": [
+                "social_reformer",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Raigad district",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vinoba_Bhave",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 22
+          },
+          {
+            "person": {
+              "id": "albert-camus",
+              "name": "Albert Camus",
+              "birthYear": 1913,
+              "deathYear": 1960,
+              "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+              "categories": [
+                "writer",
+                "philosopher",
+                "Nobel_laureate",
+                "existentialism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dréan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "king-philippe-of-belgium",
+          "albert-camus",
+          "vinoba-bhave",
+          "grace-hopper"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-henry-viii",
+            "name": "King Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "imhotep",
+            "name": "Imhotep",
+            "birthYear": -2650,
+            "deathYear": -2600,
+            "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+            "interestingFacts": [
+              "He was one of very few commoners to be deified after death",
+              "He designed the Step Pyramid of Djoser, the first monumental stone building"
+            ]
+          },
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "imhotep",
+            "name": "Imhotep",
+            "birthYear": -2650,
+            "deathYear": -2600,
+            "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+            "interestingFacts": [
+              "He was one of very few commoners to be deified after death",
+              "He designed the Step Pyramid of Djoser, the first monumental stone building"
+            ]
+          },
+          {
+            "id": "king-henry-viii",
+            "name": "King Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "jawaharlal-nehru",
+            "name": "Jawaharlal Nehru",
+            "birthYear": 1889,
+            "deathYear": 1964,
+            "description": "Jawaharlal Nehru was an Indian anti-colonial nationalist, secular humanist, social democrat, and statesman who was a central figure in India during the middle of the 20th century.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "imhotep",
+          "alexander-fleming",
+          "king-henry-viii",
+          "jawaharlal-nehru"
+        ]
+      },
+      "correctAnswer": [
+        "imhotep",
+        "king-henry-viii",
+        "alexander-fleming",
+        "jawaharlal-nehru"
+      ]
+    }
+  ]
+}

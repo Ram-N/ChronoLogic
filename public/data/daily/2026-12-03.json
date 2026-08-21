@@ -1,0 +1,800 @@
+{
+  "puzzle_id": "2026-12-03",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "matsuo-basho",
+            "name": "Matsuo Basho",
+            "birthYear": 1644,
+            "deathYear": 1694,
+            "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+            "categories": [
+              "poet",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bashō's birth house",
+            "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+            "interestingFacts": []
+          },
+          {
+            "id": "valentina-tereshkova",
+            "name": "Valentina Tereshkova",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+            "categories": [
+              "cosmonaut",
+              "space_pioneer",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bolshoye Maslennikovo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephen-sondheim",
+            "name": "Stephen Sondheim",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Stephen Joshua Sondheim was an American composer and lyricist. Regarded as one of the most important figures in 20th-century theater, he is credited with reinventing the American musical.",
+            "categories": [
+              "composer",
+              "lyricist",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Sondheim",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "matsuo-basho",
+          "name": "Matsuo Basho",
+          "birthYear": 1644,
+          "deathYear": 1694,
+          "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+          "categories": [
+            "poet",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Bashō's birth house",
+          "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephen-sondheim",
+            "name": "Stephen Sondheim",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Stephen Joshua Sondheim was an American composer and lyricist. Regarded as one of the most important figures in 20th-century theater, he is credited with reinventing the American musical.",
+            "categories": [
+              "composer",
+              "lyricist",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Sondheim",
+            "interestingFacts": []
+          },
+          {
+            "id": "valentina-tereshkova",
+            "name": "Valentina Tereshkova",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+            "categories": [
+              "cosmonaut",
+              "space_pioneer",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bolshoye Maslennikovo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1920,
+        "usedPeopleIds": [
+          "meghnad-saha",
+          "matsuo-basho",
+          "valentina-tereshkova",
+          "stephen-sondheim"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "samuel-taylor-coleridge",
+              "name": "Samuel Taylor Coleridge",
+              "birthYear": 1772,
+              "deathYear": 1834,
+              "description": "Samuel Taylor Coleridge  was an English poet, literary critic, philosopher, and theologian who was a founder of the Romantic Movement in England and a member of the Lake Poets with his friend William",
+              "categories": [
+                "poet",
+                "writer",
+                "philosopher"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ottery St Mary",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge",
+              "interestingFacts": []
+            },
+            {
+              "id": "angela-merkel",
+              "name": "Angela Merkel",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Angela Dorothea Merkel is a German stateswoman and retired politician who served as Chancellor of Germany from 2005 to 2021.",
+              "categories": [
+                "politician",
+                "statesman",
+                "German_history",
+                "chancellor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Elim hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Angela_Merkel",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "bessie-coleman",
+              "name": "Bessie Coleman",
+              "birthYear": 1892,
+              "deathYear": 1926,
+              "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+              "categories": [
+                "aviator",
+                "explorer",
+                "pioneer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+              "interestingFacts": []
+            },
+            {
+              "id": "david-hume",
+              "name": "David Hume",
+              "birthYear": 1711,
+              "deathYear": 1776,
+              "description": "David Hume was a Scottish philosopher, historian, economist and essayist who is known for his highly influential system of empiricism, philosophical scepticism and metaphysical naturalism.",
+              "categories": [
+                "philosopher",
+                "economist",
+                "historian"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Hume",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "niels-bohr",
+              "name": "Niels Bohr",
+              "birthYear": 1885,
+              "deathYear": 1962,
+              "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+              "categories": [
+                "scientist",
+                "physicist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Copenhagen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+              "interestingFacts": []
+            },
+            {
+              "id": "dante-alighieri",
+              "name": "Dante Alighieri",
+              "birthYear": 1265,
+              "deathYear": 1321,
+              "description": "Italian poet whose Divine Comedy is considered one of the greatest works of world literature",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Florence, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+              "interestingFacts": [
+                "He wrote the Divine Comedy in Italian vernacular rather than Latin, helping establish the Italian language",
+                "He placed several popes in Hell in his poem"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "sun-yat-sen",
+              "name": "Sun Yat-sen",
+              "birthYear": 1866,
+              "deathYear": 1925,
+              "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+              "categories": [
+                "revolutionary",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cuiheng",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+              "interestingFacts": []
+            },
+            {
+              "id": "rosa-parks",
+              "name": "Rosa Parks",
+              "birthYear": 1913,
+              "deathYear": 2005,
+              "description": "American civil rights activist whose refusal to give up her bus seat sparked the Montgomery Bus Boycott",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Tuskegee, Alabama, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rosa_Parks",
+              "interestingFacts": [
+                "Her arrest was not spontaneous — she was an experienced activist and NAACP secretary",
+                "She received the Presidential Medal of Freedom and the Congressional Gold Medal"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "rosa-parks",
+            "name": "Rosa Parks",
+            "birthYear": 1913,
+            "deathYear": 2005,
+            "description": "American civil rights activist whose refusal to give up her bus seat sparked the Montgomery Bus Boycott",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Tuskegee, Alabama, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rosa_Parks",
+            "interestingFacts": [
+              "Her arrest was not spontaneous — she was an experienced activist and NAACP secretary",
+              "She received the Presidential Medal of Freedom and the Congressional Gold Medal"
+            ]
+          }
+        ],
+        "usedPeopleIds": [
+          "samuel-taylor-coleridge",
+          "angela-merkel",
+          "bessie-coleman",
+          "david-hume",
+          "niels-bohr",
+          "dante-alighieri",
+          "sun-yat-sen",
+          "rosa-parks"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          },
+          {
+            "id": "aurangzeb",
+            "name": "Aurangzeb",
+            "birthYear": 1618,
+            "deathYear": 1707,
+            "description": "Alamgir I, commonly known by the title Aurangzeb, was the sixth Mughal emperor, reigning from 1658 until his death in 1707.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dahod",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aurangzeb",
+            "interestingFacts": []
+          },
+          {
+            "id": "sundiata-keita",
+            "name": "Sundiata Keita",
+            "birthYear": 1217,
+            "deathYear": 1255,
+            "description": "Founder of the Mali Empire, one of the largest and wealthiest empires in African history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Niani, Mali",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sundiata_Keita",
+            "interestingFacts": [
+              "According to legend, he was unable to walk until age 7 but became a powerful warrior",
+              "The Epic of Sundiata is one of the great oral traditions of West Africa"
+            ]
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 5,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 5
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 303
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 308
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 401
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 704
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 709
+          }
+        ],
+        "usedPeopleIds": [
+          "satyajit-ray",
+          "abdus-salam",
+          "aurangzeb",
+          "sundiata-keita"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "stanislaw-ulam",
+          "name": "Stanislaw Ulam",
+          "birthYear": 1909,
+          "deathYear": 1984,
+          "description": "Stanisław Marcin Ulam was a Polish-American mathematician who made important contributions in advancing the understanding of nuclear physics and computer science.",
+          "categories": [
+            "mathematician",
+            "computer_scientist",
+            "nuclear_physics"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Lviv",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stanisław_Ulam",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "frantz-fanon",
+            "name": "Frantz_Fanon",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+            "categories": [
+              "writer",
+              "psychiatrist",
+              "philosopher",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fort-de-France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+            "interestingFacts": []
+          },
+          {
+            "id": "princess-diana",
+            "name": "Princess Diana",
+            "birthYear": 1961,
+            "deathYear": 1997,
+            "description": "Diana, Princess of Wales, was a member of the British royal family. She was the first wife of Charles III and mother of Princes William and Harry.",
+            "categories": [
+              "British_royalty",
+              "humanitarian",
+              "public_figure"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Park House",
+            "wikipedia": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
+            "interestingFacts": []
+          },
+          {
+            "id": "lionel-messi",
+            "name": "Lionel Messi",
+            "birthYear": 1987,
+            "deathYear": null,
+            "description": "Lionel Andrés \"Leo\" Messi is an Argentine professional footballer who plays as a forward for and captains both Major League Soccer (MLS) club Inter Miami and the Argentina national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Argentine_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rosario",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lionel_Messi",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "frantz-fanon",
+              "name": "Frantz_Fanon",
+              "birthYear": 1925,
+              "deathYear": 1961,
+              "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+              "categories": [
+                "writer",
+                "psychiatrist",
+                "philosopher",
+                "revolutionary"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fort-de-France",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 16
+          },
+          {
+            "person": {
+              "id": "princess-diana",
+              "name": "Princess Diana",
+              "birthYear": 1961,
+              "deathYear": 1997,
+              "description": "Diana, Princess of Wales, was a member of the British royal family. She was the first wife of Charles III and mother of Princes William and Harry.",
+              "categories": [
+                "British_royalty",
+                "humanitarian",
+                "public_figure"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Park House",
+              "wikipedia": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 52
+          },
+          {
+            "person": {
+              "id": "lionel-messi",
+              "name": "Lionel Messi",
+              "birthYear": 1987,
+              "deathYear": null,
+              "description": "Lionel Andrés \"Leo\" Messi is an Argentine professional footballer who plays as a forward for and captains both Major League Soccer (MLS) club Inter Miami and the Argentina national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Argentine_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rosario",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lionel_Messi",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 78
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "frantz-fanon",
+          "name": "Frantz_Fanon",
+          "birthYear": 1925,
+          "deathYear": 1961,
+          "description": "Frantz Omar Fanon, an Algerian psychiatrist and political philosopher, developed ideas which have become influential in the fields of post-colonial studies and critical theory.",
+          "categories": [
+            "writer",
+            "psychiatrist",
+            "philosopher",
+            "revolutionary"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Fort-de-France",
+          "wikipedia": "https://en.wikipedia.org/wiki/Frantz_Fanon",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "stanislaw-ulam",
+          "frantz-fanon",
+          "princess-diana",
+          "lionel-messi"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "lewis-hamilton",
+            "name": "Lewis Hamilton",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles—tied with",
+            "categories": [
+              "racing_driver",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Stevenage",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+            "interestingFacts": []
+          },
+          {
+            "id": "v-s-naipaul",
+            "name": "V. S. Naipaul",
+            "birthYear": 1932,
+            "deathYear": 2018,
+            "description": "Sir Vidiadhar Surajprasad Naipaul was a Trinidad and Tobago-born British writer renowned for his works of fiction and nonfiction in English.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chaguanas",
+            "wikipedia": "https://en.wikipedia.org/wiki/V._S._Naipaul",
+            "interestingFacts": []
+          },
+          {
+            "id": "steven-spielberg",
+            "name": "Steven Spielberg",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Steven Allan Spielberg is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cincinnati",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            2028,
+            2061
+          ],
+          [
+            1942,
+            1975
+          ],
+          [
+            1985,
+            2018
+          ],
+          [
+            1932,
+            2026
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1985,
+          2018
+        ],
+        "usedPeopleIds": [
+          "lewis-hamilton",
+          "v-s-naipaul",
+          "steven-spielberg"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

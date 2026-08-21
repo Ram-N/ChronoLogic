@@ -1,0 +1,747 @@
+{
+  "puzzle_id": "2026-12-05",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "leif-erikson",
+            "name": "Leif Erikson",
+            "birthYear": 970,
+            "deathYear": 1020,
+            "description": "Norse explorer generally considered the first European to reach North America, about 500 years before Columbus",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "medium",
+            "birthPlace": "Iceland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leif_Erikson",
+            "interestingFacts": [
+              "He established a settlement at Vinland, in modern-day Newfoundland, Canada",
+              "His father was Erik the Red, who founded the first Norse settlement in Greenland"
+            ]
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "srinivasa-ramanujan",
+            "name": "Srinivasa Ramanujan",
+            "birthYear": 1887,
+            "deathYear": 1920,
+            "description": "Srinivasa Ramanujan Iyengar was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and",
+            "categories": [
+              "scientist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Erode",
+            "wikipedia": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+            "interestingFacts": []
+          },
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "leif-erikson",
+          "name": "Leif Erikson",
+          "birthYear": 970,
+          "deathYear": 1020,
+          "description": "Norse explorer generally considered the first European to reach North America, about 500 years before Columbus",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "medium",
+          "birthPlace": "Iceland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Leif_Erikson",
+          "interestingFacts": [
+            "He established a settlement at Vinland, in modern-day Newfoundland, Canada",
+            "His father was Erik the Red, who founded the first Norse settlement in Greenland"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "friedrich-nietzsche",
+            "name": "Friedrich Nietzsche",
+            "birthYear": 1844,
+            "deathYear": 1900,
+            "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "cultural_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Röcken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "srinivasa-ramanujan",
+            "name": "Srinivasa Ramanujan",
+            "birthYear": 1887,
+            "deathYear": 1920,
+            "description": "Srinivasa Ramanujan Iyengar was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and",
+            "categories": [
+              "scientist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Erode",
+            "wikipedia": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1860,
+        "usedPeopleIds": [
+          "leif-erikson",
+          "robert-louis-stevenson",
+          "srinivasa-ramanujan",
+          "friedrich-nietzsche"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          },
+          {
+            "id": "eleanor-roosevelt",
+            "name": "Eleanor Roosevelt",
+            "birthYear": 1884,
+            "deathYear": 1962,
+            "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+            "categories": [
+              "activist",
+              "diplomat",
+              "writer",
+              "first_lady",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "homi-j-bhabha",
+            "name": "Homi J. Bhabha",
+            "birthYear": 1909,
+            "deathYear": 1966,
+            "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+            "interestingFacts": []
+          },
+          {
+            "id": "omar-khayyam",
+            "name": "Omar Khayyam",
+            "birthYear": 1048,
+            "deathYear": 1131,
+            "description": "Persian mathematician, astronomer, and poet, author of the Rubáiyát",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Nishapur, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+            "interestingFacts": [
+              "He reformed the Persian calendar to be more accurate than the Gregorian calendar",
+              "He solved cubic equations geometrically centuries before European mathematicians"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "omar-khayyam",
+            "name": "Omar Khayyam",
+            "birthYear": 1048,
+            "deathYear": 1131,
+            "description": "Persian mathematician, astronomer, and poet, author of the Rubáiyát",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Nishapur, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Omar_Khayyam",
+            "interestingFacts": [
+              "He reformed the Persian calendar to be more accurate than the Gregorian calendar",
+              "He solved cubic equations geometrically centuries before European mathematicians"
+            ]
+          },
+          {
+            "id": "eleanor-roosevelt",
+            "name": "Eleanor Roosevelt",
+            "birthYear": 1884,
+            "deathYear": 1962,
+            "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+            "categories": [
+              "activist",
+              "diplomat",
+              "writer",
+              "first_lady",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+            "interestingFacts": []
+          },
+          {
+            "id": "homi-j-bhabha",
+            "name": "Homi J. Bhabha",
+            "birthYear": 1909,
+            "deathYear": 1966,
+            "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "patrice-lumumba",
+          "homi-j-bhabha",
+          "eleanor-roosevelt",
+          "omar-khayyam"
+        ]
+      },
+      "correctAnswer": [
+        "omar-khayyam",
+        "eleanor-roosevelt",
+        "homi-j-bhabha",
+        "patrice-lumumba"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "kim-il-sung",
+            "name": "Kim Il Sung",
+            "birthYear": 1912,
+            "deathYear": 1994,
+            "description": "Kim Il Sung was a North Korean communist revolutionary, military officer, politician, and dictator who founded the Democratic People's Republic of Korea (DPRK), also known as North Korea, in 1948,",
+            "categories": [
+              "politician",
+              "dictator",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mangyongdae District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-cook",
+            "name": "Tim Cook",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Timothy Donald Cook is an American business executive who has served as the chief executive officer (CEO) of Apple since 2011.",
+            "categories": [
+              "technology_executive",
+              "engineer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mobile",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Cook",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-henry",
+            "name": "Patrick Henry",
+            "birthYear": 1736,
+            "deathYear": 1799,
+            "description": "Patrick Henry was an American politician, planter and orator who declared to the Second Virginia Convention (1775): \"Give me liberty or give me death!\" A Founding Father, he served as the first and",
+            "categories": [
+              "politician",
+              "orator",
+              "founding_father",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover County",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Henry",
+            "interestingFacts": []
+          },
+          {
+            "id": "jeff-bezos",
+            "name": "Jeff Bezos",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albuquerque",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "tim-cook",
+            "name": "Tim Cook",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Timothy Donald Cook is an American business executive who has served as the chief executive officer (CEO) of Apple since 2011.",
+            "categories": [
+              "technology_executive",
+              "engineer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mobile",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Cook",
+            "interestingFacts": []
+          },
+          {
+            "id": "jeff-bezos",
+            "name": "Jeff Bezos",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albuquerque",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 4,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 4
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 48
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 52
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 176
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 224
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 228
+          }
+        ],
+        "usedPeopleIds": [
+          "kim-il-sung",
+          "tim-cook",
+          "patrick-henry",
+          "jeff-bezos"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "daniel-craig",
+          "name": "Daniel Craig",
+          "birthYear": 1968,
+          "deathYear": null,
+          "description": "Daniel Wroughton Craig is an English actor. He gained international fame by playing the fictional secret agent James Bond in the films Casino Royale (2006), Quantum of Solace (2008), Skyfall (2012),",
+          "categories": [
+            "actor",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Chester",
+          "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Craig",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "valentina-tereshkova",
+            "name": "Valentina Tereshkova",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+            "categories": [
+              "cosmonaut",
+              "space_pioneer",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bolshoye Maslennikovo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar-the-great",
+            "name": "Akbar the Great",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Mughal Emperor who expanded and consolidated the Mughal Empire in India, known for religious tolerance",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Umerkot, Sindh (modern Pakistan)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": [
+              "Despite being one of the greatest rulers in history, he was likely dyslexic and never learned to read",
+              "He created Din-i-Ilahi, a syncretic religion combining elements of Islam, Hinduism, and Christianity"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "valentina-tereshkova",
+              "name": "Valentina Tereshkova",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Valentina Vladimirovna Tereshkova is a Russian engineer, politician, and former Soviet cosmonaut. She was the first woman in space, having flown a solo mission on Vostok 6 on 16 June 1963.",
+              "categories": [
+                "cosmonaut",
+                "space_pioneer",
+                "politician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bolshoye Maslennikovo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "grace-hopper",
+              "name": "Grace Hopper",
+              "birthYear": 1906,
+              "deathYear": 1992,
+              "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 24
+          },
+          {
+            "person": {
+              "id": "akbar-the-great",
+              "name": "Akbar the Great",
+              "birthYear": 1542,
+              "deathYear": 1605,
+              "description": "Mughal Emperor who expanded and consolidated the Mughal Empire in India, known for religious tolerance",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "India",
+              "difficulty": "medium",
+              "birthPlace": "Umerkot, Sindh (modern Pakistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+              "interestingFacts": [
+                "Despite being one of the greatest rulers in history, he was likely dyslexic and never learned to read",
+                "He created Din-i-Ilahi, a syncretic religion combining elements of Islam, Hinduism, and Christianity"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "daniel-craig",
+          "valentina-tereshkova",
+          "grace-hopper",
+          "akbar-the-great"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "james-dyson",
+            "name": "James Dyson",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cromer",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+            "interestingFacts": []
+          },
+          {
+            "id": "youssou-n-dour",
+            "name": "Youssou_N'Dour",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Youssou \"Madjiguène\" N'Dour is a Senegalese singer, songwriter, musician, composer, and politician. N'Dour helped develop a style of popular Senegambian music known as mbalax, a genre that has sacred",
+            "categories": [
+              "singer",
+              "musician",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dakar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+            "interestingFacts": []
+          },
+          {
+            "id": "fela-kuti",
+            "name": "Fela_Kuti",
+            "birthYear": 1938,
+            "deathYear": 1997,
+            "description": "Fela Aníkúlápó Kútì was a Nigerian musician and political activist. He is regarded as the principal innovator of Afrobeat, a Nigerian music genre that combines West African music with American funk",
+            "categories": [
+              "musician",
+              "singer",
+              "activist",
+              "Afrobeat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1911,
+            1949
+          ],
+          [
+            1938,
+            2026
+          ],
+          [
+            1959,
+            1997
+          ],
+          [
+            2007,
+            2045
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1959,
+          1997
+        ],
+        "usedPeopleIds": [
+          "james-dyson",
+          "youssou-n-dour",
+          "fela-kuti"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

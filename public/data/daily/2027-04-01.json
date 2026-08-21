@@ -1,0 +1,824 @@
+{
+  "puzzle_id": "2027-04-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "kapil-dev",
+              "name": "Kapil Dev",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Kapildev Ramlal Nikhanj is an Indian former cricket team captain. Regarded as one of the greatest all-rounders in the history of cricket, he was a fast-medium bowler and a hard-hitting middle-order",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chandigarh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kapil_Dev",
+              "interestingFacts": []
+            },
+            {
+              "id": "josephine-de-beauharnais",
+              "name": "Josephine de Beauharnais",
+              "birthYear": 1763,
+              "deathYear": 1814,
+              "description": "Joséphine Bonaparte was the first wife of Emperor Napoleon I and as such Empress of the French from 18 May 1804 until their marriage was annulled on 10 January 1810.",
+              "categories": [
+                "empress",
+                "royal",
+                "Napoleonic_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Les Trois-Îlets",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joséphine_de_Beauharnais",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "elton-john",
+              "name": "Elton John",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Sir Elton Hercules John is a British singer, composer and pianist. An influential figure in popular culture, he is known for his flamboyant fashion, showmanship and songwriting partnership with the",
+              "categories": [
+                "singer",
+                "pianist",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pinner",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
+              "interestingFacts": []
+            },
+            {
+              "id": "alfred-the-great",
+              "name": "Alfred the Great",
+              "birthYear": 849,
+              "deathYear": 899,
+              "description": "Alfred the Great was King of the West Saxons from 871 to 886, and King of the Anglo-Saxons from 886 until his death in 899.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Wantage",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_the_Great",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "otto-hahn",
+              "name": "Otto Hahn",
+              "birthYear": 1879,
+              "deathYear": 1968,
+              "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+              "categories": [
+                "chemist",
+                "nuclear_chemistry",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Frankfurt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+              "interestingFacts": []
+            },
+            {
+              "id": "r-l-stevenson",
+              "name": "R. L. Stevenson",
+              "birthYear": 1850,
+              "deathYear": 1894,
+              "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+              "categories": [
+                "writer",
+                "novelist",
+                "traveler",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "enrico-fermi",
+              "name": "Enrico Fermi",
+              "birthYear": 1901,
+              "deathYear": 1954,
+              "description": "Enrico Fermi was an Italian-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "nuclear_physics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rome",
+              "wikipedia": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+              "interestingFacts": []
+            },
+            {
+              "id": "alexandre-dumas",
+              "name": "Alexandre Dumas",
+              "birthYear": 1802,
+              "deathYear": 1870,
+              "description": "Alexandre Dumas, also known as Alexandre Dumas père, was a French novelist and playwright.",
+              "categories": [
+                "novelist",
+                "writer",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Villers-Cotterêts",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexandre_Dumas",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "otto-hahn",
+            "name": "Otto Hahn",
+            "birthYear": 1879,
+            "deathYear": 1968,
+            "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+            "categories": [
+              "chemist",
+              "nuclear_chemistry",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-l-stevenson",
+            "name": "R. L. Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "kapil-dev",
+          "josephine-de-beauharnais",
+          "elton-john",
+          "alfred-the-great",
+          "otto-hahn",
+          "r-l-stevenson",
+          "enrico-fermi",
+          "alexandre-dumas"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "har-gobind-khorana",
+            "name": "Har Gobind Khorana",
+            "birthYear": 1922,
+            "deathYear": 2011,
+            "description": "Har Gobind Khorana was an Indian-American biochemist. While on the faculty of the University of Wisconsin–Madison, he shared the 1968 Nobel Prize for Physiology or Medicine with Marshall W.",
+            "categories": [
+              "scientist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Raipur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Har_Gobind_Khorana",
+            "interestingFacts": []
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          },
+          {
+            "id": "tycho-brahe",
+            "name": "Tycho Brahe",
+            "birthYear": 1546,
+            "deathYear": 1601,
+            "description": "Tycho Brahe, generally called Tycho for short, was a Danish astronomer known for his comprehensive and unprecedentedly accurate astronomical observations which helped to turn astronomy into the first",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Knutstorp Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "tycho-brahe",
+            "name": "Tycho Brahe",
+            "birthYear": 1546,
+            "deathYear": 1601,
+            "description": "Tycho Brahe, generally called Tycho for short, was a Danish astronomer known for his comprehensive and unprecedentedly accurate astronomical observations which helped to turn astronomy into the first",
+            "categories": [
+              "Scientists",
+              "Writers"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Knutstorp Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+            "interestingFacts": []
+          },
+          {
+            "id": "virginia-woolf",
+            "name": "Virginia Woolf",
+            "birthYear": 1882,
+            "deathYear": 1941,
+            "description": "Adeline Virginia Woolf was an English writer and one of the most influential 20th-century modernist authors. She helped to pioneer the use of stream of consciousness narration as a literary device.",
+            "categories": [
+              "novelist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+            "interestingFacts": []
+          },
+          {
+            "id": "har-gobind-khorana",
+            "name": "Har Gobind Khorana",
+            "birthYear": 1922,
+            "deathYear": 2011,
+            "description": "Har Gobind Khorana was an Indian-American biochemist. While on the faculty of the University of Wisconsin–Madison, he shared the 1968 Nobel Prize for Physiology or Medicine with Marshall W.",
+            "categories": [
+              "scientist",
+              "biochemist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Raipur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Har_Gobind_Khorana",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "virginia-woolf",
+          "richard-iii",
+          "har-gobind-khorana",
+          "tycho-brahe"
+        ]
+      },
+      "correctAnswer": [
+        "richard-iii",
+        "tycho-brahe",
+        "virginia-woolf",
+        "har-gobind-khorana"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "amitabh-bachchan",
+          "name": "Amitabh Bachchan",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+          "categories": [
+            "actor",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Prayagraj",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "john-adams",
+            "name": "John Adams",
+            "birthYear": 1735,
+            "deathYear": 1826,
+            "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+            "categories": [
+              "president",
+              "founding_father",
+              "politician",
+              "diplomat",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+            "interestingFacts": []
+          },
+          {
+            "id": "sophocles",
+            "name": "Sophocles",
+            "birthYear": -495,
+            "deathYear": -405,
+            "description": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+            "categories": [
+              "playwright",
+              "poet",
+              "ancient_Greece"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Colonus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sophocles",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-grann",
+            "name": "David Grann",
+            "birthYear": 1967,
+            "deathYear": null,
+            "description": "David Elliot Grann is an American journalist, a staff writer for The New Yorker, and author.",
+            "categories": [
+              "writer",
+              "journalist",
+              "explorer",
+              "historian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Grann",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "david-grann",
+              "name": "David Grann",
+              "birthYear": 1967,
+              "deathYear": null,
+              "description": "David Elliot Grann is an American journalist, a staff writer for The New Yorker, and author.",
+              "categories": [
+                "writer",
+                "journalist",
+                "explorer",
+                "historian"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Grann",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 59
+          },
+          {
+            "person": {
+              "id": "john-adams",
+              "name": "John Adams",
+              "birthYear": 1735,
+              "deathYear": 1826,
+              "description": "John Adams was a Founding Father and the second president of the United States from 1797 to 1801. Before his presidency, he was a leader of the American Revolution that achieved independence from",
+              "categories": [
+                "president",
+                "founding_father",
+                "politician",
+                "diplomat",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Braintree",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Adams",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "sophocles",
+              "name": "Sophocles",
+              "birthYear": -495,
+              "deathYear": -405,
+              "description": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+              "categories": [
+                "playwright",
+                "poet",
+                "ancient_Greece"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Colonus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sophocles",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "amitabh-bachchan",
+          "john-adams",
+          "sophocles",
+          "david-grann"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jack-nicholson",
+          "name": "Jack Nicholson",
+          "birthYear": 1937,
+          "deathYear": null,
+          "description": "John Joseph Nicholson is an American retired actor and filmmaker. Nicholson is widely regarded as one of the greatest actors of the 20th century, often playing charismatic rebels fighting against the",
+          "categories": [
+            "actor",
+            "film_actor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Neptune City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-hopper",
+            "name": "Grace Hopper",
+            "birthYear": 1906,
+            "deathYear": 1992,
+            "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-david-thoreau",
+            "name": "Henry David Thoreau",
+            "birthYear": 1817,
+            "deathYear": 1862,
+            "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+            "categories": [
+              "writer",
+              "philosopher",
+              "naturalist",
+              "transcendentalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Concord",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "grace-hopper",
+              "name": "Grace Hopper",
+              "birthYear": 1906,
+              "deathYear": 1992,
+              "description": "Grace Brewster Hopper was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming.",
+              "categories": [
+                "computer_scientist",
+                "programmer",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grace_Hopper",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 55
+          },
+          {
+            "person": {
+              "id": "dmitri-mendeleev",
+              "name": "Dmitri Mendeleev",
+              "birthYear": 1834,
+              "deathYear": 1907,
+              "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+              "categories": [
+                "scientist",
+                "chemist",
+                "periodic_table"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tobolsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "henry-david-thoreau",
+              "name": "Henry David Thoreau",
+              "birthYear": 1817,
+              "deathYear": 1862,
+              "description": "Henry David Thoreau was an American naturalist, essayist, poet, and philosopher. A leading transcendentalist, he is best known for his book Walden, a reflection upon simple living in natural",
+              "categories": [
+                "writer",
+                "philosopher",
+                "naturalist",
+                "transcendentalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Concord",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_David_Thoreau",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "jack-nicholson",
+          "dmitri-mendeleev",
+          "grace-hopper",
+          "henry-david-thoreau"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "s-chandrasekhar",
+            "name": "S. Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-qadeer-khan",
+            "name": "Abdul Qadeer Khan",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Abdul Qadeer Khan was a Pakistani nuclear physicist and metallurgical engineer. He is colloquially known as the \"father of Pakistan's atomic weapons program\".",
+            "categories": [
+              "scientist",
+              "nuclear_engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bhopal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-puyi",
+            "name": "Emperor Puyi",
+            "birthYear": 1906,
+            "deathYear": 1967,
+            "description": "Puyi was the last emperor of China, having reigned as the Xuantong Emperor of the Qing dynasty and later as the Kangde Emperor of Manchukuo, a Japanese puppet state during World War II.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xicheng District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Puyi",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "emperor-puyi",
+            "name": "Emperor Puyi",
+            "birthYear": 1906,
+            "deathYear": 1967,
+            "description": "Puyi was the last emperor of China, having reigned as the Xuantong Emperor of the Qing dynasty and later as the Kangde Emperor of Manchukuo, a Japanese puppet state during World War II.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty",
+              "abdication"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xicheng District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Puyi",
+            "interestingFacts": []
+          },
+          {
+            "id": "s-chandrasekhar",
+            "name": "S. Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          },
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdul-qadeer-khan",
+            "name": "Abdul Qadeer Khan",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Abdul Qadeer Khan was a Pakistani nuclear physicist and metallurgical engineer. He is colloquially known as the \"father of Pakistan's atomic weapons program\".",
+            "categories": [
+              "scientist",
+              "nuclear_engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bhopal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "maurice-wilkins",
+          "abdul-qadeer-khan",
+          "s-chandrasekhar",
+          "emperor-puyi"
+        ]
+      },
+      "correctAnswer": [
+        "emperor-puyi",
+        "s-chandrasekhar",
+        "maurice-wilkins",
+        "abdul-qadeer-khan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,781 @@
+{
+  "puzzle_id": "2027-04-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-hirohito",
+            "name": "Emperor Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "michelangelo",
+          "name": "Michelangelo",
+          "birthYear": 1475,
+          "deathYear": 1564,
+          "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+          "categories": [
+            "Artists"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "easy",
+          "birthPlace": "Caprese, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+          "interestingFacts": [
+            "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+            "He wrote a poem complaining about the neck pain from painting the ceiling"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "jack-london",
+            "name": "Jack London",
+            "birthYear": 1876,
+            "deathYear": 1916,
+            "description": "John Griffith London, better known as Jack London, was an American novelist, journalist and activist. A pioneer of commercial fiction and American magazines, he was one of the first American authors",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_London",
+            "interestingFacts": []
+          },
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-hirohito",
+            "name": "Emperor Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1890,
+        "usedPeopleIds": [
+          "bessie-coleman",
+          "jack-london",
+          "emperor-hirohito",
+          "michelangelo"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "bill-gates",
+              "name": "Bill Gates",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "William Henry Gates III is an American businessman and philanthropist. A pioneer of the microcomputer revolution of the 1970s and 1980s, he co-founded the software company Microsoft in 1975 with his",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "philanthropist",
+                "programmer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Seattle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bill_Gates",
+              "interestingFacts": []
+            },
+            {
+              "id": "edgar-allan-poe",
+              "name": "Edgar Allan Poe",
+              "birthYear": 1809,
+              "deathYear": 1849,
+              "description": "Edgar Allan Poe was an American writer, poet, editor, and literary critic who is best known for his poetry and short stories, particularly his tales involving mystery and the macabre.",
+              "categories": [
+                "writer",
+                "poet",
+                "novelist",
+                "literary_critic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Boston",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "maurice-wilkins",
+              "name": "Maurice Wilkins",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+              "categories": [
+                "molecular_biologist",
+                "DNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pongaroa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+              "interestingFacts": []
+            },
+            {
+              "id": "daniel-arap-moi",
+              "name": "Daniel_arap_Moi",
+              "birthYear": 1924,
+              "deathYear": 2020,
+              "description": "Daniel Toroitich arap Moi was a Kenyan politician who served as the second president of Kenya from 1978 to 2002. He is the country's longest-serving president to date.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Kenyan_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Sacho",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_arap_Moi",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "carl-linnaeus",
+              "name": "Carl Linnaeus",
+              "birthYear": 1707,
+              "deathYear": 1778,
+              "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+              "categories": [
+                "botanist",
+                "zoologist",
+                "taxonomy"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Råshult",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+              "interestingFacts": []
+            },
+            {
+              "id": "kim-jong-un",
+              "name": "Kim Jong Un",
+              "birthYear": 1984,
+              "deathYear": null,
+              "description": "\n\nKim Jong Un is a North Korean politician and dictator who is currently serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il.",
+              "categories": [
+                "politician",
+                "dictator",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Wonsan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong_Un",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "henry-viii",
+              "name": "Henry VIII",
+              "birthYear": 1491,
+              "deathYear": 1547,
+              "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palace of Placentia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+              "interestingFacts": []
+            },
+            {
+              "id": "walter-raleigh",
+              "name": "Walter Raleigh",
+              "birthYear": 1552,
+              "deathYear": 1618,
+              "description": "Sir Walter Raleigh was an English statesman, soldier, writer and explorer. One of the most notable figures of the Elizabethan era, he played a leading part in English colonisation of North America,",
+              "categories": [
+                "explorer",
+                "writer",
+                "poet",
+                "soldier"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hayes Barton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Raleigh",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "maurice-wilkins",
+            "name": "Maurice Wilkins",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+            "categories": [
+              "molecular_biologist",
+              "DNA",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pongaroa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+            "interestingFacts": []
+          },
+          {
+            "id": "daniel-arap-moi",
+            "name": "Daniel_arap_Moi",
+            "birthYear": 1924,
+            "deathYear": 2020,
+            "description": "Daniel Toroitich arap Moi was a Kenyan politician who served as the second president of Kenya from 1978 to 2002. He is the country's longest-serving president to date.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Kenyan_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sacho",
+            "wikipedia": "https://en.wikipedia.org/wiki/Daniel_arap_Moi",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "bill-gates",
+          "edgar-allan-poe",
+          "maurice-wilkins",
+          "daniel-arap-moi",
+          "carl-linnaeus",
+          "kim-jong-un",
+          "henry-viii",
+          "walter-raleigh"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "david-ben-gurion",
+          "name": "David Ben-Gurion",
+          "birthYear": 1886,
+          "deathYear": 1973,
+          "description": "David Ben-Gurion was the primary national founder and first prime minister of the State of Israel. As head of the Jewish Agency from 1935, and later president of the Jewish Agency Executive, he was",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Płońsk",
+          "wikipedia": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-the-lionheart",
+            "name": "Richard the Lionheart",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "bob-dylan",
+            "name": "Bob Dylan",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Bob Dylan is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "poet",
+              "artist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Duluth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bob_Dylan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dhirubhai-ambani",
+              "name": "Dhirubhai Ambani",
+              "birthYear": 1932,
+              "deathYear": 2002,
+              "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+              "categories": [
+                "businessperson",
+                "industrialist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Junagadh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 41
+          },
+          {
+            "person": {
+              "id": "bob-dylan",
+              "name": "Bob Dylan",
+              "birthYear": 1941,
+              "deathYear": null,
+              "description": "Bob Dylan is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "poet",
+                "artist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Duluth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bob_Dylan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "richard-the-lionheart",
+              "name": "Richard the Lionheart",
+              "birthYear": 1157,
+              "deathYear": 1199,
+              "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "david-ben-gurion",
+          "dhirubhai-ambani",
+          "richard-the-lionheart",
+          "bob-dylan"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "nellie-bly",
+            "name": "Nellie Bly",
+            "birthYear": 1864,
+            "deathYear": 1922,
+            "description": "Elizabeth Cochrane Seaman, better known by her pen name Nellie Bly, was an American journalist who was widely known for her record-breaking trip around the world in 72 days in emulation of Jules",
+            "categories": [
+              "journalist",
+              "traveler",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burrell Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nellie_Bly",
+            "interestingFacts": []
+          },
+          {
+            "id": "tulsidas",
+            "name": "Tulsidas",
+            "birthYear": 1511,
+            "deathYear": 1623,
+            "description": "Rambola Dubey, popularly known as Goswami Tulsīdās, was a Vaishnava (Ramanandi) Hindu saint, devotee (भक्त) and poet, renowned for his devotion to the deity Rama.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rajapur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tulsidas",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          },
+          {
+            "id": "andy-goldsworthy",
+            "name": "Andy Goldsworthy",
+            "birthYear": 1956,
+            "deathYear": null,
+            "description": "Andy Goldsworthy is an English sculptor, photographer, and environmentalist who produces site-specific sculptures and land art situated in natural or urban settings.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "environmental_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sale",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Goldsworthy",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "nellie-bly",
+            "name": "Nellie Bly",
+            "birthYear": 1864,
+            "deathYear": 1922,
+            "description": "Elizabeth Cochrane Seaman, better known by her pen name Nellie Bly, was an American journalist who was widely known for her record-breaking trip around the world in 72 days in emulation of Jules",
+            "categories": [
+              "journalist",
+              "traveler",
+              "explorer",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burrell Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nellie_Bly",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-falcon-scott",
+            "name": "Robert Falcon Scott",
+            "birthYear": 1868,
+            "deathYear": 1912,
+            "description": "Captain Robert Falcon Scott was a British naval officer and explorer who led two expeditions to the Antarctic regions: the Discovery Expedition of 1901–1904 and the Terra Nova Expedition of 1910–1913.",
+            "categories": [
+              "explorer",
+              "naval_officer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plymouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 4,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 4
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 88
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 92
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 353
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 357
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 445
+          }
+        ],
+        "usedPeopleIds": [
+          "nellie-bly",
+          "tulsidas",
+          "robert-falcon-scott",
+          "andy-goldsworthy"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "clement-attlee",
+            "name": "Clement Attlee",
+            "birthYear": 1883,
+            "deathYear": 1967,
+            "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Putney",
+            "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+            "interestingFacts": []
+          },
+          {
+            "id": "pyotr-ilyich-tchaikovsky",
+            "name": "Pyotr Ilyich Tchaikovsky",
+            "birthYear": 1840,
+            "deathYear": 1893,
+            "description": "Pyotr Ilyich Tchaikovsky was a Russian composer of the Romantic period. He was the first Russian composer whose music made a lasting impression internationally.",
+            "categories": [
+              "composer",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Votkinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-monet",
+            "name": "Claude Monet",
+            "birthYear": 1840,
+            "deathYear": 1926,
+            "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+            "categories": [
+              "painter",
+              "artist",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1863,
+            1873
+          ],
+          [
+            1903,
+            1913
+          ],
+          [
+            1883,
+            1893
+          ],
+          [
+            1840,
+            1967
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1883,
+          1893
+        ],
+        "usedPeopleIds": [
+          "clement-attlee",
+          "pyotr-ilyich-tchaikovsky",
+          "claude-monet"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

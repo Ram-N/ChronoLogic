@@ -1,0 +1,750 @@
+{
+  "puzzle_id": "2027-05-27",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jiddu-krishnamurti",
+            "name": "Jiddu Krishnamurti",
+            "birthYear": 1895,
+            "deathYear": 1986,
+            "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+            "categories": [
+              "philosopher",
+              "spiritual_teacher",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madanapalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          },
+          {
+            "id": "pythagoras",
+            "name": "Pythagoras",
+            "birthYear": -570,
+            "deathYear": -495,
+            "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Samos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+            "interestingFacts": [
+              "His followers believed that mathematics was the basis of all reality",
+              "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+            ]
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "pythagoras",
+          "name": "Pythagoras",
+          "birthYear": -570,
+          "deathYear": -495,
+          "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+          "categories": [
+            "Scientists",
+            "Philosophers"
+          ],
+          "region": "Ancient Greece",
+          "difficulty": "medium",
+          "birthPlace": "Samos, Greece",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+          "interestingFacts": [
+            "His followers believed that mathematics was the basis of all reality",
+            "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "jiddu-krishnamurti",
+            "name": "Jiddu Krishnamurti",
+            "birthYear": 1895,
+            "deathYear": 1986,
+            "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+            "categories": [
+              "philosopher",
+              "spiritual_teacher",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madanapalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "orson-welles",
+            "name": "Orson Welles",
+            "birthYear": 1915,
+            "deathYear": 1985,
+            "description": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all",
+            "categories": [
+              "actor",
+              "film_director",
+              "writer",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kenosha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Orson_Welles",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1907,
+        "usedPeopleIds": [
+          "jiddu-krishnamurti",
+          "lawrence-durrell",
+          "orson-welles",
+          "pythagoras"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "keir-starmer",
+              "name": "Keir Starmer",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "Sir Keir Rodney Starmer is a British politician and former lawyer who served as Prime Minister of the United Kingdom from 2024 to 2026.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "lawyer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Southwark",
+              "wikipedia": "https://en.wikipedia.org/wiki/Keir_Starmer",
+              "interestingFacts": []
+            },
+            {
+              "id": "herman-melville",
+              "name": "Herman Melville",
+              "birthYear": 1819,
+              "deathYear": 1891,
+              "description": "Herman Melville was an American writer of the American Renaissance period. Among his best-known works are Moby-Dick (1851), Typee (1846), a romanticized account of his experiences in Polynesia, and",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Herman_Melville",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "damien-hirst",
+              "name": "Damien Hirst",
+              "birthYear": 1965,
+              "deathYear": null,
+              "description": "Damien Steven Hirst is an English artist and art collector. He was one of the Young British Artists (YBAs) who dominated the art scene in the UK during the 1990s.",
+              "categories": [
+                "artist",
+                "sculptor",
+                "contemporary_art"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bristol",
+              "wikipedia": "https://en.wikipedia.org/wiki/Damien_Hirst",
+              "interestingFacts": []
+            },
+            {
+              "id": "umberto-eco",
+              "name": "Umberto Eco",
+              "birthYear": 1932,
+              "deathYear": 2016,
+              "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+              "categories": [
+                "writer",
+                "philosopher",
+                "semiotician",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alessandria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "erasmus",
+              "name": "Erasmus",
+              "birthYear": 1466,
+              "deathYear": 1536,
+              "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+              "categories": [
+                "theologian",
+                "philosopher",
+                "writer",
+                "Renaissance"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rotterdam",
+              "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+              "interestingFacts": []
+            },
+            {
+              "id": "vladimir-the-great",
+              "name": "Vladimir the Great",
+              "birthYear": 956,
+              "deathYear": 1015,
+              "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+              "categories": [
+                "prince",
+                "monarch",
+                "Christianization"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hayao-miyazaki",
+              "name": "Hayao Miyazaki",
+              "birthYear": 1941,
+              "deathYear": null,
+              "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+              "categories": [
+                "film_director",
+                "animator",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bunkyō-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-victoria",
+              "name": "Queen Victoria",
+              "birthYear": 1819,
+              "deathYear": 1901,
+              "description": "Queen of the United Kingdom whose reign was the longest of any British monarch until Elizabeth II",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Queen_Victoria",
+              "interestingFacts": [
+                "She was related to most European monarchs and was called the 'Grandmother of Europe'",
+                "The Victorian era saw the British Empire expand to cover a quarter of the globe"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "damien-hirst",
+            "name": "Damien Hirst",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Damien Steven Hirst is an English artist and art collector. He was one of the Young British Artists (YBAs) who dominated the art scene in the UK during the 1990s.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "contemporary_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Damien_Hirst",
+            "interestingFacts": []
+          },
+          {
+            "id": "umberto-eco",
+            "name": "Umberto Eco",
+            "birthYear": 1932,
+            "deathYear": 2016,
+            "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "semiotician",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alessandria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "keir-starmer",
+          "herman-melville",
+          "damien-hirst",
+          "umberto-eco",
+          "erasmus",
+          "vladimir-the-great",
+          "hayao-miyazaki",
+          "queen-victoria"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "raj-kapoor",
+          "name": "Raj Kapoor",
+          "birthYear": 1924,
+          "deathYear": 1988,
+          "description": "Ranbir Raj Kapoor, popularly known as Raj Kapoor was an Indian actor and filmmaker who worked in Hindi cinema.",
+          "categories": [
+            "actor",
+            "filmmaker",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Peshawar",
+          "wikipedia": "https://en.wikipedia.org/wiki/Raj_Kapoor",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "will-smith",
+            "name": "Will Smith",
+            "birthYear": 1968,
+            "deathYear": null,
+            "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+            "categories": [
+              "actor",
+              "musician",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "nelson-mandela",
+            "name": "Nelson Mandela",
+            "birthYear": 1918,
+            "deathYear": 2013,
+            "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Africa",
+            "difficulty": "easy",
+            "birthPlace": "Mvezo, South Africa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+            "interestingFacts": [
+              "He spent 27 years in prison before becoming South Africa's first Black president",
+              "He was originally sentenced to life imprisonment on charges of sabotage"
+            ]
+          },
+          {
+            "id": "edward-i",
+            "name": "Edward I",
+            "birthYear": 1239,
+            "deathYear": 1307,
+            "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Palace of Westminster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nelson-mandela",
+              "name": "Nelson Mandela",
+              "birthYear": 1918,
+              "deathYear": 2013,
+              "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+              "categories": [
+                "Political Leaders",
+                "Rulers"
+              ],
+              "region": "Africa",
+              "difficulty": "easy",
+              "birthPlace": "Mvezo, South Africa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+              "interestingFacts": [
+                "He spent 27 years in prison before becoming South Africa's first Black president",
+                "He was originally sentenced to life imprisonment on charges of sabotage"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 64
+          },
+          {
+            "person": {
+              "id": "will-smith",
+              "name": "Will Smith",
+              "birthYear": 1968,
+              "deathYear": null,
+              "description": "Willard Carroll Smith II is an American actor, rapper, and film producer. Known for his work in both the screen and music industries, his accolades include an Academy Award, a Golden Globe Award, a",
+              "categories": [
+                "actor",
+                "musician",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Philadelphia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Will_Smith",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 20
+          },
+          {
+            "person": {
+              "id": "edward-i",
+              "name": "Edward I",
+              "birthYear": 1239,
+              "deathYear": 1307,
+              "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Palace of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "raj-kapoor",
+          "will-smith",
+          "nelson-mandela",
+          "edward-i"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "claude-debussy",
+            "name": "Claude Debussy",
+            "birthYear": 1862,
+            "deathYear": 1918,
+            "description": "Achille Claude Debussy was a French composer, born in Saint-Germain-en-Laye. He is sometimes seen as the first Impressionist composer, although he vigorously rejected the term.",
+            "categories": [
+              "composer",
+              "classical_music",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Debussy",
+            "interestingFacts": []
+          },
+          {
+            "id": "hicham-el-guerrouj",
+            "name": "Hicham_El_Guerrouj",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Hicham El Guerrouj is a retired Moroccan middle-distance runner who is the current world record holder in the 1500 metres. He formerly held the world records in the 2000 metres and mile.",
+            "categories": [
+              "athlete",
+              "middle_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Berkane",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+            "interestingFacts": []
+          },
+          {
+            "id": "yoko-ono",
+            "name": "Yoko Ono",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+            "categories": [
+              "artist",
+              "musician",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "yoko-ono",
+            "name": "Yoko Ono",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Yoko Ono is a Japanese artist, musician, and peace activist. Her work also encompasses performance art and filmmaking.",
+            "categories": [
+              "artist",
+              "musician",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yoko_Ono",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 27,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 27
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 41
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 44
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 68
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 71
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 112
+          }
+        ],
+        "usedPeopleIds": [
+          "claude-debussy",
+          "hicham-el-guerrouj",
+          "yoko-ono",
+          "albert-sabin"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "emperor-franz-joseph-i",
+          "name": "Emperor Franz Joseph I",
+          "birthYear": 1830,
+          "deathYear": 1916,
+          "description": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Habsburg"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Schönbrunn Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "opium-wars",
+          "name": "Opium Wars",
+          "startYear": 1839,
+          "endYear": 1860,
+          "description": "Conflicts between China and Western powers over trade and sovereignty",
+          "categories": [
+            "war"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 9,
+        "ageOptions": [
+          14,
+          4,
+          9,
+          24
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "emperor-franz-joseph-i"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

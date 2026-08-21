@@ -1,0 +1,762 @@
+{
+  "puzzle_id": "2027-03-10",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "adolf-hitler",
+            "name": "Adolf Hitler",
+            "birthYear": 1889,
+            "deathYear": 1945,
+            "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+            "categories": [
+              "politician",
+              "dictator",
+              "Nazi_Germany",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braunau am Inn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+            "interestingFacts": []
+          },
+          {
+            "id": "margaret-thatcher",
+            "name": "Margaret Thatcher",
+            "birthYear": 1925,
+            "deathYear": 2013,
+            "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "stateswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Grantham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+            "interestingFacts": []
+          },
+          {
+            "id": "niels-bohr",
+            "name": "Niels Bohr",
+            "birthYear": 1885,
+            "deathYear": 1962,
+            "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+            "categories": [
+              "scientist",
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+            "interestingFacts": []
+          },
+          {
+            "id": "raphael",
+            "name": "Raphael",
+            "birthYear": 1483,
+            "deathYear": 1520,
+            "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+            "categories": [
+              "painter",
+              "artist",
+              "architect",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Urbino",
+            "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "raphael",
+          "name": "Raphael",
+          "birthYear": 1483,
+          "deathYear": 1520,
+          "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+          "categories": [
+            "painter",
+            "artist",
+            "architect",
+            "renaissance"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Urbino",
+          "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "niels-bohr",
+            "name": "Niels Bohr",
+            "birthYear": 1885,
+            "deathYear": 1962,
+            "description": "Niels Henrik David Bohr was a Danish theoretical physicist who made foundational contributions to understanding atomic structure and quantum theory, for which he received the Nobel Prize in Physics",
+            "categories": [
+              "scientist",
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Niels_Bohr",
+            "interestingFacts": []
+          },
+          {
+            "id": "adolf-hitler",
+            "name": "Adolf Hitler",
+            "birthYear": 1889,
+            "deathYear": 1945,
+            "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+            "categories": [
+              "politician",
+              "dictator",
+              "Nazi_Germany",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braunau am Inn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+            "interestingFacts": []
+          },
+          {
+            "id": "margaret-thatcher",
+            "name": "Margaret Thatcher",
+            "birthYear": 1925,
+            "deathYear": 2013,
+            "description": "Margaret Hilda Thatcher, Baroness Thatcher was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "stateswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Grantham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1900,
+        "usedPeopleIds": [
+          "adolf-hitler",
+          "margaret-thatcher",
+          "niels-bohr",
+          "raphael"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "pope-john-paul-ii",
+            "name": "Pope John Paul II",
+            "birthYear": 1920,
+            "deathYear": 2005,
+            "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wadowice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-michel-basquiat",
+            "name": "Jean-Michel Basquiat",
+            "birthYear": 1960,
+            "deathYear": 1988,
+            "description": "Jean-Michel Basquiat was an American artist who rose to success during the 1980s as part of the Neo-expressionism movement.",
+            "categories": [
+              "painter",
+              "artist",
+              "neo_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-martin",
+            "name": "Steve Martin",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Waco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-drake",
+            "name": "Francis Drake",
+            "birthYear": 1540,
+            "deathYear": 1596,
+            "description": "Sir Francis Drake was an English explorer and privateer best known for making the second circumnavigation of the world in a single expedition between 1577 and 1580.",
+            "categories": [
+              "explorer",
+              "sea_captain",
+              "privateer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tavistock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Drake",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "francis-drake",
+            "name": "Francis Drake",
+            "birthYear": 1540,
+            "deathYear": 1596,
+            "description": "Sir Francis Drake was an English explorer and privateer best known for making the second circumnavigation of the world in a single expedition between 1577 and 1580.",
+            "categories": [
+              "explorer",
+              "sea_captain",
+              "privateer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tavistock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Drake",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-john-paul-ii",
+            "name": "Pope John Paul II",
+            "birthYear": 1920,
+            "deathYear": 2005,
+            "description": "Pope John Paul II was the head of the Catholic Church and sovereign of Vatican City from 16 October 1978 until his death in 2005.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Wadowice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-martin",
+            "name": "Steve Martin",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Waco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-michel-basquiat",
+            "name": "Jean-Michel Basquiat",
+            "birthYear": 1960,
+            "deathYear": 1988,
+            "description": "Jean-Michel Basquiat was an American artist who rose to success during the 1980s as part of the Neo-expressionism movement.",
+            "categories": [
+              "painter",
+              "artist",
+              "neo_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jean-michel-basquiat",
+          "steve-martin",
+          "pope-john-paul-ii",
+          "francis-drake"
+        ]
+      },
+      "correctAnswer": [
+        "francis-drake",
+        "pope-john-paul-ii",
+        "steve-martin",
+        "jean-michel-basquiat"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "abraham-lincoln",
+            "name": "Abraham Lincoln",
+            "birthYear": 1809,
+            "deathYear": 1865,
+            "description": "16th President of the United States who led the country through the Civil War and abolished slavery",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Hodgenville, Kentucky, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+            "interestingFacts": [
+              "He was a licensed bartender and co-owned a tavern in Illinois",
+              "He was the tallest president at 6'4\" and kept important documents in his stovepipe hat"
+            ]
+          },
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-henry-iv",
+            "name": "King Henry IV",
+            "birthYear": 1367,
+            "deathYear": 1413,
+            "description": "Henry IV, also known as Henry Bolingbroke, was King of England from 1399 to 1413, Lord of Ireland and duke of Aquitaine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Lancaster"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bolingbroke Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          },
+          {
+            "id": "gabriel-garcia-marquez",
+            "name": "Gabriel García Márquez",
+            "birthYear": 1927,
+            "deathYear": 2014,
+            "description": "Gabriel José García Márquez was a Colombian writer and journalist, known affectionately as Gabo or Gabito throughout Latin America.",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate",
+              "magical_realism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Aracataca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_García_Márquez",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 2,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 2
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 116
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 118
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 442
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 558
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 560
+          }
+        ],
+        "usedPeopleIds": [
+          "abraham-lincoln",
+          "malcolm-x",
+          "gabriel-garcia-marquez",
+          "king-henry-iv"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-carl-xvi-gustaf",
+          "name": "King Carl XVI Gustaf",
+          "birthYear": 1946,
+          "deathYear": null,
+          "description": "Carl XVI Gustaf is King of Sweden since 15 September 1973. Having reigned for 52 years, he is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
+          "categories": [
+            "king",
+            "monarch",
+            "Sweden"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Haga Palace",
+          "wikipedia": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "joseph-lister",
+            "name": "Joseph Lister",
+            "birthYear": 1827,
+            "deathYear": 1912,
+            "description": "Joseph Lister, 1st Baron Lister was an English surgeon, medical scientist, experimental pathologist and pioneer of antiseptic surgery and preventive healthcare.",
+            "categories": [
+              "surgeon",
+              "medical_scientist",
+              "antiseptic_surgery"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Upton House, Newham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Lister",
+            "interestingFacts": []
+          },
+          {
+            "id": "mary-seacole",
+            "name": "Mary Seacole",
+            "birthYear": 1805,
+            "deathYear": 1881,
+            "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+            "categories": [
+              "nurse",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kingston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+            "interestingFacts": []
+          },
+          {
+            "id": "vint-cerf",
+            "name": "Vint Cerf",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Vinton Gray Cerf is an American Internet pioneer and is recognized as one of \"the fathers of the Internet\", sharing this title with TCP/IP co-developer Robert Kahn.",
+            "categories": [
+              "computer_scientist",
+              "internet_pioneer",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vint_Cerf",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "vint-cerf",
+              "name": "Vint Cerf",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Vinton Gray Cerf is an American Internet pioneer and is recognized as one of \"the fathers of the Internet\", sharing this title with TCP/IP co-developer Robert Kahn.",
+              "categories": [
+                "computer_scientist",
+                "internet_pioneer",
+                "engineer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New Haven",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vint_Cerf",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 3
+          },
+          {
+            "person": {
+              "id": "joseph-lister",
+              "name": "Joseph Lister",
+              "birthYear": 1827,
+              "deathYear": 1912,
+              "description": "Joseph Lister, 1st Baron Lister was an English surgeon, medical scientist, experimental pathologist and pioneer of antiseptic surgery and preventive healthcare.",
+              "categories": [
+                "surgeon",
+                "medical_scientist",
+                "antiseptic_surgery"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Upton House, Newham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Lister",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 119
+          },
+          {
+            "person": {
+              "id": "mary-seacole",
+              "name": "Mary Seacole",
+              "birthYear": 1805,
+              "deathYear": 1881,
+              "description": "Mary Jane Seacole was a Jamaican nurse and businesswoman. She was famous for her nursing work during the Crimean War and for publishing the first autobiography written by a woman of African descent",
+              "categories": [
+                "nurse",
+                "businesswoman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kingston",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Seacole",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 141
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "vint-cerf",
+          "name": "Vint Cerf",
+          "birthYear": 1943,
+          "deathYear": null,
+          "description": "Vinton Gray Cerf is an American Internet pioneer and is recognized as one of \"the fathers of the Internet\", sharing this title with TCP/IP co-developer Robert Kahn.",
+          "categories": [
+            "computer_scientist",
+            "internet_pioneer",
+            "engineer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "New Haven",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vint_Cerf",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "king-carl-xvi-gustaf",
+          "joseph-lister",
+          "mary-seacole",
+          "vint-cerf"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "shah-rukh-khan",
+            "name": "Shah Rukh Khan",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Shah Rukh Khan, popularly known by the initials SRK, is an Indian actor and film producer renowned for his work in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "tiger-woods",
+            "name": "Tiger Woods",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Eldrick Tont \"Tiger\" Woods is an American professional golfer. He is widely regarded as one of the greatest golfers of all time and as one of the most famous athletes in modern history.",
+            "categories": [
+              "golfer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cypress",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tiger_Woods",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1980,
+            2026
+          ],
+          [
+            2036,
+            2082
+          ],
+          [
+            1965,
+            2026
+          ],
+          [
+            1924,
+            1970
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1980,
+          2026
+        ],
+        "usedPeopleIds": [
+          "shah-rukh-khan",
+          "tiger-woods",
+          "yao-ming"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

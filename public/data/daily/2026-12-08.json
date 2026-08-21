@@ -1,0 +1,683 @@
+{
+  "puzzle_id": "2026-12-08",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "leonardo-da-vinci",
+            "name": "Leonardo da Vinci",
+            "birthYear": 1452,
+            "deathYear": 1519,
+            "description": "Renaissance polymath, painter of the Mona Lisa, engineer, anatomist, and inventor",
+            "categories": [
+              "Artists",
+              "Inventors",
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vinci, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+            "interestingFacts": [
+              "He filled over 7,000 pages of notebooks with drawings and observations",
+              "He was left-handed and wrote in mirror script"
+            ]
+          },
+          {
+            "id": "ayi-kwei-armah",
+            "name": "Ayi_Kwei_Armah",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sekondi-Takoradi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+            "interestingFacts": []
+          },
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-zog-i",
+            "name": "King Zog I",
+            "birthYear": 1895,
+            "deathYear": 1961,
+            "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+            "categories": [
+              "king",
+              "monarch",
+              "Albania"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burgajet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          },
+          {
+            "id": "leonardo-da-vinci",
+            "name": "Leonardo da Vinci",
+            "birthYear": 1452,
+            "deathYear": 1519,
+            "description": "Renaissance polymath, painter of the Mona Lisa, engineer, anatomist, and inventor",
+            "categories": [
+              "Artists",
+              "Inventors",
+              "Scientists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vinci, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+            "interestingFacts": [
+              "He filled over 7,000 pages of notebooks with drawings and observations",
+              "He was left-handed and wrote in mirror script"
+            ]
+          },
+          {
+            "id": "king-zog-i",
+            "name": "King Zog I",
+            "birthYear": 1895,
+            "deathYear": 1961,
+            "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+            "categories": [
+              "king",
+              "monarch",
+              "Albania"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burgajet",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "ayi-kwei-armah",
+            "name": "Ayi_Kwei_Armah",
+            "birthYear": 1939,
+            "deathYear": null,
+            "description": "Ayi Kwei Armah is a Ghanaian writer best known for his novels including The Beautyful Ones Are Not Yet Born (1968), Two Thousand Seasons (1973) and The Healers (1978).",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sekondi-Takoradi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ayi_Kwei_Armah",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "leonardo-da-vinci",
+          "ayi-kwei-armah",
+          "samudragupta",
+          "king-zog-i"
+        ]
+      },
+      "correctAnswer": [
+        "samudragupta",
+        "leonardo-da-vinci",
+        "king-zog-i",
+        "ayi-kwei-armah"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          },
+          {
+            "id": "ivan-the-terrible",
+            "name": "Ivan the Terrible",
+            "birthYear": 1530,
+            "deathYear": 1584,
+            "description": "Ivan IV Vasilyevich, commonly known as Ivan the Terrible, was Grand Prince of Moscow and all Russia from 1533 to 1547, and the first Tsar and Grand Prince of all Russia from 1547 until his death in",
+            "categories": [
+              "tsar",
+              "monarch",
+              "Russian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolomenskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-salman-of-saudi-arabia",
+            "name": "King Salman of Saudi Arabia",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "Salman bin Abdulaziz Al Saud is King of Saudi Arabia, having reigned since 2015. He is a son of King Abdulaziz, the founder of Saudi Arabia, and a member of the House of Saud.\nSalman is the",
+            "categories": [
+              "king",
+              "monarch",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "ivan-the-terrible",
+          "name": "Ivan the Terrible",
+          "birthYear": 1530,
+          "deathYear": 1584,
+          "description": "Ivan IV Vasilyevich, commonly known as Ivan the Terrible, was Grand Prince of Moscow and all Russia from 1533 to 1547, and the first Tsar and Grand Prince of all Russia from 1547 until his death in",
+          "categories": [
+            "tsar",
+            "monarch",
+            "Russian_Empire"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kolomenskoye",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-salman-of-saudi-arabia",
+            "name": "King Salman of Saudi Arabia",
+            "birthYear": 1935,
+            "deathYear": null,
+            "description": "Salman bin Abdulaziz Al Saud is King of Saudi Arabia, having reigned since 2015. He is a son of King Abdulaziz, the founder of Saudi Arabia, and a member of the House of Saud.\nSalman is the",
+            "categories": [
+              "king",
+              "monarch",
+              "Saudi_Arabia"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Riyadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Salman_of_Saudi_Arabia",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1934,
+        "usedPeopleIds": [
+          "richard-feynman",
+          "ivan-the-terrible",
+          "king-salman-of-saudi-arabia",
+          "bruce-springsteen"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "washington-irving",
+          "name": "Washington Irving",
+          "birthYear": 1783,
+          "deathYear": 1859,
+          "description": "Washington Irving was an American short-story writer, essayist, biographer, historian, and diplomat of the early 19th century.",
+          "categories": [
+            "writer",
+            "historian",
+            "essayist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Washington_Irving",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "nnamdi-azikiwe",
+            "name": "Nnamdi_Azikiwe",
+            "birthYear": 1904,
+            "deathYear": 1996,
+            "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zungeru",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+            "interestingFacts": []
+          },
+          {
+            "id": "abraham-lincoln",
+            "name": "Abraham Lincoln",
+            "birthYear": 1809,
+            "deathYear": 1865,
+            "description": "16th President of the United States who led the country through the Civil War and abolished slavery",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Hodgenville, Kentucky, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+            "interestingFacts": [
+              "He was a licensed bartender and co-owned a tavern in Illinois",
+              "He was the tallest president at 6'4\" and kept important documents in his stovepipe hat"
+            ]
+          },
+          {
+            "id": "george-r-r-martin",
+            "name": "George R. R. Martin",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "George Raymond Richard Martin, also known by the initials GRRM, is an American author, screenwriter, and television producer.",
+            "categories": [
+              "novelist",
+              "writer",
+              "fantasy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bayonne",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "abraham-lincoln",
+              "name": "Abraham Lincoln",
+              "birthYear": 1809,
+              "deathYear": 1865,
+              "description": "16th President of the United States who led the country through the Civil War and abolished slavery",
+              "categories": [
+                "Political Leaders",
+                "Rulers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Hodgenville, Kentucky, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+              "interestingFacts": [
+                "He was a licensed bartender and co-owned a tavern in Illinois",
+                "He was the tallest president at 6'4\" and kept important documents in his stovepipe hat"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 50
+          },
+          {
+            "person": {
+              "id": "nnamdi-azikiwe",
+              "name": "Nnamdi_Azikiwe",
+              "birthYear": 1904,
+              "deathYear": 1996,
+              "description": "Nnamdi Benjamin Azikiwe PC, commonly referred to as Zik of Africa, was a Nigerian politician, statesman, and revolutionary leader who served as the first native governor-general of Nigeria from 1960",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zungeru",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "george-r-r-martin",
+              "name": "George R. R. Martin",
+              "birthYear": 1948,
+              "deathYear": null,
+              "description": "George Raymond Richard Martin, also known by the initials GRRM, is an American author, screenwriter, and television producer.",
+              "categories": [
+                "novelist",
+                "writer",
+                "fantasy"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bayonne",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "washington-irving",
+          "nnamdi-azikiwe",
+          "abraham-lincoln",
+          "george-r-r-martin"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ayatollah-khomeini",
+          "name": "Ayatollah Khomeini",
+          "birthYear": 1900,
+          "deathYear": 1989,
+          "description": "Ruhollah Mostafavi Khomeini was an Iranian politician and Shia cleric who served as the first supreme leader of Iran from 1979 until his death in 1989.",
+          "categories": [
+            "religious_leader",
+            "politician",
+            "revolutionary"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Khomein",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ruhollah_Khomeini",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "mencius",
+            "name": "Mencius",
+            "birthYear": -371,
+            "deathYear": -288,
+            "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+            "categories": [
+              "philosopher",
+              "thinker",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zhu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+            "interestingFacts": []
+          },
+          {
+            "id": "democritus",
+            "name": "Democritus",
+            "birthYear": -460,
+            "deathYear": -360,
+            "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+            "categories": [
+              "philosopher",
+              "physicist",
+              "atomic_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Miletus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+            "interestingFacts": []
+          },
+          {
+            "id": "a-p-j-abdul-kalam",
+            "name": "A. P. J. Abdul Kalam",
+            "birthYear": 1931,
+            "deathYear": 2015,
+            "description": "Avul Pakir Jainulabdeen Abdul Kalam was an Indian aerospace engineer and science administrator. He served as president of India from 2002 to 2007.",
+            "categories": [
+              "scientist",
+              "president",
+              "engineer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rameswaram taluk",
+            "wikipedia": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "a-p-j-abdul-kalam",
+              "name": "A. P. J. Abdul Kalam",
+              "birthYear": 1931,
+              "deathYear": 2015,
+              "description": "Avul Pakir Jainulabdeen Abdul Kalam was an Indian aerospace engineer and science administrator. He served as president of India from 2002 to 2007.",
+              "categories": [
+                "scientist",
+                "president",
+                "engineer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rameswaram taluk",
+              "wikipedia": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "mencius",
+              "name": "Mencius",
+              "birthYear": -371,
+              "deathYear": -288,
+              "description": "Mencius, born Meng Ke (孟軻), was a Chinese Confucian philosopher, often described as the Second Sage (亞聖) to reflect his traditional esteem relative to Confucius himself.",
+              "categories": [
+                "philosopher",
+                "thinker",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Zhu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mencius",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "democritus",
+              "name": "Democritus",
+              "birthYear": -460,
+              "deathYear": -360,
+              "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+              "categories": [
+                "philosopher",
+                "physicist",
+                "atomic_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Miletus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "ayatollah-khomeini",
+          "mencius",
+          "democritus",
+          "a-p-j-abdul-kalam"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "dorothy-vaughan",
+          "name": "Dorothy Vaughan",
+          "birthYear": 1910,
+          "deathYear": 2008,
+          "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+          "categories": [
+            "mathematician",
+            "computer_scientist",
+            "NASA"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kansas City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "dot-com-bubble",
+          "name": "Dot-com Bubble",
+          "startYear": 1995,
+          "endYear": 2001,
+          "description": "Speculative bubble in internet-related companies that burst in 2000",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 85,
+        "ageOptions": [
+          85,
+          100,
+          128,
+          42
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "dorothy-vaughan"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "puzzle_id": "2026-10-28",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "siddhartha-gautama",
+            "name": "Siddhartha Gautama",
+            "birthYear": -500,
+            "deathYear": -500,
+            "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded",
+            "categories": [
+              "religious_figure",
+              "philosopher",
+              "spiritual_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lumbini",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+            "interestingFacts": []
+          },
+          {
+            "id": "yitzhak-rabin",
+            "name": "Yitzhak Rabin",
+            "birthYear": 1922,
+            "deathYear": 1995,
+            "description": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jerusalem",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "maulana-abul-kalam-azad",
+            "name": "Maulana Abul Kalam Azad",
+            "birthYear": 1888,
+            "deathYear": 1958,
+            "description": "Abul Kalam Ghulam Muhiyuddin, better known as Maulana Azad and sometimes referred to as Abul Kalam Azad, was an Indian writer, activist of the Indian independence movement and statesman.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mecca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abul_Kalam_Azad",
+            "interestingFacts": []
+          },
+          {
+            "id": "jiddu-krishnamurti",
+            "name": "Jiddu Krishnamurti",
+            "birthYear": 1895,
+            "deathYear": 1986,
+            "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+            "categories": [
+              "philosopher",
+              "spiritual_teacher",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madanapalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "siddhartha-gautama",
+          "name": "Siddhartha Gautama",
+          "birthYear": -500,
+          "deathYear": -500,
+          "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded",
+          "categories": [
+            "religious_figure",
+            "philosopher",
+            "spiritual_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lumbini",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "maulana-abul-kalam-azad",
+            "name": "Maulana Abul Kalam Azad",
+            "birthYear": 1888,
+            "deathYear": 1958,
+            "description": "Abul Kalam Ghulam Muhiyuddin, better known as Maulana Azad and sometimes referred to as Abul Kalam Azad, was an Indian writer, activist of the Indian independence movement and statesman.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mecca",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abul_Kalam_Azad",
+            "interestingFacts": []
+          },
+          {
+            "id": "jiddu-krishnamurti",
+            "name": "Jiddu Krishnamurti",
+            "birthYear": 1895,
+            "deathYear": 1986,
+            "description": "Jiddu Krishnamurti was an Indian spiritual figure, speaker, and writer. Adopted by members of the Theosophical Society as a child, Krishnamurti was raised to fill the mantle of the prophesied World",
+            "categories": [
+              "philosopher",
+              "spiritual_teacher",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madanapalle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+            "interestingFacts": []
+          },
+          {
+            "id": "yitzhak-rabin",
+            "name": "Yitzhak Rabin",
+            "birthYear": 1922,
+            "deathYear": 1995,
+            "description": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jerusalem",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1902,
+        "usedPeopleIds": [
+          "siddhartha-gautama",
+          "yitzhak-rabin",
+          "maulana-abul-kalam-azad",
+          "jiddu-krishnamurti"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "aristotle",
+              "name": "Aristotle",
+              "birthYear": -384,
+              "deathYear": -322,
+              "description": "Greek philosopher and polymath, student of Plato and tutor of Alexander the Great",
+              "categories": [
+                "Philosophers",
+                "Scientists"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Stagira, Greece",
+              "wikipedia": "https://en.wikipedia.org/wiki/Aristotle",
+              "interestingFacts": [
+                "He wrote on nearly every subject available at the time, from physics to poetry",
+                "His works influenced Islamic and European thought for nearly two millennia"
+              ]
+            },
+            {
+              "id": "jacob-zuma",
+              "name": "Jacob_Zuma",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+              "categories": [
+                "politician",
+                "statesman",
+                "South_African_politics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkandla",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "samuel-johnson",
+              "name": "Samuel Johnson",
+              "birthYear": 1709,
+              "deathYear": 1784,
+              "description": "Samuel Johnson, often called Dr Johnson, was an English writer and polymath who made lasting contributions as a poet, playwright, essayist, moralist, literary critic, sermonist, biographer, editor,",
+              "categories": [
+                "writer",
+                "lexicographer",
+                "poet",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lichfield",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Johnson",
+              "interestingFacts": []
+            },
+            {
+              "id": "benito-mussolini",
+              "name": "Benito Mussolini",
+              "birthYear": 1883,
+              "deathYear": 1945,
+              "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+              "categories": [
+                "politician",
+                "dictator",
+                "fascism",
+                "Italian_history"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Predappio",
+              "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "antoine-lavoisier",
+              "name": "Antoine Lavoisier",
+              "birthYear": 1743,
+              "deathYear": 1794,
+              "description": "Antoine-Laurent de Lavoisier, also Antoine Lavoisier after the French Revolution, was a French nobleman and chemist who was central to the 18th-century chemical revolution and who had a large",
+              "categories": [
+                "chemist",
+                "scientist",
+                "father_of_modern_chemistry"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+              "interestingFacts": []
+            },
+            {
+              "id": "chimamanda-ngozi-adichie",
+              "name": "Chimamanda_Ngozi_Adichie",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "feminist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Enugu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "buchi-emecheta",
+              "name": "Buchi_Emecheta",
+              "birthYear": 1944,
+              "deathYear": 2017,
+              "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+              "categories": [
+                "writer",
+                "novelist",
+                "feminist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Lagos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+              "interestingFacts": []
+            },
+            {
+              "id": "harper-lee",
+              "name": "Harper Lee",
+              "birthYear": 1926,
+              "deathYear": 2016,
+              "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+              "categories": [
+                "writer",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monroeville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          },
+          {
+            "id": "harper-lee",
+            "name": "Harper Lee",
+            "birthYear": 1926,
+            "deathYear": 2016,
+            "description": "Nelle Harper Lee was an American novelist whose 1960 novel To Kill a Mockingbird won the 1961 Pulitzer Prize and became a classic of modern American literature.",
+            "categories": [
+              "writer",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monroeville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harper_Lee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "aristotle",
+          "jacob-zuma",
+          "samuel-johnson",
+          "benito-mussolini",
+          "antoine-lavoisier",
+          "chimamanda-ngozi-adichie",
+          "buchi-emecheta",
+          "harper-lee"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "bill-gates",
+          "name": "Bill Gates",
+          "birthYear": 1955,
+          "deathYear": null,
+          "description": "William Henry Gates III is an American businessman and philanthropist. A pioneer of the microcomputer revolution of the 1970s and 1980s, he co-founded the software company Microsoft in 1975 with his",
+          "categories": [
+            "entrepreneur",
+            "businessman",
+            "philanthropist",
+            "programmer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Seattle",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bill_Gates",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "rowan-atkinson",
+            "name": "Rowan Atkinson",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Rowan Sebastian Atkinson is an English actor, comedian, and writer. He first gained success on the sketch comedy show Not the Nine O'Clock News (1979–1982), before going on to play the title roles in",
+            "categories": [
+              "actor",
+              "comedian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Consett",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rowan_Atkinson",
+            "interestingFacts": []
+          },
+          {
+            "id": "bernard-montgomery",
+            "name": "Bernard Montgomery",
+            "birthYear": 1887,
+            "deathYear": 1976,
+            "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+            "categories": [
+              "military_officer",
+              "field_marshal"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kennington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-einstein",
+            "name": "Albert Einstein",
+            "birthYear": 1879,
+            "deathYear": 1955,
+            "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ulm, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+            "interestingFacts": [
+              "He published four groundbreaking papers in 1905, his 'miracle year'",
+              "His brain was removed and preserved after his death without his family's permission"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "rowan-atkinson",
+              "name": "Rowan Atkinson",
+              "birthYear": 1955,
+              "deathYear": null,
+              "description": "Rowan Sebastian Atkinson is an English actor, comedian, and writer. He first gained success on the sketch comedy show Not the Nine O'Clock News (1979–1982), before going on to play the title roles in",
+              "categories": [
+                "actor",
+                "comedian",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Consett",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rowan_Atkinson",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 0
+          },
+          {
+            "person": {
+              "id": "bernard-montgomery",
+              "name": "Bernard Montgomery",
+              "birthYear": 1887,
+              "deathYear": 1976,
+              "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+              "categories": [
+                "military_officer",
+                "field_marshal"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kennington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 68
+          },
+          {
+            "person": {
+              "id": "albert-einstein",
+              "name": "Albert Einstein",
+              "birthYear": 1879,
+              "deathYear": 1955,
+              "description": "Theoretical physicist who developed the theory of relativity, one of the pillars of modern physics",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ulm, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Einstein",
+              "interestingFacts": [
+                "He published four groundbreaking papers in 1905, his 'miracle year'",
+                "His brain was removed and preserved after his death without his family's permission"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 76
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "rowan-atkinson",
+          "name": "Rowan Atkinson",
+          "birthYear": 1955,
+          "deathYear": null,
+          "description": "Rowan Sebastian Atkinson is an English actor, comedian, and writer. He first gained success on the sketch comedy show Not the Nine O'Clock News (1979–1982), before going on to play the title roles in",
+          "categories": [
+            "actor",
+            "comedian",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Consett",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rowan_Atkinson",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "bill-gates",
+          "rowan-atkinson",
+          "bernard-montgomery",
+          "albert-einstein"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-william-iii",
+            "name": "King William III",
+            "birthYear": 1650,
+            "deathYear": 1702,
+            "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Binnenhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "novak-djokovic",
+            "name": "Novak Djokovic",
+            "birthYear": 1987,
+            "deathYear": null,
+            "description": "Novak Djokovic is a Serbian professional tennis player. He has been ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for a record 428 weeks, finished as the",
+            "categories": [
+              "athlete",
+              "tennis",
+              "Serbian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Belgrade",
+            "wikipedia": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+            "interestingFacts": []
+          },
+          {
+            "id": "wu-zetian",
+            "name": "Empress Wu Zetian",
+            "birthYear": 624,
+            "deathYear": 705,
+            "description": "The only woman in Chinese history to assume the title of Empress Regnant, ruling the Tang Dynasty",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "expert",
+            "birthPlace": "Lizhou, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wu_Zetian",
+            "interestingFacts": [
+              "She was the only woman in Chinese history to hold the title of Emperor",
+              "She established the world's first civil service examination system"
+            ]
+          },
+          {
+            "id": "bahadur-shah-zafar",
+            "name": "Bahadur Shah Zafar",
+            "birthYear": 1775,
+            "deathYear": 1862,
+            "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "poet",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "king-william-iii",
+            "name": "King William III",
+            "birthYear": 1650,
+            "deathYear": 1702,
+            "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Binnenhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "bahadur-shah-zafar",
+            "name": "Bahadur Shah Zafar",
+            "birthYear": 1775,
+            "deathYear": 1862,
+            "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "poet",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 125,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 125
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 212
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 337
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 1026
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1151
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 1363
+          }
+        ],
+        "usedPeopleIds": [
+          "king-william-iii",
+          "novak-djokovic",
+          "wu-zetian",
+          "bahadur-shah-zafar"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-hume",
+            "name": "David Hume",
+            "birthYear": 1711,
+            "deathYear": 1776,
+            "description": "David Hume was a Scottish philosopher, historian, economist and essayist who is known for his highly influential system of empiricism, philosophical scepticism and metaphysical naturalism.",
+            "categories": [
+              "philosopher",
+              "economist",
+              "historian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hume",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "rene-descartes",
+            "name": "René Descartes",
+            "birthYear": 1596,
+            "deathYear": 1650,
+            "description": "René Descartes was a French polymath, active across philosophy, including metaphysics, epistemology, ethics, and the philosophy of science; theology; mathematics, in which he connected the previously",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Descartes",
+            "wikipedia": "https://en.wikipedia.org/wiki/René_Descartes",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-hume",
+            "name": "David Hume",
+            "birthYear": 1711,
+            "deathYear": 1776,
+            "description": "David Hume was a Scottish philosopher, historian, economist and essayist who is known for his highly influential system of empiricism, philosophical scepticism and metaphysical naturalism.",
+            "categories": [
+              "philosopher",
+              "economist",
+              "historian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Hume",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephanie-kwolek",
+            "name": "Stephanie Kwolek",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+            "categories": [
+              "chemist",
+              "inventor",
+              "Kevlar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Kensington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "david-hume",
+          "richard-iii",
+          "stephanie-kwolek",
+          "rene-descartes"
+        ]
+      },
+      "correctAnswer": [
+        "richard-iii",
+        "rene-descartes",
+        "david-hume",
+        "stephanie-kwolek"
+      ]
+    }
+  ]
+}

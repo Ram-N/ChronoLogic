@@ -1,0 +1,856 @@
+{
+  "puzzle_id": "2026-12-20",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "gutenberg",
+            "name": "Johannes Gutenberg",
+            "birthYear": 1400,
+            "deathYear": 1468,
+            "description": "German inventor who introduced mechanical movable type printing to Europe, revolutionizing communication",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "medium",
+            "birthPlace": "Mainz, Germany",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+            "interestingFacts": [
+              "His printing press is often cited as the most important invention of the second millennium",
+              "He went bankrupt and lost his press to his investor Johann Fust before seeing its full impact"
+            ]
+          },
+          {
+            "id": "otto-hahn",
+            "name": "Otto Hahn",
+            "birthYear": 1879,
+            "deathYear": 1968,
+            "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+            "categories": [
+              "chemist",
+              "nuclear_chemistry",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "gutenberg",
+          "name": "Johannes Gutenberg",
+          "birthYear": 1400,
+          "deathYear": 1468,
+          "description": "German inventor who introduced mechanical movable type printing to Europe, revolutionizing communication",
+          "categories": [
+            "Inventors"
+          ],
+          "region": "Medieval Europe",
+          "difficulty": "medium",
+          "birthPlace": "Mainz, Germany",
+          "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+          "interestingFacts": [
+            "His printing press is often cited as the most important invention of the second millennium",
+            "He went bankrupt and lost his press to his investor Johann Fust before seeing its full impact"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "otto-hahn",
+            "name": "Otto Hahn",
+            "birthYear": 1879,
+            "deathYear": 1968,
+            "description": "Otto Hahn was a German chemist who was a pioneer in the field of radiochemistry. He is referred to as the father of nuclear chemistry and discoverer of nuclear fission, the science behind nuclear",
+            "categories": [
+              "chemist",
+              "nuclear_chemistry",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_Hahn",
+            "interestingFacts": []
+          },
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "king-sobhuza-ii",
+            "name": "King Sobhuza II",
+            "birthYear": 1899,
+            "deathYear": 1982,
+            "description": "Sobhuza II was Ngwenyama (King) of Swaziland for 82 years and 254 days, the longest verifiable reign of any monarch in recorded history.",
+            "categories": [
+              "king",
+              "monarch",
+              "Eswatini"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zombodze",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sobhuza_II",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1891,
+        "usedPeopleIds": [
+          "gutenberg",
+          "otto-hahn",
+          "king-sobhuza-ii",
+          "nikita-khrushchev"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "hideki-shirakawa",
+              "name": "Hideki Shirakawa",
+              "birthYear": 1936,
+              "deathYear": null,
+              "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+              "categories": [
+                "chemist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+              "interestingFacts": []
+            },
+            {
+              "id": "malcolm-x",
+              "name": "Malcolm X",
+              "birthYear": 1925,
+              "deathYear": 1965,
+              "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+              "categories": [
+                "civil_rights_leader",
+                "activist",
+                "orator",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Omaha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "isaac-newton",
+              "name": "Isaac Newton",
+              "birthYear": 1643,
+              "deathYear": 1727,
+              "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Woolsthorpe, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+              "interestingFacts": [
+                "He was born the same year Galileo died",
+                "He spent more time on alchemy and biblical chronology than on physics"
+              ]
+            },
+            {
+              "id": "duchess-anastasia",
+              "name": "Duchess Anastasia",
+              "birthYear": 1901,
+              "deathYear": 1918,
+              "description": "Grand Duchess Anastasia Nikolaevna of Russia was the fourth child and youngest daughter of Tsar Nicholas II, the last sovereign of Imperial Russia, and his wife, Tsarina Alexandra Feodorovna.",
+              "categories": [
+                "royal",
+                "Romanov",
+                "Russian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Peterhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "m-s-subbulakshmi",
+              "name": "M. S. Subbulakshmi",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Madurai Shanmukhavadivu Subbulakshmi was an Indian Carnatic singer. She was the first musician ever to be awarded the Bharat Ratna, India's highest civilian honour, and also the first Indian musician",
+              "categories": [
+                "singer",
+                "musician",
+                "carnatic_music"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madurai",
+              "wikipedia": "https://en.wikipedia.org/wiki/M._S._Subbulakshmi",
+              "interestingFacts": []
+            },
+            {
+              "id": "frederic-chopin",
+              "name": "Frédéric Chopin",
+              "birthYear": 1810,
+              "deathYear": 1849,
+              "description": "Frédéric François Chopin was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano.",
+              "categories": [
+                "composer",
+                "pianist",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Żelazowa Wola",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-james-v",
+              "name": "King James V",
+              "birthYear": 1512,
+              "deathYear": 1542,
+              "description": "James V was King of Scotland from 9 September 1513 until his death in 1542. He was crowned on 21 September 1513 at the age of seventeen months.",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Linlithgow Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_V_of_Scotland",
+              "interestingFacts": []
+            },
+            {
+              "id": "dwight-d-eisenhower",
+              "name": "Dwight D. Eisenhower",
+              "birthYear": 1890,
+              "deathYear": 1969,
+              "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+              "categories": [
+                "president",
+                "general",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Denison",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "hideki-shirakawa",
+            "name": "Hideki Shirakawa",
+            "birthYear": 1936,
+            "deathYear": null,
+            "description": "Hideki Shirakawa  is a Japanese chemist, engineer, and Professor Emeritus at the University of Tsukuba and Zhejiang University. He is best known for his discovery of conductive polymers.",
+            "categories": [
+              "chemist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Tokyo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Shirakawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "hideki-shirakawa",
+          "malcolm-x",
+          "isaac-newton",
+          "duchess-anastasia",
+          "m-s-subbulakshmi",
+          "frederic-chopin",
+          "king-james-v",
+          "dwight-d-eisenhower"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "ayatollah-khomeini",
+            "name": "Ayatollah Khomeini",
+            "birthYear": 1900,
+            "deathYear": 1989,
+            "description": "Ruhollah Mostafavi Khomeini was an Iranian politician and Shia cleric who served as the first supreme leader of Iran from 1979 until his death in 1989.",
+            "categories": [
+              "religious_leader",
+              "politician",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Khomein",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ruhollah_Khomeini",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-clinton",
+            "name": "Bill Clinton",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "William Jefferson Clinton is an American former politician and lawyer who served as the 42nd president of the United States from 1993 to 2001.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hope",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Clinton",
+            "interestingFacts": []
+          },
+          {
+            "id": "yaroslav-the-wise",
+            "name": "Yaroslav the Wise",
+            "birthYear": 978,
+            "deathYear": 1054,
+            "description": "Yaroslav I Vladimirovich, better known as Yaroslav the Wise, was Grand Prince of Kiev from 1019 until his death in 1054.",
+            "categories": [
+              "prince",
+              "monarch",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kyiv",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "bruce-springsteen",
+            "name": "Bruce Springsteen",
+            "birthYear": 1949,
+            "deathYear": null,
+            "description": "Bruce Frederick Joseph Springsteen is an American singer, songwriter, and musician. Nicknamed \"the Boss\", Springsteen has released 21 studio albums spanning six decades; most feature the E Street",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Branch",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Springsteen",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-clinton",
+            "name": "Bill Clinton",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "William Jefferson Clinton is an American former politician and lawyer who served as the 42nd president of the United States from 1993 to 2001.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hope",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Clinton",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 49
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 922
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 968
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 971
+          }
+        ],
+        "usedPeopleIds": [
+          "bruce-springsteen",
+          "ayatollah-khomeini",
+          "bill-clinton",
+          "yaroslav-the-wise"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "denzel-washington",
+          "name": "Denzel Washington",
+          "birthYear": 1954,
+          "deathYear": null,
+          "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+          "categories": [
+            "actor",
+            "director",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mount Vernon",
+          "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "andy-murray",
+            "name": "Andy Murray",
+            "birthYear": 1987,
+            "deathYear": null,
+            "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+            "categories": [
+              "tennis_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Glasgow",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+            "interestingFacts": []
+          },
+          {
+            "id": "r-k-laxman",
+            "name": "R. K. Laxman",
+            "birthYear": 1924,
+            "deathYear": 2015,
+            "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+            "categories": [
+              "artist",
+              "cartoonist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mysore",
+            "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+            "interestingFacts": []
+          },
+          {
+            "id": "mustafa-kemal-ataturk",
+            "name": "Mustafa Kemal Ataturk",
+            "birthYear": 1881,
+            "deathYear": 1938,
+            "description": "Mustafa Kemal Atatürk was a Turkish field marshal and statesperson who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938.",
+            "categories": [
+              "statesman",
+              "military_leader",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Thessaloniki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Ataturk",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "r-k-laxman",
+              "name": "R. K. Laxman",
+              "birthYear": 1924,
+              "deathYear": 2015,
+              "description": "Rasipuram Krishnaswami Laxman was an Indian cartoonist, illustrator, and humorist. He was best known for his creation The Common Man and for his daily cartoon strip, You Said It in The Times of",
+              "categories": [
+                "artist",
+                "cartoonist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Mysore",
+              "wikipedia": "https://en.wikipedia.org/wiki/R._K._Laxman",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 61
+          },
+          {
+            "person": {
+              "id": "andy-murray",
+              "name": "Andy Murray",
+              "birthYear": 1987,
+              "deathYear": null,
+              "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+              "categories": [
+                "tennis_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Glasgow",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 39
+          },
+          {
+            "person": {
+              "id": "mustafa-kemal-ataturk",
+              "name": "Mustafa Kemal Ataturk",
+              "birthYear": 1881,
+              "deathYear": 1938,
+              "description": "Mustafa Kemal Atatürk was a Turkish field marshal and statesperson who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938.",
+              "categories": [
+                "statesman",
+                "military_leader",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Thessaloniki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Ataturk",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "denzel-washington",
+          "andy-murray",
+          "r-k-laxman",
+          "mustafa-kemal-ataturk"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "adolf-hitler",
+            "name": "Adolf Hitler",
+            "birthYear": 1889,
+            "deathYear": 1945,
+            "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+            "categories": [
+              "politician",
+              "dictator",
+              "Nazi_Germany",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braunau am Inn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+            "interestingFacts": []
+          },
+          {
+            "id": "gottfried-wilhelm-leibniz",
+            "name": "Gottfried Wilhelm Leibniz",
+            "birthYear": 1646,
+            "deathYear": 1716,
+            "description": "Gottfried Wilhelm Leibniz was a German polymath active as a mathematician, philosopher, scientist, and diplomat who is credited, alongside Isaac Newton, with the creation of calculus in addition to",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Leipzig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+            "interestingFacts": []
+          },
+          {
+            "id": "christopher-wren",
+            "name": "Christopher Wren",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+            "categories": [
+              "architect",
+              "scientist",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Knoyle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "gottfried-wilhelm-leibniz",
+            "name": "Gottfried Wilhelm Leibniz",
+            "birthYear": 1646,
+            "deathYear": 1716,
+            "description": "Gottfried Wilhelm Leibniz was a German polymath active as a mathematician, philosopher, scientist, and diplomat who is credited, alongside Isaac Newton, with the creation of calculus in addition to",
+            "categories": [
+              "philosopher",
+              "mathematician",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Leipzig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+            "interestingFacts": []
+          },
+          {
+            "id": "christopher-wren",
+            "name": "Christopher Wren",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Sir Christopher Wren was an English architect, astronomer, mathematician and physicist who is one of the most highly acclaimed architects in the history of England.",
+            "categories": [
+              "architect",
+              "scientist",
+              "astronomer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "East Knoyle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Wren",
+            "interestingFacts": []
+          },
+          {
+            "id": "adolf-hitler",
+            "name": "Adolf Hitler",
+            "birthYear": 1889,
+            "deathYear": 1945,
+            "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+            "categories": [
+              "politician",
+              "dictator",
+              "Nazi_Germany",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braunau am Inn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "adolf-hitler",
+          "gottfried-wilhelm-leibniz",
+          "christopher-wren",
+          "freya-stark"
+        ]
+      },
+      "correctAnswer": [
+        "gottfried-wilhelm-leibniz",
+        "christopher-wren",
+        "adolf-hitler",
+        "freya-stark"
+      ]
+    }
+  ]
+}

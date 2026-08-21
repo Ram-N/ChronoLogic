@@ -1,0 +1,864 @@
+{
+  "puzzle_id": "2027-05-05",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "mark-twain",
+              "name": "Mark Twain",
+              "birthYear": 1835,
+              "deathYear": 1910,
+              "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Florida, Missouri, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+              "interestingFacts": [
+                "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+                "He lost most of his fortune investing in a typesetting machine that never worked"
+              ]
+            },
+            {
+              "id": "joan-of-arc",
+              "name": "Joan of Arc",
+              "birthYear": 1412,
+              "deathYear": 1431,
+              "description": "French peasant girl who led the French army to several victories during the Hundred Years' War",
+              "categories": [
+                "Military Leaders",
+                "Religious Leaders"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "easy",
+              "birthPlace": "Domrémy, France",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+              "interestingFacts": [
+                "She was only 17 when she led the French army and was burned at the stake at 19",
+                "She was canonized as a saint by the Catholic Church nearly 500 years after her death"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "ernest-rutherford",
+              "name": "Ernest Rutherford",
+              "birthYear": 1871,
+              "deathYear": 1937,
+              "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+              "categories": [
+                "physicist",
+                "chemist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Spring Grove",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+              "interestingFacts": []
+            },
+            {
+              "id": "richard-pryor",
+              "name": "Richard Pryor",
+              "birthYear": 1940,
+              "deathYear": 2005,
+              "description": "Richard Franklin Lennox Thomas Pryor was an American stand-up comedian and actor. Known for reaching a broad audience with his trenchant observations and storytelling style, he is regarded as one of",
+              "categories": [
+                "comedian",
+                "actor",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Peoria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Pryor",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "venkatraman-radhakrishnan",
+              "name": "Venkatraman Radhakrishnan",
+              "birthYear": 1929,
+              "deathYear": 2011,
+              "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+              "interestingFacts": []
+            },
+            {
+              "id": "alastair-humphreys",
+              "name": "Alastair Humphreys",
+              "birthYear": 1976,
+              "deathYear": null,
+              "description": "Alastair Humphreys is an English adventurer and author. Over a four-year period he bicycled 46,000 miles (74,000 km) around the world. He was a National Geographic Adventurer of the Year in 2012.",
+              "categories": [
+                "adventurer",
+                "explorer",
+                "writer",
+                "cyclist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Humphreys",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "charlemagne",
+              "name": "Charlemagne",
+              "birthYear": 742,
+              "deathYear": 814,
+              "description": "King of the Franks and first Holy Roman Emperor who united much of Western Europe for the first time since the Roman Empire",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Aachen, Francia (modern Germany)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charlemagne",
+              "interestingFacts": [
+                "He could speak Latin and Greek but struggled to learn to write",
+                "Most Europeans of European descent are likely descended from him"
+              ]
+            },
+            {
+              "id": "pol-pot",
+              "name": "Pol Pot",
+              "birthYear": 1925,
+              "deathYear": 1998,
+              "description": "Pol Pot was a Cambodian politician, revolutionary, and dictator who ruled Democratic Kampuchea from 1975 until his overthrow in 1979 during the Cambodian–Vietnamese War.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "dictator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prek Sbauv",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pol_Pot",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "venkatraman-radhakrishnan",
+            "name": "Venkatraman Radhakrishnan",
+            "birthYear": 1929,
+            "deathYear": 2011,
+            "description": "Venkataraman Radhakrishnan was an Indian space scientist and Royal Swedish Academy of Sciences member.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Venkatraman_Radhakrishnan",
+            "interestingFacts": []
+          },
+          {
+            "id": "alastair-humphreys",
+            "name": "Alastair Humphreys",
+            "birthYear": 1976,
+            "deathYear": null,
+            "description": "Alastair Humphreys is an English adventurer and author. Over a four-year period he bicycled 46,000 miles (74,000 km) around the world. He was a National Geographic Adventurer of the Year in 2012.",
+            "categories": [
+              "adventurer",
+              "explorer",
+              "writer",
+              "cyclist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Humphreys",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "mark-twain",
+          "joan-of-arc",
+          "ernest-rutherford",
+          "richard-pryor",
+          "venkatraman-radhakrishnan",
+          "alastair-humphreys",
+          "charlemagne",
+          "pol-pot"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          },
+          {
+            "id": "frank-sinatra",
+            "name": "Frank Sinatra",
+            "birthYear": 1915,
+            "deathYear": 1998,
+            "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+            "categories": [
+              "singer",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hoboken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-r-r-martin",
+            "name": "George R. R. Martin",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "George Raymond Richard Martin, also known by the initials GRRM, is an American author, screenwriter, and television producer.",
+            "categories": [
+              "novelist",
+              "writer",
+              "fantasy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bayonne",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-the-silent",
+            "name": "William the Silent",
+            "birthYear": 1533,
+            "deathYear": 1584,
+            "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+            "categories": [
+              "prince",
+              "monarch",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dillenburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "william-the-silent",
+          "name": "William the Silent",
+          "birthYear": 1533,
+          "deathYear": 1584,
+          "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+          "categories": [
+            "prince",
+            "monarch",
+            "independence_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Dillenburg",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "frank-sinatra",
+            "name": "Frank Sinatra",
+            "birthYear": 1915,
+            "deathYear": 1998,
+            "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+            "categories": [
+              "singer",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hoboken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-r-r-martin",
+            "name": "George R. R. Martin",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "George Raymond Richard Martin, also known by the initials GRRM, is an American author, screenwriter, and television producer.",
+            "categories": [
+              "novelist",
+              "writer",
+              "fantasy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bayonne",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1933,
+        "usedPeopleIds": [
+          "king-harald-v",
+          "frank-sinatra",
+          "george-r-r-martin",
+          "william-the-silent"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "nadine-gordimer",
+            "name": "Nadine_Gordimer",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Nadine Gordimer was a South African writer and political activist. She received the Nobel Prize in Literature in 1991, recognised as a writer \"who through her magnificent epic writing has ...",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Springs",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nadine_Gordimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "zinedine-zidane",
+            "name": "Zinedine Zidane",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "French_sport",
+              "coach"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "16th arrondissement of Marseille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+            "interestingFacts": []
+          },
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-vii",
+            "name": "King Edward VII",
+            "birthYear": 1841,
+            "deathYear": 1910,
+            "description": "Edward VII was King of the United Kingdom and the British Dominions, and Emperor of India, from 22 January 1901 until his death in 1910.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Buckingham Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VII",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "nadine-gordimer",
+            "name": "Nadine_Gordimer",
+            "birthYear": 1923,
+            "deathYear": 2014,
+            "description": "Nadine Gordimer was a South African writer and political activist. She received the Nobel Prize in Literature in 1991, recognised as a writer \"who through her magnificent epic writing has ...",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Springs",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nadine_Gordimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 40,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 40
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 42
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 49
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 82
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 89
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 131
+          }
+        ],
+        "usedPeopleIds": [
+          "nadine-gordimer",
+          "zinedine-zidane",
+          "benito-mussolini",
+          "king-edward-vii"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "max-planck",
+          "name": "Max Planck",
+          "birthYear": 1858,
+          "deathYear": 1947,
+          "description": "Max Karl Ernst Ludwig Planck was a German theoretical physicist. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy",
+          "categories": [
+            "physicist",
+            "Nobel_laureate",
+            "quantum_physics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kiel",
+          "wikipedia": "https://en.wikipedia.org/wiki/Max_Planck",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "dadabhai-naoroji",
+            "name": "Dadabhai Naoroji",
+            "birthYear": 1825,
+            "deathYear": 1917,
+            "description": "Dadabhai Naoroji was an Indian political leader, merchant, scholar, and writer who played a role in both Indian and British public life.",
+            "categories": [
+              "politician",
+              "economist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+            "interestingFacts": []
+          },
+          {
+            "id": "emmanuel-macron",
+            "name": "Emmanuel Macron",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Emmanuel Jean-Michel Frédéric Macron is a French politician who has served as President of France since 2017. He has been a member of Renaissance since founding the party in 2016.",
+            "categories": [
+              "politician",
+              "statesman",
+              "French_politics",
+              "president"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amiens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+            "interestingFacts": []
+          },
+          {
+            "id": "johnny-cash",
+            "name": "Johnny Cash",
+            "birthYear": 1932,
+            "deathYear": 2003,
+            "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kingsland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dadabhai-naoroji",
+              "name": "Dadabhai Naoroji",
+              "birthYear": 1825,
+              "deathYear": 1917,
+              "description": "Dadabhai Naoroji was an Indian political leader, merchant, scholar, and writer who played a role in both Indian and British public life.",
+              "categories": [
+                "politician",
+                "economist",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 59
+          },
+          {
+            "person": {
+              "id": "johnny-cash",
+              "name": "Johnny Cash",
+              "birthYear": 1932,
+              "deathYear": 2003,
+              "description": "John R. Cash was an American singer-songwriter. Most of his music contains themes of sorrow, moral tribulation, and redemption, especially songs from the later stages of his career.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "musician",
+                "actor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kingsland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Cash",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 15
+          },
+          {
+            "person": {
+              "id": "emmanuel-macron",
+              "name": "Emmanuel Macron",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Emmanuel Jean-Michel Frédéric Macron is a French politician who has served as President of France since 2017. He has been a member of Renaissance since founding the party in 2016.",
+              "categories": [
+                "politician",
+                "statesman",
+                "French_politics",
+                "president"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Amiens",
+              "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Macron",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "max-planck",
+          "dadabhai-naoroji",
+          "emmanuel-macron",
+          "johnny-cash"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "emperor-qianlong",
+            "name": "Emperor Qianlong",
+            "birthYear": 1711,
+            "deathYear": 1799,
+            "description": "The Qianlong Emperor, also known by his temple name Emperor Gaozong of Qing, personal name Hongli, was the fifth emperor of the Qing dynasty and the fourth Qing emperor to rule over China proper.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Qianlong_Emperor",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "socrates",
+            "name": "Socrates",
+            "birthYear": -470,
+            "deathYear": -399,
+            "description": "Classical Greek philosopher credited as a founder of Western philosophy",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Socrates",
+            "interestingFacts": [
+              "He never wrote anything down — everything we know comes from his students",
+              "He was sentenced to death by drinking hemlock for 'corrupting the youth'"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "socrates",
+            "name": "Socrates",
+            "birthYear": -470,
+            "deathYear": -399,
+            "description": "Classical Greek philosopher credited as a founder of Western philosophy",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Athens, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Socrates",
+            "interestingFacts": [
+              "He never wrote anything down — everything we know comes from his students",
+              "He was sentenced to death by drinking hemlock for 'corrupting the youth'"
+            ]
+          },
+          {
+            "id": "emperor-qianlong",
+            "name": "Emperor Qianlong",
+            "birthYear": 1711,
+            "deathYear": 1799,
+            "description": "The Qianlong Emperor, also known by his temple name Emperor Gaozong of Qing, personal name Hongli, was the fifth emperor of the Qing dynasty and the fourth Qing emperor to rule over China proper.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Qing_dynasty"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Qianlong_Emperor",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "socrates",
+          "lawrence-durrell",
+          "thurgood-marshall",
+          "emperor-qianlong"
+        ]
+      },
+      "correctAnswer": [
+        "socrates",
+        "emperor-qianlong",
+        "lawrence-durrell",
+        "thurgood-marshall"
+      ]
+    }
+  ]
+}

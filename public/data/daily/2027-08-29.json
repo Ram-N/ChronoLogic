@@ -1,0 +1,698 @@
+{
+  "puzzle_id": "2027-08-29",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "sappho",
+            "name": "Sappho",
+            "birthYear": -630,
+            "deathYear": -570,
+            "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Lesbos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+            "interestingFacts": [
+              "Plato called her 'the tenth Muse'",
+              "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+            ]
+          },
+          {
+            "id": "jane-austen",
+            "name": "Jane Austen",
+            "birthYear": 1775,
+            "deathYear": 1817,
+            "description": "English novelist known for her social commentary and wit, author of Pride and Prejudice",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Steventon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
+            "interestingFacts": [
+              "All her novels were published anonymously during her lifetime, credited only to 'A Lady'",
+              "She died at 41 of an unknown illness, possibly Addison's disease"
+            ]
+          },
+          {
+            "id": "king-james-ii",
+            "name": "King James II",
+            "birthYear": 1633,
+            "deathYear": 1701,
+            "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "umberto-eco",
+            "name": "Umberto Eco",
+            "birthYear": 1932,
+            "deathYear": 2016,
+            "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "semiotician",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alessandria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "sappho",
+            "name": "Sappho",
+            "birthYear": -630,
+            "deathYear": -570,
+            "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Lesbos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+            "interestingFacts": [
+              "Plato called her 'the tenth Muse'",
+              "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+            ]
+          },
+          {
+            "id": "king-james-ii",
+            "name": "King James II",
+            "birthYear": 1633,
+            "deathYear": 1701,
+            "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-austen",
+            "name": "Jane Austen",
+            "birthYear": 1775,
+            "deathYear": 1817,
+            "description": "English novelist known for her social commentary and wit, author of Pride and Prejudice",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Steventon, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
+            "interestingFacts": [
+              "All her novels were published anonymously during her lifetime, credited only to 'A Lady'",
+              "She died at 41 of an unknown illness, possibly Addison's disease"
+            ]
+          },
+          {
+            "id": "umberto-eco",
+            "name": "Umberto Eco",
+            "birthYear": 1932,
+            "deathYear": 2016,
+            "description": "Umberto Eco was an Italian medievalist, philosopher, semiotician, novelist, cultural critic, and political and social commentator.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "semiotician",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alessandria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Umberto_Eco",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jane-austen",
+          "sappho",
+          "umberto-eco",
+          "king-james-ii"
+        ]
+      },
+      "correctAnswer": [
+        "sappho",
+        "king-james-ii",
+        "jane-austen",
+        "umberto-eco"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-i",
+            "name": "King James I",
+            "birthYear": 1566,
+            "deathYear": 1625,
+            "description": "James VI and I was King of Scotland as James VI from 24 July 1567, and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603, until his death in",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-mccartney",
+            "name": "Paul McCartney",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Sir James Paul McCartney is an English musician and songwriter. He gained global fame with the Beatles, for whom he was the bassist and keyboardist, and shared primary songwriting and lead vocal",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walton Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "king-james-i",
+          "name": "King James I",
+          "birthYear": 1566,
+          "deathYear": 1625,
+          "description": "James VI and I was King of Scotland as James VI from 24 July 1567, and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603, until his death in",
+          "categories": [
+            "monarch",
+            "king",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Edinburgh Castle",
+          "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-mccartney",
+            "name": "Paul McCartney",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Sir James Paul McCartney is an English musician and songwriter. He gained global fame with the Beatles, for whom he was the bassist and keyboardist, and shared primary songwriting and lead vocal",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walton Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1927,
+        "usedPeopleIds": [
+          "george-orwell",
+          "king-james-i",
+          "paul-mccartney",
+          "king-harald-v"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "maximilien-robespierre",
+          "name": "Maximilien Robespierre",
+          "birthYear": 1758,
+          "deathYear": 1794,
+          "description": "Maximilien François Marie Isidore de Robespierre was a French lawyer and statesman, widely recognised as one of the most influential figures of the French Revolution.",
+          "categories": [
+            "politician",
+            "revolutionary",
+            "French_Revolution"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Arras",
+          "wikipedia": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bahadur-shah-zafar",
+            "name": "Bahadur Shah Zafar",
+            "birthYear": 1775,
+            "deathYear": 1862,
+            "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "poet",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "edmund-hillary",
+            "name": "Edmund Hillary",
+            "birthYear": 1919,
+            "deathYear": 2008,
+            "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+            "categories": [
+              "mountaineer",
+              "explorer",
+              "humanitarian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Auckland",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+            "interestingFacts": []
+          },
+          {
+            "id": "amerigo-vespucci",
+            "name": "Amerigo Vespucci",
+            "birthYear": 1454,
+            "deathYear": 1512,
+            "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "bahadur-shah-zafar",
+              "name": "Bahadur Shah Zafar",
+              "birthYear": 1775,
+              "deathYear": 1862,
+              "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "poet",
+                "Mughal_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Delhi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 17
+          },
+          {
+            "person": {
+              "id": "edmund-hillary",
+              "name": "Edmund Hillary",
+              "birthYear": 1919,
+              "deathYear": 2008,
+              "description": "Sir Edmund Percival Hillary was a New Zealand mountaineer, explorer, and philanthropist. On 29 May 1953, he and Tenzing Norgay became the first climbers confirmed to have reached the summit of Mount",
+              "categories": [
+                "mountaineer",
+                "explorer",
+                "humanitarian",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Auckland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 161
+          },
+          {
+            "person": {
+              "id": "amerigo-vespucci",
+              "name": "Amerigo Vespucci",
+              "birthYear": 1454,
+              "deathYear": 1512,
+              "description": "Amerigo Vespucci was an Italian explorer and navigator from the Republic of Florence after whom the Americas are named.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "cartographer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Florence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 304
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "bahadur-shah-zafar",
+          "name": "Bahadur Shah Zafar",
+          "birthYear": 1775,
+          "deathYear": 1862,
+          "description": "Bahadur Shah II, also known by his poetic title Bahadur Shah Zafar, was the twentieth and last Mughal emperor and an Urdu poet.",
+          "categories": [
+            "emperor",
+            "monarch",
+            "poet",
+            "Mughal_Empire"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Delhi",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bahadur_Shah_II",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "maximilien-robespierre",
+          "bahadur-shah-zafar",
+          "edmund-hillary",
+          "amerigo-vespucci"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "leo-szilard",
+          "name": "Leo Szilard",
+          "birthYear": 1898,
+          "deathYear": 1964,
+          "description": "Leo Szilard was a Hungarian-born American physicist, biologist and inventor who made numerous important discoveries in nuclear physics and the biological sciences.",
+          "categories": [
+            "physicist",
+            "inventor",
+            "nuclear_physics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Budapest",
+          "wikipedia": "https://en.wikipedia.org/wiki/Leo_Szilard",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "john-lennon",
+            "name": "John Lennon",
+            "birthYear": 1940,
+            "deathYear": 1980,
+            "description": "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder, co-lead vocalist and rhythm guitarist of the Beatles.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "peace_activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Liverpool Maternity Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Lennon",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-schumacher",
+            "name": "Michael Schumacher",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+            "categories": [
+              "athlete",
+              "Formula_One",
+              "German_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hürth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+            "interestingFacts": []
+          },
+          {
+            "id": "azim-premji",
+            "name": "Azim Premji",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+            "categories": [
+              "businessperson",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "john-lennon",
+              "name": "John Lennon",
+              "birthYear": 1940,
+              "deathYear": 1980,
+              "description": "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder, co-lead vocalist and rhythm guitarist of the Beatles.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "peace_activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Liverpool Maternity Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Lennon",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 24
+          },
+          {
+            "person": {
+              "id": "azim-premji",
+              "name": "Azim Premji",
+              "birthYear": 1945,
+              "deathYear": null,
+              "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+              "categories": [
+                "businessperson",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 19
+          },
+          {
+            "person": {
+              "id": "michael-schumacher",
+              "name": "Michael Schumacher",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Michael Schumacher is a German former racing driver who competed in Formula One from 1991 to 2006 and from 2010 to 2012.",
+              "categories": [
+                "athlete",
+                "Formula_One",
+                "German_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hürth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Schumacher",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "leo-szilard",
+          "john-lennon",
+          "michael-schumacher",
+          "azim-premji"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "oscar-hammerstein-ii",
+          "name": "Oscar Hammerstein II",
+          "birthYear": 1895,
+          "deathYear": 1960,
+          "description": "Oscar Greeley Clendenning Hammerstein II was an American lyricist, librettist, theatrical producer, and director in musical theater for nearly 40 years.",
+          "categories": [
+            "lyricist",
+            "composer",
+            "musical_theater"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "New York City",
+          "wikipedia": "https://en.wikipedia.org/wiki/Oscar_Hammerstein_II",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "world-war-2",
+          "name": "World War II",
+          "startYear": 1939,
+          "endYear": 1945,
+          "description": "Global conflict between the Allies and the Axis powers",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 44,
+        "ageOptions": [
+          44,
+          66,
+          59,
+          22
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "oscar-hammerstein-ii"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

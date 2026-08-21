@@ -1,0 +1,757 @@
+{
+  "puzzle_id": "2027-06-20",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "wu-zetian",
+            "name": "Empress Wu Zetian",
+            "birthYear": 624,
+            "deathYear": 705,
+            "description": "The only woman in Chinese history to assume the title of Empress Regnant, ruling the Tang Dynasty",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "expert",
+            "birthPlace": "Lizhou, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wu_Zetian",
+            "interestingFacts": [
+              "She was the only woman in Chinese history to hold the title of Emperor",
+              "She established the world's first civil service examination system"
+            ]
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-francis-burton",
+            "name": "Richard Francis Burton",
+            "birthYear": 1821,
+            "deathYear": 1890,
+            "description": "Sir Richard Francis Burton was a British explorer, army officer, writer and scholar. He was famed for his travels and explorations in Asia, Africa and South America, as well as his extensive",
+            "categories": [
+              "explorer",
+              "writer",
+              "translator",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Francis_Burton",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephen-hawking",
+            "name": "Stephen Hawking",
+            "birthYear": 1942,
+            "deathYear": 2018,
+            "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+            "categories": [
+              "theoretical_physicist",
+              "cosmologist",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oxford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "wu-zetian",
+            "name": "Empress Wu Zetian",
+            "birthYear": 624,
+            "deathYear": 705,
+            "description": "The only woman in Chinese history to assume the title of Empress Regnant, ruling the Tang Dynasty",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "expert",
+            "birthPlace": "Lizhou, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wu_Zetian",
+            "interestingFacts": [
+              "She was the only woman in Chinese history to hold the title of Emperor",
+              "She established the world's first civil service examination system"
+            ]
+          },
+          {
+            "id": "richard-francis-burton",
+            "name": "Richard Francis Burton",
+            "birthYear": 1821,
+            "deathYear": 1890,
+            "description": "Sir Richard Francis Burton was a British explorer, army officer, writer and scholar. He was famed for his travels and explorations in Asia, Africa and South America, as well as his extensive",
+            "categories": [
+              "explorer",
+              "writer",
+              "translator",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Francis_Burton",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "stephen-hawking",
+            "name": "Stephen Hawking",
+            "birthYear": 1942,
+            "deathYear": 2018,
+            "description": "Stephen William Hawking was an English theoretical astrophysicist, cosmologist, and author who was director of research at the Centre for Theoretical Cosmology at the University of Cambridge.",
+            "categories": [
+              "theoretical_physicist",
+              "cosmologist",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Oxford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "wu-zetian",
+          "richard-francis-burton",
+          "stephen-hawking",
+          "pablo-neruda"
+        ]
+      },
+      "correctAnswer": [
+        "wu-zetian",
+        "richard-francis-burton",
+        "pablo-neruda",
+        "stephen-hawking"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "golda-meir",
+              "name": "Golda Meir",
+              "birthYear": 1898,
+              "deathYear": 1978,
+              "description": "Golda Meir was the prime minister of Israel from 1969 to 1974. She was Israel's first and, to date, only female head of government.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kyiv",
+              "wikipedia": "https://en.wikipedia.org/wiki/Golda_Meir",
+              "interestingFacts": []
+            },
+            {
+              "id": "alfred-nobel",
+              "name": "Alfred Nobel",
+              "birthYear": 1833,
+              "deathYear": 1896,
+              "description": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+              "categories": [
+                "inventor",
+                "chemist",
+                "businessman",
+                "Nobel_Prize"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jakob and Johannes parish",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "j-m-w-turner",
+              "name": "J. M. W. Turner",
+              "birthYear": 1775,
+              "deathYear": 1851,
+              "description": "Joseph Mallord William Turner, known in his time as William Turner, was an English Romantic painter and elevated the status of landscape painting.",
+              "categories": [
+                "painter"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Maiden Lane",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._M._W._Turner",
+              "interestingFacts": []
+            },
+            {
+              "id": "amelia-earhart",
+              "name": "Amelia Earhart",
+              "birthYear": 1897,
+              "deathYear": 1937,
+              "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Atchison, Kansas, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+              "interestingFacts": [
+                "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+                "She set numerous aviation records before her disappearance at age 39"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "james-clerk-maxwell",
+              "name": "James Clerk Maxwell",
+              "birthYear": 1831,
+              "deathYear": 1879,
+              "description": "James Clerk Maxwell was a Scottish physicist and mathematician who was responsible for the classical theory of electromagnetic radiation, which was the first theory to describe electricity, magnetism",
+              "categories": [
+                "physicist",
+                "mathematician"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+              "interestingFacts": []
+            },
+            {
+              "id": "jennifer-doudna",
+              "name": "Jennifer Doudna",
+              "birthYear": 1964,
+              "deathYear": null,
+              "description": "Jennifer Anne Doudna is an American biochemist who has pioneered work in CRISPR gene editing, and made other fundamental contributions in biochemistry and genetics.",
+              "categories": [
+                "biochemist",
+                "geneticist",
+                "CRISPR",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Washington, D.C.",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Doudna",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "terence-tao",
+              "name": "Terence Tao",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+              "categories": [
+                "mathematician",
+                "scientist",
+                "Fields_Medalist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Adelaide",
+              "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+              "interestingFacts": []
+            },
+            {
+              "id": "leymah-gbowee",
+              "name": "Leymah_Gbowee",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Leymah Roberta Gbowee is a Liberian peace activist responsible for leading a women's non-violent peace movement, Women of Liberia Mass Action for Peace that helped bring an end to the Second Liberian",
+              "categories": [
+                "activist",
+                "peace_activist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Monrovia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "terence-tao",
+            "name": "Terence Tao",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Adelaide",
+            "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+            "interestingFacts": []
+          },
+          {
+            "id": "leymah-gbowee",
+            "name": "Leymah_Gbowee",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Leymah Roberta Gbowee is a Liberian peace activist responsible for leading a women's non-violent peace movement, Women of Liberia Mass Action for Peace that helped bring an end to the Second Liberian",
+            "categories": [
+              "activist",
+              "peace_activist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "golda-meir",
+          "alfred-nobel",
+          "j-m-w-turner",
+          "amelia-earhart",
+          "james-clerk-maxwell",
+          "jennifer-doudna",
+          "terence-tao",
+          "leymah-gbowee"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "sean-connery",
+            "name": "Sean Connery",
+            "birthYear": 1930,
+            "deathYear": 2020,
+            "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fountainbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+            "interestingFacts": []
+          },
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-viii",
+            "name": "Henry VIII",
+            "birthYear": 1491,
+            "deathYear": 1547,
+            "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-bacon",
+            "name": "Francis Bacon",
+            "birthYear": 1561,
+            "deathYear": 1626,
+            "description": "Francis Bacon, 1st Viscount St Alban was an English philosopher and statesman who served as Attorney General and Lord Chancellor of England under King James I.",
+            "categories": [
+              "philosopher",
+              "scientist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Bacon",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          1
+        ],
+        "correctPeople": [
+          {
+            "id": "sean-connery",
+            "name": "Sean Connery",
+            "birthYear": 1930,
+            "deathYear": 2020,
+            "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fountainbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+            "interestingFacts": []
+          },
+          {
+            "id": "sun-yat-sen",
+            "name": "Sun Yat-sen",
+            "birthYear": 1866,
+            "deathYear": 1925,
+            "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+            "categories": [
+              "revolutionary",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cuiheng",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 64,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 64
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 70
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 305
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 369
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 375
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 439
+          }
+        ],
+        "usedPeopleIds": [
+          "sean-connery",
+          "sun-yat-sen",
+          "henry-viii",
+          "francis-bacon"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "copernicus",
+          "name": "Nicolaus Copernicus",
+          "birthYear": 1473,
+          "deathYear": 1543,
+          "description": "Renaissance-era polymath who formulated the heliocentric model of the universe",
+          "categories": [
+            "Scientists"
+          ],
+          "region": "Renaissance Europe",
+          "difficulty": "medium",
+          "birthPlace": "Toruń, Poland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+          "interestingFacts": [
+            "He delayed publishing his theory for decades, and it was published just before his death",
+            "He was also a physician, mathematician, and canon of the Catholic Church"
+          ]
+        },
+        "options": [
+          {
+            "id": "gerald-ford",
+            "name": "Gerald Ford",
+            "birthYear": 1913,
+            "deathYear": 2006,
+            "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+            "interestingFacts": []
+          },
+          {
+            "id": "hideki-yukawa",
+            "name": "Hideki Yukawa",
+            "birthYear": 1907,
+            "deathYear": 1981,
+            "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Azabu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+            "interestingFacts": []
+          },
+          {
+            "id": "francisco-pizarro",
+            "name": "Francisco Pizarro",
+            "birthYear": 1478,
+            "deathYear": 1541,
+            "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Trujillo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "francisco-pizarro",
+              "name": "Francisco Pizarro",
+              "birthYear": 1478,
+              "deathYear": 1541,
+              "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+              "categories": [
+                "conquistador",
+                "explorer",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Trujillo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "hideki-yukawa",
+              "name": "Hideki Yukawa",
+              "birthYear": 1907,
+              "deathYear": 1981,
+              "description": "Hideki Yukawa was a Japanese theoretical physicist who received the Nobel Prize in Physics in 1949 \"for his prediction of the existence of mesons on the basis of theoretical work on nuclear forces.\"",
+              "categories": [
+                "physicist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Azabu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hideki_Yukawa",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 434
+          },
+          {
+            "person": {
+              "id": "gerald-ford",
+              "name": "Gerald Ford",
+              "birthYear": 1913,
+              "deathYear": 2006,
+              "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Omaha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 440
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "francisco-pizarro",
+          "name": "Francisco Pizarro",
+          "birthYear": 1478,
+          "deathYear": 1541,
+          "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+          "categories": [
+            "conquistador",
+            "explorer",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Trujillo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "copernicus",
+          "gerald-ford",
+          "hideki-yukawa",
+          "francisco-pizarro"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "james-cameron",
+          "name": "James Cameron",
+          "birthYear": 1954,
+          "deathYear": null,
+          "description": "James Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him",
+          "categories": [
+            "film_director",
+            "producer",
+            "screenwriter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kapuskasing",
+          "wikipedia": "https://en.wikipedia.org/wiki/James_Cameron",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "iraq-war",
+          "name": "Iraq War",
+          "startYear": 2003,
+          "endYear": 2011,
+          "description": "US-led invasion and occupation of Iraq",
+          "categories": [
+            "war"
+          ],
+          "region": "Middle East"
+        },
+        "correctAge": 49,
+        "ageOptions": [
+          74,
+          49,
+          64,
+          24
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "james-cameron"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

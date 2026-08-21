@@ -1,0 +1,711 @@
+{
+  "puzzle_id": "2027-08-04",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Palace of Placentia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          },
+          {
+            "id": "ravi-shankar",
+            "name": "Ravi Shankar",
+            "birthYear": 1920,
+            "deathYear": 2012,
+            "description": "Pandit Ravi Shankar was an Indian sitarist and composer. A sitar virtuoso, he became the world's best-known exponent of Indian classical music in the second half of the 20th century, and influenced",
+            "categories": [
+              "musician",
+              "sitarist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "elizabeth-i",
+          "name": "Elizabeth I",
+          "birthYear": 1533,
+          "deathYear": 1603,
+          "description": "Elizabeth I was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest reigning monarch of the House of Tudor.",
+          "categories": [
+            "monarch",
+            "queen"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Palace of Placentia",
+          "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          },
+          {
+            "id": "ravi-shankar",
+            "name": "Ravi Shankar",
+            "birthYear": 1920,
+            "deathYear": 2012,
+            "description": "Pandit Ravi Shankar was an Indian sitarist and composer. A sitar virtuoso, he became the world's best-known exponent of Indian classical music in the second half of the 20th century, and influenced",
+            "categories": [
+              "musician",
+              "sitarist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-mugabe",
+            "name": "Robert_Mugabe",
+            "birthYear": 1924,
+            "deathYear": 2019,
+            "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kutama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1918,
+        "usedPeopleIds": [
+          "elizabeth-i",
+          "robert-mugabe",
+          "ravi-shankar",
+          "dorothy-vaughan"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "confucius",
+            "name": "Confucius",
+            "birthYear": -551,
+            "deathYear": -479,
+            "description": "Chinese philosopher and politician whose teachings profoundly influenced East Asian culture and philosophy",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "easy",
+            "birthPlace": "Qufu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Confucius",
+            "interestingFacts": [
+              "His philosophy emphasizing personal morality and social harmony still shapes Chinese society today",
+              "He edited and compiled the Five Classics of ancient Chinese literature"
+            ]
+          },
+          {
+            "id": "xi-jinping",
+            "name": "Xi Jinping",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Xi Jinping is a Chinese politician who is the paramount leader of China. He has served as the general secretary of the Chinese Communist Party (CCP) and chairman of the Party Central Military",
+            "categories": [
+              "politician",
+              "statesman",
+              "president"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xi_Jinping",
+            "interestingFacts": []
+          },
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-prescott-joule",
+            "name": "James Prescott Joule",
+            "birthYear": 1818,
+            "deathYear": 1889,
+            "description": "James Prescott Joule was an English physicist. Joule studied the nature of heat and discovered its relationship to mechanical work.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Salford",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Prescott_Joule",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "confucius",
+            "name": "Confucius",
+            "birthYear": -551,
+            "deathYear": -479,
+            "description": "Chinese philosopher and politician whose teachings profoundly influenced East Asian culture and philosophy",
+            "categories": [
+              "Philosophers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "easy",
+            "birthPlace": "Qufu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Confucius",
+            "interestingFacts": [
+              "His philosophy emphasizing personal morality and social harmony still shapes Chinese society today",
+              "He edited and compiled the Five Classics of ancient Chinese literature"
+            ]
+          },
+          {
+            "id": "james-prescott-joule",
+            "name": "James Prescott Joule",
+            "birthYear": 1818,
+            "deathYear": 1889,
+            "description": "James Prescott Joule was an English physicist. Joule studied the nature of heat and discovered its relationship to mechanical work.",
+            "categories": [
+              "physicist",
+              "thermodynamics",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Salford",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Prescott_Joule",
+            "interestingFacts": []
+          },
+          {
+            "id": "xi-jinping",
+            "name": "Xi Jinping",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Xi Jinping is a Chinese politician who is the paramount leader of China. He has served as the general secretary of the Chinese Communist Party (CCP) and chairman of the Party Central Military",
+            "categories": [
+              "politician",
+              "statesman",
+              "president"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beijing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Xi_Jinping",
+            "interestingFacts": []
+          },
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "shinya-yamanaka",
+          "james-prescott-joule",
+          "confucius",
+          "xi-jinping"
+        ]
+      },
+      "correctAnswer": [
+        "confucius",
+        "james-prescott-joule",
+        "xi-jinping",
+        "shinya-yamanaka"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "donald-trump",
+          "name": "Donald Trump",
+          "birthYear": 1946,
+          "deathYear": null,
+          "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States.",
+          "categories": [
+            "president",
+            "politician",
+            "businessman",
+            "television_personality"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Jamaica Hospital Medical Center",
+          "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "adolf-hitler",
+            "name": "Adolf Hitler",
+            "birthYear": 1889,
+            "deathYear": 1945,
+            "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+            "categories": [
+              "politician",
+              "dictator",
+              "Nazi_Germany",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Braunau am Inn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+            "interestingFacts": []
+          },
+          {
+            "id": "azim-premji",
+            "name": "Azim Premji",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+            "categories": [
+              "businessperson",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+            "interestingFacts": []
+          },
+          {
+            "id": "ramesses-ii",
+            "name": "Ramesses II",
+            "birthYear": -1303,
+            "deathYear": -1213,
+            "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+            "interestingFacts": [
+              "He lived to about 90 years old, extraordinarily long for the era",
+              "He had over 100 children and built more monuments than any other pharaoh"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "azim-premji",
+              "name": "Azim Premji",
+              "birthYear": 1945,
+              "deathYear": null,
+              "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+              "categories": [
+                "businessperson",
+                "philanthropist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 1
+          },
+          {
+            "person": {
+              "id": "adolf-hitler",
+              "name": "Adolf Hitler",
+              "birthYear": 1889,
+              "deathYear": 1945,
+              "description": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945.",
+              "categories": [
+                "politician",
+                "dictator",
+                "Nazi_Germany",
+                "World_War_II"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Braunau am Inn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 57
+          },
+          {
+            "person": {
+              "id": "ramesses-ii",
+              "name": "Ramesses II",
+              "birthYear": -1303,
+              "deathYear": -1213,
+              "description": "Pharaoh of the Nineteenth Dynasty of Egypt, often regarded as the most powerful pharaoh of the Egyptian Empire",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Memphis, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ramesses_II",
+              "interestingFacts": [
+                "He lived to about 90 years old, extraordinarily long for the era",
+                "He had over 100 children and built more monuments than any other pharaoh"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 3249
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "azim-premji",
+          "name": "Azim Premji",
+          "birthYear": 1945,
+          "deathYear": null,
+          "description": "Azim Hashim Premji is an Indian billionaire businessman and philanthropist who was the chairman of Wipro. Premji remains a non-executive member of the board and founding chairman.",
+          "categories": [
+            "businessperson",
+            "philanthropist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Azim_Premji",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "donald-trump",
+          "adolf-hitler",
+          "azim-premji",
+          "ramesses-ii"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "sophocles",
+            "name": "Sophocles",
+            "birthYear": -495,
+            "deathYear": -405,
+            "description": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+            "categories": [
+              "playwright",
+              "poet",
+              "ancient_Greece"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Colonus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sophocles",
+            "interestingFacts": []
+          },
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-nicholson",
+            "name": "Jack Nicholson",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "John Joseph Nicholson is an American retired actor and filmmaker. Nicholson is widely regarded as one of the greatest actors of the 20th century, often playing charismatic rebels fighting against the",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Neptune City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+            "interestingFacts": []
+          },
+          {
+            "id": "adam-smith",
+            "name": "Adam Smith",
+            "birthYear": 1723,
+            "deathYear": 1790,
+            "description": "Adam Smith was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment.",
+            "categories": [
+              "economist",
+              "philosopher"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kirkcaldy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Adam_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "evelyn-waugh",
+            "name": "Evelyn Waugh",
+            "birthYear": 1903,
+            "deathYear": 1966,
+            "description": "Arthur Evelyn St. John Waugh was an English writer of novels, biographies, and travel books; he was also a prolific journalist and book reviewer.",
+            "categories": [
+              "writer",
+              "novelist",
+              "satirist",
+              "traveler"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-nicholson",
+            "name": "Jack Nicholson",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "John Joseph Nicholson is an American retired actor and filmmaker. Nicholson is widely regarded as one of the greatest actors of the 20th century, often playing charismatic rebels fighting against the",
+            "categories": [
+              "actor",
+              "film_actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Neptune City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 34,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 34
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 180
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 214
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2218
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 2398
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 2432
+          }
+        ],
+        "usedPeopleIds": [
+          "sophocles",
+          "evelyn-waugh",
+          "jack-nicholson",
+          "adam-smith"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "paul-mccartney",
+          "name": "Paul McCartney",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Sir James Paul McCartney is an English musician and songwriter. He gained global fame with the Beatles, for whom he was the bassist and keyboardist, and shared primary songwriting and lead vocal",
+          "categories": [
+            "singer",
+            "songwriter",
+            "musician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Walton Hospital",
+          "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "war-on-terror",
+          "name": "War on Terror",
+          "startYear": 2001,
+          "endYear": 2021,
+          "description": "Global military campaign against terrorist organizations following the September 11 attacks",
+          "categories": [
+            "war"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 59,
+        "ageOptions": [
+          74,
+          89,
+          59,
+          29
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "paul-mccartney"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

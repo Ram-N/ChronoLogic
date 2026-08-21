@@ -1,0 +1,759 @@
+{
+  "puzzle_id": "2027-04-03",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-constantine-ii",
+            "name": "King Constantine II",
+            "birthYear": 1940,
+            "deathYear": 2023,
+            "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+            "categories": [
+              "king",
+              "monarch",
+              "Greece"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Psychiko palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+            "interestingFacts": []
+          },
+          {
+            "id": "pele",
+            "name": "Pelé",
+            "birthYear": 1940,
+            "deathYear": 2022,
+            "description": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Brazilian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Três Corações",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pelé",
+            "interestingFacts": []
+          },
+          {
+            "id": "m-s-swaminathan",
+            "name": "M. S. Swaminathan",
+            "birthYear": 1925,
+            "deathYear": 2023,
+            "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+            "categories": [
+              "scientist",
+              "agricultural_scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kudanthaiyan",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+            "interestingFacts": []
+          },
+          {
+            "id": "imhotep",
+            "name": "Imhotep",
+            "birthYear": -2650,
+            "deathYear": -2600,
+            "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+            "interestingFacts": [
+              "He was one of very few commoners to be deified after death",
+              "He designed the Step Pyramid of Djoser, the first monumental stone building"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "imhotep",
+            "name": "Imhotep",
+            "birthYear": -2650,
+            "deathYear": -2600,
+            "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+            "interestingFacts": [
+              "He was one of very few commoners to be deified after death",
+              "He designed the Step Pyramid of Djoser, the first monumental stone building"
+            ]
+          },
+          {
+            "id": "m-s-swaminathan",
+            "name": "M. S. Swaminathan",
+            "birthYear": 1925,
+            "deathYear": 2023,
+            "description": "Mankombu Sambasivan Swaminathan was an Indian geneticist and plant breeder, administrator and humanitarian. Swaminathan was a global leader of the green revolution.",
+            "categories": [
+              "scientist",
+              "agricultural_scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kudanthaiyan",
+            "wikipedia": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+            "interestingFacts": []
+          },
+          {
+            "id": "pele",
+            "name": "Pelé",
+            "birthYear": 1940,
+            "deathYear": 2022,
+            "description": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Brazilian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Três Corações",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pelé",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-constantine-ii",
+            "name": "King Constantine II",
+            "birthYear": 1940,
+            "deathYear": 2023,
+            "description": "Constantine II was the last king of Greece, reigning from 6 March 1964 until the abolition of the Greek monarchy on 1 June 1973.",
+            "categories": [
+              "king",
+              "monarch",
+              "Greece"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Psychiko palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_II_of_Greece",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "pele",
+          "m-s-swaminathan",
+          "king-constantine-ii",
+          "imhotep"
+        ]
+      },
+      "correctAnswer": [
+        "imhotep",
+        "m-s-swaminathan",
+        "pele",
+        "king-constantine-ii"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "meghnad-saha",
+              "name": "Meghnad Saha",
+              "birthYear": 1893,
+              "deathYear": 1956,
+              "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Dhaka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+              "interestingFacts": []
+            },
+            {
+              "id": "sophocles",
+              "name": "Sophocles",
+              "birthYear": -495,
+              "deathYear": -405,
+              "description": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+              "categories": [
+                "playwright",
+                "poet",
+                "ancient_Greece"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Colonus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sophocles",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "rafael-nadal",
+              "name": "Rafael Nadal",
+              "birthYear": 1986,
+              "deathYear": null,
+              "description": "Excmo. Sr. D. Rafael \"Rafa\" Nadal Parera, 1st Marquess of Llevant de Mallorca is a Spanish former professional tennis player. He was ranked as the world No.",
+              "categories": [
+                "athlete",
+                "tennis",
+                "Spanish_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manacor",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+              "interestingFacts": []
+            },
+            {
+              "id": "wright-brothers",
+              "name": "Wilbur Wright",
+              "birthYear": 1867,
+              "deathYear": 1912,
+              "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+              "categories": [
+                "Inventors"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Millville, Indiana, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+              "interestingFacts": [
+                "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+                "Neither brother ever married — they devoted their lives to aviation"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "napoleon-bonaparte",
+              "name": "Napoleon Bonaparte",
+              "birthYear": 1769,
+              "deathYear": 1821,
+              "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ajaccio, Corsica",
+              "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+              "interestingFacts": [
+                "He was actually average height for his era — the myth of his shortness came from British propaganda",
+                "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+              ]
+            },
+            {
+              "id": "william-wilberforce",
+              "name": "William Wilberforce",
+              "birthYear": 1759,
+              "deathYear": 1833,
+              "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+              "categories": [
+                "politician",
+                "abolitionist",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Wilberforce House",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mo-farah",
+              "name": "Mo Farah",
+              "birthYear": 1983,
+              "deathYear": null,
+              "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+              "categories": [
+                "long_distance_runner",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gobalka Gabiley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+              "interestingFacts": []
+            },
+            {
+              "id": "francis-drake",
+              "name": "Francis Drake",
+              "birthYear": 1540,
+              "deathYear": 1596,
+              "description": "Sir Francis Drake was an English explorer and privateer best known for making the second circumnavigation of the world in a single expedition between 1577 and 1580.",
+              "categories": [
+                "explorer",
+                "sea_captain",
+                "privateer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tavistock",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Drake",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "napoleon-bonaparte",
+            "name": "Napoleon Bonaparte",
+            "birthYear": 1769,
+            "deathYear": 1821,
+            "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Ajaccio, Corsica",
+            "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+            "interestingFacts": [
+              "He was actually average height for his era — the myth of his shortness came from British propaganda",
+              "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+            ]
+          },
+          {
+            "id": "william-wilberforce",
+            "name": "William Wilberforce",
+            "birthYear": 1759,
+            "deathYear": 1833,
+            "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+            "categories": [
+              "politician",
+              "abolitionist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wilberforce House",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "meghnad-saha",
+          "sophocles",
+          "rafael-nadal",
+          "wright-brothers",
+          "napoleon-bonaparte",
+          "william-wilberforce",
+          "mo-farah",
+          "francis-drake"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "robert-koch",
+          "name": "Robert Koch",
+          "birthYear": 1843,
+          "deathYear": 1910,
+          "description": "Heinrich Hermann Robert Koch was a German physician and microbiologist. He won the 1905 Nobel Prize in Physiology or Medicine \"for his investigations and discoveries in relation to tuberculosis\".",
+          "categories": [
+            "scientist",
+            "physician",
+            "microbiologist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Clausthal",
+          "wikipedia": "https://en.wikipedia.org/wiki/Robert_Koch",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "siddhartha-gautama",
+            "name": "Siddhartha Gautama",
+            "birthYear": -500,
+            "deathYear": -500,
+            "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded",
+            "categories": [
+              "religious_figure",
+              "philosopher",
+              "spiritual_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lumbini",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-naruhito",
+            "name": "Emperor Naruhito",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hospital of the Imperial Household",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "alexander-fleming",
+              "name": "Alexander Fleming",
+              "birthYear": 1881,
+              "deathYear": 1955,
+              "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+              "categories": [
+                "physician",
+                "microbiologist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lochfield",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 38
+          },
+          {
+            "person": {
+              "id": "emperor-naruhito",
+              "name": "Emperor Naruhito",
+              "birthYear": 1960,
+              "deathYear": null,
+              "description": "Naruhito is Emperor of Japan. He acceded to the Chrysanthemum Throne on 1 May 2019 following the abdication of his father, Akihito.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Japan"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hospital of the Imperial Household",
+              "wikipedia": "https://en.wikipedia.org/wiki/Naruhito",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 117
+          },
+          {
+            "person": {
+              "id": "siddhartha-gautama",
+              "name": "Siddhartha Gautama",
+              "birthYear": -500,
+              "deathYear": -500,
+              "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded",
+              "categories": [
+                "religious_figure",
+                "philosopher",
+                "spiritual_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 2343
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "alexander-fleming",
+          "name": "Alexander Fleming",
+          "birthYear": 1881,
+          "deathYear": 1955,
+          "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+          "categories": [
+            "physician",
+            "microbiologist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lochfield",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "robert-koch",
+          "alexander-fleming",
+          "siddhartha-gautama",
+          "emperor-naruhito"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "babe-ruth",
+            "name": "Babe Ruth",
+            "birthYear": 1895,
+            "deathYear": 1948,
+            "description": "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935.",
+            "categories": [
+              "baseball_player",
+              "athlete",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Babe_Ruth",
+            "interestingFacts": []
+          },
+          {
+            "id": "arundhati-roy",
+            "name": "Arundhati Roy",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Suzanna Arundhati Roy is an Indian author best known for her novel The God of Small Things (1997), which won the Booker Prize for Fiction in 1997 and became the biggest-selling book by a",
+            "categories": [
+              "writer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shillong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+            "interestingFacts": []
+          },
+          {
+            "id": "yaa-asantewaa",
+            "name": "Yaa_Asantewaa",
+            "birthYear": 1832,
+            "deathYear": 1921,
+            "description": "Yaa Asantewaa I was the Queen Mother of Ejisu in the Ashanti Empire, now part of modern-day Ghana. She was appointed by her brother Nana Akwasi Afrane Okese, the Edwesuhene, or ruler, of Edwesu.",
+            "categories": [
+              "queen_mother",
+              "anti_colonial_leader",
+              "Ghanaian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Besease",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaa_Asantewaa",
+            "interestingFacts": []
+          },
+          {
+            "id": "lupita-nyong-o",
+            "name": "Lupita_Nyong'o",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mexico City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "arundhati-roy",
+            "name": "Arundhati Roy",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Suzanna Arundhati Roy is an Indian author best known for her novel The God of Small Things (1997), which won the Booker Prize for Fiction in 1997 and became the biggest-selling book by a",
+            "categories": [
+              "writer",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shillong",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+            "interestingFacts": []
+          },
+          {
+            "id": "lupita-nyong-o",
+            "name": "Lupita_Nyong'o",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Lupita Amondi Nyong'o is an actress who has received various accolades, including an Academy Award, an Actor Award and a Daytime Emmy Award, as well as nominations for two British Academy Film",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mexico City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lupita_Nyong'o",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 22,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 63
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 66
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 88
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 129
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 151
+          }
+        ],
+        "usedPeopleIds": [
+          "babe-ruth",
+          "arundhati-roy",
+          "yaa-asantewaa",
+          "lupita-nyong-o"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "king-juan-carlos-i",
+          "name": "King Juan Carlos I",
+          "birthYear": 1938,
+          "deathYear": null,
+          "description": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
+          "categories": [
+            "king",
+            "monarch",
+            "Spain",
+            "democratization"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Rome",
+          "wikipedia": "https://en.wikipedia.org/wiki/Juan_Carlos_I",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "bosnian-war",
+          "name": "Bosnian War",
+          "startYear": 1992,
+          "endYear": 1995,
+          "description": "Ethnic conflict in Bosnia and Herzegovina following the breakup of Yugoslavia",
+          "categories": [
+            "war"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 54,
+        "ageOptions": [
+          27,
+          81,
+          54,
+          69
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "king-juan-carlos-i"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

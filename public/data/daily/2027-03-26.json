@@ -1,0 +1,792 @@
+{
+  "puzzle_id": "2027-03-26",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          },
+          {
+            "id": "nursultan-nazarbayev",
+            "name": "Nursultan Nazarbayev",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shamalgan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-the-silent",
+            "name": "William the Silent",
+            "birthYear": 1533,
+            "deathYear": 1584,
+            "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+            "categories": [
+              "prince",
+              "monarch",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dillenburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-cook",
+            "name": "Tim Cook",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Timothy Donald Cook is an American business executive who has served as the chief executive officer (CEO) of Apple since 2011.",
+            "categories": [
+              "technology_executive",
+              "engineer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mobile",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Cook",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "william-the-silent",
+          "name": "William the Silent",
+          "birthYear": 1533,
+          "deathYear": 1584,
+          "description": "William the Silent or William the Taciturn, more commonly known in the Netherlands as William of Orange and in the Dutch national anthem as William of Nassau, was the leader of the Dutch revolt",
+          "categories": [
+            "prince",
+            "monarch",
+            "independence_leader"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Dillenburg",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          },
+          {
+            "id": "nursultan-nazarbayev",
+            "name": "Nursultan Nazarbayev",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "Nursultan Abishuly Nazarbayev is a Kazakh politician who served as the first president of Kazakhstan from 1991 to 2019.",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shamalgan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nursultan_Nazarbayev",
+            "interestingFacts": []
+          },
+          {
+            "id": "tim-cook",
+            "name": "Tim Cook",
+            "birthYear": 1960,
+            "deathYear": null,
+            "description": "Timothy Donald Cook is an American business executive who has served as the chief executive officer (CEO) of Apple since 2011.",
+            "categories": [
+              "technology_executive",
+              "engineer",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mobile",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tim_Cook",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1946,
+        "usedPeopleIds": [
+          "king-simeon-ii",
+          "nursultan-nazarbayev",
+          "william-the-silent",
+          "tim-cook"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "sundar-pichai",
+            "name": "Sundar Pichai",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+            "categories": [
+              "businessperson",
+              "technology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Madurai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-hooke",
+            "name": "Robert Hooke",
+            "birthYear": 1635,
+            "deathYear": 1703,
+            "description": "Robert Hooke was an English polymath who was active as a physicist, astronomer, geologist, meteorologist, and architect.",
+            "categories": [
+              "scientist",
+              "inventor",
+              "physicist",
+              "microscopist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Freshwater",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Hooke",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "robert-hooke",
+            "name": "Robert Hooke",
+            "birthYear": 1635,
+            "deathYear": 1703,
+            "description": "Robert Hooke was an English polymath who was active as a physicist, astronomer, geologist, meteorologist, and architect.",
+            "categories": [
+              "scientist",
+              "inventor",
+              "physicist",
+              "microscopist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Freshwater",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Hooke",
+            "interestingFacts": []
+          },
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-fleming",
+            "name": "Alexander Fleming",
+            "birthYear": 1881,
+            "deathYear": 1955,
+            "description": "Sir Alexander Fleming was a Scottish physician and microbiologist. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain \"for the discovery of penicillin and its",
+            "categories": [
+              "physician",
+              "microbiologist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lochfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+            "interestingFacts": []
+          },
+          {
+            "id": "sundar-pichai",
+            "name": "Sundar Pichai",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+            "categories": [
+              "businessperson",
+              "technology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Madurai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alexander-fleming",
+          "robert-hooke",
+          "sundar-pichai",
+          "dmitri-mendeleev"
+        ]
+      },
+      "correctAnswer": [
+        "robert-hooke",
+        "dmitri-mendeleev",
+        "alexander-fleming",
+        "sundar-pichai"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "amitabh-bachchan",
+          "name": "Amitabh Bachchan",
+          "birthYear": 1942,
+          "deathYear": null,
+          "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+          "categories": [
+            "actor",
+            "film"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Prayagraj",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "john-hancock",
+            "name": "John Hancock",
+            "birthYear": 1737,
+            "deathYear": 1793,
+            "description": "John Hancock was an American Founding Father, merchant, statesman, and prominent Patriot of the American Revolution.",
+            "categories": [
+              "founding_father",
+              "politician",
+              "statesman",
+              "merchant"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Braintree",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Hancock",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-burns",
+            "name": "Robert Burns",
+            "birthYear": 1759,
+            "deathYear": 1796,
+            "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+            "categories": [
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Alloway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "yao-ming",
+              "name": "Yao Ming",
+              "birthYear": 1980,
+              "deathYear": null,
+              "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+              "categories": [
+                "basketball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shanghai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 46
+          },
+          {
+            "person": {
+              "id": "john-hancock",
+              "name": "John Hancock",
+              "birthYear": 1737,
+              "deathYear": 1793,
+              "description": "John Hancock was an American Founding Father, merchant, statesman, and prominent Patriot of the American Revolution.",
+              "categories": [
+                "founding_father",
+                "politician",
+                "statesman",
+                "merchant"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Braintree",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Hancock",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "robert-burns",
+              "name": "Robert Burns",
+              "birthYear": 1759,
+              "deathYear": 1796,
+              "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+              "categories": [
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Alloway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "amitabh-bachchan",
+          "john-hancock",
+          "robert-burns",
+          "yao-ming"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ben-okri",
+          "name": "Ben_Okri",
+          "birthYear": 1959,
+          "deathYear": null,
+          "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+          "categories": [
+            "writer",
+            "novelist",
+            "poet"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Minna",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "damien-hirst",
+            "name": "Damien Hirst",
+            "birthYear": 1965,
+            "deathYear": null,
+            "description": "Damien Steven Hirst is an English artist and art collector. He was one of the Young British Artists (YBAs) who dominated the art scene in the UK during the 1990s.",
+            "categories": [
+              "artist",
+              "sculptor",
+              "contemporary_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Damien_Hirst",
+            "interestingFacts": []
+          },
+          {
+            "id": "marco-polo",
+            "name": "Marco Polo",
+            "birthYear": 1254,
+            "deathYear": 1324,
+            "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Medieval Europe",
+            "difficulty": "easy",
+            "birthPlace": "Venice, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+            "interestingFacts": [
+              "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+              "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+            ]
+          },
+          {
+            "id": "ivan-pavlov",
+            "name": "Ivan Pavlov",
+            "birthYear": 1849,
+            "deathYear": 1936,
+            "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+            "categories": [
+              "scientist",
+              "physiologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ryazan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "damien-hirst",
+              "name": "Damien Hirst",
+              "birthYear": 1965,
+              "deathYear": null,
+              "description": "Damien Steven Hirst is an English artist and art collector. He was one of the Young British Artists (YBAs) who dominated the art scene in the UK during the 1990s.",
+              "categories": [
+                "artist",
+                "sculptor",
+                "contemporary_art"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bristol",
+              "wikipedia": "https://en.wikipedia.org/wiki/Damien_Hirst",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "ivan-pavlov",
+              "name": "Ivan Pavlov",
+              "birthYear": 1849,
+              "deathYear": 1936,
+              "description": "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs.",
+              "categories": [
+                "scientist",
+                "physiologist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ryazan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 110
+          },
+          {
+            "person": {
+              "id": "marco-polo",
+              "name": "Marco Polo",
+              "birthYear": 1254,
+              "deathYear": 1324,
+              "description": "Venetian merchant and explorer who traveled extensively through Asia along the Silk Road",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "easy",
+              "birthPlace": "Venice, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Marco_Polo",
+              "interestingFacts": [
+                "He spent 24 years traveling and 17 of those in the court of Kublai Khan",
+                "His book 'The Travels of Marco Polo' inspired Christopher Columbus"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 705
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "damien-hirst",
+          "name": "Damien Hirst",
+          "birthYear": 1965,
+          "deathYear": null,
+          "description": "Damien Steven Hirst is an English artist and art collector. He was one of the Young British Artists (YBAs) who dominated the art scene in the UK during the 1990s.",
+          "categories": [
+            "artist",
+            "sculptor",
+            "contemporary_art"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Bristol",
+          "wikipedia": "https://en.wikipedia.org/wiki/Damien_Hirst",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "ben-okri",
+          "damien-hirst",
+          "marco-polo",
+          "ivan-pavlov"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "hernan-cortes",
+            "name": "Hernan Cortes",
+            "birthYear": 1485,
+            "deathYear": 1547,
+            "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medellín",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+            "interestingFacts": []
+          },
+          {
+            "id": "francois-mitterrand",
+            "name": "François Mitterrand",
+            "birthYear": 1916,
+            "deathYear": 1996,
+            "description": "François Maurice Adrien Marie Mitterrand was President of France from 1981 to 1995. He was the first left-wing politician to assume the presidency under the Fifth Republic, successfully remaining in",
+            "categories": [
+              "politician",
+              "statesman",
+              "French_president"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maison natale de François Mitterrand",
+            "wikipedia": "https://en.wikipedia.org/wiki/François_Mitterrand",
+            "interestingFacts": []
+          },
+          {
+            "id": "bernard-montgomery",
+            "name": "Bernard Montgomery",
+            "birthYear": 1887,
+            "deathYear": 1976,
+            "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+            "categories": [
+              "military_officer",
+              "field_marshal"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kennington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-j-thomson",
+            "name": "J. J. Thomson",
+            "birthYear": 1856,
+            "deathYear": 1940,
+            "description": "Sir Joseph John Thomson was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction",
+            "categories": [
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cheetham Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._J._Thomson",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "hernan-cortes",
+            "name": "Hernan Cortes",
+            "birthYear": 1485,
+            "deathYear": 1547,
+            "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+            "categories": [
+              "conquistador",
+              "explorer",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medellín",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-j-thomson",
+            "name": "J. J. Thomson",
+            "birthYear": 1856,
+            "deathYear": 1940,
+            "description": "Sir Joseph John Thomson was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction",
+            "categories": [
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cheetham Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._J._Thomson",
+            "interestingFacts": []
+          },
+          {
+            "id": "bernard-montgomery",
+            "name": "Bernard Montgomery",
+            "birthYear": 1887,
+            "deathYear": 1976,
+            "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+            "categories": [
+              "military_officer",
+              "field_marshal"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kennington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+            "interestingFacts": []
+          },
+          {
+            "id": "francois-mitterrand",
+            "name": "François Mitterrand",
+            "birthYear": 1916,
+            "deathYear": 1996,
+            "description": "François Maurice Adrien Marie Mitterrand was President of France from 1981 to 1995. He was the first left-wing politician to assume the presidency under the Fifth Republic, successfully remaining in",
+            "categories": [
+              "politician",
+              "statesman",
+              "French_president"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maison natale de François Mitterrand",
+            "wikipedia": "https://en.wikipedia.org/wiki/François_Mitterrand",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "bernard-montgomery",
+          "j-j-thomson",
+          "hernan-cortes",
+          "francois-mitterrand"
+        ]
+      },
+      "correctAnswer": [
+        "hernan-cortes",
+        "j-j-thomson",
+        "bernard-montgomery",
+        "francois-mitterrand"
+      ]
+    }
+  ]
+}

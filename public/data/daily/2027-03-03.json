@@ -1,0 +1,750 @@
+{
+  "puzzle_id": "2027-03-03",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-william-ii",
+            "name": "King William II",
+            "birthYear": 1056,
+            "deathYear": 1100,
+            "description": "William II was King of England from 26 September 1087 until his death in 1100, with powers over Normandy and influence in Scotland. He was less successful in extending his control into Wales.",
+            "categories": [
+              "monarch",
+              "king",
+              "Norman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Normandy",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_II_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-ii",
+            "name": "Queen Elizabeth II",
+            "birthYear": 1926,
+            "deathYear": 2022,
+            "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "17 Bruton Street, Mayfair",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "king-william-ii",
+          "name": "King William II",
+          "birthYear": 1056,
+          "deathYear": 1100,
+          "description": "William II was King of England from 26 September 1087 until his death in 1100, with powers over Normandy and influence in Scotland. He was less successful in extending his control into Wales.",
+          "categories": [
+            "monarch",
+            "king",
+            "Norman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Normandy",
+          "wikipedia": "https://en.wikipedia.org/wiki/William_II_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "benito-mussolini",
+            "name": "Benito Mussolini",
+            "birthYear": 1883,
+            "deathYear": 1945,
+            "description": "Benito Amilcare Andrea Mussolini was an Italian politician, journalist, and dictator who led the Kingdom of Italy as a fascist dictatorship from 1922 until his overthrow in 1943.",
+            "categories": [
+              "politician",
+              "dictator",
+              "fascism",
+              "Italian_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Predappio",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-ii",
+            "name": "Queen Elizabeth II",
+            "birthYear": 1926,
+            "deathYear": 2022,
+            "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+            "categories": [
+              "monarch",
+              "queen"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "17 Bruton Street, Mayfair",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1912,
+        "usedPeopleIds": [
+          "benito-mussolini",
+          "king-william-ii",
+          "abdus-salam",
+          "queen-elizabeth-ii"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "horatio-nelson",
+              "name": "Horatio Nelson",
+              "birthYear": 1758,
+              "deathYear": 1805,
+              "description": "Vice-Admiral of the White Horatio Nelson, 1st Viscount Nelson, 1st Duke of Bronte was a British Royal Navy officer whose leadership, grasp of strategy, and unconventional tactics led to multiple",
+              "categories": [
+                "naval_officer",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burnham Thorpe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Horatio_Nelson,_1st_Viscount_Nelson",
+              "interestingFacts": []
+            },
+            {
+              "id": "a-p-j-abdul-kalam",
+              "name": "A. P. J. Abdul Kalam",
+              "birthYear": 1931,
+              "deathYear": 2015,
+              "description": "Avul Pakir Jainulabdeen Abdul Kalam was an Indian aerospace engineer and science administrator. He served as president of India from 2002 to 2007.",
+              "categories": [
+                "scientist",
+                "president",
+                "engineer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rameswaram taluk",
+              "wikipedia": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "claude-shannon",
+              "name": "Claude Shannon",
+              "birthYear": 1916,
+              "deathYear": 2001,
+              "description": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\", and the man",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "information_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Petoskey",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Shannon",
+              "interestingFacts": []
+            },
+            {
+              "id": "immanuel-kant",
+              "name": "Immanuel Kant",
+              "birthYear": 1724,
+              "deathYear": 1804,
+              "description": "Immanuel Kant was a German philosopher. Born in Königsberg in the Kingdom of Prussia, he is considered one of the central thinkers of the Enlightenment.",
+              "categories": [
+                "philosopher",
+                "writer",
+                "Enlightenment"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Königsberg",
+              "wikipedia": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "eli-whitney",
+              "name": "Eli Whitney",
+              "birthYear": 1765,
+              "deathYear": 1825,
+              "description": "Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.",
+              "categories": [
+                "inventor",
+                "engineer",
+                "cotton_gin"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Westborough",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eli_Whitney",
+              "interestingFacts": []
+            },
+            {
+              "id": "clement-attlee",
+              "name": "Clement Attlee",
+              "birthYear": 1883,
+              "deathYear": 1967,
+              "description": "Clement Richard Attlee, 1st Earl Attlee was a British statesman who was Prime Minister of the United Kingdom from 1945 to 1951 and Leader of the Labour Party from 1935 to 1955.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Putney",
+              "wikipedia": "https://en.wikipedia.org/wiki/Clement_Attlee",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "catherine-princess-of-wales",
+              "name": "Catherine Princess of Wales",
+              "birthYear": 1982,
+              "deathYear": null,
+              "description": "Catherine, Princess of Wales is a member of the British royal family. She is married to William, Prince of Wales, the heir apparent to the British throne.",
+              "categories": [
+                "royal",
+                "British_Royal_Family"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Royal Berkshire Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Princess_of_Wales",
+              "interestingFacts": []
+            },
+            {
+              "id": "wizkid",
+              "name": "Wizkid",
+              "birthYear": 1990,
+              "deathYear": null,
+              "description": "Ayodeji Ibrahim Balogun, known professionally as Wizkid, is a Nigerian singer and songwriter. Born in the Ojuelegba suburb of Surulere, Lagos, Wizkid is a voice in the emerging Afrobeats movement.",
+              "categories": [
+                "singer",
+                "musician",
+                "Afrobeats"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lagos",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wizkid",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "catherine-princess-of-wales",
+            "name": "Catherine Princess of Wales",
+            "birthYear": 1982,
+            "deathYear": null,
+            "description": "Catherine, Princess of Wales is a member of the British royal family. She is married to William, Prince of Wales, the heir apparent to the British throne.",
+            "categories": [
+              "royal",
+              "British_Royal_Family"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Royal Berkshire Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Princess_of_Wales",
+            "interestingFacts": []
+          },
+          {
+            "id": "wizkid",
+            "name": "Wizkid",
+            "birthYear": 1990,
+            "deathYear": null,
+            "description": "Ayodeji Ibrahim Balogun, known professionally as Wizkid, is a Nigerian singer and songwriter. Born in the Ojuelegba suburb of Surulere, Lagos, Wizkid is a voice in the emerging Afrobeats movement.",
+            "categories": [
+              "singer",
+              "musician",
+              "Afrobeats"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wizkid",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "horatio-nelson",
+          "a-p-j-abdul-kalam",
+          "claude-shannon",
+          "immanuel-kant",
+          "eli-whitney",
+          "clement-attlee",
+          "catherine-princess-of-wales",
+          "wizkid"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "rafael-nadal",
+          "name": "Rafael Nadal",
+          "birthYear": 1986,
+          "deathYear": null,
+          "description": "Excmo. Sr. D. Rafael \"Rafa\" Nadal Parera, 1st Marquess of Llevant de Mallorca is a Spanish former professional tennis player. He was ranked as the world No.",
+          "categories": [
+            "athlete",
+            "tennis",
+            "Spanish_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Manacor",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "bessie-coleman",
+            "name": "Bessie Coleman",
+            "birthYear": 1892,
+            "deathYear": 1926,
+            "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+            "categories": [
+              "aviator",
+              "explorer",
+              "pioneer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+            "interestingFacts": []
+          },
+          {
+            "id": "claude-monet",
+            "name": "Claude Monet",
+            "birthYear": 1840,
+            "deathYear": 1926,
+            "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+            "categories": [
+              "painter",
+              "artist",
+              "impressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+            "interestingFacts": []
+          },
+          {
+            "id": "chimamanda-ngozi-adichie",
+            "name": "Chimamanda_Ngozi_Adichie",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Enugu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "chimamanda-ngozi-adichie",
+              "name": "Chimamanda_Ngozi_Adichie",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Chimamanda Ngozi Adichie is a Nigerian writer, whose works include fiction, nonfiction, and lectures. She is widely recognised as a central figure in postcolonial feminist literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "feminist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Enugu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 40
+          },
+          {
+            "person": {
+              "id": "bessie-coleman",
+              "name": "Bessie Coleman",
+              "birthYear": 1892,
+              "deathYear": 1926,
+              "description": "Elizabeth Coleman was an early American civil aviator. She was the first African-American woman and first Native American to hold a pilot license, and is the earliest known Black person to earn an",
+              "categories": [
+                "aviator",
+                "explorer",
+                "pioneer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "claude-monet",
+              "name": "Claude Monet",
+              "birthYear": 1840,
+              "deathYear": 1926,
+              "description": "Oscar-Claude Monet was a French painter and founder of Impressionism who is seen as a key precursor to modernism, especially in his attempts to paint nature as he perceived it.",
+              "categories": [
+                "painter",
+                "artist",
+                "impressionism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Claude_Monet",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "rafael-nadal",
+          "bessie-coleman",
+          "claude-monet",
+          "chimamanda-ngozi-adichie"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "steve-martin",
+          "name": "Steve Martin",
+          "birthYear": 1945,
+          "deathYear": null,
+          "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+          "categories": [
+            "comedian",
+            "actor",
+            "writer",
+            "musician"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Waco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "david-livingstone",
+            "name": "David Livingstone",
+            "birthYear": 1813,
+            "deathYear": 1873,
+            "description": " David Livingstone was a Scottish doctor, Congregationalist, pioneer Christian missionary with the London Missionary Society, and an explorer in Africa.",
+            "categories": [
+              "explorer",
+              "missionary"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Blantyre",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Livingstone",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-iii",
+            "name": "King Edward III",
+            "birthYear": 1312,
+            "deathYear": 1377,
+            "description": "Edward III, also known as Edward of Windsor before accession, was King of England from January 1327 until his death in 1377.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Windsor Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-steinbeck",
+            "name": "John Steinbeck",
+            "birthYear": 1902,
+            "deathYear": 1968,
+            "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+            "categories": [
+              "writer",
+              "novelist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Salinas",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "john-steinbeck",
+              "name": "John Steinbeck",
+              "birthYear": 1902,
+              "deathYear": 1968,
+              "description": "John Ernst Steinbeck was an American writer and novelist. He won the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Salinas",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Steinbeck",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 23
+          },
+          {
+            "person": {
+              "id": "david-livingstone",
+              "name": "David Livingstone",
+              "birthYear": 1813,
+              "deathYear": 1873,
+              "description": " David Livingstone was a Scottish doctor, Congregationalist, pioneer Christian missionary with the London Missionary Society, and an explorer in Africa.",
+              "categories": [
+                "explorer",
+                "missionary"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Blantyre",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Livingstone",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "king-edward-iii",
+              "name": "King Edward III",
+              "birthYear": 1312,
+              "deathYear": 1377,
+              "description": "Edward III, also known as Edward of Windsor before accession, was King of England from January 1327 until his death in 1377.",
+              "categories": [
+                "monarch",
+                "king",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Windsor Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "steve-martin",
+          "david-livingstone",
+          "king-edward-iii",
+          "john-steinbeck"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "ben-okri",
+            "name": "Ben_Okri",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Minna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+            "interestingFacts": []
+          },
+          {
+            "id": "chiang-kai-shek",
+            "name": "Chiang Kai-shek",
+            "birthYear": 1887,
+            "deathYear": 1975,
+            "description": "Chiang Kai-shek was a Chinese military commander, revolutionary, and statesman who was the President of the Republic of China from 1948 to 1975 and the head of the Nationalist government from 1925 to",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Xikou",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chiang_Kai-shek",
+            "interestingFacts": []
+          },
+          {
+            "id": "graca-machel",
+            "name": "Graça_Machel",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Graça Machel is a Mozambican politician and humanitarian. She is an international advocate for women's and children's rights and was made an honorary Dame Commander of the Order of the British Empire",
+            "categories": [
+              "politician",
+              "activist",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portuguese Mozambique",
+            "wikipedia": "https://en.wikipedia.org/wiki/Graca_Machel",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1933,
+            1949
+          ],
+          [
+            1985,
+            2001
+          ],
+          [
+            1959,
+            1975
+          ],
+          [
+            1887,
+            2026
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1959,
+          1975
+        ],
+        "usedPeopleIds": [
+          "ben-okri",
+          "chiang-kai-shek",
+          "graca-machel"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

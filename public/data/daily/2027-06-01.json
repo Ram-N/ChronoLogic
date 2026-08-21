@@ -1,0 +1,711 @@
+{
+  "puzzle_id": "2027-06-01",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "sappho",
+            "name": "Sappho",
+            "birthYear": -630,
+            "deathYear": -570,
+            "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Lesbos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+            "interestingFacts": [
+              "Plato called her 'the tenth Muse'",
+              "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+            ]
+          },
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-keats",
+            "name": "John Keats",
+            "birthYear": 1795,
+            "deathYear": 1821,
+            "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+            "categories": [
+              "poet",
+              "writer",
+              "romanticism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+            "interestingFacts": []
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "sappho",
+            "name": "Sappho",
+            "birthYear": -630,
+            "deathYear": -570,
+            "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Lesbos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+            "interestingFacts": [
+              "Plato called her 'the tenth Muse'",
+              "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+            ]
+          },
+          {
+            "id": "john-keats",
+            "name": "John Keats",
+            "birthYear": 1795,
+            "deathYear": 1821,
+            "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+            "categories": [
+              "poet",
+              "writer",
+              "romanticism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+            "interestingFacts": []
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "achille-mbembe",
+            "name": "Achille_Mbembe",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+            "categories": [
+              "philosopher",
+              "political_theorist",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cameroon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "achille-mbembe",
+          "sappho",
+          "john-keats",
+          "khan-abdul-ghaffar-khan"
+        ]
+      },
+      "correctAnswer": [
+        "sappho",
+        "john-keats",
+        "khan-abdul-ghaffar-khan",
+        "achille-mbembe"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "maximilien-robespierre",
+            "name": "Maximilien Robespierre",
+            "birthYear": 1758,
+            "deathYear": 1794,
+            "description": "Maximilien François Marie Isidore de Robespierre was a French lawyer and statesman, widely recognised as one of the most influential figures of the French Revolution.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "French_Revolution"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Arras",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+            "interestingFacts": []
+          },
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-scorsese",
+            "name": "Martin Scorsese",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Martin Charles Scorsese is an American filmmaker. One of the major figures of the New Hollywood era, he is widely considered one of the greatest and most influential directors in the history of",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Scorsese",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "maximilien-robespierre",
+          "name": "Maximilien Robespierre",
+          "birthYear": 1758,
+          "deathYear": 1794,
+          "description": "Maximilien François Marie Isidore de Robespierre was a French lawyer and statesman, widely recognised as one of the most influential figures of the French Revolution.",
+          "categories": [
+            "politician",
+            "revolutionary",
+            "French_Revolution"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Arras",
+          "wikipedia": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "martin-scorsese",
+            "name": "Martin Scorsese",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Martin Charles Scorsese is an American filmmaker. One of the major figures of the New Hollywood era, he is widely considered one of the greatest and most influential directors in the history of",
+            "categories": [
+              "film_director",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Queens",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Scorsese",
+            "interestingFacts": []
+          },
+          {
+            "id": "shinya-yamanaka",
+            "name": "Shinya Yamanaka",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+            "categories": [
+              "stem_cell_researcher",
+              "scientist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hiraoka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "yao-ming",
+            "name": "Yao Ming",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Yao Ming is a Chinese basketball executive and former professional player. He played for the Shanghai Sharks of the Chinese Basketball Association (CBA), and then spent his entire nine-year National",
+            "categories": [
+              "basketball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shanghai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yao_Ming",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1961,
+        "usedPeopleIds": [
+          "maximilien-robespierre",
+          "shinya-yamanaka",
+          "yao-ming",
+          "martin-scorsese"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "toni-morrison",
+          "name": "Toni Morrison",
+          "birthYear": 1931,
+          "deathYear": 2019,
+          "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+          "categories": [
+            "writer",
+            "novelist",
+            "editor",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lorain",
+          "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "james-cook",
+            "name": "James Cook",
+            "birthYear": 1728,
+            "deathYear": 1779,
+            "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+            "categories": [
+              "explorer",
+              "navigator",
+              "cartographer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marton",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+            "interestingFacts": []
+          },
+          {
+            "id": "f-w-de-klerk",
+            "name": "F._W._de_Klerk",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Frederik Willem de Klerk was a South African politician who served as the final state president of South Africa from 1989 to 1994 and as deputy president from 1994 to 1996.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/F._W._de_Klerk",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "f-w-de-klerk",
+              "name": "F._W._de_Klerk",
+              "birthYear": 1936,
+              "deathYear": 2021,
+              "description": "Frederik Willem de Klerk was a South African politician who served as the final state president of South Africa from 1989 to 1994 and as deputy president from 1994 to 1996.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Johannesburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/F._W._de_Klerk",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 83
+          },
+          {
+            "person": {
+              "id": "james-cook",
+              "name": "James Cook",
+              "birthYear": 1728,
+              "deathYear": 1779,
+              "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "cartographer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marton",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "richard-iii",
+              "name": "Richard III",
+              "birthYear": 1452,
+              "deathYear": 1485,
+              "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Fotheringhay Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "toni-morrison",
+          "james-cook",
+          "f-w-de-klerk",
+          "richard-iii"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "hirohito",
+          "name": "Hirohito",
+          "birthYear": 1901,
+          "deathYear": 1989,
+          "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+          "categories": [
+            "emperor",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Akasaka Estate",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "kenzaburo-oe",
+            "name": "Kenzaburo Oe",
+            "birthYear": 1935,
+            "deathYear": 2023,
+            "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ōse",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+            "interestingFacts": []
+          },
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          },
+          {
+            "id": "caster-semenya",
+            "name": "Caster_Semenya",
+            "birthYear": 1991,
+            "deathYear": null,
+            "description": "Caster Semenya OIB is a South African middle-distance runner and winner of two Olympic gold medals, as well as three World Championships in the women's 800 metres.",
+            "categories": [
+              "athlete",
+              "middle_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Polokwane",
+            "wikipedia": "https://en.wikipedia.org/wiki/Caster_Semenya",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "oginga-odinga",
+              "name": "Oginga_Odinga",
+              "birthYear": 1911,
+              "deathYear": 1994,
+              "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bondo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 78
+          },
+          {
+            "person": {
+              "id": "kenzaburo-oe",
+              "name": "Kenzaburo Oe",
+              "birthYear": 1935,
+              "deathYear": 2023,
+              "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+              "categories": [
+                "writer",
+                "novelist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ōse",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "caster-semenya",
+              "name": "Caster_Semenya",
+              "birthYear": 1991,
+              "deathYear": null,
+              "description": "Caster Semenya OIB is a South African middle-distance runner and winner of two Olympic gold medals, as well as three World Championships in the women's 800 metres.",
+              "categories": [
+                "athlete",
+                "middle_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Polokwane",
+              "wikipedia": "https://en.wikipedia.org/wiki/Caster_Semenya",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "hirohito",
+          "kenzaburo-oe",
+          "oginga-odinga",
+          "caster-semenya"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "dadabhai-naoroji",
+            "name": "Dadabhai Naoroji",
+            "birthYear": 1825,
+            "deathYear": 1917,
+            "description": "Dadabhai Naoroji was an Indian political leader, merchant, scholar, and writer who played a role in both Indian and British public life.",
+            "categories": [
+              "politician",
+              "economist",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-beckett",
+            "name": "Samuel Beckett",
+            "birthYear": 1906,
+            "deathYear": 1989,
+            "description": "Samuel Barclay Beckett was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life,",
+            "categories": [
+              "playwright",
+              "novelist",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Foxrock",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Beckett",
+            "interestingFacts": []
+          },
+          {
+            "id": "meiji-emperor",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor of Japan who presided over the Meiji Restoration, transforming Japan into a modern industrial power",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Japan",
+            "difficulty": "medium",
+            "birthPlace": "Kyoto, Japan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": [
+              "Under his reign, Japan went from a feudal society to an industrialized world power in one generation",
+              "He composed over 100,000 poems during his lifetime"
+            ]
+          }
+        ],
+        "ranges": [
+          [
+            1922,
+            1928
+          ],
+          [
+            1906,
+            1912
+          ],
+          [
+            1890,
+            1896
+          ],
+          [
+            1825,
+            1989
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1906,
+          1912
+        ],
+        "usedPeopleIds": [
+          "dadabhai-naoroji",
+          "samuel-beckett",
+          "meiji-emperor"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

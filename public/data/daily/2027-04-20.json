@@ -1,0 +1,705 @@
+{
+  "puzzle_id": "2027-04-20",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          },
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          },
+          {
+            "id": "buster-keaton",
+            "name": "Buster Keaton",
+            "birthYear": 1895,
+            "deathYear": 1966,
+            "description": "Joseph Frank \"Buster\" Keaton was an American actor, comedian and filmmaker. He is best known for his silent films, in which he performed physical comedy and inventive stunts.",
+            "categories": [
+              "actor",
+              "comedian",
+              "film_director"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Piqua",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buster_Keaton",
+            "interestingFacts": []
+          },
+          {
+            "id": "mehmed-ii",
+            "name": "Mehmed II",
+            "birthYear": 1432,
+            "deathYear": 1481,
+            "description": "Mehmed II, commonly known as Mehmed the Conqueror, was the sultan of the Ottoman Empire twice, from August 1444 to September 1446 and again from February 1451 to May 1481.",
+            "categories": [
+              "sultan",
+              "monarch",
+              "conqueror",
+              "Ottoman_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edirne",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mehmed_II",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "mehmed-ii",
+          "name": "Mehmed II",
+          "birthYear": 1432,
+          "deathYear": 1481,
+          "description": "Mehmed II, commonly known as Mehmed the Conqueror, was the sultan of the Ottoman Empire twice, from August 1444 to September 1446 and again from February 1451 to May 1481.",
+          "categories": [
+            "sultan",
+            "monarch",
+            "conqueror",
+            "Ottoman_Empire"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Edirne",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mehmed_II",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "buster-keaton",
+            "name": "Buster Keaton",
+            "birthYear": 1895,
+            "deathYear": 1966,
+            "description": "Joseph Frank \"Buster\" Keaton was an American actor, comedian and filmmaker. He is best known for his silent films, in which he performed physical comedy and inventive stunts.",
+            "categories": [
+              "actor",
+              "comedian",
+              "film_director"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Piqua",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buster_Keaton",
+            "interestingFacts": []
+          },
+          {
+            "id": "roy-lichtenstein",
+            "name": "Roy Lichtenstein",
+            "birthYear": 1923,
+            "deathYear": 1997,
+            "description": "Roy Fox Lichtenstein was an American artist. A leading figure of the Pop Art movement, he is best known for his large-scale paintings inspired by comic books, advertisements, and mass-produced",
+            "categories": [
+              "painter",
+              "artist",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roy_Lichtenstein",
+            "interestingFacts": []
+          },
+          {
+            "id": "buchi-emecheta",
+            "name": "Buchi_Emecheta",
+            "birthYear": 1944,
+            "deathYear": 2017,
+            "description": "Buchi Emecheta was a Nigerian writer, whose work includes novels, plays, autobiography, and children's books. She was best known for her 1974 novel, Second Class Citizen.",
+            "categories": [
+              "writer",
+              "novelist",
+              "feminist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Lagos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buchi_Emecheta",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1921,
+        "usedPeopleIds": [
+          "roy-lichtenstein",
+          "buchi-emecheta",
+          "buster-keaton",
+          "mehmed-ii"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-gershwin",
+            "name": "George Gershwin",
+            "birthYear": 1898,
+            "deathYear": 1937,
+            "description": "George Gershwin was an American composer and pianist whose compositions spanned jazz, popular and classical music.",
+            "categories": [
+              "composer",
+              "pianist",
+              "jazz",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Gershwin",
+            "interestingFacts": []
+          },
+          {
+            "id": "babe-ruth",
+            "name": "Babe Ruth",
+            "birthYear": 1895,
+            "deathYear": 1948,
+            "description": "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935.",
+            "categories": [
+              "baseball_player",
+              "athlete",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Babe_Ruth",
+            "interestingFacts": []
+          },
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "kim-il-sung",
+            "name": "Kim Il Sung",
+            "birthYear": 1912,
+            "deathYear": 1994,
+            "description": "Kim Il Sung was a North Korean communist revolutionary, military officer, politician, and dictator who founded the Democratic People's Republic of Korea (DPRK), also known as North Korea, in 1948,",
+            "categories": [
+              "politician",
+              "dictator",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mangyongdae District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "babe-ruth",
+            "name": "Babe Ruth",
+            "birthYear": 1895,
+            "deathYear": 1948,
+            "description": "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935.",
+            "categories": [
+              "baseball_player",
+              "athlete",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Babe_Ruth",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-gershwin",
+            "name": "George Gershwin",
+            "birthYear": 1898,
+            "deathYear": 1937,
+            "description": "George Gershwin was an American composer and pianist whose compositions spanned jazz, popular and classical music.",
+            "categories": [
+              "composer",
+              "pianist",
+              "jazz",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Gershwin",
+            "interestingFacts": []
+          },
+          {
+            "id": "kim-il-sung",
+            "name": "Kim Il Sung",
+            "birthYear": 1912,
+            "deathYear": 1994,
+            "description": "Kim Il Sung was a North Korean communist revolutionary, military officer, politician, and dictator who founded the Democratic People's Republic of Korea (DPRK), also known as North Korea, in 1948,",
+            "categories": [
+              "politician",
+              "dictator",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mangyongdae District",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Il_Sung",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "genghis-khan",
+          "george-gershwin",
+          "babe-ruth",
+          "kim-il-sung"
+        ]
+      },
+      "correctAnswer": [
+        "genghis-khan",
+        "babe-ruth",
+        "george-gershwin",
+        "kim-il-sung"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "werner-heisenberg",
+          "name": "Werner Heisenberg",
+          "birthYear": 1901,
+          "deathYear": 1976,
+          "description": "Werner Karl Heisenberg was a German theoretical physicist, one of the main pioneers of the theory of quantum mechanics and a principal scientist in the German nuclear program during World War II.",
+          "categories": [
+            "physicist",
+            "Nobel_laureate",
+            "quantum_mechanics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Würzburg",
+          "wikipedia": "https://en.wikipedia.org/wiki/Werner_Heisenberg",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "neville-chamberlain",
+            "name": "Neville Chamberlain",
+            "birthYear": 1869,
+            "deathYear": 1940,
+            "description": "Arthur Neville Chamberlain was a British politician who served as Prime Minister of the United Kingdom from May 1937 to May 1940 and Leader of the Conservative Party from May 1937 to October 1940.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Birmingham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-more",
+            "name": "Thomas More",
+            "birthYear": 1478,
+            "deathYear": 1535,
+            "description": "Sir Thomas More, venerated in the Catholic Church as a martyr and saint, was an English lawyer, judge, social philosopher, author, statesman, theologian and Renaissance humanist.",
+            "categories": [
+              "philosopher",
+              "statesman",
+              "lawyer",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_More",
+            "interestingFacts": []
+          },
+          {
+            "id": "euclid",
+            "name": "Euclid",
+            "birthYear": -325,
+            "deathYear": -265,
+            "description": "Greek mathematician often referred to as the father of geometry, author of Elements",
+            "categories": [
+              "Scientists"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Euclid",
+            "interestingFacts": [
+              "His Elements was used as a mathematics textbook for over 2,000 years",
+              "When asked if there was a shorter way to learn geometry, he reportedly said 'There is no royal road'"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "neville-chamberlain",
+              "name": "Neville Chamberlain",
+              "birthYear": 1869,
+              "deathYear": 1940,
+              "description": "Arthur Neville Chamberlain was a British politician who served as Prime Minister of the United Kingdom from May 1937 to May 1940 and Leader of the Conservative Party from May 1937 to October 1940.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Birmingham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Neville_Chamberlain",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 39
+          },
+          {
+            "person": {
+              "id": "thomas-more",
+              "name": "Thomas More",
+              "birthYear": 1478,
+              "deathYear": 1535,
+              "description": "Sir Thomas More, venerated in the Catholic Church as a martyr and saint, was an English lawyer, judge, social philosopher, author, statesman, theologian and Renaissance humanist.",
+              "categories": [
+                "philosopher",
+                "statesman",
+                "lawyer",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Thomas_More",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "euclid",
+              "name": "Euclid",
+              "birthYear": -325,
+              "deathYear": -265,
+              "description": "Greek mathematician often referred to as the father of geometry, author of Elements",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "medium",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Euclid",
+              "interestingFacts": [
+                "His Elements was used as a mathematics textbook for over 2,000 years",
+                "When asked if there was a shorter way to learn geometry, he reportedly said 'There is no royal road'"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "werner-heisenberg",
+          "neville-chamberlain",
+          "thomas-more",
+          "euclid"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "cyril-ramaphosa",
+            "name": "Cyril_Ramaphosa",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Matamela Cyril Ramaphosa is a South African businessman and politician serving as the president of South Africa since 2018.",
+            "categories": [
+              "politician",
+              "businessman",
+              "trade_unionist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Soweto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa",
+            "interestingFacts": []
+          },
+          {
+            "id": "quentin-tarantino",
+            "name": "Quentin Tarantino",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Quentin Jerome Tarantino is an American filmmaker, actor, and author. His films are characterized by graphic violence, extended dialogue often featuring much profanity, and references to popular",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Knoxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelle-yeoh",
+            "name": "Michelle Yeoh",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Michelle Yeoh Choo Kheng Todt is a Malaysian actress. In a career spanning over four decades, she has acted in film and television productions covering a wide range of genres and received various",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ipoh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-stalin",
+            "name": "Joseph Stalin",
+            "birthYear": 1878,
+            "deathYear": 1953,
+            "description": "Joseph Stalin was a Soviet politician and revolutionary who ruled the Soviet Union from the mid-1920s until his death in 1953, holding the titles of General Secretary of the Communist Party of the",
+            "categories": [
+              "politician",
+              "dictator",
+              "communism",
+              "Soviet_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gori",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "quentin-tarantino",
+            "name": "Quentin Tarantino",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Quentin Jerome Tarantino is an American filmmaker, actor, and author. His films are characterized by graphic violence, extended dialogue often featuring much profanity, and references to popular",
+            "categories": [
+              "film_director",
+              "screenwriter",
+              "actor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Knoxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelle-yeoh",
+            "name": "Michelle Yeoh",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Michelle Yeoh Choo Kheng Todt is a Malaysian actress. In a career spanning over four decades, she has acted in film and television productions covering a wide range of genres and received various",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ipoh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelle_Yeoh",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 1,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 1
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 10
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 11
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 74
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 84
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 85
+          }
+        ],
+        "usedPeopleIds": [
+          "cyril-ramaphosa",
+          "quentin-tarantino",
+          "michelle-yeoh",
+          "joseph-stalin"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "dwight-d-eisenhower",
+          "name": "Dwight D. Eisenhower",
+          "birthYear": 1890,
+          "deathYear": 1969,
+          "description": "Dwight David Eisenhower, also known as Ike, was the 34th president of the United States from 1953 to 1961.",
+          "categories": [
+            "president",
+            "general",
+            "military_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Denison",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "vietnam-war",
+          "name": "Vietnam War",
+          "startYear": 1955,
+          "endYear": 1975,
+          "description": "Prolonged conflict between communist North Vietnam and US-backed South Vietnam",
+          "categories": [
+            "war"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 65,
+        "ageOptions": [
+          80,
+          65,
+          98,
+          32
+        ],
+        "correctIndex": 1,
+        "usedPeopleIds": [
+          "dwight-d-eisenhower"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

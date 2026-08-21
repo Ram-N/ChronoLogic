@@ -1,0 +1,688 @@
+{
+  "puzzle_id": "2027-08-09",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-ford",
+            "name": "Henry Ford",
+            "birthYear": 1863,
+            "deathYear": 1947,
+            "description": "Henry Ford was an American industrialist and business magnate. As the founder of the Ford Motor Company, he is credited as a pioneer in making automobiles affordable for middle-class Americans",
+            "categories": [
+              "industrialist",
+              "businessman",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Springwells Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_Ford",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-caesar",
+            "name": "Julius Caesar",
+            "birthYear": -100,
+            "deathYear": -44,
+            "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "easy",
+            "birthPlace": "Rome, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+            "interestingFacts": [
+              "He was kidnapped by pirates and reportedly joked with them about his ransom",
+              "The month of July is named after him"
+            ]
+          },
+          {
+            "id": "rabindranath-tagore",
+            "name": "Rabindranath Tagore",
+            "birthYear": 1861,
+            "deathYear": 1941,
+            "description": "Bengali polymath who became the first non-European to win the Nobel Prize in Literature",
+            "categories": [
+              "Writers",
+              "Musicians"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+            "interestingFacts": [
+              "He composed the national anthems of both India and Bangladesh",
+              "He renounced his knighthood after the Jallianwala Bagh massacre"
+            ]
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "julius-caesar",
+          "name": "Julius Caesar",
+          "birthYear": -100,
+          "deathYear": -44,
+          "description": "Roman general and statesman who played a critical role in transforming the Roman Republic into the Roman Empire",
+          "categories": [
+            "Rulers",
+            "Military Leaders"
+          ],
+          "region": "Ancient Rome",
+          "difficulty": "easy",
+          "birthPlace": "Rome, Italy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+          "interestingFacts": [
+            "He was kidnapped by pirates and reportedly joked with them about his ransom",
+            "The month of July is named after him"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "rabindranath-tagore",
+            "name": "Rabindranath Tagore",
+            "birthYear": 1861,
+            "deathYear": 1941,
+            "description": "Bengali polymath who became the first non-European to win the Nobel Prize in Literature",
+            "categories": [
+              "Writers",
+              "Musicians"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Kolkata, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+            "interestingFacts": [
+              "He composed the national anthems of both India and Bangladesh",
+              "He renounced his knighthood after the Jallianwala Bagh massacre"
+            ]
+          },
+          {
+            "id": "henry-ford",
+            "name": "Henry Ford",
+            "birthYear": 1863,
+            "deathYear": 1947,
+            "description": "Henry Ford was an American industrialist and business magnate. As the founder of the Ford Motor Company, he is credited as a pioneer in making automobiles affordable for middle-class Americans",
+            "categories": [
+              "industrialist",
+              "businessman",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Springwells Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_Ford",
+            "interestingFacts": []
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1869,
+        "usedPeopleIds": [
+          "igor-stravinsky",
+          "henry-ford",
+          "julius-caesar",
+          "rabindranath-tagore"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "andy-warhol",
+            "name": "Andy Warhol",
+            "birthYear": 1928,
+            "deathYear": 1987,
+            "description": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting,",
+            "categories": [
+              "artist",
+              "painter",
+              "filmmaker",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pittsburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-dyson",
+            "name": "James Dyson",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cromer",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+            "interestingFacts": []
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali",
+            "name": "Muhammad Ali",
+            "birthYear": 1942,
+            "deathYear": 2016,
+            "description": "Muhammad Ali was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time.",
+            "categories": [
+              "boxer",
+              "athlete",
+              "activist",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Louisville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "andy-warhol",
+            "name": "Andy Warhol",
+            "birthYear": 1928,
+            "deathYear": 1987,
+            "description": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting,",
+            "categories": [
+              "artist",
+              "painter",
+              "filmmaker",
+              "pop_art"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pittsburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+            "interestingFacts": []
+          },
+          {
+            "id": "olusegun-obasanjo",
+            "name": "Olusegun_Obasanjo",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Chief Olusegun Matthew Okikiola Ogunboye Aremu Obasanjo is a Nigerian politician, statesman, agriculturalist, and former army general who served as Nigeria's Military Head of State from 1976 to 1979",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Abeokuta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olusegun_Obasanjo",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali",
+            "name": "Muhammad Ali",
+            "birthYear": 1942,
+            "deathYear": 2016,
+            "description": "Muhammad Ali was an American professional boxer and activist. A global cultural icon, widely known by the nickname \"the Greatest\", he is often regarded as the greatest heavyweight boxer of all time.",
+            "categories": [
+              "boxer",
+              "athlete",
+              "activist",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Louisville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-dyson",
+            "name": "James Dyson",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cromer",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "andy-warhol",
+          "james-dyson",
+          "olusegun-obasanjo",
+          "muhammad-ali"
+        ]
+      },
+      "correctAnswer": [
+        "andy-warhol",
+        "olusegun-obasanjo",
+        "muhammad-ali",
+        "james-dyson"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "terence-tao",
+          "name": "Terence Tao",
+          "birthYear": 1975,
+          "deathYear": null,
+          "description": "Terence Chi-Shen Tao is an Australian and American mathematician who was awarded the Fields Medal in 2006 for his contributions to partial differential equations, combinatorics, harmonic analysis,",
+          "categories": [
+            "mathematician",
+            "scientist",
+            "Fields_Medalist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Adelaide",
+          "wikipedia": "https://en.wikipedia.org/wiki/Terence_Tao",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "elon-musk",
+            "name": "Elon_Musk",
+            "birthYear": 1971,
+            "deathYear": null,
+            "description": "Elon Reeve Musk is a businessman and former public official who is the CEO and largest shareholder of Tesla and SpaceX.",
+            "categories": [
+              "entrepreneur",
+              "technology",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pretoria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elon_Musk",
+            "interestingFacts": []
+          },
+          {
+            "id": "guglielmo-marconi",
+            "name": "Guglielmo Marconi",
+            "birthYear": 1874,
+            "deathYear": 1937,
+            "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+            "categories": [
+              "inventor",
+              "electrical_engineer",
+              "radio",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bologna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+            "interestingFacts": []
+          },
+          {
+            "id": "vladimir-lenin",
+            "name": "Vladimir Lenin",
+            "birthYear": 1870,
+            "deathYear": 1924,
+            "description": "Vladimir Ilyich Ulyanov, better known as Vladimir Lenin, was a Russian revolutionary, politician, and political theorist.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "communism",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ulyanovsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "elon-musk",
+              "name": "Elon_Musk",
+              "birthYear": 1971,
+              "deathYear": null,
+              "description": "Elon Reeve Musk is a businessman and former public official who is the CEO and largest shareholder of Tesla and SpaceX.",
+              "categories": [
+                "entrepreneur",
+                "technology",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pretoria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elon_Musk",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 51
+          },
+          {
+            "person": {
+              "id": "guglielmo-marconi",
+              "name": "Guglielmo Marconi",
+              "birthYear": 1874,
+              "deathYear": 1937,
+              "description": "Guglielmo Giovanni Maria Marconi, 1st Marquess of Marconi, was an Italian electrical engineer, inventor, and politician known for his creation of a practical radio wave-based wireless telegraph",
+              "categories": [
+                "inventor",
+                "electrical_engineer",
+                "radio",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bologna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "vladimir-lenin",
+              "name": "Vladimir Lenin",
+              "birthYear": 1870,
+              "deathYear": 1924,
+              "description": "Vladimir Ilyich Ulyanov, better known as Vladimir Lenin, was a Russian revolutionary, politician, and political theorist.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "communism",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ulyanovsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "terence-tao",
+          "elon-musk",
+          "guglielmo-marconi",
+          "vladimir-lenin"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "nicolas-bouvier",
+          "name": "Nicolas Bouvier",
+          "birthYear": 1929,
+          "deathYear": 1998,
+          "description": "Nicolas Bouvier was a 20th-century Swiss traveller, writer, picture editor and photographer. He studied in Geneva in the 1950s and lived there later between his travels.",
+          "categories": [
+            "writer",
+            "traveler",
+            "photographer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Lancy",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicolas_Bouvier",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "carl-linnaeus",
+            "name": "Carl Linnaeus",
+            "birthYear": 1707,
+            "deathYear": 1778,
+            "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+            "categories": [
+              "botanist",
+              "zoologist",
+              "taxonomy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Råshult",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+            "interestingFacts": []
+          },
+          {
+            "id": "harald-hardrada",
+            "name": "Harald Hardrada",
+            "birthYear": 1015,
+            "deathYear": 1066,
+            "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ringerike",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+            "interestingFacts": []
+          },
+          {
+            "id": "dorothy-vaughan",
+            "name": "Dorothy Vaughan",
+            "birthYear": 1910,
+            "deathYear": 2008,
+            "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "NASA"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kansas City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dorothy-vaughan",
+              "name": "Dorothy Vaughan",
+              "birthYear": 1910,
+              "deathYear": 2008,
+              "description": "Dorothy Jean Johnson Vaughan was an American mathematician, human computer, computer programmer and schoolteacher who worked for the National Advisory Committee for Aeronautics (NACA), and NASA, at",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "NASA"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kansas City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 69
+          },
+          {
+            "person": {
+              "id": "carl-linnaeus",
+              "name": "Carl Linnaeus",
+              "birthYear": 1707,
+              "deathYear": 1778,
+              "description": "Carl Linnaeus, also known after ennoblement in 1761 as Carl von Linné, was a Swedish biologist and physician who formalised binomial nomenclature, the modern system of naming organisms.",
+              "categories": [
+                "botanist",
+                "zoologist",
+                "taxonomy"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Råshult",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "harald-hardrada",
+              "name": "Harald Hardrada",
+              "birthYear": 1015,
+              "deathYear": 1066,
+              "description": "Harald Sigurdsson, also known as Harald Hardrada or Harald III, was King of Norway from 1046 to 1066. He unsuccessfully claimed the Danish throne until 1064 and the English throne in 1066.",
+              "categories": [
+                "king",
+                "monarch",
+                "Viking",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ringerike",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "nicolas-bouvier",
+          "carl-linnaeus",
+          "harald-hardrada",
+          "dorothy-vaughan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "arthur-miller",
+          "name": "Arthur Miller",
+          "birthYear": 1915,
+          "deathYear": 2005,
+          "description": "Arthur Asher Miller was an American playwright and essayist in the 20th-century American theater. Among his most popular plays are All My Sons (1947), Death of a Salesman (1949), The Crucible (1953),",
+          "categories": [
+            "playwright",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Q189074",
+          "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Miller",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "soviet-afghan-war",
+          "name": "Soviet-Afghan War",
+          "startYear": 1979,
+          "endYear": 1989,
+          "description": "Soviet military intervention in Afghanistan that became a prolonged guerrilla conflict",
+          "categories": [
+            "war"
+          ],
+          "region": "Asia"
+        },
+        "correctAge": 64,
+        "ageOptions": [
+          96,
+          32,
+          79,
+          64
+        ],
+        "correctIndex": 3,
+        "usedPeopleIds": [
+          "arthur-miller"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

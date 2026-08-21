@@ -1,0 +1,860 @@
+{
+  "puzzle_id": "2027-05-02",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "ibn-battuta",
+            "name": "Ibn Battuta",
+            "birthYear": 1304,
+            "deathYear": 1369,
+            "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tangier, Morocco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+            "interestingFacts": [
+              "He traveled more than 70,000 miles — three times farther than Marco Polo",
+              "He visited the equivalent of 44 modern countries over 29 years"
+            ]
+          },
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-e-howard",
+            "name": "Robert E. Howard",
+            "birthYear": 1906,
+            "deathYear": 1936,
+            "description": "Robert Ervin Howard was an American author, known for writing pulp fiction in a diverse range of genres.",
+            "categories": [
+              "writer",
+              "novelist",
+              "fantasy",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peaster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_E._Howard",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "ibn-battuta",
+          "name": "Ibn Battuta",
+          "birthYear": 1304,
+          "deathYear": 1369,
+          "description": "Moroccan scholar and explorer who traveled over 70,000 miles across Africa, Asia, and Europe",
+          "categories": [
+            "Explorers"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "medium",
+          "birthPlace": "Tangier, Morocco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+          "interestingFacts": [
+            "He traveled more than 70,000 miles — three times farther than Marco Polo",
+            "He visited the equivalent of 44 modern countries over 29 years"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "nikita-khrushchev",
+            "name": "Nikita Khrushchev",
+            "birthYear": 1894,
+            "deathYear": 1971,
+            "description": "Soviet leader who led the USSR during the Cuban Missile Crisis and denounced Stalin's purges",
+            "categories": [
+              "Political Leaders",
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Kalinovka, Russia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikita_Khrushchev",
+            "interestingFacts": [
+              "He reportedly banged his shoe on a desk at the United Nations General Assembly",
+              "He initiated the 'de-Stalinization' of the Soviet Union"
+            ]
+          },
+          {
+            "id": "robert-e-howard",
+            "name": "Robert E. Howard",
+            "birthYear": 1906,
+            "deathYear": 1936,
+            "description": "Robert Ervin Howard was an American author, known for writing pulp fiction in a diverse range of genres.",
+            "categories": [
+              "writer",
+              "novelist",
+              "fantasy",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peaster",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_E._Howard",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1911,
+        "usedPeopleIds": [
+          "ibn-battuta",
+          "nikita-khrushchev",
+          "kanshi-ram",
+          "robert-e-howard"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "wilbur-smith",
+              "name": "Wilbur Smith",
+              "birthYear": 1933,
+              "deathYear": 2021,
+              "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+              "categories": [
+                "writer",
+                "novelist",
+                "adventure_fiction"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kabwe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+              "interestingFacts": []
+            },
+            {
+              "id": "francis-crick",
+              "name": "Francis Crick",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+              "categories": [
+                "biologist",
+                "biophysicist",
+                "neuroscientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Northampton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "simone-de-beauvoir",
+              "name": "Simone de Beauvoir",
+              "birthYear": 1908,
+              "deathYear": 1986,
+              "description": "French existentialist philosopher and feminist whose work The Second Sex became a foundational text of feminism",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Paris, France",
+              "wikipedia": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+              "interestingFacts": [
+                "She and Jean-Paul Sartre maintained a lifelong intellectual partnership but never married",
+                "The Second Sex was placed on the Vatican's list of prohibited books"
+              ]
+            },
+            {
+              "id": "rembrandt",
+              "name": "Rembrandt van Rijn",
+              "birthYear": 1606,
+              "deathYear": 1669,
+              "description": "Dutch Golden Age painter and printmaker, considered one of the greatest visual artists in history",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Leiden, Netherlands",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rembrandt",
+              "interestingFacts": [
+                "He painted over 90 self-portraits throughout his career",
+                "He went bankrupt despite being the most famous painter in the Netherlands"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "jonathan-swift",
+              "name": "Jonathan Swift",
+              "birthYear": 1667,
+              "deathYear": 1745,
+              "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+              "categories": [
+                "writer",
+                "satirist",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dublin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+              "interestingFacts": []
+            },
+            {
+              "id": "viswanathan-anand",
+              "name": "Viswanathan Anand",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+              "categories": [
+                "chess_player",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "cristiano-ronaldo",
+              "name": "Cristiano Ronaldo",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Portuguese_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Funchal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "interestingFacts": []
+            },
+            {
+              "id": "alessandro-volta",
+              "name": "Alessandro Volta",
+              "birthYear": 1745,
+              "deathYear": 1827,
+              "description": "Alessandro Giuseppe Antonio Anastasio Volta was an Italian chemist and physicist who was a pioneer of electricity and power, and is credited as the inventor of the electric battery and the discoverer",
+              "categories": [
+                "physicist",
+                "inventor",
+                "electricity"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Como",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "wilbur-smith",
+          "francis-crick",
+          "simone-de-beauvoir",
+          "rembrandt",
+          "jonathan-swift",
+          "viswanathan-anand",
+          "cristiano-ronaldo",
+          "alessandro-volta"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "benjamin-franklin",
+            "name": "Benjamin Franklin",
+            "birthYear": 1706,
+            "deathYear": 1790,
+            "description": "Benjamin Franklin was an American polymath who was one of the Founding Fathers of the United States; a drafter and signer of the Declaration of Independence; and the first postmaster general.",
+            "categories": [
+              "founding_father",
+              "scientist",
+              "inventor",
+              "writer",
+              "politician",
+              "diplomat"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Boston",
+            "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "asha-bhosle",
+            "name": "Asha Bhosle",
+            "birthYear": 1933,
+            "deathYear": 2026,
+            "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sangli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackson-pollock",
+            "name": "Jackson Pollock",
+            "birthYear": 1912,
+            "deathYear": 1956,
+            "description": "Paul Jackson Pollock was an American painter. A major figure in the abstract expressionist movement, he was widely noticed for his \"drip technique\" of pouring or splashing liquid household paint onto",
+            "categories": [
+              "painter",
+              "artist",
+              "abstract_expressionism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cody",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackson_Pollock",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "muammar-gaddafi",
+            "name": "Muammar_Gaddafi",
+            "birthYear": 1942,
+            "deathYear": 2011,
+            "description": "Muammar Muhammad Abu Minyar al-Gaddafi was a Libyan military officer, revolutionary, politician, and political theorist who ruled Libya from 1969 until his overthrow by Libyan rebel forces in 2011",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "Libyan_history"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Qasr Abu Hadi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+            "interestingFacts": []
+          },
+          {
+            "id": "asha-bhosle",
+            "name": "Asha Bhosle",
+            "birthYear": 1933,
+            "deathYear": 2026,
+            "description": "Asha Bhosle was an Indian playback singer and actress who predominantly worked in Indian cinema. Known for her versatility, she was described in the media as one of the greatest and most influential",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sangli",
+            "wikipedia": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 9,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 9
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 21
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 30
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 206
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 227
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 236
+          }
+        ],
+        "usedPeopleIds": [
+          "muammar-gaddafi",
+          "benjamin-franklin",
+          "asha-bhosle",
+          "jackson-pollock"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "j-k-rowling",
+          "name": "J. K. Rowling",
+          "birthYear": 1965,
+          "deathYear": null,
+          "description": "Joanne Rowling, better known by her pen name J. K. Rowling, is a British author, philanthropist, producer, and screenwriter.",
+          "categories": [
+            "novelist",
+            "screenwriter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Yate",
+          "wikipedia": "https://en.wikipedia.org/wiki/J._K._Rowling",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-de-niro",
+            "name": "Robert De Niro",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Robert Anthony De Niro is an American actor and producer. Widely regarded as one of the greatest and most influential actors of his generation, he has received various accolades, including two",
+            "categories": [
+              "actor",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+            "interestingFacts": []
+          },
+          {
+            "id": "mao-zedong",
+            "name": "Mao Zedong",
+            "birthYear": 1893,
+            "deathYear": 1976,
+            "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shaoshan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "robert-de-niro",
+              "name": "Robert De Niro",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Robert Anthony De Niro is an American actor and producer. Widely regarded as one of the greatest and most influential actors of his generation, he has received various accolades, including two",
+              "categories": [
+                "actor",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 61
+          },
+          {
+            "person": {
+              "id": "miles-davis",
+              "name": "Miles Davis",
+              "birthYear": 1926,
+              "deathYear": 1991,
+              "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+              "categories": [
+                "musician",
+                "trumpeter",
+                "jazz_pioneer",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 26
+          },
+          {
+            "person": {
+              "id": "mao-zedong",
+              "name": "Mao Zedong",
+              "birthYear": 1893,
+              "deathYear": 1976,
+              "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Shaoshan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 11
+          }
+        ],
+        "usedPeopleIds": [
+          "j-k-rowling",
+          "miles-davis",
+          "robert-de-niro",
+          "mao-zedong"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "ahmed-sekou-toure",
+            "name": "Ahmed_Sékou_Touré",
+            "birthYear": 1922,
+            "deathYear": 1984,
+            "description": "Ahmed Sékou Touré was a Guinean political leader and African statesman who was the first president of Guinea from 1958 until his death in 1984.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Faranah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Sékou_Touré",
+            "interestingFacts": []
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          },
+          {
+            "id": "leonhard-euler",
+            "name": "Leonhard Euler",
+            "birthYear": 1707,
+            "deathYear": 1783,
+            "description": "Leonhard Euler was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Basel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-robert-oppenheimer",
+            "name": "J. Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "Manhattan_Project"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "leonhard-euler",
+            "name": "Leonhard Euler",
+            "birthYear": 1707,
+            "deathYear": 1783,
+            "description": "Leonhard Euler was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Basel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-robert-oppenheimer",
+            "name": "J. Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "nuclear_physics",
+              "Manhattan_Project"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "ahmed-sekou-toure",
+            "name": "Ahmed_Sékou_Touré",
+            "birthYear": 1922,
+            "deathYear": 1984,
+            "description": "Ahmed Sékou Touré was a Guinean political leader and African statesman who was the first president of Guinea from 1958 until his death in 1984.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Faranah",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Sékou_Touré",
+            "interestingFacts": []
+          },
+          {
+            "id": "thurgood-marshall",
+            "name": "Thurgood Marshall",
+            "birthYear": 1908,
+            "deathYear": 1993,
+            "description": "Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+            "categories": [
+              "lawyer",
+              "judge",
+              "civil_rights_activist",
+              "jurist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Baltimore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "thurgood-marshall",
+          "j-robert-oppenheimer",
+          "ahmed-sekou-toure",
+          "leonhard-euler"
+        ]
+      },
+      "correctAnswer": [
+        "leonhard-euler",
+        "j-robert-oppenheimer",
+        "ahmed-sekou-toure",
+        "thurgood-marshall"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,801 @@
+{
+  "puzzle_id": "2027-03-07",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "oprah-winfrey",
+            "name": "Oprah Winfrey",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Oprah Gail Winfrey is an American talk show host, television producer, actress, author, and media proprietor.",
+            "categories": [
+              "television_personality",
+              "producer",
+              "actress",
+              "businesswoman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kosciusko",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+            "interestingFacts": []
+          },
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "bear-grylls",
+            "name": "Bear Grylls",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Edward Michael \"Bear\" Grylls is a British adventurer, television presenter and former SAS trooper. He holds several world records in hostile environments, and appeared in numerous wilderness survival",
+            "categories": [
+              "adventurer",
+              "television_presenter",
+              "writer",
+              "survivalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bear_Grylls",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "toyotomi-hideyoshi",
+            "name": "Toyotomi Hideyoshi",
+            "birthYear": 1537,
+            "deathYear": 1598,
+            "description": "Toyotomi Hideyoshi , otherwise known as Kinoshita Tōkichirō  and Hashiba Hideyoshi , was a Japanese samurai and daimyō of the late Sengoku and Azuchi-Momoyama periods, regarded as the second \"Great",
+            "categories": [
+              "military_leader",
+              "statesman",
+              "daimyo"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nakamura-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+            "interestingFacts": []
+          },
+          {
+            "id": "francis-crick",
+            "name": "Francis Crick",
+            "birthYear": 1916,
+            "deathYear": 2004,
+            "description": "Francis Harry Compton Crick was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the",
+            "categories": [
+              "biologist",
+              "biophysicist",
+              "neuroscientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Northampton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Francis_Crick",
+            "interestingFacts": []
+          },
+          {
+            "id": "oprah-winfrey",
+            "name": "Oprah Winfrey",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Oprah Gail Winfrey is an American talk show host, television producer, actress, author, and media proprietor.",
+            "categories": [
+              "television_personality",
+              "producer",
+              "actress",
+              "businesswoman",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kosciusko",
+            "wikipedia": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+            "interestingFacts": []
+          },
+          {
+            "id": "bear-grylls",
+            "name": "Bear Grylls",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Edward Michael \"Bear\" Grylls is a British adventurer, television presenter and former SAS trooper. He holds several world records in hostile environments, and appeared in numerous wilderness survival",
+            "categories": [
+              "adventurer",
+              "television_presenter",
+              "writer",
+              "survivalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bear_Grylls",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "bear-grylls",
+          "francis-crick",
+          "oprah-winfrey",
+          "toyotomi-hideyoshi"
+        ]
+      },
+      "correctAnswer": [
+        "toyotomi-hideyoshi",
+        "francis-crick",
+        "oprah-winfrey",
+        "bear-grylls"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "nicolaus-copernicus",
+            "name": "Nicolaus Copernicus",
+            "birthYear": 1473,
+            "deathYear": 1543,
+            "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+            "categories": [
+              "scientist",
+              "astronomer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Toruń",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-martin",
+            "name": "Steve Martin",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Waco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "kazuo-ishiguro",
+            "name": "Kazuo Ishiguro",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagasaki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+            "interestingFacts": []
+          },
+          {
+            "id": "p-t-usha",
+            "name": "P. T. Usha",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Pilavullakandi Thekkeparambil Usha is an Indian sports administrator, parliamentarian and retired track and field athlete.",
+            "categories": [
+              "athlete",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Payyoli",
+            "wikipedia": "https://en.wikipedia.org/wiki/P._T._Usha",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "nicolaus-copernicus",
+          "name": "Nicolaus Copernicus",
+          "birthYear": 1473,
+          "deathYear": 1543,
+          "description": "Nicolaus Copernicus was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center.",
+          "categories": [
+            "scientist",
+            "astronomer",
+            "Renaissance"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Toruń",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "steve-martin",
+            "name": "Steve Martin",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Waco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "kazuo-ishiguro",
+            "name": "Kazuo Ishiguro",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Sir Kazuo Ishiguro  is a Japanese-British novelist, screenwriter, musician, and short-story writer. He is one of the most critically acclaimed contemporary fiction authors writing in English, having",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nagasaki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+            "interestingFacts": []
+          },
+          {
+            "id": "p-t-usha",
+            "name": "P. T. Usha",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Pilavullakandi Thekkeparambil Usha is an Indian sports administrator, parliamentarian and retired track and field athlete.",
+            "categories": [
+              "athlete",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Payyoli",
+            "wikipedia": "https://en.wikipedia.org/wiki/P._T._Usha",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1954,
+        "usedPeopleIds": [
+          "nicolaus-copernicus",
+          "steve-martin",
+          "kazuo-ishiguro",
+          "p-t-usha"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "percy-fawcett",
+          "name": "Percy Fawcett",
+          "birthYear": 1867,
+          "deathYear": 1925,
+          "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+          "categories": [
+            "explorer",
+            "archaeologist",
+            "soldier"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Torquay",
+          "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "lech-waesa",
+            "name": "Lech Wałęsa",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+            "categories": [
+              "politician",
+              "activist",
+              "labor_leader",
+              "Poland"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Popowo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-s-lewis",
+            "name": "C. S. Lewis",
+            "birthYear": 1898,
+            "deathYear": 1963,
+            "description": "Clive Staples Lewis was a British author, literary scholar and Anglican lay theologian. He held academic positions in English literature at both Magdalen College, Oxford (1925–1954), and Magdalene",
+            "categories": [
+              "novelist",
+              "academic",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Belfast",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._S._Lewis",
+            "interestingFacts": []
+          },
+          {
+            "id": "j-j-thomson",
+            "name": "J. J. Thomson",
+            "birthYear": 1856,
+            "deathYear": 1940,
+            "description": "Sir Joseph John Thomson was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction",
+            "categories": [
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Cheetham Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._J._Thomson",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "j-j-thomson",
+              "name": "J. J. Thomson",
+              "birthYear": 1856,
+              "deathYear": 1940,
+              "description": "Sir Joseph John Thomson was a British physicist. He received the 1906 Nobel Prize in Physics \"in recognition of the great merits of his theoretical and experimental investigations on the conduction",
+              "categories": [
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Cheetham Hill",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._J._Thomson",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 58
+          },
+          {
+            "person": {
+              "id": "c-s-lewis",
+              "name": "C. S. Lewis",
+              "birthYear": 1898,
+              "deathYear": 1963,
+              "description": "Clive Staples Lewis was a British author, literary scholar and Anglican lay theologian. He held academic positions in English literature at both Magdalen College, Oxford (1925–1954), and Magdalene",
+              "categories": [
+                "novelist",
+                "academic",
+                "theologian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Belfast",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._S._Lewis",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 27
+          },
+          {
+            "person": {
+              "id": "lech-waesa",
+              "name": "Lech Wałęsa",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Lech Wałęsa is a Polish statesman, dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995.",
+              "categories": [
+                "politician",
+                "activist",
+                "labor_leader",
+                "Poland"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Popowo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Lech_Wałęsa",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "percy-fawcett",
+          "lech-waesa",
+          "c-s-lewis",
+          "j-j-thomson"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "giuseppe-verdi",
+          "name": "Giuseppe Verdi",
+          "birthYear": 1813,
+          "deathYear": 1901,
+          "description": "Giuseppe Fortunino Francesco Verdi was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving",
+          "categories": [
+            "composer",
+            "opera"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Le Roncole",
+          "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "charles-dickens",
+            "name": "Charles Dickens",
+            "birthYear": 1812,
+            "deathYear": 1870,
+            "description": "Charles John Huffam Dickens was an English writer and journalist. He created some of literature's best-known fictional characters, and is regarded by many as the greatest novelist of the Victorian",
+            "categories": [
+              "novelist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Landport",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-conrad",
+            "name": "Joseph Conrad",
+            "birthYear": 1857,
+            "deathYear": 1924,
+            "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+            "categories": [
+              "writer",
+              "novelist",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Terekhove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-bardeen",
+            "name": "John Bardeen",
+            "birthYear": 1908,
+            "deathYear": 1991,
+            "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+            "categories": [
+              "physicist",
+              "electrical_engineer",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Madison",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "charles-dickens",
+              "name": "Charles Dickens",
+              "birthYear": 1812,
+              "deathYear": 1870,
+              "description": "Charles John Huffam Dickens was an English writer and journalist. He created some of literature's best-known fictional characters, and is regarded by many as the greatest novelist of the Victorian",
+              "categories": [
+                "novelist",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Landport",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 1
+          },
+          {
+            "person": {
+              "id": "joseph-conrad",
+              "name": "Joseph Conrad",
+              "birthYear": 1857,
+              "deathYear": 1924,
+              "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+              "categories": [
+                "writer",
+                "novelist",
+                "sailor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Terekhove",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 44
+          },
+          {
+            "person": {
+              "id": "john-bardeen",
+              "name": "John Bardeen",
+              "birthYear": 1908,
+              "deathYear": 1991,
+              "description": "John Bardeen was an American physicist. He is the only person to be awarded the Nobel Prize in Physics twice: first in 1956 with William Shockley and Walter Brattain for their invention of the",
+              "categories": [
+                "physicist",
+                "electrical_engineer",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Madison",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Bardeen",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 95
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "charles-dickens",
+          "name": "Charles Dickens",
+          "birthYear": 1812,
+          "deathYear": 1870,
+          "description": "Charles John Huffam Dickens was an English writer and journalist. He created some of literature's best-known fictional characters, and is regarded by many as the greatest novelist of the Victorian",
+          "categories": [
+            "novelist",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Landport",
+          "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "giuseppe-verdi",
+          "charles-dickens",
+          "joseph-conrad",
+          "john-bardeen"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "ernest-rutherford",
+            "name": "Ernest Rutherford",
+            "birthYear": 1871,
+            "deathYear": 1937,
+            "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+            "categories": [
+              "physicist",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Spring Grove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          },
+          {
+            "id": "maryam-mirzakhani",
+            "name": "Maryam Mirzakhani",
+            "birthYear": 1977,
+            "deathYear": 2017,
+            "description": "Maryam Mirzakhani was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tehran",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-wagner",
+            "name": "Richard Wagner",
+            "birthYear": 1813,
+            "deathYear": 1883,
+            "description": "Wilhelm Richard Wagner was a German composer, theatre director, essayist, and conductor, best known for his operas, although his mature works are often referred to as music dramas.",
+            "categories": [
+              "composer",
+              "conductor",
+              "opera"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Leipzig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Wagner",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "richard-wagner",
+            "name": "Richard Wagner",
+            "birthYear": 1813,
+            "deathYear": 1883,
+            "description": "Wilhelm Richard Wagner was a German composer, theatre director, essayist, and conductor, best known for his operas, although his mature works are often referred to as music dramas.",
+            "categories": [
+              "composer",
+              "conductor",
+              "opera"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Leipzig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Wagner",
+            "interestingFacts": []
+          },
+          {
+            "id": "ernest-rutherford",
+            "name": "Ernest Rutherford",
+            "birthYear": 1871,
+            "deathYear": 1937,
+            "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+            "categories": [
+              "physicist",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Spring Grove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrice-lumumba",
+            "name": "Patrice Lumumba",
+            "birthYear": 1925,
+            "deathYear": 1961,
+            "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Katakokombe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+            "interestingFacts": []
+          },
+          {
+            "id": "maryam-mirzakhani",
+            "name": "Maryam Mirzakhani",
+            "birthYear": 1977,
+            "deathYear": 2017,
+            "description": "Maryam Mirzakhani was an Iranian mathematician and a professor of mathematics at Stanford University. Her research focused on hyperbolic geometry, dynamical systems, complex analysis, and topology.",
+            "categories": [
+              "mathematician",
+              "scientist",
+              "Fields_Medalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tehran",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "ernest-rutherford",
+          "maryam-mirzakhani",
+          "richard-wagner",
+          "patrice-lumumba"
+        ]
+      },
+      "correctAnswer": [
+        "richard-wagner",
+        "ernest-rutherford",
+        "patrice-lumumba",
+        "maryam-mirzakhani"
+      ]
+    }
+  ]
+}

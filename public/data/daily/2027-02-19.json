@@ -1,0 +1,831 @@
+{
+  "puzzle_id": "2027-02-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "keir-starmer",
+            "name": "Keir Starmer",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Sir Keir Rodney Starmer is a British politician and former lawyer who served as Prime Minister of the United Kingdom from 2024 to 2026.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "lawyer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Southwark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Keir_Starmer",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          },
+          {
+            "id": "gwanggaeto-the-great",
+            "name": "Gwanggaeto the Great",
+            "birthYear": 374,
+            "deathYear": 413,
+            "description": "Gwanggaeto the Great was the nineteenth monarch of Goguryeo. His full posthumous name means \"Entombed in Gukgangsang, Broad Expander of Domain, Peacemaker, Supreme King\", sometimes abbreviated to",
+            "categories": [
+              "king",
+              "monarch",
+              "military_leader",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Gungnae",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "amartya-sen",
+            "name": "Amartya Sen",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Amartya Kumar Sen is an Indian economist and philosopher. Sen has taught and worked in England and the United States since 1972.",
+            "categories": [
+              "economist",
+              "philosopher",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Santiniketan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amartya_Sen",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "gwanggaeto-the-great",
+          "name": "Gwanggaeto the Great",
+          "birthYear": 374,
+          "deathYear": 413,
+          "description": "Gwanggaeto the Great was the nineteenth monarch of Goguryeo. His full posthumous name means \"Entombed in Gukgangsang, Broad Expander of Domain, Peacemaker, Supreme King\", sometimes abbreviated to",
+          "categories": [
+            "king",
+            "monarch",
+            "military_leader",
+            "Korea"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Gungnae",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "amartya-sen",
+            "name": "Amartya Sen",
+            "birthYear": 1933,
+            "deathYear": null,
+            "description": "Amartya Kumar Sen is an Indian economist and philosopher. Sen has taught and worked in England and the United States since 1972.",
+            "categories": [
+              "economist",
+              "philosopher",
+              "scholar"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Santiniketan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amartya_Sen",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          },
+          {
+            "id": "keir-starmer",
+            "name": "Keir Starmer",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "Sir Keir Rodney Starmer is a British politician and former lawyer who served as Prime Minister of the United Kingdom from 2024 to 2026.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "lawyer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Southwark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Keir_Starmer",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1949,
+        "usedPeopleIds": [
+          "keir-starmer",
+          "bill-bryson",
+          "gwanggaeto-the-great",
+          "amartya-sen"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "r-l-stevenson",
+              "name": "R. L. Stevenson",
+              "birthYear": 1850,
+              "deathYear": 1894,
+              "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+              "categories": [
+                "writer",
+                "novelist",
+                "traveler",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+              "interestingFacts": []
+            },
+            {
+              "id": "rumi",
+              "name": "Rumi",
+              "birthYear": 1207,
+              "deathYear": 1273,
+              "description": "13th-century Persian poet, scholar, and Sufi mystic whose poetry is among the most widely read in the world",
+              "categories": [
+                "Writers",
+                "Religious Leaders"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Balkh (modern Afghanistan)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rumi",
+              "interestingFacts": [
+                "He is the best-selling poet in the United States",
+                "His followers founded the Mevlevi Order, famous for the Whirling Dervishes"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "hernan-cortes",
+              "name": "Hernan Cortes",
+              "birthYear": 1485,
+              "deathYear": 1547,
+              "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+              "categories": [
+                "conquistador",
+                "explorer",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Medellín",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+              "interestingFacts": []
+            },
+            {
+              "id": "patrice-lumumba",
+              "name": "Patrice Lumumba",
+              "birthYear": 1925,
+              "deathYear": 1961,
+              "description": "Patrice Émery Lumumba was a Congolese politician, independence leader and revolutionary who served as the first prime minister of the First Congolese Republic from June until September 1960,",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "pan_Africanist",
+                "nationalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Katakokombe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Lumumba",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "maximilien-robespierre",
+              "name": "Maximilien Robespierre",
+              "birthYear": 1758,
+              "deathYear": 1794,
+              "description": "Maximilien François Marie Isidore de Robespierre was a French lawyer and statesman, widely recognised as one of the most influential figures of the French Revolution.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "French_Revolution"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Arras",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+              "interestingFacts": []
+            },
+            {
+              "id": "sean-connery",
+              "name": "Sean Connery",
+              "birthYear": 1930,
+              "deathYear": 2020,
+              "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fountainbridge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ahmed-ben-bella",
+              "name": "Ahmed_Ben_Bella",
+              "birthYear": 1916,
+              "deathYear": 2012,
+              "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "revolutionary"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Maghnia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+              "interestingFacts": []
+            },
+            {
+              "id": "sundar-pichai",
+              "name": "Sundar Pichai",
+              "birthYear": 1972,
+              "deathYear": null,
+              "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+              "categories": [
+                "businessperson",
+                "technology"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Madurai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "ahmed-ben-bella",
+            "name": "Ahmed_Ben_Bella",
+            "birthYear": 1916,
+            "deathYear": 2012,
+            "description": "Ahmed Ben Bella was an Algerian politician, soldier and revolutionary who served as the head of government of Algeria from 27 September 1962 to 15 September 1963 and then the first president of",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "revolutionary"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Maghnia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Ben_Bella",
+            "interestingFacts": []
+          },
+          {
+            "id": "sundar-pichai",
+            "name": "Sundar Pichai",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Pichai Sundararajan, better known as Sundar Pichai, is an Indian–American business executive who has been the CEO of Google since 2015 and the CEO of its parent company Alphabet Inc. since 2019.",
+            "categories": [
+              "businessperson",
+              "technology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Madurai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sundar_Pichai",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "r-l-stevenson",
+          "rumi",
+          "hernan-cortes",
+          "patrice-lumumba",
+          "maximilien-robespierre",
+          "sean-connery",
+          "ahmed-ben-bella",
+          "sundar-pichai"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "park-ji-sung",
+          "name": "Park Ji-sung",
+          "birthYear": 1981,
+          "deathYear": null,
+          "description": "Park Ji-sung is a South Korean former professional footballer who played as a midfielder. Born in the South Korean capital of Seoul, Park is regarded as one of the greatest and most successful Asian",
+          "categories": [
+            "footballer",
+            "athlete"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Seoul",
+          "wikipedia": "https://en.wikipedia.org/wiki/Park_Ji-sung",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "kofi-annan",
+            "name": "Kofi_Annan",
+            "birthYear": 1938,
+            "deathYear": 2018,
+            "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+            "categories": [
+              "diplomat",
+              "UN_secretary_general",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kumasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-martin",
+            "name": "Steve Martin",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+            "categories": [
+              "comedian",
+              "actor",
+              "writer",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Waco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-von-neumann",
+            "name": "John von Neumann",
+            "birthYear": 1903,
+            "deathYear": 1957,
+            "description": "John von Neumann was a Hungarian and American mathematician, physicist, computer scientist and engineer.",
+            "categories": [
+              "mathematician",
+              "computer_scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_von_Neumann",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "steve-martin",
+              "name": "Steve Martin",
+              "birthYear": 1945,
+              "deathYear": null,
+              "description": "Stephen Glenn Martin is an American comedian, actor, writer, producer, and musician. Known for his work in comedy films, television, and recording, he has received many accolades, including five",
+              "categories": [
+                "comedian",
+                "actor",
+                "writer",
+                "musician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Waco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Steve_Martin",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 45
+          },
+          {
+            "person": {
+              "id": "kofi-annan",
+              "name": "Kofi_Annan",
+              "birthYear": 1938,
+              "deathYear": 2018,
+              "description": "Kofi Atta Annan was a Ghanaian diplomat and statesman who served as the seventh secretary-general of the United Nations from 1997 to 2006.",
+              "categories": [
+                "diplomat",
+                "UN_secretary_general",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kumasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kofi_Annan",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 37
+          },
+          {
+            "person": {
+              "id": "john-von-neumann",
+              "name": "John von Neumann",
+              "birthYear": 1903,
+              "deathYear": 1957,
+              "description": "John von Neumann was a Hungarian and American mathematician, physicist, computer scientist and engineer.",
+              "categories": [
+                "mathematician",
+                "computer_scientist",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Budapest",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_von_Neumann",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "park-ji-sung",
+          "kofi-annan",
+          "steve-martin",
+          "john-von-neumann"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "thomas-jefferson",
+          "name": "Thomas Jefferson",
+          "birthYear": 1743,
+          "deathYear": 1826,
+          "description": "Thomas Jefferson was a Founding Father and the third president of the United States from 1801 to 1809. He also served as the second vice president under John Adams from 1797 to 1801.",
+          "categories": [
+            "president",
+            "politician",
+            "founding_father",
+            "writer",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shadwell",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "robert-hooke",
+            "name": "Robert Hooke",
+            "birthYear": 1635,
+            "deathYear": 1703,
+            "description": "Robert Hooke was an English polymath who was active as a physicist, astronomer, geologist, meteorologist, and architect.",
+            "categories": [
+              "scientist",
+              "inventor",
+              "physicist",
+              "microscopist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Freshwater",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Hooke",
+            "interestingFacts": []
+          },
+          {
+            "id": "alexander-the-great",
+            "name": "Alexander the Great",
+            "birthYear": -356,
+            "deathYear": -323,
+            "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "easy",
+            "birthPlace": "Pella, Macedon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+            "interestingFacts": [
+              "He never lost a single battle in 15 years of conquest",
+              "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+            ]
+          },
+          {
+            "id": "nikolai-gogol",
+            "name": "Nikolai Gogol",
+            "birthYear": 1809,
+            "deathYear": 1852,
+            "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+            "categories": [
+              "writer",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Velyki Sorochyntsi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "nikolai-gogol",
+              "name": "Nikolai Gogol",
+              "birthYear": 1809,
+              "deathYear": 1852,
+              "description": "Nikolai Vasilyevich Gogol was a Russian novelist, short-story writer, and playwright of Ukrainian origin.",
+              "categories": [
+                "writer",
+                "playwright"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Velyki Sorochyntsi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Gogol",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 17
+          },
+          {
+            "person": {
+              "id": "robert-hooke",
+              "name": "Robert Hooke",
+              "birthYear": 1635,
+              "deathYear": 1703,
+              "description": "Robert Hooke was an English polymath who was active as a physicist, astronomer, geologist, meteorologist, and architect.",
+              "categories": [
+                "scientist",
+                "inventor",
+                "physicist",
+                "microscopist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Freshwater",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Hooke",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "alexander-the-great",
+              "name": "Alexander the Great",
+              "birthYear": -356,
+              "deathYear": -323,
+              "description": "King of Macedon who created one of the largest empires in ancient history by age 30",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Ancient Greece",
+              "difficulty": "easy",
+              "birthPlace": "Pella, Macedon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+              "interestingFacts": [
+                "He never lost a single battle in 15 years of conquest",
+                "He named over 20 cities after himself, the most famous being Alexandria in Egypt"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "thomas-jefferson",
+          "robert-hooke",
+          "alexander-the-great",
+          "nikolai-gogol"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-clerk-maxwell",
+            "name": "James Clerk Maxwell",
+            "birthYear": 1831,
+            "deathYear": 1879,
+            "description": "James Clerk Maxwell was a Scottish physicist and mathematician who was responsible for the classical theory of electromagnetic radiation, which was the first theory to describe electricity, magnetism",
+            "categories": [
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "isambard-kingdom-brunel",
+            "name": "Isambard Kingdom Brunel",
+            "birthYear": 1806,
+            "deathYear": 1859,
+            "description": "Isambard Kingdom Brunel was an English civil and marine engineer considered \"one of the greatest figures of the Industrial Revolution\", \"perhaps the most eminent Victorian engineer\", and one whose",
+            "categories": [
+              "civil_engineer",
+              "mechanical_engineer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portsmouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "isambard-kingdom-brunel",
+            "name": "Isambard Kingdom Brunel",
+            "birthYear": 1806,
+            "deathYear": 1859,
+            "description": "Isambard Kingdom Brunel was an English civil and marine engineer considered \"one of the greatest figures of the Industrial Revolution\", \"perhaps the most eminent Victorian engineer\", and one whose",
+            "categories": [
+              "civil_engineer",
+              "mechanical_engineer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portsmouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+            "interestingFacts": []
+          },
+          {
+            "id": "james-clerk-maxwell",
+            "name": "James Clerk Maxwell",
+            "birthYear": 1831,
+            "deathYear": 1879,
+            "description": "James Clerk Maxwell was a Scottish physicist and mathematician who was responsible for the classical theory of electromagnetic radiation, which was the first theory to describe electricity, magnetism",
+            "categories": [
+              "physicist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "isambard-kingdom-brunel",
+          "steve-biko",
+          "jules-verne",
+          "james-clerk-maxwell"
+        ]
+      },
+      "correctAnswer": [
+        "isambard-kingdom-brunel",
+        "james-clerk-maxwell",
+        "jules-verne",
+        "steve-biko"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,798 @@
+{
+  "puzzle_id": "2027-07-26",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "erasmus",
+            "name": "Erasmus",
+            "birthYear": 1466,
+            "deathYear": 1536,
+            "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+            "categories": [
+              "theologian",
+              "philosopher",
+              "writer",
+              "Renaissance"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rotterdam",
+            "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+            "interestingFacts": []
+          },
+          {
+            "id": "lal-bahadur-shastri",
+            "name": "Lal Bahadur Shastri",
+            "birthYear": 1904,
+            "deathYear": 1966,
+            "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "erasmus",
+          "name": "Erasmus",
+          "birthYear": 1466,
+          "deathYear": 1536,
+          "description": "Desiderius Erasmus Roterodamus, commonly known in English as Erasmus of Rotterdam or simply Erasmus, was a Dutch humanist, Catholic theologian, and pioneering philologist and educationalist.",
+          "categories": [
+            "theologian",
+            "philosopher",
+            "writer",
+            "Renaissance"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Rotterdam",
+          "wikipedia": "https://en.wikipedia.org/wiki/Desiderius_Erasmus",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "lal-bahadur-shastri",
+            "name": "Lal Bahadur Shastri",
+            "birthYear": 1904,
+            "deathYear": 1966,
+            "description": "Lal Bahadur Shastri was an Indian politician and statesman who served as the prime minister of India from 1964 to 1966. He previously served as home minister from 1961 to 1963.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Pandit Deen Dayal Upadhyaya Nagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-w-bush",
+            "name": "George W. Bush",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Haven",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1928,
+        "usedPeopleIds": [
+          "wilbur-smith",
+          "erasmus",
+          "lal-bahadur-shastri",
+          "george-w-bush"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "hicham-el-guerrouj",
+              "name": "Hicham_El_Guerrouj",
+              "birthYear": 1974,
+              "deathYear": null,
+              "description": "Hicham El Guerrouj is a retired Moroccan middle-distance runner who is the current world record holder in the 1500 metres. He formerly held the world records in the 2000 metres and mile.",
+              "categories": [
+                "athlete",
+                "middle_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Berkane",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+              "interestingFacts": []
+            },
+            {
+              "id": "jean-paul-sartre",
+              "name": "Jean-Paul Sartre",
+              "birthYear": 1905,
+              "deathYear": 1980,
+              "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+              "categories": [
+                "philosopher",
+                "writer",
+                "existentialism",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "gottfried-wilhelm-leibniz",
+              "name": "Gottfried Wilhelm Leibniz",
+              "birthYear": 1646,
+              "deathYear": 1716,
+              "description": "Gottfried Wilhelm Leibniz was a German polymath active as a mathematician, philosopher, scientist, and diplomat who is credited, alongside Isaac Newton, with the creation of calculus in addition to",
+              "categories": [
+                "philosopher",
+                "mathematician",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Leipzig",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+              "interestingFacts": []
+            },
+            {
+              "id": "daisuke-matsuzaka",
+              "name": "Daisuke Matsuzaka",
+              "birthYear": 1980,
+              "deathYear": null,
+              "description": "Daisuke Matsuzaka   is a Japanese former professional baseball pitcher, who pitched professionally for 23 seasons, 16 of them in NPB, 7 in MLB.",
+              "categories": [
+                "baseball_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tokyo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daisuke_Matsuzaka",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "frederic-chopin",
+              "name": "Frédéric Chopin",
+              "birthYear": 1810,
+              "deathYear": 1849,
+              "description": "Frédéric François Chopin was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano.",
+              "categories": [
+                "composer",
+                "pianist",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Żelazowa Wola",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-george-vi",
+              "name": "King George VI",
+              "birthYear": 1895,
+              "deathYear": 1952,
+              "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+              "categories": [
+                "monarch",
+                "king",
+                "wartime_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "York Cottage",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "jane-goodall",
+              "name": "Jane Goodall",
+              "birthYear": 1934,
+              "deathYear": 2025,
+              "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+              "categories": [
+                "primatologist",
+                "anthropologist",
+                "conservationist",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hampstead",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+              "interestingFacts": []
+            },
+            {
+              "id": "swami-vivekananda",
+              "name": "Swami Vivekananda",
+              "birthYear": 1863,
+              "deathYear": 1902,
+              "description": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna.",
+              "categories": [
+                "philosopher",
+                "religious_figure",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kolkata",
+              "wikipedia": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "hicham-el-guerrouj",
+            "name": "Hicham_El_Guerrouj",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Hicham El Guerrouj is a retired Moroccan middle-distance runner who is the current world record holder in the 1500 metres. He formerly held the world records in the 2000 metres and mile.",
+            "categories": [
+              "athlete",
+              "middle_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Berkane",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-paul-sartre",
+            "name": "Jean-Paul Sartre",
+            "birthYear": 1905,
+            "deathYear": 1980,
+            "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "existentialism",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "hicham-el-guerrouj",
+          "jean-paul-sartre",
+          "gottfried-wilhelm-leibniz",
+          "daisuke-matsuzaka",
+          "frederic-chopin",
+          "king-george-vi",
+          "jane-goodall",
+          "swami-vivekananda"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "hayao-miyazaki",
+          "name": "Hayao Miyazaki",
+          "birthYear": 1941,
+          "deathYear": null,
+          "description": "Hayao Miyazaki  is a Japanese animator, filmmaker, and manga artist. He co-founded Studio Ghibli and serves as its honorary chairman.",
+          "categories": [
+            "film_director",
+            "animator",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Bunkyō-ku",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "mo-farah",
+            "name": "Mo Farah",
+            "birthYear": 1983,
+            "deathYear": null,
+            "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+            "categories": [
+              "long_distance_runner",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gobalka Gabiley",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+            "interestingFacts": []
+          },
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "pope-francis",
+            "name": "Pope Francis",
+            "birthYear": 1936,
+            "deathYear": 2025,
+            "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+            "categories": [
+              "pope",
+              "religious_leader",
+              "Catholicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Flores",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "pope-francis",
+              "name": "Pope Francis",
+              "birthYear": 1936,
+              "deathYear": 2025,
+              "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+              "categories": [
+                "pope",
+                "religious_leader",
+                "Catholicism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Flores",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "mo-farah",
+              "name": "Mo Farah",
+              "birthYear": 1983,
+              "deathYear": null,
+              "description": "Sir Mohamed \"Mo\" Muktar Jama Farah is a British former long-distance runner. He holds the record for the most global championship gold medals, making him the most successful male track distance",
+              "categories": [
+                "long_distance_runner",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gobalka Gabiley",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mo_Farah",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 42
+          },
+          {
+            "person": {
+              "id": "menelik-ii",
+              "name": "Menelik_II",
+              "birthYear": 1844,
+              "deathYear": 1913,
+              "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+              "categories": [
+                "emperor",
+                "military_leader",
+                "Ethiopian_history"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Ankober",
+              "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 97
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "pope-francis",
+          "name": "Pope Francis",
+          "birthYear": 1936,
+          "deathYear": 2025,
+          "description": "Pope Francis was the head of the Catholic Church and sovereign of Vatican City from 13 March 2013 until his death in 2025.",
+          "categories": [
+            "pope",
+            "religious_leader",
+            "Catholicism"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Flores",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pope_Francis",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "hayao-miyazaki",
+          "mo-farah",
+          "menelik-ii",
+          "pope-francis"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "sappho",
+            "name": "Sappho",
+            "birthYear": -630,
+            "deathYear": -570,
+            "description": "Ancient Greek lyric poet from Lesbos, one of the earliest known female poets",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Lesbos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sappho",
+            "interestingFacts": [
+              "Plato called her 'the tenth Muse'",
+              "Only fragments of her work survive — most was lost when the Library of Alexandria was destroyed"
+            ]
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "constantine-the-great",
+            "name": "Constantine the Great",
+            "birthYear": 272,
+            "deathYear": 337,
+            "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+            "categories": [
+              "emperor",
+              "Roman_history",
+              "Christianity"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Niš",
+            "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-mccartney",
+            "name": "Paul McCartney",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Sir James Paul McCartney is an English musician and songwriter. He gained global fame with the Beatles, for whom he was the bassist and keyboardist, and shared primary songwriting and lead vocal",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walton Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-mccartney",
+            "name": "Paul McCartney",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Sir James Paul McCartney is an English musician and songwriter. He gained global fame with the Beatles, for whom he was the bassist and keyboardist, and shared primary songwriting and lead vocal",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walton Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 4,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 4
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 902
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 1670
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 1674
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2572
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 2576
+          }
+        ],
+        "usedPeopleIds": [
+          "sappho",
+          "freddie-mercury",
+          "constantine-the-great",
+          "paul-mccartney"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "stephen-sondheim",
+            "name": "Stephen Sondheim",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Stephen Joshua Sondheim was an American composer and lyricist. Regarded as one of the most important figures in 20th-century theater, he is credited with reinventing the American musical.",
+            "categories": [
+              "composer",
+              "lyricist",
+              "musical_theater"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Sondheim",
+            "interestingFacts": []
+          },
+          {
+            "id": "lawrence-durrell",
+            "name": "Lawrence Durrell",
+            "birthYear": 1912,
+            "deathYear": 1990,
+            "description": "Lawrence George Durrell was an expatriate British novelist, poet, dramatist, and travel writer. He was the eldest brother of naturalist and writer Gerald Durrell.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jalandhar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lawrence_Durrell",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-chatwin",
+            "name": "Bruce Chatwin",
+            "birthYear": 1940,
+            "deathYear": 1989,
+            "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+            "categories": [
+              "writer",
+              "traveler",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sheffield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1912,
+            2021
+          ],
+          [
+            1999,
+            2048
+          ],
+          [
+            1881,
+            1930
+          ],
+          [
+            1940,
+            1989
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1940,
+          1989
+        ],
+        "usedPeopleIds": [
+          "stephen-sondheim",
+          "lawrence-durrell",
+          "bruce-chatwin"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

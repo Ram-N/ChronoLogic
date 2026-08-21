@@ -1,0 +1,813 @@
+{
+  "puzzle_id": "2027-01-02",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          },
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-calvin",
+            "name": "John Calvin",
+            "birthYear": 1509,
+            "deathYear": 1564,
+            "description": "John Calvin was a French theologian, pastor and reformer in Geneva during the Protestant Reformation. He was the principal figure in the development of the system of Christian theology later called",
+            "categories": [
+              "theologian",
+              "religious_leader",
+              "Reformation"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Noyon",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Calvin",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-nyerere",
+            "name": "Julius Nyerere",
+            "birthYear": 1922,
+            "deathYear": 1999,
+            "description": "Julius Kambarage Nyerere was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Butiama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "john-calvin",
+          "name": "John Calvin",
+          "birthYear": 1509,
+          "deathYear": 1564,
+          "description": "John Calvin was a French theologian, pastor and reformer in Geneva during the Protestant Reformation. He was the principal figure in the development of the system of Christian theology later called",
+          "categories": [
+            "theologian",
+            "religious_leader",
+            "Reformation"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Noyon",
+          "wikipedia": "https://en.wikipedia.org/wiki/John_Calvin",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "leopold-sedar-senghor",
+            "name": "Leopold_Sédar_Senghor",
+            "birthYear": 1906,
+            "deathYear": 2001,
+            "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+            "categories": [
+              "politician",
+              "poet",
+              "writer",
+              "intellectual"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Joal-Fadiouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+            "interestingFacts": []
+          },
+          {
+            "id": "julius-nyerere",
+            "name": "Julius Nyerere",
+            "birthYear": 1922,
+            "deathYear": 1999,
+            "description": "Julius Kambarage Nyerere was a Tanzanian politician, anti-colonial activist, revolutionary and political theorist.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Butiama",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+            "interestingFacts": []
+          },
+          {
+            "id": "sally-ride",
+            "name": "Sally Ride",
+            "birthYear": 1951,
+            "deathYear": 2012,
+            "description": "Sally Kristen Ride was an American astronaut and physicist. Born in Southern California, she joined NASA in 1978, and in 1983, became the first American woman and the third woman to fly in space.",
+            "categories": [
+              "astronaut",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sally_Ride",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1926,
+        "usedPeopleIds": [
+          "leopold-sedar-senghor",
+          "sally-ride",
+          "john-calvin",
+          "julius-nyerere"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          },
+          {
+            "id": "voltaire",
+            "name": "Voltaire",
+            "birthYear": 1694,
+            "deathYear": 1778,
+            "description": "French Enlightenment writer and philosopher known for his wit, criticism of Christianity, and advocacy of civil liberties",
+            "categories": [
+              "Writers",
+              "Philosophers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Paris, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Voltaire",
+            "interestingFacts": [
+              "He drank 40 cups of coffee a day mixed with chocolate",
+              "He wrote over 20,000 letters and 2,000 books and pamphlets"
+            ]
+          },
+          {
+            "id": "leonhard-euler",
+            "name": "Leonhard Euler",
+            "birthYear": 1707,
+            "deathYear": 1783,
+            "description": "Leonhard Euler was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Basel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-camus",
+            "name": "Albert Camus",
+            "birthYear": 1913,
+            "deathYear": 1960,
+            "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "Nobel_laureate",
+              "existentialism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dréan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "voltaire",
+            "name": "Voltaire",
+            "birthYear": 1694,
+            "deathYear": 1778,
+            "description": "French Enlightenment writer and philosopher known for his wit, criticism of Christianity, and advocacy of civil liberties",
+            "categories": [
+              "Writers",
+              "Philosophers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Paris, France",
+            "wikipedia": "https://en.wikipedia.org/wiki/Voltaire",
+            "interestingFacts": [
+              "He drank 40 cups of coffee a day mixed with chocolate",
+              "He wrote over 20,000 letters and 2,000 books and pamphlets"
+            ]
+          },
+          {
+            "id": "leonhard-euler",
+            "name": "Leonhard Euler",
+            "birthYear": 1707,
+            "deathYear": 1783,
+            "description": "Leonhard Euler was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Basel",
+            "wikipedia": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-camus",
+            "name": "Albert Camus",
+            "birthYear": 1913,
+            "deathYear": 1960,
+            "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "Nobel_laureate",
+              "existentialism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dréan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "michael-jackson",
+          "albert-camus",
+          "voltaire",
+          "leonhard-euler"
+        ]
+      },
+      "correctAnswer": [
+        "voltaire",
+        "leonhard-euler",
+        "albert-camus",
+        "michael-jackson"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dorothy-hodgkin",
+          "name": "Dorothy Hodgkin",
+          "birthYear": 1910,
+          "deathYear": 1994,
+          "description": "Dorothy Mary Crowfoot Hodgkin was an English chemist who advanced the technique of X-ray crystallography to determine the structure of biomolecules, which became essential for structural biology.",
+          "categories": [
+            "chemist",
+            "biochemist"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Cairo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "rosalind-franklin",
+            "name": "Rosalind Franklin",
+            "birthYear": 1920,
+            "deathYear": 1958,
+            "description": "Rosalind Elsie Franklin was an English chemist and X-ray crystallographer. Her work was central to the understanding of the molecular structures of DNA, RNA, viruses, coal, and graphite.",
+            "categories": [
+              "chemist",
+              "x_ray_crystallographer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Notting Hill",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+            "interestingFacts": []
+          },
+          {
+            "id": "tomiris",
+            "name": "Tomyris",
+            "birthYear": -570,
+            "deathYear": -520,
+            "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "expert",
+            "birthPlace": "Central Asia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+            "interestingFacts": [
+              "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+              "She is one of the earliest known female military leaders in history"
+            ]
+          },
+          {
+            "id": "son-heung-min",
+            "name": "Son Heung-min",
+            "birthYear": 1992,
+            "deathYear": null,
+            "description": "Son Heung-min is a South Korean professional footballer who plays as a left winger for Major League Soccer club Los Angeles FC and captains the South Korea national team.",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chuncheon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Son_Heung-min",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "rosalind-franklin",
+              "name": "Rosalind Franklin",
+              "birthYear": 1920,
+              "deathYear": 1958,
+              "description": "Rosalind Elsie Franklin was an English chemist and X-ray crystallographer. Her work was central to the understanding of the molecular structures of DNA, RNA, viruses, coal, and graphite.",
+              "categories": [
+                "chemist",
+                "x_ray_crystallographer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Notting Hill",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 38
+          },
+          {
+            "person": {
+              "id": "son-heung-min",
+              "name": "Son Heung-min",
+              "birthYear": 1992,
+              "deathYear": null,
+              "description": "Son Heung-min is a South Korean professional footballer who plays as a left winger for Major League Soccer club Los Angeles FC and captains the South Korea national team.",
+              "categories": [
+                "footballer",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chuncheon",
+              "wikipedia": "https://en.wikipedia.org/wiki/Son_Heung-min",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 2
+          },
+          {
+            "person": {
+              "id": "tomiris",
+              "name": "Tomyris",
+              "birthYear": -570,
+              "deathYear": -520,
+              "description": "Queen of the Massagetae who defeated and killed Cyrus the Great of Persia",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "expert",
+              "birthPlace": "Central Asia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tomyris",
+              "interestingFacts": [
+                "According to Herodotus, she dipped Cyrus's severed head in blood to avenge her son",
+                "She is one of the earliest known female military leaders in history"
+              ]
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "dorothy-hodgkin",
+          "rosalind-franklin",
+          "tomiris",
+          "son-heung-min"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "achille-mbembe",
+          "name": "Achille_Mbembe",
+          "birthYear": 1957,
+          "deathYear": null,
+          "description": "Joseph-Achille Mbembe is a Cameroonian historian and political theorist who is a research professor in history and politics at the Wits Institute for Social and Economy Research at the University of",
+          "categories": [
+            "philosopher",
+            "political_theorist",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "Cameroon",
+          "wikipedia": "https://en.wikipedia.org/wiki/Achille_Mbembe",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "imhotep",
+            "name": "Imhotep",
+            "birthYear": -2650,
+            "deathYear": -2600,
+            "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Memphis, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+            "interestingFacts": [
+              "He was one of very few commoners to be deified after death",
+              "He designed the Step Pyramid of Djoser, the first monumental stone building"
+            ]
+          },
+          {
+            "id": "viswanathan-anand",
+            "name": "Viswanathan Anand",
+            "birthYear": 1969,
+            "deathYear": null,
+            "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+            "categories": [
+              "chess_player",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+            "interestingFacts": []
+          },
+          {
+            "id": "geoffrey-chaucer",
+            "name": "Geoffrey Chaucer",
+            "birthYear": 1343,
+            "deathYear": 1400,
+            "description": "Geoffrey Chaucer was an English poet, writer and civil servant best known for The Canterbury Tales. He has been called the 'father of English literature', or alternatively, the 'father of English",
+            "categories": [
+              "poet",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "viswanathan-anand",
+              "name": "Viswanathan Anand",
+              "birthYear": 1969,
+              "deathYear": null,
+              "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+              "categories": [
+                "chess_player",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "geoffrey-chaucer",
+              "name": "Geoffrey Chaucer",
+              "birthYear": 1343,
+              "deathYear": 1400,
+              "description": "Geoffrey Chaucer was an English poet, writer and civil servant best known for The Canterbury Tales. He has been called the 'father of English literature', or alternatively, the 'father of English",
+              "categories": [
+                "poet",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 614
+          },
+          {
+            "person": {
+              "id": "imhotep",
+              "name": "Imhotep",
+              "birthYear": -2650,
+              "deathYear": -2600,
+              "description": "Egyptian polymath who designed the first pyramid and is considered the first physician in history",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "expert",
+              "birthPlace": "Memphis, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Imhotep",
+              "interestingFacts": [
+                "He was one of very few commoners to be deified after death",
+                "He designed the Step Pyramid of Djoser, the first monumental stone building"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 4607
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "viswanathan-anand",
+          "name": "Viswanathan Anand",
+          "birthYear": 1969,
+          "deathYear": null,
+          "description": "Viswanathan \"Vishy\" Anand is an Indian chess grandmaster. Anand is a five-time World Chess Champion, a two-time World Rapid Chess Champion, and a World Blitz Chess Cup Champion.",
+          "categories": [
+            "chess_player",
+            "sportsperson"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Chennai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "achille-mbembe",
+          "imhotep",
+          "viswanathan-anand",
+          "geoffrey-chaucer"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "louis-xiv",
+            "name": "Louis XIV",
+            "birthYear": 1638,
+            "deathYear": 1715,
+            "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed",
+            "categories": [
+              "monarch",
+              "French_history",
+              "absolute_monarchy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Château de Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIV",
+            "interestingFacts": []
+          },
+          {
+            "id": "ashoka",
+            "name": "Ashoka the Great",
+            "birthYear": -304,
+            "deathYear": -232,
+            "description": "Indian emperor of the Maurya Dynasty who converted to Buddhism and spread it across Asia",
+            "categories": [
+              "Rulers",
+              "Religious Leaders"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ashoka",
+            "interestingFacts": [
+              "After the bloody Kalinga War, he renounced violence and embraced Buddhism",
+              "The Ashoka Chakra on India's flag is named after him"
+            ]
+          },
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          },
+          {
+            "id": "kenzaburo-oe",
+            "name": "Kenzaburo Oe",
+            "birthYear": 1935,
+            "deathYear": 2023,
+            "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ōse",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "ashoka",
+            "name": "Ashoka the Great",
+            "birthYear": -304,
+            "deathYear": -232,
+            "description": "Indian emperor of the Maurya Dynasty who converted to Buddhism and spread it across Asia",
+            "categories": [
+              "Rulers",
+              "Religious Leaders"
+            ],
+            "region": "India",
+            "difficulty": "medium",
+            "birthPlace": "Pataliputra, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ashoka",
+            "interestingFacts": [
+              "After the bloody Kalinga War, he renounced violence and embraced Buddhism",
+              "The Ashoka Chakra on India's flag is named after him"
+            ]
+          },
+          {
+            "id": "louis-xiv",
+            "name": "Louis XIV",
+            "birthYear": 1638,
+            "deathYear": 1715,
+            "description": "Louis XIV was King of France from 14 May 1643 until his death in 1715. He is a symbol of the Age of Absolutism in Europe for styling himself as \"The Sun King\" and \"Louis the Great\", which portrayed",
+            "categories": [
+              "monarch",
+              "French_history",
+              "absolute_monarchy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Château de Saint-Germain-en-Laye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_XIV",
+            "interestingFacts": []
+          },
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          },
+          {
+            "id": "kenzaburo-oe",
+            "name": "Kenzaburo Oe",
+            "birthYear": 1935,
+            "deathYear": 2023,
+            "description": "Kenzaburō Ōe  was a Japanese writer and a major figure in contemporary Japanese literature. His novels, short stories and essays, strongly influenced by French and American literature and literary",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ōse",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kenzaburo_Oe",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "louis-xiv",
+          "dhirubhai-ambani",
+          "kenzaburo-oe",
+          "ashoka"
+        ]
+      },
+      "correctAnswer": [
+        "ashoka",
+        "louis-xiv",
+        "dhirubhai-ambani",
+        "kenzaburo-oe"
+      ]
+    }
+  ]
+}

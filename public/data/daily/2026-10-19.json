@@ -1,0 +1,737 @@
+{
+  "puzzle_id": "2026-10-19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "antonie-van-leeuwenhoek",
+            "name": "Antonie van Leeuwenhoek",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+            "categories": [
+              "microscopist",
+              "biologist",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delft",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+            "interestingFacts": []
+          },
+          {
+            "id": "gerald-ford",
+            "name": "Gerald Ford",
+            "birthYear": 1913,
+            "deathYear": 2006,
+            "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+            "interestingFacts": []
+          },
+          {
+            "id": "hatshepsut",
+            "name": "Hatshepsut",
+            "birthYear": -1507,
+            "deathYear": -1458,
+            "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+            "interestingFacts": [
+              "She wore a false beard and male clothing in official representations",
+              "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+            ]
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "hatshepsut",
+            "name": "Hatshepsut",
+            "birthYear": -1507,
+            "deathYear": -1458,
+            "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "medium",
+            "birthPlace": "Thebes, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+            "interestingFacts": [
+              "She wore a false beard and male clothing in official representations",
+              "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+            ]
+          },
+          {
+            "id": "antonie-van-leeuwenhoek",
+            "name": "Antonie van Leeuwenhoek",
+            "birthYear": 1632,
+            "deathYear": 1723,
+            "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+            "categories": [
+              "microscopist",
+              "biologist",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delft",
+            "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+            "interestingFacts": []
+          },
+          {
+            "id": "sri-aurobindo",
+            "name": "Sri Aurobindo",
+            "birthYear": 1872,
+            "deathYear": 1950,
+            "description": "Sri Aurobindo was an Indian philosopher, yogi and nationalist, who is noted for his participation in the movement for India's independence from British rule, he advocated for complete autonomy",
+            "categories": [
+              "philosopher",
+              "writer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sri Aurobindo Bhawan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+            "interestingFacts": []
+          },
+          {
+            "id": "gerald-ford",
+            "name": "Gerald Ford",
+            "birthYear": 1913,
+            "deathYear": 2006,
+            "description": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977. He assumed the presidency after the resignation of Richard Nixon, under whom he served as the 40th vice",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gerald_Ford",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "sri-aurobindo",
+          "antonie-van-leeuwenhoek",
+          "gerald-ford",
+          "hatshepsut"
+        ]
+      },
+      "correctAnswer": [
+        "hatshepsut",
+        "antonie-van-leeuwenhoek",
+        "sri-aurobindo",
+        "gerald-ford"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "daniel-defoe",
+              "name": "Daniel Defoe",
+              "birthYear": 1660,
+              "deathYear": 1731,
+              "description": "Daniel Defoe was an English writer, journalist, merchant and spy. He is famous for his novels Robinson Crusoe (1719), Moll Flanders (1722) and Roxana: The Fortunate Mistress (1724).",
+              "categories": [
+                "writer",
+                "novelist",
+                "journalist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Defoe",
+              "interestingFacts": []
+            },
+            {
+              "id": "andrew-lloyd-webber",
+              "name": "Andrew Lloyd Webber",
+              "birthYear": 1948,
+              "deathYear": null,
+              "description": "Andrew Lloyd Webber, Baron Lloyd-Webber is an English composer and impresario of musical theatre. Several of his musicals have run for more than a decade both in the West End and on Broadway.",
+              "categories": [
+                "composer",
+                "musical_theater"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kensington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "tony-blair",
+              "name": "Tony Blair",
+              "birthYear": 1953,
+              "deathYear": null,
+              "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+              "interestingFacts": []
+            },
+            {
+              "id": "dev-anand",
+              "name": "Dev Anand",
+              "birthYear": 1923,
+              "deathYear": 2011,
+              "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+              "categories": [
+                "actor",
+                "film",
+                "producer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Shakargarh Tehsil",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "john-f-kennedy",
+              "name": "John F. Kennedy",
+              "birthYear": 1917,
+              "deathYear": 1963,
+              "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brookline",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+              "interestingFacts": []
+            },
+            {
+              "id": "henry-viii",
+              "name": "Henry VIII",
+              "birthYear": 1491,
+              "deathYear": 1547,
+              "description": "Henry VIII was King of England and Lord of Ireland from 22 April 1509, and King of England and Ireland from 14 June 1542 until his death in 1547.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Palace of Placentia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_VIII",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "sun-tzu",
+              "name": "Sun Tzu",
+              "birthYear": -544,
+              "deathYear": -496,
+              "description": "Chinese military strategist and philosopher, author of The Art of War",
+              "categories": [
+                "Military Leaders",
+                "Philosophers"
+              ],
+              "region": "Ancient China",
+              "difficulty": "medium",
+              "birthPlace": "Qi, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sun_Tzu",
+              "interestingFacts": [
+                "The Art of War is still studied at military academies and business schools worldwide",
+                "Some historians debate whether he was a single real person or a composite figure"
+              ]
+            },
+            {
+              "id": "mark-twain",
+              "name": "Mark Twain",
+              "birthYear": 1835,
+              "deathYear": 1910,
+              "description": "American writer and humorist, called the father of American literature, author of Adventures of Huckleberry Finn",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Florida, Missouri, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mark_Twain",
+              "interestingFacts": [
+                "He was born and died during appearances of Halley's Comet, and predicted this coincidence",
+                "He lost most of his fortune investing in a typesetting machine that never worked"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "tony-blair",
+            "name": "Tony Blair",
+            "birthYear": 1953,
+            "deathYear": null,
+            "description": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tony_Blair",
+            "interestingFacts": []
+          },
+          {
+            "id": "dev-anand",
+            "name": "Dev Anand",
+            "birthYear": 1923,
+            "deathYear": 2011,
+            "description": "Dev Anand was an Indian actor, writer, director and producer known for his work in Hindi cinema. He is considered as one of the greatest and most successful actors in the history of Indian cinema.",
+            "categories": [
+              "actor",
+              "film",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Shakargarh Tehsil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dev_Anand",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "daniel-defoe",
+          "andrew-lloyd-webber",
+          "tony-blair",
+          "dev-anand",
+          "john-f-kennedy",
+          "henry-viii",
+          "sun-tzu",
+          "mark-twain"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "gordon-moore",
+          "name": "Gordon Moore",
+          "birthYear": 1929,
+          "deathYear": 2023,
+          "description": "Gordon Earle Moore was an American businessman, scientist, engineer, and the co-founder and emeritus chairman of Intel Corporation.",
+          "categories": [
+            "engineer",
+            "entrepreneur",
+            "microprocessor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "San Francisco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Moore",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "burna-boy",
+            "name": "Burna_Boy",
+            "birthYear": 1991,
+            "deathYear": null,
+            "description": "Damini Ebunoluwa Ogulu, known professionally as Burna Boy, is a Nigerian singer, songwriter, and record producer.",
+            "categories": [
+              "singer",
+              "musician",
+              "Afrobeats",
+              "Grammy_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Port Harcourt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Burna_Boy",
+            "interestingFacts": []
+          },
+          {
+            "id": "cyril-ramaphosa",
+            "name": "Cyril_Ramaphosa",
+            "birthYear": 1952,
+            "deathYear": null,
+            "description": "Matamela Cyril Ramaphosa is a South African businessman and politician serving as the president of South Africa since 2018.",
+            "categories": [
+              "politician",
+              "businessman",
+              "trade_unionist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Soweto",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa",
+            "interestingFacts": []
+          },
+          {
+            "id": "muhammad-ali-jinnah",
+            "name": "Muhammad Ali Jinnah",
+            "birthYear": 1876,
+            "deathYear": 1948,
+            "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Karachi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "cyril-ramaphosa",
+              "name": "Cyril_Ramaphosa",
+              "birthYear": 1952,
+              "deathYear": null,
+              "description": "Matamela Cyril Ramaphosa is a South African businessman and politician serving as the president of South Africa since 2018.",
+              "categories": [
+                "politician",
+                "businessman",
+                "trade_unionist",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Soweto",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cyril_Ramaphosa",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 71
+          },
+          {
+            "person": {
+              "id": "burna-boy",
+              "name": "Burna_Boy",
+              "birthYear": 1991,
+              "deathYear": null,
+              "description": "Damini Ebunoluwa Ogulu, known professionally as Burna Boy, is a Nigerian singer, songwriter, and record producer.",
+              "categories": [
+                "singer",
+                "musician",
+                "Afrobeats",
+                "Grammy_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Port Harcourt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Burna_Boy",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 32
+          },
+          {
+            "person": {
+              "id": "muhammad-ali-jinnah",
+              "name": "Muhammad Ali Jinnah",
+              "birthYear": 1876,
+              "deathYear": 1948,
+              "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Karachi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 19
+          }
+        ],
+        "usedPeopleIds": [
+          "gordon-moore",
+          "burna-boy",
+          "cyril-ramaphosa",
+          "muhammad-ali-jinnah"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "elvis-presley",
+          "name": "Elvis Presley",
+          "birthYear": 1935,
+          "deathYear": 1977,
+          "description": "Elvis Aaron Presley was an American singer and actor. Often referred to as the \"King of Rock and Roll or simply \"The King\"\", he is widely regarded as one of the most culturally significant figures of",
+          "categories": [
+            "musician",
+            "singer",
+            "actor",
+            "cultural_icon"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Tupelo",
+          "wikipedia": "https://en.wikipedia.org/wiki/Elvis_Presley",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "jonathan-swift",
+            "name": "Jonathan Swift",
+            "birthYear": 1667,
+            "deathYear": 1745,
+            "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+            "categories": [
+              "writer",
+              "satirist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "maximilien-robespierre",
+            "name": "Maximilien Robespierre",
+            "birthYear": 1758,
+            "deathYear": 1794,
+            "description": "Maximilien François Marie Isidore de Robespierre was a French lawyer and statesman, widely recognised as one of the most influential figures of the French Revolution.",
+            "categories": [
+              "politician",
+              "revolutionary",
+              "French_Revolution"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Arras",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "yuan-longping",
+              "name": "Yuan Longping",
+              "birthYear": 1930,
+              "deathYear": 2021,
+              "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+              "categories": [
+                "agronomist",
+                "scientist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Peking Union Medical College Hospital",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "maximilien-robespierre",
+              "name": "Maximilien Robespierre",
+              "birthYear": 1758,
+              "deathYear": 1794,
+              "description": "Maximilien François Marie Isidore de Robespierre was a French lawyer and statesman, widely recognised as one of the most influential figures of the French Revolution.",
+              "categories": [
+                "politician",
+                "revolutionary",
+                "French_Revolution"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Arras",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 177
+          },
+          {
+            "person": {
+              "id": "jonathan-swift",
+              "name": "Jonathan Swift",
+              "birthYear": 1667,
+              "deathYear": 1745,
+              "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+              "categories": [
+                "writer",
+                "satirist",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dublin",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 268
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "yuan-longping",
+          "name": "Yuan Longping",
+          "birthYear": 1930,
+          "deathYear": 2021,
+          "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+          "categories": [
+            "agronomist",
+            "scientist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Peking Union Medical College Hospital",
+          "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "elvis-presley",
+          "yuan-longping",
+          "jonathan-swift",
+          "maximilien-robespierre"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "eliud-kipchoge",
+          "name": "Eliud_Kipchoge",
+          "birthYear": 1984,
+          "deathYear": null,
+          "description": "Eliud Kipchoge is a Kenyan long-distance runner who competes in the marathon and formerly specialized in the 5000 metres.",
+          "categories": [
+            "athlete",
+            "long_distance_runner",
+            "Olympic_champion"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kapsisiywa",
+          "wikipedia": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "covid-19-pandemic",
+          "name": "COVID-19 Pandemic",
+          "startYear": 2020,
+          "endYear": 2023,
+          "description": "Global pandemic caused by the SARS-CoV-2 virus",
+          "categories": [
+            "cultural"
+          ],
+          "region": "Global"
+        },
+        "correctAge": 36,
+        "ageOptions": [
+          51,
+          54,
+          36,
+          18
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "eliud-kipchoge"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

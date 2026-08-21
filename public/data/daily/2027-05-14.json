@@ -1,0 +1,816 @@
+{
+  "puzzle_id": "2027-05-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "charles-babbage",
+            "name": "Charles Babbage",
+            "birthYear": 1791,
+            "deathYear": 1871,
+            "description": "Charles Babbage was an English polymath. A mathematician, philosopher, inventor and mechanical engineer, Babbage originated the concept of a digital programmable computer.",
+            "categories": [
+              "inventor",
+              "mathematician",
+              "computer_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walworth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Babbage",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-keats",
+            "name": "John Keats",
+            "birthYear": 1795,
+            "deathYear": 1821,
+            "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+            "categories": [
+              "poet",
+              "writer",
+              "romanticism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-more",
+            "name": "Thomas More",
+            "birthYear": 1478,
+            "deathYear": 1535,
+            "description": "Sir Thomas More, venerated in the Catholic Church as a martyr and saint, was an English lawyer, judge, social philosopher, author, statesman, theologian and Renaissance humanist.",
+            "categories": [
+              "philosopher",
+              "statesman",
+              "lawyer",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_More",
+            "interestingFacts": []
+          },
+          {
+            "id": "william-wilberforce",
+            "name": "William Wilberforce",
+            "birthYear": 1759,
+            "deathYear": 1833,
+            "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+            "categories": [
+              "politician",
+              "abolitionist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wilberforce House",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "thomas-more",
+          "name": "Thomas More",
+          "birthYear": 1478,
+          "deathYear": 1535,
+          "description": "Sir Thomas More, venerated in the Catholic Church as a martyr and saint, was an English lawyer, judge, social philosopher, author, statesman, theologian and Renaissance humanist.",
+          "categories": [
+            "philosopher",
+            "statesman",
+            "lawyer",
+            "author"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "London",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thomas_More",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "william-wilberforce",
+            "name": "William Wilberforce",
+            "birthYear": 1759,
+            "deathYear": 1833,
+            "description": "William Wilberforce was a British politician, philanthropist, and a leader of the movement to abolish the Atlantic slave trade.",
+            "categories": [
+              "politician",
+              "abolitionist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Wilberforce House",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-babbage",
+            "name": "Charles Babbage",
+            "birthYear": 1791,
+            "deathYear": 1871,
+            "description": "Charles Babbage was an English polymath. A mathematician, philosopher, inventor and mechanical engineer, Babbage originated the concept of a digital programmable computer.",
+            "categories": [
+              "inventor",
+              "mathematician",
+              "computer_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walworth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Babbage",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-keats",
+            "name": "John Keats",
+            "birthYear": 1795,
+            "deathYear": 1821,
+            "description": "John Keats was an English poet of the second generation of Romantic poets, along with Lord Byron and Percy Bysshe Shelley.",
+            "categories": [
+              "poet",
+              "writer",
+              "romanticism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Keats",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1782,
+        "usedPeopleIds": [
+          "charles-babbage",
+          "john-keats",
+          "thomas-more",
+          "william-wilberforce"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          },
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          },
+          {
+            "id": "didier-drogba",
+            "name": "Didier_Drogba",
+            "birthYear": 1978,
+            "deathYear": null,
+            "description": "Didier Yves Drogba Tébily is an Ivorian former professional footballer who played as a striker. He is the all-time top scorer and former captain of the Ivory Coast national team.",
+            "categories": [
+              "footballer",
+              "activist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abidjan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Didier_Drogba",
+            "interestingFacts": []
+          },
+          {
+            "id": "wright-brothers",
+            "name": "Wilbur Wright",
+            "birthYear": 1867,
+            "deathYear": 1912,
+            "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Millville, Indiana, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+            "interestingFacts": [
+              "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+              "Neither brother ever married — they devoted their lives to aviation"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "wright-brothers",
+            "name": "Wilbur Wright",
+            "birthYear": 1867,
+            "deathYear": 1912,
+            "description": "American aviation pioneer who, with his brother Orville, achieved the first sustained powered flight",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Millville, Indiana, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wright_brothers",
+            "interestingFacts": [
+              "Their first flight at Kitty Hawk lasted only 12 seconds and covered 120 feet",
+              "Neither brother ever married — they devoted their lives to aviation"
+            ]
+          },
+          {
+            "id": "franz-kafka",
+            "name": "Franz Kafka",
+            "birthYear": 1883,
+            "deathYear": 1924,
+            "description": "Franz Kafka was a German-language Jewish Czech writer and novelist born in Prague, in the Austro-Hungarian Empire.",
+            "categories": [
+              "writer",
+              "novelist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Franz_Kafka",
+            "interestingFacts": []
+          },
+          {
+            "id": "abdus-salam",
+            "name": "Abdus Salam",
+            "birthYear": 1926,
+            "deathYear": 1996,
+            "description": "Mohammad Abdus Salam was a Pakistani theoretical physicist and Nobel laureate. He shared the 1979 Nobel Prize in Physics with Steven Weinberg and Sheldon Glashow \"for their contributions to the",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jhang",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdus_Salam",
+            "interestingFacts": []
+          },
+          {
+            "id": "didier-drogba",
+            "name": "Didier_Drogba",
+            "birthYear": 1978,
+            "deathYear": null,
+            "description": "Didier Yves Drogba Tébily is an Ivorian former professional footballer who played as a striker. He is the all-time top scorer and former captain of the Ivory Coast national team.",
+            "categories": [
+              "footballer",
+              "activist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Abidjan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Didier_Drogba",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "wright-brothers",
+          "franz-kafka",
+          "didier-drogba",
+          "abdus-salam"
+        ]
+      },
+      "correctAnswer": [
+        "wright-brothers",
+        "franz-kafka",
+        "abdus-salam",
+        "didier-drogba"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "strive-masiyiwa",
+            "name": "Strive_Masiyiwa",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Strive Masiyiwa is a London-based Zimbabwean billionaire businessman and philanthropist. He is the founder and executive chairman of international technology groups Econet Global and Cassava",
+            "categories": [
+              "businessman",
+              "entrepreneur",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Zimbabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Strive_Masiyiwa",
+            "interestingFacts": []
+          },
+          {
+            "id": "toni-morrison",
+            "name": "Toni Morrison",
+            "birthYear": 1931,
+            "deathYear": 2019,
+            "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+            "categories": [
+              "writer",
+              "novelist",
+              "editor",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lorain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-f-kennedy",
+            "name": "John F. Kennedy",
+            "birthYear": 1917,
+            "deathYear": 1963,
+            "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+            "categories": [
+              "president",
+              "politician",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brookline",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "toni-morrison",
+            "name": "Toni Morrison",
+            "birthYear": 1931,
+            "deathYear": 2019,
+            "description": "Chloe Anthony Wofford \"Toni\" Morrison was an American novelist and editor. She was awarded the Nobel Prize in Literature in 1993. Her first novel, The Bluest Eye, was published in 1970.",
+            "categories": [
+              "writer",
+              "novelist",
+              "editor",
+              "academic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lorain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Toni_Morrison",
+            "interestingFacts": []
+          },
+          {
+            "id": "wilbur-smith",
+            "name": "Wilbur Smith",
+            "birthYear": 1933,
+            "deathYear": 2021,
+            "description": "Wilbur Addison Smith was a Rhodesian-born British-South African novelist specializing in historical fiction about international involvement in Southern Africa across four centuries.",
+            "categories": [
+              "writer",
+              "novelist",
+              "adventure_fiction"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabwe",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wilbur_Smith",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 2,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 2
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 14
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 16
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 28
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 30
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 44
+          }
+        ],
+        "usedPeopleIds": [
+          "strive-masiyiwa",
+          "toni-morrison",
+          "wilbur-smith",
+          "john-f-kennedy"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "friedrich-nietzsche",
+          "name": "Friedrich Nietzsche",
+          "birthYear": 1844,
+          "deathYear": 1900,
+          "description": "Friedrich Wilhelm Nietzsche was a German philosopher and writer who started his career as a classical philologist and turned to philosophy early in his academic career.",
+          "categories": [
+            "philosopher",
+            "writer",
+            "cultural_critic"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Röcken",
+          "wikipedia": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "taylor-swift",
+            "name": "Taylor Swift",
+            "birthYear": 1989,
+            "deathYear": null,
+            "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+            "categories": [
+              "singer",
+              "songwriter",
+              "producer",
+              "businesswoman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "West Reading",
+            "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "joseph-conrad",
+            "name": "Joseph Conrad",
+            "birthYear": 1857,
+            "deathYear": 1924,
+            "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+            "categories": [
+              "writer",
+              "novelist",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Terekhove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+            "interestingFacts": []
+          },
+          {
+            "id": "otto-von-bismarck",
+            "name": "Otto von Bismarck",
+            "birthYear": 1815,
+            "deathYear": 1898,
+            "description": "Prussian statesman who unified Germany and served as its first Chancellor",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "medium",
+            "birthPlace": "Schönhausen, Prussia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+            "interestingFacts": [
+              "He engineered three wars in eight years to unify Germany",
+              "He introduced the world's first welfare state, including health insurance and pensions"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "otto-von-bismarck",
+              "name": "Otto von Bismarck",
+              "birthYear": 1815,
+              "deathYear": 1898,
+              "description": "Prussian statesman who unified Germany and served as its first Chancellor",
+              "categories": [
+                "Political Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "medium",
+              "birthPlace": "Schönhausen, Prussia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+              "interestingFacts": [
+                "He engineered three wars in eight years to unify Germany",
+                "He introduced the world's first welfare state, including health insurance and pensions"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 54
+          },
+          {
+            "person": {
+              "id": "joseph-conrad",
+              "name": "Joseph Conrad",
+              "birthYear": 1857,
+              "deathYear": 1924,
+              "description": "Joseph Conrad was a Polish-British novelist and story writer. He is regarded as one of the greatest writers in the English language and – though he did not speak English fluently until his twenties –",
+              "categories": [
+                "writer",
+                "novelist",
+                "sailor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Terekhove",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 43
+          },
+          {
+            "person": {
+              "id": "taylor-swift",
+              "name": "Taylor Swift",
+              "birthYear": 1989,
+              "deathYear": null,
+              "description": "Taylor Alison Swift is an American singer-songwriter. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "producer",
+                "businesswoman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "West Reading",
+              "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Swift",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "friedrich-nietzsche",
+          "taylor-swift",
+          "joseph-conrad",
+          "otto-von-bismarck"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-b-elion",
+            "name": "Gertrude B. Elion",
+            "birthYear": 1918,
+            "deathYear": 1999,
+            "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+            "categories": [
+              "biochemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "freddie-mercury",
+            "name": "Freddie Mercury",
+            "birthYear": 1946,
+            "deathYear": 1991,
+            "description": "Freddie Mercury was a British singer, songwriter and pianist who achieved global fame as the lead vocalist and pianist of the rock band Queen, which he co-founded with guitarist Brian May and drummer",
+            "categories": [
+              "singer",
+              "songwriter",
+              "musician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Zanzibar City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+            "interestingFacts": []
+          },
+          {
+            "id": "gertrude-b-elion",
+            "name": "Gertrude B. Elion",
+            "birthYear": 1918,
+            "deathYear": 1999,
+            "description": "Gertrude \"Trudy\" Belle Elion was an American biochemist and pharmacologist, who shared the 1988 Nobel Prize in Physiology or Medicine with George H.",
+            "categories": [
+              "biochemist",
+              "pharmacologist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gertrude_B._Elion",
+            "interestingFacts": []
+          },
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "atal-bihari-vajpayee",
+          "chandrasekhara-venkata-raman",
+          "freddie-mercury",
+          "gertrude-b-elion"
+        ]
+      },
+      "correctAnswer": [
+        "chandrasekhara-venkata-raman",
+        "freddie-mercury",
+        "gertrude-b-elion",
+        "atal-bihari-vajpayee"
+      ]
+    }
+  ]
+}

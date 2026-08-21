@@ -1,0 +1,785 @@
+{
+  "puzzle_id": "2027-03-16",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "zinedine-zidane",
+            "name": "Zinedine Zidane",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "French_sport",
+              "coach"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "16th arrondissement of Marseille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          },
+          {
+            "id": "robert-oppenheimer",
+            "name": "Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "military_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-vi",
+            "name": "George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "george-vi",
+            "name": "George VI",
+            "birthYear": 1895,
+            "deathYear": 1952,
+            "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "York Cottage",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-oppenheimer",
+            "name": "Robert Oppenheimer",
+            "birthYear": 1904,
+            "deathYear": 1967,
+            "description": "J. Robert Oppenheimer was an American theoretical physicist who served as the director of the Manhattan Project's Los Alamos Laboratory during World War II.",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "military_scientist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+            "interestingFacts": []
+          },
+          {
+            "id": "wangari-maathai",
+            "name": "Wangari Maathai",
+            "birthYear": 1940,
+            "deathYear": 2011,
+            "description": "Kenyan environmental and political activist, first African woman to win the Nobel Peace Prize",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "Africa",
+            "difficulty": "expert",
+            "birthPlace": "Ihithe, Kenya",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+            "interestingFacts": [
+              "Her Green Belt Movement planted over 51 million trees in Kenya",
+              "She was the first woman in East and Central Africa to earn a doctoral degree"
+            ]
+          },
+          {
+            "id": "zinedine-zidane",
+            "name": "Zinedine Zidane",
+            "birthYear": 1972,
+            "deathYear": null,
+            "description": "Zinedine Yazid Zidane, popularly known as Zizou, is a French professional football manager and former player who played as an attacking midfielder. He is the head coach of the France national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "French_sport",
+              "coach"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "16th arrondissement of Marseille",
+            "wikipedia": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "george-vi",
+          "wangari-maathai",
+          "zinedine-zidane",
+          "robert-oppenheimer"
+        ]
+      },
+      "correctAnswer": [
+        "george-vi",
+        "robert-oppenheimer",
+        "wangari-maathai",
+        "zinedine-zidane"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "tamerlane",
+            "name": "Tamerlane",
+            "birthYear": 1336,
+            "deathYear": 1405,
+            "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+            "categories": [
+              "conqueror",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Shahrisabz",
+            "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+            "interestingFacts": []
+          },
+          {
+            "id": "karl-marx",
+            "name": "Karl Marx",
+            "birthYear": 1818,
+            "deathYear": 1883,
+            "description": "Karl Marx was a German philosopher, social and political theorist, economist, and revolutionary socialist.",
+            "categories": [
+              "philosopher",
+              "economist",
+              "political_theorist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Trier",
+            "wikipedia": "https://en.wikipedia.org/wiki/Karl_Marx",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          },
+          {
+            "id": "yaa-asantewaa",
+            "name": "Yaa_Asantewaa",
+            "birthYear": 1832,
+            "deathYear": 1921,
+            "description": "Yaa Asantewaa I was the Queen Mother of Ejisu in the Ashanti Empire, now part of modern-day Ghana. She was appointed by her brother Nana Akwasi Afrane Okese, the Edwesuhene, or ruler, of Edwesu.",
+            "categories": [
+              "queen_mother",
+              "anti_colonial_leader",
+              "Ghanaian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Besease",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaa_Asantewaa",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "tamerlane",
+          "name": "Tamerlane",
+          "birthYear": 1336,
+          "deathYear": 1405,
+          "description": "Timur, also known as Tamerlane, was a Turco-Mongol conqueror, first ruler of the Timurid dynasty, and the founder of the Timurid Empire, which ruled over modern-day Afghanistan, Iran, and Central",
+          "categories": [
+            "conqueror",
+            "military_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shahrisabz",
+          "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "karl-marx",
+            "name": "Karl Marx",
+            "birthYear": 1818,
+            "deathYear": 1883,
+            "description": "Karl Marx was a German philosopher, social and political theorist, economist, and revolutionary socialist.",
+            "categories": [
+              "philosopher",
+              "economist",
+              "political_theorist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Trier",
+            "wikipedia": "https://en.wikipedia.org/wiki/Karl_Marx",
+            "interestingFacts": []
+          },
+          {
+            "id": "yaa-asantewaa",
+            "name": "Yaa_Asantewaa",
+            "birthYear": 1832,
+            "deathYear": 1921,
+            "description": "Yaa Asantewaa I was the Queen Mother of Ejisu in the Ashanti Empire, now part of modern-day Ghana. She was appointed by her brother Nana Akwasi Afrane Okese, the Edwesuhene, or ruler, of Edwesu.",
+            "categories": [
+              "queen_mother",
+              "anti_colonial_leader",
+              "Ghanaian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Besease",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yaa_Asantewaa",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-louis-stevenson",
+            "name": "Robert Louis Stevenson",
+            "birthYear": 1850,
+            "deathYear": 1894,
+            "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Edinburgh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1833,
+        "usedPeopleIds": [
+          "tamerlane",
+          "karl-marx",
+          "robert-louis-stevenson",
+          "yaa-asantewaa"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "salvador-dali",
+          "name": "Salvador Dali",
+          "birthYear": 1904,
+          "deathYear": 1989,
+          "description": "Salvador Domingo Felipe Jacinto Dalí i Domènech, Marquess of Dalí de Púbol, known as Salvador Dalí, was a Spanish surrealist artist renowned for his technical skill, precise draftsmanship, and the",
+          "categories": [
+            "painter",
+            "artist",
+            "surrealism"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Figueres",
+          "wikipedia": "https://en.wikipedia.org/wiki/Salvador_Dalí",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "yitzhak-rabin",
+            "name": "Yitzhak Rabin",
+            "birthYear": 1922,
+            "deathYear": 1995,
+            "description": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jerusalem",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-cameron",
+            "name": "David Cameron",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "David William Donald Cameron, Baron Cameron of Chipping Norton, is a British politician who served as Prime Minister of the United Kingdom from 2010 to 2016.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marylebone",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Cameron",
+            "interestingFacts": []
+          },
+          {
+            "id": "sean-connery",
+            "name": "Sean Connery",
+            "birthYear": 1930,
+            "deathYear": 2020,
+            "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fountainbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "yitzhak-rabin",
+              "name": "Yitzhak Rabin",
+              "birthYear": 1922,
+              "deathYear": 1995,
+              "description": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995.",
+              "categories": [
+                "politician",
+                "military_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Jerusalem",
+              "wikipedia": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 67
+          },
+          {
+            "person": {
+              "id": "sean-connery",
+              "name": "Sean Connery",
+              "birthYear": 1930,
+              "deathYear": 2020,
+              "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fountainbridge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 59
+          },
+          {
+            "person": {
+              "id": "david-cameron",
+              "name": "David Cameron",
+              "birthYear": 1966,
+              "deathYear": null,
+              "description": "David William Donald Cameron, Baron Cameron of Chipping Norton, is a British politician who served as Prime Minister of the United Kingdom from 2010 to 2016.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marylebone",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Cameron",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 23
+          }
+        ],
+        "usedPeopleIds": [
+          "salvador-dali",
+          "yitzhak-rabin",
+          "david-cameron",
+          "sean-connery"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mark-rothko",
+          "name": "Mark Rothko",
+          "birthYear": 1903,
+          "deathYear": 1970,
+          "description": "Mark Rothko was a Latvian-born American abstract painter. He is best known for his color field paintings that depicted irregular and painterly rectangular regions of color, which he produced from",
+          "categories": [
+            "painter",
+            "artist",
+            "abstract_expressionism"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Daugavpils",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mark_Rothko",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "shah-jahan",
+            "name": "Shah Jahan",
+            "birthYear": 1592,
+            "deathYear": 1666,
+            "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire",
+              "patron_of_architecture"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lahore Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-iii",
+            "name": "Richard III",
+            "birthYear": 1452,
+            "deathYear": 1485,
+            "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+            "categories": [
+              "monarch",
+              "king"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Fotheringhay Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jackie-chan",
+              "name": "Jackie Chan",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+              "categories": [
+                "actor",
+                "martial_artist",
+                "filmmaker"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Victoria Peak",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 16
+          },
+          {
+            "person": {
+              "id": "shah-jahan",
+              "name": "Shah Jahan",
+              "birthYear": 1592,
+              "deathYear": 1666,
+              "description": "Shah Jahan I, also called Shah Jahan the Magnificent, was the fifth Mughal Emperor from 1628 until his deposition in 1658.",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Mughal_Empire",
+                "patron_of_architecture"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lahore Fort",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shah_Jahan",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "richard-iii",
+              "name": "Richard III",
+              "birthYear": 1452,
+              "deathYear": 1485,
+              "description": "Richard III was King of England from 26 June 1483 until his death in 1485. He was the last king of the Plantagenet dynasty and its cadet branch, the House of York; the former had ruled England since",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Fotheringhay Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "mark-rothko",
+          "shah-jahan",
+          "richard-iii",
+          "jackie-chan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "maimonides",
+            "name": "Maimonides",
+            "birthYear": 1138,
+            "deathYear": 1204,
+            "description": "Sephardic Jewish philosopher, astronomer, and physician, one of the most prolific Torah scholars",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders",
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Córdoba, Spain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maimonides",
+            "interestingFacts": [
+              "He was personal physician to Saladin's vizier and later to Saladin himself",
+              "His Guide for the Perplexed influenced Thomas Aquinas and other Christian thinkers"
+            ]
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          },
+          {
+            "id": "tulsidas",
+            "name": "Tulsidas",
+            "birthYear": 1511,
+            "deathYear": 1623,
+            "description": "Rambola Dubey, popularly known as Goswami Tulsīdās, was a Vaishnava (Ramanandi) Hindu saint, devotee (भक्त) and poet, renowned for his devotion to the deity Rama.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rajapur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tulsidas",
+            "interestingFacts": []
+          },
+          {
+            "id": "subrahmanyan-chandrasekhar",
+            "name": "Subrahmanyan Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "maimonides",
+            "name": "Maimonides",
+            "birthYear": 1138,
+            "deathYear": 1204,
+            "description": "Sephardic Jewish philosopher, astronomer, and physician, one of the most prolific Torah scholars",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders",
+              "Scientists"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Córdoba, Spain",
+            "wikipedia": "https://en.wikipedia.org/wiki/Maimonides",
+            "interestingFacts": [
+              "He was personal physician to Saladin's vizier and later to Saladin himself",
+              "His Guide for the Perplexed influenced Thomas Aquinas and other Christian thinkers"
+            ]
+          },
+          {
+            "id": "tulsidas",
+            "name": "Tulsidas",
+            "birthYear": 1511,
+            "deathYear": 1623,
+            "description": "Rambola Dubey, popularly known as Goswami Tulsīdās, was a Vaishnava (Ramanandi) Hindu saint, devotee (भक्त) and poet, renowned for his devotion to the deity Rama.",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rajapur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tulsidas",
+            "interestingFacts": []
+          },
+          {
+            "id": "subrahmanyan-chandrasekhar",
+            "name": "Subrahmanyan Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          },
+          {
+            "id": "kanshi-ram",
+            "name": "Kanshi Ram",
+            "birthYear": 1934,
+            "deathYear": 2006,
+            "description": "Kanshi Ram, also known as Bahujan Nayak or Manyavar, Sahab Kanshiram was an Indian politician and social reformer who worked for the upliftment and political mobilisation of the Bahujans, the",
+            "categories": [
+              "politician",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rupnagar district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kanshi_Ram",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "subrahmanyan-chandrasekhar",
+          "kanshi-ram",
+          "tulsidas",
+          "maimonides"
+        ]
+      },
+      "correctAnswer": [
+        "maimonides",
+        "tulsidas",
+        "subrahmanyan-chandrasekhar",
+        "kanshi-ram"
+      ]
+    }
+  ]
+}

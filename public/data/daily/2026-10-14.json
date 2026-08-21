@@ -1,0 +1,788 @@
+{
+  "puzzle_id": "2026-10-14",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "hippocrates",
+            "name": "Hippocrates",
+            "birthYear": -459,
+            "deathYear": -369,
+            "description": "Hippocrates of Kos, also known as Hippocrates II, named after his grandfather Hippocrates I was a Greek physician and philosopher of the classical period who is considered one of the most outstanding",
+            "categories": [
+              "physician",
+              "ancient_Greece",
+              "medicine"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hippocrates",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-chatwin",
+            "name": "Bruce Chatwin",
+            "birthYear": 1940,
+            "deathYear": 1989,
+            "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+            "categories": [
+              "writer",
+              "traveler",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sheffield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "hippocrates",
+          "name": "Hippocrates",
+          "birthYear": -459,
+          "deathYear": -369,
+          "description": "Hippocrates of Kos, also known as Hippocrates II, named after his grandfather Hippocrates I was a Greek physician and philosopher of the classical period who is considered one of the most outstanding",
+          "categories": [
+            "physician",
+            "ancient_Greece",
+            "medicine"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Kos",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hippocrates",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "bruce-chatwin",
+            "name": "Bruce Chatwin",
+            "birthYear": 1940,
+            "deathYear": 1989,
+            "description": "Charles Bruce Chatwin was an English travel writer, novelist and journalist. His first book, In Patagonia (1977), established Chatwin as a travel writer, although he considered himself instead a",
+            "categories": [
+              "writer",
+              "traveler",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sheffield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Chatwin",
+            "interestingFacts": []
+          },
+          {
+            "id": "steve-biko",
+            "name": "Steve_Biko",
+            "birthYear": 1946,
+            "deathYear": 1977,
+            "description": "Bantu Stephen Biko OMSG was a South African anti-apartheid activist. Ideologically an African nationalist and African socialist, he was at the forefront of a grassroots anti-apartheid campaign known",
+            "categories": [
+              "activist",
+              "anti_apartheid_activist",
+              "political_thinker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tarkastad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Biko",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1939,
+        "usedPeopleIds": [
+          "hippocrates",
+          "yuan-longping",
+          "bruce-chatwin",
+          "steve-biko"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "hatshepsut",
+              "name": "Hatshepsut",
+              "birthYear": -1507,
+              "deathYear": -1458,
+              "description": "One of the most successful pharaohs of ancient Egypt and one of the few women to rule as pharaoh",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "medium",
+              "birthPlace": "Thebes, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hatshepsut",
+              "interestingFacts": [
+                "She wore a false beard and male clothing in official representations",
+                "Her successor Thutmose III tried to erase her from history by destroying her monuments"
+              ]
+            },
+            {
+              "id": "dean-kamen",
+              "name": "Dean Kamen",
+              "birthYear": 1951,
+              "deathYear": null,
+              "description": "Dean Lawrence Kamen is an American engineer, inventor, and businessman. He is known for his invention of the Segway and iBOT, as well as founding the non-profit organization FIRST with Woodie",
+              "categories": [
+                "inventor",
+                "engineer",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Long Island",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dean_Kamen",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "tokugawa-ieyasu",
+              "name": "Tokugawa Ieyasu",
+              "birthYear": 1543,
+              "deathYear": 1616,
+              "description": "Founder and first shogun of the Tokugawa shogunate, which ruled Japan for over 250 years",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Japan",
+              "difficulty": "medium",
+              "birthPlace": "Okazaki, Japan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+              "interestingFacts": [
+                "He waited patiently for decades while rivals fought, then seized power when the time was right",
+                "He died in the same year as Shakespeare and Cervantes"
+              ]
+            },
+            {
+              "id": "nelson-mandela",
+              "name": "Nelson Mandela",
+              "birthYear": 1918,
+              "deathYear": 2013,
+              "description": "South African anti-apartheid revolutionary and political leader who served as President of South Africa",
+              "categories": [
+                "Political Leaders",
+                "Rulers"
+              ],
+              "region": "Africa",
+              "difficulty": "easy",
+              "birthPlace": "Mvezo, South Africa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+              "interestingFacts": [
+                "He spent 27 years in prison before becoming South Africa's first Black president",
+                "He was originally sentenced to life imprisonment on charges of sabotage"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "richard-feynman",
+              "name": "Richard Feynman",
+              "birthYear": 1918,
+              "deathYear": 1988,
+              "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+              "categories": [
+                "physicist",
+                "scientist",
+                "academic",
+                "author"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Far Rockaway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+              "interestingFacts": []
+            },
+            {
+              "id": "alastair-humphreys",
+              "name": "Alastair Humphreys",
+              "birthYear": 1976,
+              "deathYear": null,
+              "description": "Alastair Humphreys is an English adventurer and author. Over a four-year period he bicycled 46,000 miles (74,000 km) around the world. He was a National Geographic Adventurer of the Year in 2012.",
+              "categories": [
+                "adventurer",
+                "explorer",
+                "writer",
+                "cyclist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Humphreys",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "martin-luther-king-jr",
+              "name": "Martin Luther King Jr.",
+              "birthYear": 1929,
+              "deathYear": 1968,
+              "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+              "categories": [
+                "civil_rights_leader",
+                "activist",
+                "minister",
+                "orator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Atlanta",
+              "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+              "interestingFacts": []
+            },
+            {
+              "id": "taharqa",
+              "name": "Taharqa",
+              "birthYear": -720,
+              "deathYear": -663,
+              "description": "Taharqa, also spelled Taharka or Taharqo, was a pharaoh of the Twenty-fifth Dynasty of Egypt and qore (king) of the Kingdom of Kush from 690 to 664 BC.",
+              "categories": [
+                "king",
+                "Kush",
+                "ancient_history"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "",
+              "wikipedia": "https://en.wikipedia.org/wiki/Taharqa",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "richard-feynman",
+            "name": "Richard Feynman",
+            "birthYear": 1918,
+            "deathYear": 1988,
+            "description": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum",
+            "categories": [
+              "physicist",
+              "scientist",
+              "academic",
+              "author"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Far Rockaway",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Feynman",
+            "interestingFacts": []
+          },
+          {
+            "id": "alastair-humphreys",
+            "name": "Alastair Humphreys",
+            "birthYear": 1976,
+            "deathYear": null,
+            "description": "Alastair Humphreys is an English adventurer and author. Over a four-year period he bicycled 46,000 miles (74,000 km) around the world. He was a National Geographic Adventurer of the Year in 2012.",
+            "categories": [
+              "adventurer",
+              "explorer",
+              "writer",
+              "cyclist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Humphreys",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "hatshepsut",
+          "dean-kamen",
+          "tokugawa-ieyasu",
+          "nelson-mandela",
+          "richard-feynman",
+          "alastair-humphreys",
+          "martin-luther-king-jr",
+          "taharqa"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "vasco-da-gama",
+            "name": "Vasco da Gama",
+            "birthYear": 1460,
+            "deathYear": 1525,
+            "description": "Vasco da Gama was a Portuguese mariner, explorer and nobleman. His discovery of the first direct maritime route between Europe and India via the Cape of Good Hope and across the Indian Ocean from",
+            "categories": [
+              "explorer",
+              "navigator",
+              "sailor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-william-iii",
+            "name": "King William III",
+            "birthYear": 1650,
+            "deathYear": 1702,
+            "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Binnenhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "louis-armstrong",
+            "name": "Louis Armstrong",
+            "birthYear": 1901,
+            "deathYear": 1971,
+            "description": "Louis Daniel Armstrong, nicknamed \"Satchmo\", \"Satch\", and \"Pops\", was an American jazz and blues trumpeter and vocalist.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "singer",
+              "jazz_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New Orleans",
+            "wikipedia": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 26,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 26
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 190
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 251
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 277
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 441
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 467
+          }
+        ],
+        "usedPeopleIds": [
+          "vasco-da-gama",
+          "king-william-iii",
+          "robert-noyce",
+          "louis-armstrong"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "stanley-kubrick",
+          "name": "Stanley Kubrick",
+          "birthYear": 1928,
+          "deathYear": 1999,
+          "description": "Stanley Kubrick was an American filmmaker and photographer. A prominent figure of the New Hollywood era, Kubrick is regarded as one of the greatest and most influential filmmakers.",
+          "categories": [
+            "film_director",
+            "screenwriter",
+            "producer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "The Bronx",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "vladimir-the-great",
+            "name": "Vladimir the Great",
+            "birthYear": 956,
+            "deathYear": 1015,
+            "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+            "categories": [
+              "prince",
+              "monarch",
+              "Christianization"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "youssou-n-dour",
+            "name": "Youssou_N'Dour",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Youssou \"Madjiguène\" N'Dour is a Senegalese singer, songwriter, musician, composer, and politician. N'Dour helped develop a style of popular Senegambian music known as mbalax, a genre that has sacred",
+            "categories": [
+              "singer",
+              "musician",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dakar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+            "interestingFacts": []
+          },
+          {
+            "id": "amitabh-bachchan",
+            "name": "Amitabh Bachchan",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "amitabh-bachchan",
+              "name": "Amitabh Bachchan",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "youssou-n-dour",
+              "name": "Youssou_N'Dour",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Youssou \"Madjiguène\" N'Dour is a Senegalese singer, songwriter, musician, composer, and politician. N'Dour helped develop a style of popular Senegambian music known as mbalax, a genre that has sacred",
+              "categories": [
+                "singer",
+                "musician",
+                "politician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dakar",
+              "wikipedia": "https://en.wikipedia.org/wiki/Youssou_N'Dour",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 40
+          },
+          {
+            "person": {
+              "id": "vladimir-the-great",
+              "name": "Vladimir the Great",
+              "birthYear": 956,
+              "deathYear": 1015,
+              "description": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+              "categories": [
+                "prince",
+                "monarch",
+                "Christianization"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "http://www.wikidata.org/.well-known/genid/851bbc5fe938b2946c103a41d9137f11",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_the_Great",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "stanley-kubrick",
+          "vladimir-the-great",
+          "youssou-n-dour",
+          "amitabh-bachchan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "kim-jong-il",
+            "name": "Kim Jong Il",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+            "categories": [
+              "politician",
+              "dictator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vyatskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+            "interestingFacts": []
+          },
+          {
+            "id": "vaclav-havel",
+            "name": "Václav Havel",
+            "birthYear": 1936,
+            "deathYear": 2011,
+            "description": "Václav Havel was a Czech statesman, author, poet, playwright, and dissident. Havel served as the last president of Czechoslovakia from 1989 until 1992, prior to the dissolution of Czechoslovakia on",
+            "categories": [
+              "politician",
+              "writer",
+              "dissident",
+              "Czech_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Prague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Václav_Havel",
+            "interestingFacts": []
+          },
+          {
+            "id": "gordon-moore",
+            "name": "Gordon Moore",
+            "birthYear": 1929,
+            "deathYear": 2023,
+            "description": "Gordon Earle Moore was an American businessman, scientist, engineer, and the co-founder and emeritus chairman of Intel Corporation.",
+            "categories": [
+              "engineer",
+              "entrepreneur",
+              "microprocessor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gordon_Moore",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1861,
+            1931
+          ],
+          [
+            1941,
+            2011
+          ],
+          [
+            2021,
+            2091
+          ],
+          [
+            1929,
+            2023
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1941,
+          2011
+        ],
+        "usedPeopleIds": [
+          "kim-jong-il",
+          "vaclav-havel",
+          "gordon-moore"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

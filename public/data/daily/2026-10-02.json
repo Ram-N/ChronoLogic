@@ -1,0 +1,758 @@
+{
+  "puzzle_id": "2026-10-02",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "jesse-owens",
+              "name": "Jesse Owens",
+              "birthYear": 1913,
+              "deathYear": 1980,
+              "description": "James Cleveland \"Jesse\" Owens was an American track and field athlete who made history at the 1936 Olympic Games by winning four gold medals, setting individual Olympic records in each event, plus",
+              "categories": [
+                "track_and_field_athlete",
+                "athlete",
+                "civil_rights_figure"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Oakville",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Owens",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-william-i",
+              "name": "King William I",
+              "birthYear": 1028,
+              "deathYear": 1087,
+              "description": "William the Conqueror, sometimes called William the Bastard, was the first Norman king of England, reigning from 1066 until his death. A descendant of Rollo, he was Duke of Normandy from 1035 onward.",
+              "categories": [
+                "monarch",
+                "king",
+                "conqueror"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Falaise",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "frederic-chopin",
+              "name": "Frédéric Chopin",
+              "birthYear": 1810,
+              "deathYear": 1849,
+              "description": "Frédéric François Chopin was a Polish composer and virtuoso pianist of the early Romantic period who wrote primarily for solo piano.",
+              "categories": [
+                "composer",
+                "pianist",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Żelazowa Wola",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+              "interestingFacts": []
+            },
+            {
+              "id": "sun-yat-sen",
+              "name": "Sun Yat-sen",
+              "birthYear": 1866,
+              "deathYear": 1925,
+              "description": "Sun Yat-sen was a Chinese physician, revolutionary and political philosopher who founded the Republic of China (ROC) and the Kuomintang (KMT).",
+              "categories": [
+                "revolutionary",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Cuiheng",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "isaac-newton",
+              "name": "Isaac Newton",
+              "birthYear": 1643,
+              "deathYear": 1727,
+              "description": "English mathematician and physicist who formulated the laws of motion and universal gravitation",
+              "categories": [
+                "Scientists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Woolsthorpe, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Newton",
+              "interestingFacts": [
+                "He was born the same year Galileo died",
+                "He spent more time on alchemy and biblical chronology than on physics"
+              ]
+            },
+            {
+              "id": "muhammad-ali-jinnah",
+              "name": "Muhammad Ali Jinnah",
+              "birthYear": 1876,
+              "deathYear": 1948,
+              "description": "Muhammad Ali Jinnah was a barrister, statesman, and the founder of Pakistan. He served as the leader of the All-India Muslim League from 1913 until the independence of Pakistan on 14 August 1947, and",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Karachi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "black-sherif",
+              "name": "Black_Sherif",
+              "birthYear": 2002,
+              "deathYear": null,
+              "description": "Mohammed Ismail Sherif, professionally known as Black Sherif and formerly Blacko, is a Ghanaian singer, rapper and fashion model.",
+              "categories": [
+                "singer",
+                "musician",
+                "hip_hop"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "Konongo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Black_Sherif",
+              "interestingFacts": []
+            },
+            {
+              "id": "jackie-chan",
+              "name": "Jackie Chan",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+              "categories": [
+                "actor",
+                "martial_artist",
+                "filmmaker"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Victoria Peak",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "black-sherif",
+            "name": "Black_Sherif",
+            "birthYear": 2002,
+            "deathYear": null,
+            "description": "Mohammed Ismail Sherif, professionally known as Black Sherif and formerly Blacko, is a Ghanaian singer, rapper and fashion model.",
+            "categories": [
+              "singer",
+              "musician",
+              "hip_hop"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Konongo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Black_Sherif",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jesse-owens",
+          "king-william-i",
+          "frederic-chopin",
+          "sun-yat-sen",
+          "isaac-newton",
+          "muhammad-ali-jinnah",
+          "black-sherif",
+          "jackie-chan"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "akbar",
+            "name": "Akbar",
+            "birthYear": 1542,
+            "deathYear": 1605,
+            "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+            "categories": [
+              "emperor",
+              "statesman",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Umarkot Fort",
+            "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+            "interestingFacts": []
+          },
+          {
+            "id": "thomas-edison",
+            "name": "Thomas Edison",
+            "birthYear": 1847,
+            "deathYear": 1931,
+            "description": "American inventor and businessman who developed the phonograph, motion picture camera, and practical light bulb",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Milan, Ohio, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Edison",
+            "interestingFacts": [
+              "He held 1,093 US patents, more than any other inventor",
+              "He was partially deaf for most of his life and said it helped him concentrate"
+            ]
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "akbar",
+          "name": "Akbar",
+          "birthYear": 1542,
+          "deathYear": 1605,
+          "description": "Akbar, also known as Akbar the Great, was the third Mughal emperor, who reigned from 1556 to 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor",
+          "categories": [
+            "emperor",
+            "statesman",
+            "military_leader"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Umarkot Fort",
+          "wikipedia": "https://en.wikipedia.org/wiki/Akbar",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "thomas-edison",
+            "name": "Thomas Edison",
+            "birthYear": 1847,
+            "deathYear": 1931,
+            "description": "American inventor and businessman who developed the phonograph, motion picture camera, and practical light bulb",
+            "categories": [
+              "Inventors"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Milan, Ohio, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Edison",
+            "interestingFacts": [
+              "He held 1,093 US patents, more than any other inventor",
+              "He was partially deaf for most of his life and said it helped him concentrate"
+            ]
+          },
+          {
+            "id": "georgia-o-keeffe",
+            "name": "Georgia O'Keeffe",
+            "birthYear": 1887,
+            "deathYear": 1986,
+            "description": "Georgia Totto O'Keeffe was an American modernist painter and draftswoman whose career spanned seven decades and whose work remained largely independent of major art movements.",
+            "categories": [
+              "painter",
+              "artist",
+              "modernism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Sun Prairie",
+            "wikipedia": "https://en.wikipedia.org/wiki/Georgia_O'Keeffe",
+            "interestingFacts": []
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1874,
+        "usedPeopleIds": [
+          "chandrasekhara-venkata-raman",
+          "georgia-o-keeffe",
+          "akbar",
+          "thomas-edison"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "narendra-modi",
+            "name": "Narendra Modi",
+            "birthYear": 1950,
+            "deathYear": null,
+            "description": "Narendra Damodardas Modi is an Indian politician who has served as the prime minister of India since 26 May 2014.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vadnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Narendra_Modi",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-richard-i",
+            "name": "King Richard I",
+            "birthYear": 1157,
+            "deathYear": 1199,
+            "description": "Richard I, known as Richard the Lionheart or Richard Cœur de Lion because of his reputation as a great military leader and warrior, was King of England from 1189 until his death in 1199.",
+            "categories": [
+              "monarch",
+              "king",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Beaumont Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "wole-soyinka",
+            "name": "Wole_Soyinka",
+            "birthYear": 1934,
+            "deathYear": null,
+            "description": "Akinwande Oluwole Babatunde Soyinka is a Nigerian writer, playwright, and poet. He has written three novels, ten collections of short stories, seven poetry collections, twenty-five plays and five",
+            "categories": [
+              "writer",
+              "playwright",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogun State",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+            "interestingFacts": []
+          },
+          {
+            "id": "donatello",
+            "name": "Donatello",
+            "birthYear": 1386,
+            "deathYear": 1466,
+            "description": "Donato di Niccolò di Betto Bardi, known mononymously as Donatello, was an Italian sculptor of the Renaissance period.",
+            "categories": [
+              "sculptor",
+              "artist",
+              "renaissance"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donatello",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "narendra-modi",
+            "name": "Narendra Modi",
+            "birthYear": 1950,
+            "deathYear": null,
+            "description": "Narendra Damodardas Modi is an Indian politician who has served as the prime minister of India since 26 May 2014.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vadnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Narendra_Modi",
+            "interestingFacts": []
+          },
+          {
+            "id": "wole-soyinka",
+            "name": "Wole_Soyinka",
+            "birthYear": 1934,
+            "deathYear": null,
+            "description": "Akinwande Oluwole Babatunde Soyinka is a Nigerian writer, playwright, and poet. He has written three novels, ten collections of short stories, seven poetry collections, twenty-five plays and five",
+            "categories": [
+              "writer",
+              "playwright",
+              "poet",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogun State",
+            "wikipedia": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 16,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 16
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 229
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 548
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 564
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 777
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 793
+          }
+        ],
+        "usedPeopleIds": [
+          "narendra-modi",
+          "king-richard-i",
+          "wole-soyinka",
+          "donatello"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "blaise-cendrars",
+          "name": "Blaise Cendrars",
+          "birthYear": 1887,
+          "deathYear": 1961,
+          "description": "Frédéric-Louis Sauser, better known as Blaise Cendrars, was a Swiss-born novelist and poet who became a naturalized French citizen in 1916.",
+          "categories": [
+            "writer",
+            "poet",
+            "traveler",
+            "adventurer"
+          ],
+          "region": "",
+          "difficulty": "difficult",
+          "birthPlace": "La Chaux-de-Fonds",
+          "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Cendrars",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "albert-sabin",
+            "name": "Albert Sabin",
+            "birthYear": 1906,
+            "deathYear": 1993,
+            "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+            "categories": [
+              "virologist",
+              "polio_vaccine",
+              "medical_researcher"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Białystok",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "askia-the-great",
+            "name": "Askia_the_Great",
+            "birthYear": 1443,
+            "deathYear": 1538,
+            "description": "Askia Muhammad Ture I (1443–1538), born Muhammad ibn Abi Bakr al-Turi or Muhammad Ture, was the first ruler of the Askia dynasty of the Songhai Empire, reigning from 1493 to 1528.",
+            "categories": [
+              "king",
+              "Songhai_Empire",
+              "military_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Timbuktu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Askia_Mohammad_I",
+            "interestingFacts": []
+          },
+          {
+            "id": "gregor-mendel",
+            "name": "Gregor Mendel",
+            "birthYear": 1822,
+            "deathYear": 1884,
+            "description": "Gregor Johann Mendel was an Austrian biologist, meteorologist, mathematician, Augustinian friar and abbot of St. Thomas' Abbey in Brno (Brünn), Margraviate of Moravia.",
+            "categories": [
+              "geneticist",
+              "biologist",
+              "genetics"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hynčice",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "albert-sabin",
+              "name": "Albert Sabin",
+              "birthYear": 1906,
+              "deathYear": 1993,
+              "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+              "categories": [
+                "virologist",
+                "polio_vaccine",
+                "medical_researcher"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Białystok",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 19
+          },
+          {
+            "person": {
+              "id": "gregor-mendel",
+              "name": "Gregor Mendel",
+              "birthYear": 1822,
+              "deathYear": 1884,
+              "description": "Gregor Johann Mendel was an Austrian biologist, meteorologist, mathematician, Augustinian friar and abbot of St. Thomas' Abbey in Brno (Brünn), Margraviate of Moravia.",
+              "categories": [
+                "geneticist",
+                "biologist",
+                "genetics"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hynčice",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 65
+          },
+          {
+            "person": {
+              "id": "askia-the-great",
+              "name": "Askia_the_Great",
+              "birthYear": 1443,
+              "deathYear": 1538,
+              "description": "Askia Muhammad Ture I (1443–1538), born Muhammad ibn Abi Bakr al-Turi or Muhammad Ture, was the first ruler of the Askia dynasty of the Songhai Empire, reigning from 1493 to 1528.",
+              "categories": [
+                "king",
+                "Songhai_Empire",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Timbuktu",
+              "wikipedia": "https://en.wikipedia.org/wiki/Askia_Mohammad_I",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 444
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "albert-sabin",
+          "name": "Albert Sabin",
+          "birthYear": 1906,
+          "deathYear": 1993,
+          "description": "Albert Bruce Sabin was a Polish-American medical researcher, best known for developing the oral polio vaccine, which has played a key role in nearly eradicating the disease.",
+          "categories": [
+            "virologist",
+            "polio_vaccine",
+            "medical_researcher"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Białystok",
+          "wikipedia": "https://en.wikipedia.org/wiki/Albert_Sabin",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "blaise-cendrars",
+          "albert-sabin",
+          "askia-the-great",
+          "gregor-mendel"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "king-mswati-iii",
+          "name": "King Mswati III",
+          "birthYear": 1968,
+          "deathYear": null,
+          "description": "Mswati III is the Ngwenyama (King) of Eswatini and head of the Swazi royal family since 1986. He is the head of an absolute monarchy, holding executive authority over all branches of government and",
+          "categories": [
+            "king",
+            "monarch",
+            "Eswatini"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Manzini",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mswati_III",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "rwandan-genocide",
+          "name": "Rwandan Genocide",
+          "startYear": 1994,
+          "endYear": 1994,
+          "description": "Mass slaughter of Tutsi people in Rwanda by Hutu extremists",
+          "categories": [
+            "political"
+          ],
+          "region": "Africa"
+        },
+        "correctAge": 26,
+        "ageOptions": [
+          26,
+          41,
+          13,
+          39
+        ],
+        "correctIndex": 0,
+        "usedPeopleIds": [
+          "king-mswati-iii"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

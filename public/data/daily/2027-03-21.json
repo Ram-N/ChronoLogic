@@ -1,0 +1,727 @@
+{
+  "puzzle_id": "2027-03-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "amrita-sher-gil",
+            "name": "Amrita Sher-Gil",
+            "birthYear": 1913,
+            "deathYear": 1941,
+            "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-hussein-of-jordan",
+            "name": "King Hussein of Jordan",
+            "birthYear": 1935,
+            "deathYear": 1999,
+            "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Jordan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amman",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+            "interestingFacts": []
+          },
+          {
+            "id": "ratan-tata",
+            "name": "Ratan Tata",
+            "birthYear": 1937,
+            "deathYear": 2024,
+            "description": "Ratan Naval Tata was an Indian industrialist and philanthropist. He served as the chairman of Tata Group and Tata Sons from 1991 to 2012, and he held the position of the interim chairman from October",
+            "categories": [
+              "businessperson",
+              "industrialist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ratan_Tata",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-iv",
+            "name": "King Edward IV",
+            "birthYear": 1442,
+            "deathYear": 1483,
+            "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rouen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-edward-iv",
+          "name": "King Edward IV",
+          "birthYear": 1442,
+          "deathYear": 1483,
+          "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+          "categories": [
+            "monarch",
+            "king",
+            "York"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Rouen",
+          "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "amrita-sher-gil",
+            "name": "Amrita Sher-Gil",
+            "birthYear": 1913,
+            "deathYear": 1941,
+            "description": "Amrita Sher-Gil was a Hungarian–Indian painter. She has been called \"one of the greatest avant-garde women artists of the early 20th century\" and a pioneer in modern Indian art.",
+            "categories": [
+              "artist",
+              "painter"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Budapest",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amrita_Sher-Gil",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-hussein-of-jordan",
+            "name": "King Hussein of Jordan",
+            "birthYear": 1935,
+            "deathYear": 1999,
+            "description": "Hussein bin Talal was King of Jordan from 1952 until his death in 1999. A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of the Islamic prophet Muhammad.",
+            "categories": [
+              "king",
+              "monarch",
+              "statesman",
+              "Jordan"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Amman",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hussein_bin_Talal",
+            "interestingFacts": []
+          },
+          {
+            "id": "ratan-tata",
+            "name": "Ratan Tata",
+            "birthYear": 1937,
+            "deathYear": 2024,
+            "description": "Ratan Naval Tata was an Indian industrialist and philanthropist. He served as the chairman of Tata Group and Tata Sons from 1991 to 2012, and he held the position of the interim chairman from October",
+            "categories": [
+              "businessperson",
+              "industrialist",
+              "philanthropist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ratan_Tata",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1928,
+        "usedPeopleIds": [
+          "amrita-sher-gil",
+          "king-hussein-of-jordan",
+          "ratan-tata",
+          "king-edward-iv"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "pierre-de-fermat",
+              "name": "Pierre de Fermat",
+              "birthYear": 1601,
+              "deathYear": 1665,
+              "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+              "categories": [
+                "mathematician",
+                "lawyer",
+                "number_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont-de-Lomagne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+              "interestingFacts": []
+            },
+            {
+              "id": "samudragupta",
+              "name": "Samudragupta",
+              "birthYear": 335,
+              "deathYear": 380,
+              "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Gupta_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Indraprastha",
+              "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "adi-shankara",
+              "name": "Adi Shankara",
+              "birthYear": 788,
+              "deathYear": 820,
+              "description": "Adi Shankara, also called Adi Shankaracharya, was an Indian Vedic scholar-monk, philosopher, and teacher (acharya) of Advaita Vedanta.",
+              "categories": [
+                "philosopher",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Kalady",
+              "wikipedia": "https://en.wikipedia.org/wiki/Adi_Shankara",
+              "interestingFacts": []
+            },
+            {
+              "id": "abdul-hamid-ii",
+              "name": "Abdul Hamid II",
+              "birthYear": 1842,
+              "deathYear": 1918,
+              "description": "Abdülhamid II or Abdul Hamid II was the 34th sultan of the Ottoman Empire, from 1876 to 1909, and the last sultan to exert effective control over the fracturing state.",
+              "categories": [
+                "sultan",
+                "monarch",
+                "Ottoman_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Istanbul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Hamid_II",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ellen-johnson-sirleaf",
+              "name": "Ellen_Johnson_Sirleaf",
+              "birthYear": 1938,
+              "deathYear": null,
+              "description": "Ellen Eugenia Johnson Sirleaf is a Liberian politician who served as the 24th president of Liberia from 2006 to 2018. Sirleaf was the first elected female head of state in Africa.",
+              "categories": [
+                "politician",
+                "stateswoman",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Monrovia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf",
+              "interestingFacts": []
+            },
+            {
+              "id": "deng-xiaoping",
+              "name": "Deng Xiaoping",
+              "birthYear": 1904,
+              "deathYear": 1997,
+              "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+              "categories": [
+                "politician",
+                "statesman",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Guang'an",
+              "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "mohammed-bin-salman",
+              "name": "Mohammed bin Salman",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Mohammed bin Salman Al Saud, also known as MbS, is the de facto ruler of the Kingdom of Saudi Arabia, formally serving as Crown Prince and Prime Minister.",
+              "categories": [
+                "crown_prince",
+                "royal",
+                "politician",
+                "Saudi_Arabia"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Riyadh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman",
+              "interestingFacts": []
+            },
+            {
+              "id": "attila-the-hun",
+              "name": "Attila the Hun",
+              "birthYear": 406,
+              "deathYear": 453,
+              "description": "Ruler of the Hunnic Empire who was one of the most feared enemies of the Western and Eastern Roman Empires",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Pannonia (modern Hungary)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Attila",
+              "interestingFacts": [
+                "He was called the 'Scourge of God' by the Romans",
+                "He reportedly died of a nosebleed on his wedding night"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "ellen-johnson-sirleaf",
+            "name": "Ellen_Johnson_Sirleaf",
+            "birthYear": 1938,
+            "deathYear": null,
+            "description": "Ellen Eugenia Johnson Sirleaf is a Liberian politician who served as the 24th president of Liberia from 2006 to 2018. Sirleaf was the first elected female head of state in Africa.",
+            "categories": [
+              "politician",
+              "stateswoman",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Monrovia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf",
+            "interestingFacts": []
+          },
+          {
+            "id": "deng-xiaoping",
+            "name": "Deng Xiaoping",
+            "birthYear": 1904,
+            "deathYear": 1997,
+            "description": "Deng Xiaoping was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989.",
+            "categories": [
+              "politician",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Guang'an",
+            "wikipedia": "https://en.wikipedia.org/wiki/Deng_Xiaoping",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "pierre-de-fermat",
+          "samudragupta",
+          "adi-shankara",
+          "abdul-hamid-ii",
+          "ellen-johnson-sirleaf",
+          "deng-xiaoping",
+          "mohammed-bin-salman",
+          "attila-the-hun"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "birthYear": 1987,
+          "deathYear": null,
+          "description": "Lionel Andrés \"Leo\" Messi is an Argentine professional footballer who plays as a forward for and captains both Major League Soccer (MLS) club Inter Miami and the Argentina national team.",
+          "categories": [
+            "athlete",
+            "footballer",
+            "Argentine_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Rosario",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lionel_Messi",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-william-iii",
+            "name": "King William III",
+            "birthYear": 1650,
+            "deathYear": 1702,
+            "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Binnenhof",
+            "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "s-chandrasekhar",
+            "name": "S. Chandrasekhar",
+            "birthYear": 1910,
+            "deathYear": 1995,
+            "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Lahore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+            "interestingFacts": []
+          },
+          {
+            "id": "kabir",
+            "name": "Kabir",
+            "birthYear": 1398,
+            "deathYear": 1518,
+            "description": "Kabir was a famous Indian devotional mystic poet and saint. His writings influenced Hinduism's Bhakti movement, and his verses are found in Sikhism's scripture Guru Granth Sahib, the Satguru Granth",
+            "categories": [
+              "poet",
+              "religious_figure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Varanasi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kabir",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "s-chandrasekhar",
+              "name": "S. Chandrasekhar",
+              "birthYear": 1910,
+              "deathYear": 1995,
+              "description": "Subrahmanyan Chandrasekhar was an Indian-American theoretical physicist. He shared the 1983 Nobel Prize in Physics \"for his theoretical studies of the physical processes of importance to the",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Lahore",
+              "wikipedia": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 8
+          },
+          {
+            "person": {
+              "id": "king-william-iii",
+              "name": "King William III",
+              "birthYear": 1650,
+              "deathYear": 1702,
+              "description": "William III and II, also known as William of Orange, was the sovereign Prince of Orange from birth, Stadtholder of Holland, Zeeland, Utrecht, Guelders, and Overijssel in the Dutch Republic from 1672,",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Binnenhof",
+              "wikipedia": "https://en.wikipedia.org/wiki/William_III_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "kabir",
+              "name": "Kabir",
+              "birthYear": 1398,
+              "deathYear": 1518,
+              "description": "Kabir was a famous Indian devotional mystic poet and saint. His writings influenced Hinduism's Bhakti movement, and his verses are found in Sikhism's scripture Guru Granth Sahib, the Satguru Granth",
+              "categories": [
+                "poet",
+                "religious_figure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Varanasi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kabir",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "lionel-messi",
+          "king-william-iii",
+          "s-chandrasekhar",
+          "kabir"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "dadabhai-naoroji",
+          "name": "Dadabhai Naoroji",
+          "birthYear": 1825,
+          "deathYear": 1917,
+          "description": "Dadabhai Naoroji was an Indian political leader, merchant, scholar, and writer who played a role in both Indian and British public life.",
+          "categories": [
+            "politician",
+            "economist",
+            "independence_leader"
+          ],
+          "region": "",
+          "difficulty": "hard",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sren-kierkegaard",
+            "name": "Søren Kierkegaard",
+            "birthYear": 1813,
+            "deathYear": 1855,
+            "description": "Søren Aabye Kierkegaard was a Danish philosopher, Lutheran theologian, poet, social critic, and religious author who is widely considered to be the first existentialist philosopher.",
+            "categories": [
+              "philosopher",
+              "theologian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Copenhagen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Søren_Kierkegaard",
+            "interestingFacts": []
+          },
+          {
+            "id": "f-w-de-klerk",
+            "name": "F._W._de_Klerk",
+            "birthYear": 1936,
+            "deathYear": 2021,
+            "description": "Frederik Willem de Klerk was a South African politician who served as the final state president of South Africa from 1989 to 1994 and as deputy president from 1994 to 1996.",
+            "categories": [
+              "politician",
+              "statesman",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Johannesburg",
+            "wikipedia": "https://en.wikipedia.org/wiki/F._W._de_Klerk",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "sren-kierkegaard",
+              "name": "Søren Kierkegaard",
+              "birthYear": 1813,
+              "deathYear": 1855,
+              "description": "Søren Aabye Kierkegaard was a Danish philosopher, Lutheran theologian, poet, social critic, and religious author who is widely considered to be the first existentialist philosopher.",
+              "categories": [
+                "philosopher",
+                "theologian",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Copenhagen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Søren_Kierkegaard",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 12
+          },
+          {
+            "person": {
+              "id": "c-v-raman",
+              "name": "C. V. Raman",
+              "birthYear": 1888,
+              "deathYear": 1970,
+              "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+              "categories": [
+                "scientist",
+                "physicist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tiruchirappalli",
+              "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 63
+          },
+          {
+            "person": {
+              "id": "f-w-de-klerk",
+              "name": "F._W._de_Klerk",
+              "birthYear": 1936,
+              "deathYear": 2021,
+              "description": "Frederik Willem de Klerk was a South African politician who served as the final state president of South Africa from 1989 to 1994 and as deputy president from 1994 to 1996.",
+              "categories": [
+                "politician",
+                "statesman",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Johannesburg",
+              "wikipedia": "https://en.wikipedia.org/wiki/F._W._de_Klerk",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 111
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "sren-kierkegaard",
+          "name": "Søren Kierkegaard",
+          "birthYear": 1813,
+          "deathYear": 1855,
+          "description": "Søren Aabye Kierkegaard was a Danish philosopher, Lutheran theologian, poet, social critic, and religious author who is widely considered to be the first existentialist philosopher.",
+          "categories": [
+            "philosopher",
+            "theologian",
+            "writer"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Copenhagen",
+          "wikipedia": "https://en.wikipedia.org/wiki/Søren_Kierkegaard",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "dadabhai-naoroji",
+          "sren-kierkegaard",
+          "f-w-de-klerk",
+          "c-v-raman"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "roger-federer",
+          "name": "Roger Federer",
+          "birthYear": 1981,
+          "deathYear": null,
+          "description": "Roger Federer is a Swiss former professional tennis player. He was ranked as the world No. 1 in men's singles by the Association of Tennis Professionals (ATP) for 310 weeks, including a record 237",
+          "categories": [
+            "athlete",
+            "tennis",
+            "Swiss_sport"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Basel",
+          "wikipedia": "https://en.wikipedia.org/wiki/Roger_Federer",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "bosnian-war",
+          "name": "Bosnian War",
+          "startYear": 1992,
+          "endYear": 1995,
+          "description": "Ethnic conflict in Bosnia and Herzegovina following the breakup of Yugoslavia",
+          "categories": [
+            "war"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 11,
+        "ageOptions": [
+          5,
+          17,
+          11,
+          26
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "roger-federer"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

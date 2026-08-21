@@ -1,0 +1,852 @@
+{
+  "puzzle_id": "2027-03-28",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "carl-jung",
+            "name": "Carl Jung",
+            "birthYear": 1875,
+            "deathYear": 1961,
+            "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+            "categories": [
+              "psychologist",
+              "psychiatrist",
+              "analytical_psychology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kesswil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+            "interestingFacts": []
+          },
+          {
+            "id": "gwanggaeto-the-great",
+            "name": "Gwanggaeto the Great",
+            "birthYear": 374,
+            "deathYear": 413,
+            "description": "Gwanggaeto the Great was the nineteenth monarch of Goguryeo. His full posthumous name means \"Entombed in Gukgangsang, Broad Expander of Domain, Peacemaker, Supreme King\", sometimes abbreviated to",
+            "categories": [
+              "king",
+              "monarch",
+              "military_leader",
+              "Korea"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Gungnae",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+            "interestingFacts": []
+          },
+          {
+            "id": "ernest-rutherford",
+            "name": "Ernest Rutherford",
+            "birthYear": 1871,
+            "deathYear": 1937,
+            "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+            "categories": [
+              "physicist",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Spring Grove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+            "interestingFacts": []
+          },
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 1,
+        "outlier": {
+          "id": "gwanggaeto-the-great",
+          "name": "Gwanggaeto the Great",
+          "birthYear": 374,
+          "deathYear": 413,
+          "description": "Gwanggaeto the Great was the nineteenth monarch of Goguryeo. His full posthumous name means \"Entombed in Gukgangsang, Broad Expander of Domain, Peacemaker, Supreme King\", sometimes abbreviated to",
+          "categories": [
+            "king",
+            "monarch",
+            "military_leader",
+            "Korea"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Gungnae",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "booker-t-washington",
+            "name": "Booker T. Washington",
+            "birthYear": 1856,
+            "deathYear": 1915,
+            "description": "Booker Taliaferro Washington was an American educator, author, and orator. Between 1890 and 1915, Washington was the primary leader in the African-American community and of the contemporary Black",
+            "categories": [
+              "educator",
+              "writer",
+              "orator",
+              "civil_rights_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hale's Ford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "ernest-rutherford",
+            "name": "Ernest Rutherford",
+            "birthYear": 1871,
+            "deathYear": 1937,
+            "description": "Ernest Rutherford, 1st Baron Rutherford of Nelson, was a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics.",
+            "categories": [
+              "physicist",
+              "chemist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Spring Grove",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+            "interestingFacts": []
+          },
+          {
+            "id": "carl-jung",
+            "name": "Carl Jung",
+            "birthYear": 1875,
+            "deathYear": 1961,
+            "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+            "categories": [
+              "psychologist",
+              "psychiatrist",
+              "analytical_psychology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kesswil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1867,
+        "usedPeopleIds": [
+          "carl-jung",
+          "gwanggaeto-the-great",
+          "ernest-rutherford",
+          "booker-t-washington"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "tokugawa-ieyasu",
+              "name": "Tokugawa Ieyasu",
+              "birthYear": 1543,
+              "deathYear": 1616,
+              "description": "Founder and first shogun of the Tokugawa shogunate, which ruled Japan for over 250 years",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Japan",
+              "difficulty": "medium",
+              "birthPlace": "Okazaki, Japan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+              "interestingFacts": [
+                "He waited patiently for decades while rivals fought, then seized power when the time was right",
+                "He died in the same year as Shakespeare and Cervantes"
+              ]
+            },
+            {
+              "id": "rudyard-kipling",
+              "name": "Rudyard Kipling",
+              "birthYear": 1865,
+              "deathYear": 1936,
+              "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+              "categories": [
+                "writer",
+                "poet",
+                "journalist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "robert-burns",
+              "name": "Robert Burns",
+              "birthYear": 1759,
+              "deathYear": 1796,
+              "description": "Robert Burns, also known familiarly as Rabbie Burns, was a Scottish poet and lyricist. He is widely regarded as the national poet of Scotland and is celebrated worldwide.",
+              "categories": [
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Alloway",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Burns",
+              "interestingFacts": []
+            },
+            {
+              "id": "bob-marley",
+              "name": "Bob Marley",
+              "birthYear": 1945,
+              "deathYear": 1981,
+              "description": "Robert Nesta Marley was a Jamaican reggae singer, songwriter, and guitarist. Considered one of the pioneers of the genre, he was renowned for his distinctive vocal and songwriting style.",
+              "categories": [
+                "singer",
+                "songwriter",
+                "reggae",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nine Mile",
+              "wikipedia": "https://en.wikipedia.org/wiki/Bob_Marley",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "shinya-yamanaka",
+              "name": "Shinya Yamanaka",
+              "birthYear": 1962,
+              "deathYear": null,
+              "description": "Shinya Yamanaka  is a Japanese stem cell researcher and a Nobel Prize laureate. He is a professor and the director emeritus of Center for iPS Cell Research and Application, Kyoto University; as well",
+              "categories": [
+                "stem_cell_researcher",
+                "scientist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hiraoka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Shinya_Yamanaka",
+              "interestingFacts": []
+            },
+            {
+              "id": "napoleon-bonaparte",
+              "name": "Napoleon Bonaparte",
+              "birthYear": 1769,
+              "deathYear": 1821,
+              "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ajaccio, Corsica",
+              "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+              "interestingFacts": [
+                "He was actually average height for his era — the myth of his shortness came from British propaganda",
+                "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "isambard-kingdom-brunel",
+              "name": "Isambard Kingdom Brunel",
+              "birthYear": 1806,
+              "deathYear": 1859,
+              "description": "Isambard Kingdom Brunel was an English civil and marine engineer considered \"one of the greatest figures of the Industrial Revolution\", \"perhaps the most eminent Victorian engineer\", and one whose",
+              "categories": [
+                "civil_engineer",
+                "mechanical_engineer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Portsmouth",
+              "wikipedia": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+              "interestingFacts": []
+            },
+            {
+              "id": "ludwig-van-beethoven",
+              "name": "Ludwig van Beethoven",
+              "birthYear": 1770,
+              "deathYear": 1827,
+              "description": "Ludwig van Beethoven was a German composer, conductor, and pianist. Regarded as one of the greatest composers in the history of Western music, he was mentored during the Classical period, and his",
+              "categories": [
+                "composer",
+                "musician",
+                "classical_music"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bonn",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 3,
+        "correctPair": [
+          {
+            "id": "isambard-kingdom-brunel",
+            "name": "Isambard Kingdom Brunel",
+            "birthYear": 1806,
+            "deathYear": 1859,
+            "description": "Isambard Kingdom Brunel was an English civil and marine engineer considered \"one of the greatest figures of the Industrial Revolution\", \"perhaps the most eminent Victorian engineer\", and one whose",
+            "categories": [
+              "civil_engineer",
+              "mechanical_engineer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portsmouth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+            "interestingFacts": []
+          },
+          {
+            "id": "ludwig-van-beethoven",
+            "name": "Ludwig van Beethoven",
+            "birthYear": 1770,
+            "deathYear": 1827,
+            "description": "Ludwig van Beethoven was a German composer, conductor, and pianist. Regarded as one of the greatest composers in the history of Western music, he was mentored during the Classical period, and his",
+            "categories": [
+              "composer",
+              "musician",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bonn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tokugawa-ieyasu",
+          "rudyard-kipling",
+          "robert-burns",
+          "bob-marley",
+          "shinya-yamanaka",
+          "napoleon-bonaparte",
+          "isambard-kingdom-brunel",
+          "ludwig-van-beethoven"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          },
+          {
+            "id": "marie-antoinette",
+            "name": "Marie Antoinette",
+            "birthYear": 1755,
+            "deathYear": 1793,
+            "description": "Queen of France whose extravagant lifestyle made her a symbol of royal excess during the French Revolution",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "Vienna, Austria",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marie_Antoinette",
+            "interestingFacts": [
+              "She never actually said 'Let them eat cake' — the phrase predates her by at least 100 years",
+              "She was executed by guillotine at age 37 during the French Revolution"
+            ]
+          },
+          {
+            "id": "chandrasekhara-venkata-raman",
+            "name": "Chandrasekhara Venkata Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "physicist",
+              "optics",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          },
+          {
+            "id": "homi-j-bhabha",
+            "name": "Homi J. Bhabha",
+            "birthYear": 1909,
+            "deathYear": 1966,
+            "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "oginga-odinga",
+            "name": "Oginga_Odinga",
+            "birthYear": 1911,
+            "deathYear": 1994,
+            "description": "Jaramogi Oginga Odinga was a Kenyan politician who became a prominent figure in Kenya's struggle for independence.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bondo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jaramogi_Oginga_Odinga",
+            "interestingFacts": []
+          },
+          {
+            "id": "homi-j-bhabha",
+            "name": "Homi J. Bhabha",
+            "birthYear": 1909,
+            "deathYear": 1966,
+            "description": "Homi Jehangir Bhabha was an Indian nuclear theoretical physicist who is widely credited as the \"father of the Indian nuclear programme\".",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 2,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 21
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 23
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 133
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 154
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 156
+          }
+        ],
+        "usedPeopleIds": [
+          "oginga-odinga",
+          "marie-antoinette",
+          "chandrasekhara-venkata-raman",
+          "homi-j-bhabha"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "n-r-narayana-murthy",
+          "name": "N. R. Narayana Murthy",
+          "birthYear": 1946,
+          "deathYear": null,
+          "description": "Nagavara Ramarao Narayana Murthy is an Indian billionaire businessman. He is the founder of Infosys, and was the chairman, chief executive officer (CEO), president and chief mentor of the company",
+          "categories": [
+            "businessperson",
+            "technology"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Mysore",
+          "wikipedia": "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "king-george-v",
+            "name": "King George V",
+            "birthYear": 1865,
+            "deathYear": 1936,
+            "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+            "categories": [
+              "monarch",
+              "king",
+              "British_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Marlborough House",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+            "interestingFacts": []
+          },
+          {
+            "id": "srinivasa-ramanujan",
+            "name": "Srinivasa Ramanujan",
+            "birthYear": 1887,
+            "deathYear": 1920,
+            "description": "Srinivasa Ramanujan Iyengar was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and",
+            "categories": [
+              "scientist",
+              "mathematician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Erode",
+            "wikipedia": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+            "interestingFacts": []
+          },
+          {
+            "id": "audrey-hepburn",
+            "name": "Audrey Hepburn",
+            "birthYear": 1929,
+            "deathYear": 1993,
+            "description": "Audrey Kathleen Hepburn was a British actress and humanitarian. Recognised as a film and fashion icon, she was ranked by the American Film Institute as the third-greatest female screen legend from",
+            "categories": [
+              "actor",
+              "humanitarian",
+              "British_cinema"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rue Keyenveld - Keienveldstraat",
+            "wikipedia": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "audrey-hepburn",
+              "name": "Audrey Hepburn",
+              "birthYear": 1929,
+              "deathYear": 1993,
+              "description": "Audrey Kathleen Hepburn was a British actress and humanitarian. Recognised as a film and fashion icon, she was ranked by the American Film Institute as the third-greatest female screen legend from",
+              "categories": [
+                "actor",
+                "humanitarian",
+                "British_cinema"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Rue Keyenveld - Keienveldstraat",
+              "wikipedia": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 47
+          },
+          {
+            "person": {
+              "id": "king-george-v",
+              "name": "King George V",
+              "birthYear": 1865,
+              "deathYear": 1936,
+              "description": "George V was King of the United Kingdom and the British Dominions, and Emperor of India, from 6 May 1910 until his death in 1936.",
+              "categories": [
+                "monarch",
+                "king",
+                "British_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marlborough House",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_V",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "srinivasa-ramanujan",
+              "name": "Srinivasa Ramanujan",
+              "birthYear": 1887,
+              "deathYear": 1920,
+              "description": "Srinivasa Ramanujan Iyengar was an Indian mathematician who worked during the early 20th century. He made substantial contributions to mathematical analysis, number theory, infinite series, and",
+              "categories": [
+                "scientist",
+                "mathematician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Erode",
+              "wikipedia": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "n-r-narayana-murthy",
+          "king-george-v",
+          "srinivasa-ramanujan",
+          "audrey-hepburn"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "menelik-ii",
+            "name": "Menelik_II",
+            "birthYear": 1844,
+            "deathYear": 1913,
+            "description": "Menelik II, baptised as Sahle Maryam, was king of Shewa from 1866 to 1889 and Emperor of Ethiopia from 1889 to his death in 1913.",
+            "categories": [
+              "emperor",
+              "military_leader",
+              "Ethiopian_history"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ankober",
+            "wikipedia": "https://en.wikipedia.org/wiki/Menelik_II",
+            "interestingFacts": []
+          },
+          {
+            "id": "percy-fawcett",
+            "name": "Percy Fawcett",
+            "birthYear": 1867,
+            "deathYear": 1925,
+            "description": "Percy Harrison Fawcett was a British geographer, artillery officer, cartographer/surveyor, archaeologist and explorer of South America.",
+            "categories": [
+              "explorer",
+              "archaeologist",
+              "soldier"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Torquay",
+            "wikipedia": "https://en.wikipedia.org/wiki/Percy_Fawcett",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "menelik-ii",
+          "george-washington-carver",
+          "patrick-leigh-fermor",
+          "percy-fawcett"
+        ]
+      },
+      "correctAnswer": [
+        "menelik-ii",
+        "percy-fawcett",
+        "george-washington-carver",
+        "patrick-leigh-fermor"
+      ]
+    }
+  ]
+}

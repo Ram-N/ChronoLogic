@@ -1,0 +1,780 @@
+{
+  "puzzle_id": "2027-08-05",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jagadish-chandra-bose",
+            "name": "Jagadish Chandra Bose",
+            "birthYear": 1858,
+            "deathYear": 1937,
+            "description": "Sir Jagadish Chandra Bose was a polymath with interests in biology, physics and writing science fiction.",
+            "categories": [
+              "scientist",
+              "physicist",
+              "biologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bikrampur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "walt-whitman",
+            "name": "Walt Whitman",
+            "birthYear": 1819,
+            "deathYear": 1892,
+            "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+            "interestingFacts": []
+          },
+          {
+            "id": "buster-keaton",
+            "name": "Buster Keaton",
+            "birthYear": 1895,
+            "deathYear": 1966,
+            "description": "Joseph Frank \"Buster\" Keaton was an American actor, comedian and filmmaker. He is best known for his silent films, in which he performed physical comedy and inventive stunts.",
+            "categories": [
+              "actor",
+              "comedian",
+              "film_director"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Piqua",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buster_Keaton",
+            "interestingFacts": []
+          },
+          {
+            "id": "agatha-christie",
+            "name": "Agatha Christie",
+            "birthYear": 1890,
+            "deathYear": 1976,
+            "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+            "categories": [
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ashfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "walt-whitman",
+            "name": "Walt Whitman",
+            "birthYear": 1819,
+            "deathYear": 1892,
+            "description": "Walter Whitman Jr. was an American poet, essayist, and journalist; he also wrote two novels. He is considered one of the most influential poets in American literature and world literature.",
+            "categories": [
+              "poet",
+              "writer",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Long Island",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walt_Whitman",
+            "interestingFacts": []
+          },
+          {
+            "id": "jagadish-chandra-bose",
+            "name": "Jagadish Chandra Bose",
+            "birthYear": 1858,
+            "deathYear": 1937,
+            "description": "Sir Jagadish Chandra Bose was a polymath with interests in biology, physics and writing science fiction.",
+            "categories": [
+              "scientist",
+              "physicist",
+              "biologist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bikrampur",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+            "interestingFacts": []
+          },
+          {
+            "id": "agatha-christie",
+            "name": "Agatha Christie",
+            "birthYear": 1890,
+            "deathYear": 1976,
+            "description": "Dame Agatha Mary Clarissa Mallowan, Lady Mallowan, usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections,",
+            "categories": [
+              "novelist",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ashfield",
+            "wikipedia": "https://en.wikipedia.org/wiki/Agatha_Christie",
+            "interestingFacts": []
+          },
+          {
+            "id": "buster-keaton",
+            "name": "Buster Keaton",
+            "birthYear": 1895,
+            "deathYear": 1966,
+            "description": "Joseph Frank \"Buster\" Keaton was an American actor, comedian and filmmaker. He is best known for his silent films, in which he performed physical comedy and inventive stunts.",
+            "categories": [
+              "actor",
+              "comedian",
+              "film_director"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Piqua",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buster_Keaton",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "agatha-christie",
+          "walt-whitman",
+          "buster-keaton",
+          "jagadish-chandra-bose"
+        ]
+      },
+      "correctAnswer": [
+        "walt-whitman",
+        "jagadish-chandra-bose",
+        "agatha-christie",
+        "buster-keaton"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "robert-louis-stevenson",
+              "name": "Robert Louis Stevenson",
+              "birthYear": 1850,
+              "deathYear": 1894,
+              "description": "Robert Louis Stevenson was a Scottish novelist, essayist, poet and travel writer. He is best known for the novels Treasure Island (1883), Strange Case of Dr Jekyll and Mr Hyde (1886), and Kidnapped",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Edinburgh",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson",
+              "interestingFacts": []
+            },
+            {
+              "id": "james-cook",
+              "name": "James Cook",
+              "birthYear": 1728,
+              "deathYear": 1779,
+              "description": "Captain James Cook was a British Royal Navy officer, explorer, and cartographer who led three voyages of exploration to the Pacific and Southern Oceans between 1768 and 1779.",
+              "categories": [
+                "explorer",
+                "navigator",
+                "cartographer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Marton",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Cook",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "pierre-de-fermat",
+              "name": "Pierre de Fermat",
+              "birthYear": 1601,
+              "deathYear": 1665,
+              "description": "Pierre de Fermat was a French magistrate, polymath, and above all, a mathematician who is given credit for early developments that led to infinitesimal calculus, including his technique of",
+              "categories": [
+                "mathematician",
+                "lawyer",
+                "number_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Beaumont-de-Lomagne",
+              "wikipedia": "https://en.wikipedia.org/wiki/Pierre_de_Fermat",
+              "interestingFacts": []
+            },
+            {
+              "id": "george-w-bush",
+              "name": "George W. Bush",
+              "birthYear": 1946,
+              "deathYear": null,
+              "description": "George Walker Bush is an American former politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+              "categories": [
+                "president",
+                "politician",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New Haven",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_W._Bush",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "king-harald-v",
+              "name": "King Harald V",
+              "birthYear": 1937,
+              "deathYear": null,
+              "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+              "categories": [
+                "king",
+                "monarch",
+                "Norway"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Skaugum",
+              "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+              "interestingFacts": []
+            },
+            {
+              "id": "albert-camus",
+              "name": "Albert Camus",
+              "birthYear": 1913,
+              "deathYear": 1960,
+              "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+              "categories": [
+                "writer",
+                "philosopher",
+                "Nobel_laureate",
+                "existentialism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dréan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "eli-whitney",
+              "name": "Eli Whitney",
+              "birthYear": 1765,
+              "deathYear": 1825,
+              "description": "Eli Whitney Jr. was an American inventor, widely known for inventing the cotton gin in 1793, one of the key inventions of the Industrial Revolution that shaped the economy of the Antebellum South.",
+              "categories": [
+                "inventor",
+                "engineer",
+                "cotton_gin"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Westborough",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eli_Whitney",
+              "interestingFacts": []
+            },
+            {
+              "id": "maurice-wilkins",
+              "name": "Maurice Wilkins",
+              "birthYear": 1916,
+              "deathYear": 2004,
+              "description": "Maurice Hugh Frederick Wilkins was a New Zealand-born British biophysicist and Nobel laureate whose research spanned multiple areas of physics and biophysics, contributing to the scientific",
+              "categories": [
+                "molecular_biologist",
+                "DNA",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Pongaroa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Maurice_Wilkins",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "king-harald-v",
+            "name": "King Harald V",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Harald V is King of Norway, having reigned since 17 January 1991.",
+            "categories": [
+              "king",
+              "monarch",
+              "Norway"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Skaugum",
+            "wikipedia": "https://en.wikipedia.org/wiki/Harald_V_of_Norway",
+            "interestingFacts": []
+          },
+          {
+            "id": "albert-camus",
+            "name": "Albert Camus",
+            "birthYear": 1913,
+            "deathYear": 1960,
+            "description": "Albert Camus was a French philosopher, novelist, author, dramatist, journalist, world federalist, and political activist.",
+            "categories": [
+              "writer",
+              "philosopher",
+              "Nobel_laureate",
+              "existentialism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dréan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Albert_Camus",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "robert-louis-stevenson",
+          "james-cook",
+          "pierre-de-fermat",
+          "george-w-bush",
+          "king-harald-v",
+          "albert-camus",
+          "eli-whitney",
+          "maurice-wilkins"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "pyotr-ilyich-tchaikovsky",
+          "name": "Pyotr Ilyich Tchaikovsky",
+          "birthYear": 1840,
+          "deathYear": 1893,
+          "description": "Pyotr Ilyich Tchaikovsky was a Russian composer of the Romantic period. He was the first Russian composer whose music made a lasting impression internationally.",
+          "categories": [
+            "composer",
+            "classical_music"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Votkinsk",
+          "wikipedia": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "james-dyson",
+            "name": "James Dyson",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "entrepreneur"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Cromer",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+            "interestingFacts": []
+          },
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-elizabeth-i",
+            "name": "Elizabeth I",
+            "birthYear": 1533,
+            "deathYear": 1603,
+            "description": "Queen of England and Ireland whose reign is known as the Elizabethan era, a period of English cultural flourishing",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Greenwich, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I",
+            "interestingFacts": [
+              "She never married and was known as the 'Virgin Queen'",
+              "She survived several assassination attempts and an attempted invasion by the Spanish Armada"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "dmitri-mendeleev",
+              "name": "Dmitri Mendeleev",
+              "birthYear": 1834,
+              "deathYear": 1907,
+              "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+              "categories": [
+                "scientist",
+                "chemist",
+                "periodic_table"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tobolsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 53
+          },
+          {
+            "person": {
+              "id": "james-dyson",
+              "name": "James Dyson",
+              "birthYear": 1947,
+              "deathYear": null,
+              "description": "Sir James Dyson is an English inventor, industrial designer, farmer, and business magnate who founded the company Dyson.",
+              "categories": [
+                "inventor",
+                "engineer",
+                "entrepreneur"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Cromer",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Dyson",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "queen-elizabeth-i",
+              "name": "Elizabeth I",
+              "birthYear": 1533,
+              "deathYear": 1603,
+              "description": "Queen of England and Ireland whose reign is known as the Elizabethan era, a period of English cultural flourishing",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Greenwich, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I",
+              "interestingFacts": [
+                "She never married and was known as the 'Virgin Queen'",
+                "She survived several assassination attempts and an attempted invasion by the Spanish Armada"
+              ]
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "pyotr-ilyich-tchaikovsky",
+          "james-dyson",
+          "dmitri-mendeleev",
+          "queen-elizabeth-i"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "j-m-coetzee",
+            "name": "J._M._Coetzee",
+            "birthYear": 1940,
+            "deathYear": null,
+            "description": "John Maxwell Coetzee is a South African and Australian novelist, essayist, and translator. The recipient of the 2003 Nobel Prize in Literature, Coetzee is one of the most critically acclaimed and",
+            "categories": [
+              "writer",
+              "novelist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Cape Town",
+            "wikipedia": "https://en.wikipedia.org/wiki/J._M._Coetzee",
+            "interestingFacts": []
+          },
+          {
+            "id": "richard-wagner",
+            "name": "Richard Wagner",
+            "birthYear": 1813,
+            "deathYear": 1883,
+            "description": "Wilhelm Richard Wagner was a German composer, theatre director, essayist, and conductor, best known for his operas, although his mature works are often referred to as music dramas.",
+            "categories": [
+              "composer",
+              "conductor",
+              "opera"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Leipzig",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richard_Wagner",
+            "interestingFacts": []
+          },
+          {
+            "id": "simone-biles",
+            "name": "Simone Biles",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Simone Arianne Biles Owens is an American artistic gymnast. Her 11 Olympic medals and 30 World Championship medals make her the most decorated gymnast in history.",
+            "categories": [
+              "gymnast",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simone_Biles",
+            "interestingFacts": []
+          },
+          {
+            "id": "black-sherif",
+            "name": "Black_Sherif",
+            "birthYear": 2002,
+            "deathYear": null,
+            "description": "Mohammed Ismail Sherif, professionally known as Black Sherif and formerly Blacko, is a Ghanaian singer, rapper and fashion model.",
+            "categories": [
+              "singer",
+              "musician",
+              "hip_hop"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Konongo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Black_Sherif",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          2,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "simone-biles",
+            "name": "Simone Biles",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Simone Arianne Biles Owens is an American artistic gymnast. Her 11 Olympic medals and 30 World Championship medals make her the most decorated gymnast in history.",
+            "categories": [
+              "gymnast",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Columbus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simone_Biles",
+            "interestingFacts": []
+          },
+          {
+            "id": "black-sherif",
+            "name": "Black_Sherif",
+            "birthYear": 2002,
+            "deathYear": null,
+            "description": "Mohammed Ismail Sherif, professionally known as Black Sherif and formerly Blacko, is a Ghanaian singer, rapper and fashion model.",
+            "categories": [
+              "singer",
+              "musician",
+              "hip_hop"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Konongo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Black_Sherif",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 5,
+        "allDistances": [
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 5
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 57
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 62
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 127
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 184
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 189
+          }
+        ],
+        "usedPeopleIds": [
+          "j-m-coetzee",
+          "richard-wagner",
+          "simone-biles",
+          "black-sherif"
+        ]
+      },
+      "correctAnswer": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "cristiano-ronaldo",
+            "name": "Cristiano Ronaldo",
+            "birthYear": 1985,
+            "deathYear": null,
+            "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+            "categories": [
+              "athlete",
+              "footballer",
+              "Portuguese_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Funchal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+            "interestingFacts": []
+          },
+          {
+            "id": "satyajit-ray",
+            "name": "Satyajit Ray",
+            "birthYear": 1921,
+            "deathYear": 1992,
+            "description": "Satyajit Ray was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer.",
+            "categories": [
+              "filmmaker",
+              "artist",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kolkata",
+            "wikipedia": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+            "interestingFacts": []
+          },
+          {
+            "id": "graca-machel",
+            "name": "Graça_Machel",
+            "birthYear": 1945,
+            "deathYear": null,
+            "description": "Graça Machel is a Mozambican politician and humanitarian. She is an international advocate for women's and children's rights and was made an honorary Dame Commander of the Order of the British Empire",
+            "categories": [
+              "politician",
+              "activist",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Portuguese Mozambique",
+            "wikipedia": "https://en.wikipedia.org/wiki/Graca_Machel",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1968,
+            1975
+          ],
+          [
+            1921,
+            2026
+          ],
+          [
+            1985,
+            1992
+          ],
+          [
+            2002,
+            2009
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1985,
+          1992
+        ],
+        "usedPeopleIds": [
+          "cristiano-ronaldo",
+          "satyajit-ray",
+          "graca-machel"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

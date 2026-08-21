@@ -1,0 +1,778 @@
+{
+  "puzzle_id": "2027-03-20",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "dennis-ritchie",
+            "name": "Dennis Ritchie",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Dennis MacAlistair Ritchie was an American computer scientist. He created, together with long-time colleague Ken Thompson, the Unix operating system, C programming language, and B programming",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Unix"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bronxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+            "interestingFacts": []
+          },
+          {
+            "id": "elton-john",
+            "name": "Elton John",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Elton Hercules John is a British singer, composer and pianist. An influential figure in popular culture, he is known for his flamboyant fashion, showmanship and songwriting partnership with the",
+            "categories": [
+              "singer",
+              "pianist",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinner",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
+            "interestingFacts": []
+          },
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          },
+          {
+            "id": "samudragupta",
+            "name": "Samudragupta",
+            "birthYear": 335,
+            "deathYear": 380,
+            "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Gupta_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Indraprastha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "samudragupta",
+          "name": "Samudragupta",
+          "birthYear": 335,
+          "deathYear": 380,
+          "description": "Samudragupta was the second emperor of the Gupta Empire of ancient India. As a son of the Gupta emperor Chandragupta I and the Licchavi princess Kumaradevi, he inherited the kingdom and transformed",
+          "categories": [
+            "emperor",
+            "monarch",
+            "Gupta_Empire"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Indraprastha",
+          "wikipedia": "https://en.wikipedia.org/wiki/Samudragupta",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "ryszard-kapuscinski",
+            "name": "Ryszard Kapuscinski",
+            "birthYear": 1932,
+            "deathYear": 2007,
+            "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+            "categories": [
+              "journalist",
+              "writer",
+              "traveler",
+              "reporter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+            "interestingFacts": []
+          },
+          {
+            "id": "dennis-ritchie",
+            "name": "Dennis Ritchie",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Dennis MacAlistair Ritchie was an American computer scientist. He created, together with long-time colleague Ken Thompson, the Unix operating system, C programming language, and B programming",
+            "categories": [
+              "computer_scientist",
+              "programmer",
+              "Unix"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Bronxville",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+            "interestingFacts": []
+          },
+          {
+            "id": "elton-john",
+            "name": "Elton John",
+            "birthYear": 1947,
+            "deathYear": null,
+            "description": "Sir Elton Hercules John is a British singer, composer and pianist. An influential figure in popular culture, he is known for his flamboyant fashion, showmanship and songwriting partnership with the",
+            "categories": [
+              "singer",
+              "pianist",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Pinner",
+            "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1940,
+        "usedPeopleIds": [
+          "dennis-ritchie",
+          "elton-john",
+          "ryszard-kapuscinski",
+          "samudragupta"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "annie-besant",
+              "name": "Annie Besant",
+              "birthYear": 1847,
+              "deathYear": 1933,
+              "description": "Annie Besant was an English socialist, theosophist, freemason, women's rights and activist, educationist, involved in women's rights, Home Rule, and Indian nationalism.",
+              "categories": [
+                "politician",
+                "social_reformer",
+                "independence_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Clapham",
+              "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+              "interestingFacts": []
+            },
+            {
+              "id": "meghnad-saha",
+              "name": "Meghnad Saha",
+              "birthYear": 1893,
+              "deathYear": 1956,
+              "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+              "categories": [
+                "scientist",
+                "astrophysicist"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Dhaka",
+              "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "stephanie-kwolek",
+              "name": "Stephanie Kwolek",
+              "birthYear": 1923,
+              "deathYear": 2014,
+              "description": "Stephanie Louise Kwolek was a Polish-American chemist known for inventing Kevlar. Her career at the DuPont company spanned more than 40 years.",
+              "categories": [
+                "chemist",
+                "inventor",
+                "Kevlar"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New Kensington",
+              "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+              "interestingFacts": []
+            },
+            {
+              "id": "matsuo-basho",
+              "name": "Matsuo Basho",
+              "birthYear": 1644,
+              "deathYear": 1694,
+              "description": "Matsuo Bashō ; born Matsuo Kinsaku , later known as Matsuo Chūemon Munefusa  was the most famous Japanese poet of the Edo period.",
+              "categories": [
+                "poet",
+                "writer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Bashō's birth house",
+              "wikipedia": "https://en.wikipedia.org/wiki/Matsuo_Basho",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "raphael",
+              "name": "Raphael",
+              "birthYear": 1483,
+              "deathYear": 1520,
+              "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+              "categories": [
+                "painter",
+                "artist",
+                "architect",
+                "renaissance"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Urbino",
+              "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+              "interestingFacts": []
+            },
+            {
+              "id": "walter-brattain",
+              "name": "Walter Brattain",
+              "birthYear": 1902,
+              "deathYear": 1987,
+              "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+              "categories": [
+                "physicist",
+                "inventor",
+                "transistor",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Xiamen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "robert-mugabe",
+              "name": "Robert_Mugabe",
+              "birthYear": 1924,
+              "deathYear": 2019,
+              "description": "Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kutama",
+              "wikipedia": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+              "interestingFacts": []
+            },
+            {
+              "id": "canute-the-great",
+              "name": "Canute the Great",
+              "birthYear": 994,
+              "deathYear": 1035,
+              "description": "Cnut, also known as Canute and with the epithet the Great, was King of England from 1016, King of Denmark from 1018, and King of Norway from 1028 until his death in 1035.",
+              "categories": [
+                "king",
+                "monarch",
+                "Viking"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Denmark",
+              "wikipedia": "https://en.wikipedia.org/wiki/Canute",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "annie-besant",
+            "name": "Annie Besant",
+            "birthYear": 1847,
+            "deathYear": 1933,
+            "description": "Annie Besant was an English socialist, theosophist, freemason, women's rights and activist, educationist, involved in women's rights, Home Rule, and Indian nationalism.",
+            "categories": [
+              "politician",
+              "social_reformer",
+              "independence_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Clapham",
+            "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+            "interestingFacts": []
+          },
+          {
+            "id": "meghnad-saha",
+            "name": "Meghnad Saha",
+            "birthYear": 1893,
+            "deathYear": 1956,
+            "description": "Meghnad Saha was an Indian astrophysicist and politician who helped devise the theory of thermal ionisation.",
+            "categories": [
+              "scientist",
+              "astrophysicist"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Dhaka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Meghnad_Saha",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "annie-besant",
+          "meghnad-saha",
+          "stephanie-kwolek",
+          "matsuo-basho",
+          "raphael",
+          "walter-brattain",
+          "robert-mugabe",
+          "canute-the-great"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "orhan-pamuk",
+          "name": "Orhan Pamuk",
+          "birthYear": 1952,
+          "deathYear": null,
+          "description": "Ferit Orhan Pamuk is a Turkish novelist, screenwriter, academic, and recipient of the 2006 Nobel Prize in Literature.",
+          "categories": [
+            "writer",
+            "novelist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Istanbul",
+          "wikipedia": "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "saladin",
+            "name": "Saladin",
+            "birthYear": 1137,
+            "deathYear": 1193,
+            "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Tikrit, Iraq",
+            "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+            "interestingFacts": [
+              "He was respected by both Muslims and Christians for his chivalry and mercy",
+              "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+            ]
+          },
+          {
+            "id": "steve-jobs",
+            "name": "Steve Jobs",
+            "birthYear": 1955,
+            "deathYear": 2011,
+            "description": "Steven Paul Jobs was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Inc.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "inventor",
+              "technology_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Francisco",
+            "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+            "interestingFacts": []
+          },
+          {
+            "id": "michelangelo",
+            "name": "Michelangelo",
+            "birthYear": 1475,
+            "deathYear": 1564,
+            "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+            "categories": [
+              "Artists"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Caprese, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+            "interestingFacts": [
+              "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+              "He wrote a poem complaining about the neck pain from painting the ceiling"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "steve-jobs",
+              "name": "Steve Jobs",
+              "birthYear": 1955,
+              "deathYear": 2011,
+              "description": "Steven Paul Jobs was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Inc.",
+              "categories": [
+                "entrepreneur",
+                "businessman",
+                "inventor",
+                "technology_pioneer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Francisco",
+              "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 3
+          },
+          {
+            "person": {
+              "id": "michelangelo",
+              "name": "Michelangelo",
+              "birthYear": 1475,
+              "deathYear": 1564,
+              "description": "Italian sculptor, painter, and architect of the High Renaissance, creator of the Sistine Chapel ceiling",
+              "categories": [
+                "Artists"
+              ],
+              "region": "Renaissance Europe",
+              "difficulty": "easy",
+              "birthPlace": "Caprese, Italy",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michelangelo",
+              "interestingFacts": [
+                "He painted the Sistine Chapel ceiling while standing, not lying on his back as popularly believed",
+                "He wrote a poem complaining about the neck pain from painting the ceiling"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 477
+          },
+          {
+            "person": {
+              "id": "saladin",
+              "name": "Saladin",
+              "birthYear": 1137,
+              "deathYear": 1193,
+              "description": "Kurdish Muslim leader who recaptured Jerusalem from the Crusaders and founded the Ayyubid dynasty",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Tikrit, Iraq",
+              "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+              "interestingFacts": [
+                "He was respected by both Muslims and Christians for his chivalry and mercy",
+                "When he died, he had given away so much wealth that he didn't have enough money for his own funeral"
+              ]
+            },
+            "originalIndex": 0,
+            "gap": 815
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "steve-jobs",
+          "name": "Steve Jobs",
+          "birthYear": 1955,
+          "deathYear": 2011,
+          "description": "Steven Paul Jobs was an American businessman, inventor, and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Inc.",
+          "categories": [
+            "entrepreneur",
+            "businessman",
+            "inventor",
+            "technology_pioneer"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "San Francisco",
+          "wikipedia": "https://en.wikipedia.org/wiki/Steve_Jobs",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "orhan-pamuk",
+          "saladin",
+          "steve-jobs",
+          "michelangelo"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "king-zog-i",
+          "name": "King Zog I",
+          "birthYear": 1895,
+          "deathYear": 1961,
+          "description": "Zog I was an Albanian statesman and aristocrat who served as the leader of Albania from 1922 to 1939. At age 27, he first served as Albania's youngest ever prime minister (1922–1924), then as",
+          "categories": [
+            "king",
+            "monarch",
+            "Albania"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Burgajet",
+          "wikipedia": "https://en.wikipedia.org/wiki/Zog_I",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "dmitri-mendeleev",
+            "name": "Dmitri Mendeleev",
+            "birthYear": 1834,
+            "deathYear": 1907,
+            "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+            "categories": [
+              "scientist",
+              "chemist",
+              "periodic_table"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tobolsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+            "interestingFacts": []
+          },
+          {
+            "id": "hirohito",
+            "name": "Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          },
+          {
+            "id": "amitabh-bachchan",
+            "name": "Amitabh Bachchan",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Prayagraj",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "hirohito",
+              "name": "Hirohito",
+              "birthYear": 1901,
+              "deathYear": 1989,
+              "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+              "categories": [
+                "emperor",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Akasaka Estate",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 60
+          },
+          {
+            "person": {
+              "id": "amitabh-bachchan",
+              "name": "Amitabh Bachchan",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Amitabh Bachchan is an Indian actor, playback singer, and producer who primarily works in Hindi cinema.",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 19
+          },
+          {
+            "person": {
+              "id": "dmitri-mendeleev",
+              "name": "Dmitri Mendeleev",
+              "birthYear": 1834,
+              "deathYear": 1907,
+              "description": "Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+              "categories": [
+                "scientist",
+                "chemist",
+                "periodic_table"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Tobolsk",
+              "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 12
+          }
+        ],
+        "usedPeopleIds": [
+          "king-zog-i",
+          "dmitri-mendeleev",
+          "hirohito",
+          "amitabh-bachchan"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "shohei-ohtani",
+            "name": "Shohei Ohtani",
+            "birthYear": 1994,
+            "deathYear": null,
+            "description": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB).",
+            "categories": [
+              "baseball_player",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mizusawa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Shohei_Ohtani",
+            "interestingFacts": []
+          },
+          {
+            "id": "bismillah-khan",
+            "name": "Bismillah Khan",
+            "birthYear": 1916,
+            "deathYear": 2006,
+            "description": "Ustad Bismillah Khan, often referred to by the title Ustad, was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument.",
+            "categories": [
+              "musician",
+              "shehnai_player"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Dumraon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+            "interestingFacts": []
+          },
+          {
+            "id": "chinua-achebe",
+            "name": "Chinua_Achebe",
+            "birthYear": 1930,
+            "deathYear": 2013,
+            "description": "Chinua Achebe was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogidi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            2016,
+            2028
+          ],
+          [
+            1972,
+            1984
+          ],
+          [
+            1994,
+            2006
+          ],
+          [
+            1916,
+            2026
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1994,
+          2006
+        ],
+        "usedPeopleIds": [
+          "shohei-ohtani",
+          "bismillah-khan",
+          "chinua-achebe"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

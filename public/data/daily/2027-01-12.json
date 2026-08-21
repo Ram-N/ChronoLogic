@@ -1,0 +1,787 @@
+{
+  "puzzle_id": "2027-01-12",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "pythagoras",
+            "name": "Pythagoras",
+            "birthYear": -570,
+            "deathYear": -495,
+            "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Samos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+            "interestingFacts": [
+              "His followers believed that mathematics was the basis of all reality",
+              "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+            ]
+          },
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "pythagoras",
+            "name": "Pythagoras",
+            "birthYear": -570,
+            "deathYear": -495,
+            "description": "Greek mathematician and philosopher who founded the Pythagorean school and the famous theorem bearing his name",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "medium",
+            "birthPlace": "Samos, Greece",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pythagoras",
+            "interestingFacts": [
+              "His followers believed that mathematics was the basis of all reality",
+              "The Pythagoreans kept their mathematical discoveries secret and were a semi-religious cult"
+            ]
+          },
+          {
+            "id": "genghis-khan",
+            "name": "Genghis Khan",
+            "birthYear": 1162,
+            "deathYear": 1227,
+            "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+            "categories": [
+              "Rulers",
+              "Military Leaders"
+            ],
+            "region": "Central Asia",
+            "difficulty": "easy",
+            "birthPlace": "Khentii, Mongolia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+            "interestingFacts": [
+              "About 0.5% of the world's male population may be descended from him",
+              "His empire had a postal system that could deliver messages across Asia in days"
+            ]
+          },
+          {
+            "id": "pablo-neruda",
+            "name": "Pablo Neruda",
+            "birthYear": 1904,
+            "deathYear": 1973,
+            "description": "Pablo Neruda was a Chilean poet-diplomat and politician who won the 1971 Nobel Prize in Literature. Neruda became known as a poet when he was 13 years old and wrote in a variety of styles, including",
+            "categories": [
+              "poet",
+              "diplomat",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Parral",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Neruda",
+            "interestingFacts": []
+          },
+          {
+            "id": "masayoshi-son",
+            "name": "Masayoshi Son",
+            "birthYear": 1957,
+            "deathYear": null,
+            "description": "Masayoshi Son is a Japanese entrepreneur, investor, and philanthropist. A Zainichi Korean, he is the founder, chairman and chief executive of SoftBank Group (SBG), a technology-focused investment",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Tosu",
+            "wikipedia": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "pablo-neruda",
+          "masayoshi-son",
+          "pythagoras",
+          "genghis-khan"
+        ]
+      },
+      "correctAnswer": [
+        "pythagoras",
+        "genghis-khan",
+        "pablo-neruda",
+        "masayoshi-son"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "gustav-klimt",
+              "name": "Gustav Klimt",
+              "birthYear": 1862,
+              "deathYear": 1918,
+              "description": "Gustav Klimt was an Austrian symbolist painter and a founding member of the Vienna Secession movement. His work helped define the Art Nouveau style in Europe.",
+              "categories": [
+                "painter",
+                "artist",
+                "symbolism"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Baumgarten",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gustav_Klimt",
+              "interestingFacts": []
+            },
+            {
+              "id": "jack-kerouac",
+              "name": "Jack Kerouac",
+              "birthYear": 1922,
+              "deathYear": 1969,
+              "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+              "categories": [
+                "writer",
+                "novelist",
+                "traveler",
+                "beat_generation"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lowell",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "buzz-aldrin",
+              "name": "Buzz Aldrin",
+              "birthYear": 1930,
+              "deathYear": null,
+              "description": "Buzz Aldrin is an American former astronaut, aeronautical engineer, and fighter pilot. He was the second person to walk on the Moon after mission commander Neil Armstrong.",
+              "categories": [
+                "astronaut",
+                "engineer",
+                "pilot"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mountainside Medical Center",
+              "wikipedia": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+              "interestingFacts": []
+            },
+            {
+              "id": "walter-brattain",
+              "name": "Walter Brattain",
+              "birthYear": 1902,
+              "deathYear": 1987,
+              "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+              "categories": [
+                "physicist",
+                "inventor",
+                "transistor",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Xiamen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "louisa-may-alcott",
+              "name": "Louisa May Alcott",
+              "birthYear": 1832,
+              "deathYear": 1888,
+              "description": "Louisa May Alcott was an American novelist, short story writer, and poet best known for writing the novel Little Women (1868) and its sequels Good Wives (1869), Little Men (1871), and Jo's Boys",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Germantown",
+              "wikipedia": "https://en.wikipedia.org/wiki/Louisa_May_Alcott",
+              "interestingFacts": []
+            },
+            {
+              "id": "ashoka",
+              "name": "Ashoka the Great",
+              "birthYear": -304,
+              "deathYear": -232,
+              "description": "Indian emperor of the Maurya Dynasty who converted to Buddhism and spread it across Asia",
+              "categories": [
+                "Rulers",
+                "Religious Leaders"
+              ],
+              "region": "India",
+              "difficulty": "medium",
+              "birthPlace": "Pataliputra, India",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ashoka",
+              "interestingFacts": [
+                "After the bloody Kalinga War, he renounced violence and embraced Buddhism",
+                "The Ashoka Chakra on India's flag is named after him"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "indira-gandhi",
+              "name": "Indira Gandhi",
+              "birthYear": 1917,
+              "deathYear": 1984,
+              "description": "Indira Priyadarshini Gandhi was an Indian stateswoman who twice served as the prime minister of India from 1966 to 1977 and again from 1980 until her assassination in 1984.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Prayagraj",
+              "wikipedia": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+              "interestingFacts": []
+            },
+            {
+              "id": "jeremy-bentham",
+              "name": "Jeremy Bentham",
+              "birthYear": 1748,
+              "deathYear": 1832,
+              "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+              "categories": [
+                "philosopher",
+                "jurist",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "buzz-aldrin",
+            "name": "Buzz Aldrin",
+            "birthYear": 1930,
+            "deathYear": null,
+            "description": "Buzz Aldrin is an American former astronaut, aeronautical engineer, and fighter pilot. He was the second person to walk on the Moon after mission commander Neil Armstrong.",
+            "categories": [
+              "astronaut",
+              "engineer",
+              "pilot"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mountainside Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-brattain",
+            "name": "Walter Brattain",
+            "birthYear": 1902,
+            "deathYear": 1987,
+            "description": "Walter Houser Brattain was an American physicist who shared the 1956 Nobel Prize in Physics with John Bardeen and William Shockley for their invention of the point-contact transistor.",
+            "categories": [
+              "physicist",
+              "inventor",
+              "transistor",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Xiamen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Houser_Brattain",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "gustav-klimt",
+          "jack-kerouac",
+          "buzz-aldrin",
+          "walter-brattain",
+          "louisa-may-alcott",
+          "ashoka",
+          "indira-gandhi",
+          "jeremy-bentham"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "mao-zedong",
+          "name": "Mao Zedong",
+          "birthYear": 1893,
+          "deathYear": 1976,
+          "description": "Mao Zedong was a Chinese communist revolutionary, political theorist and the founder of the People's Republic of China (PRC).",
+          "categories": [
+            "politician",
+            "revolutionary",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Shaoshan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mao_Zedong",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "james-fenimore-cooper",
+            "name": "James Fenimore Cooper",
+            "birthYear": 1789,
+            "deathYear": 1851,
+            "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+            "categories": [
+              "novelist",
+              "writer",
+              "adventure"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Burlington City",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+            "interestingFacts": []
+          },
+          {
+            "id": "virat-kohli",
+            "name": "Virat Kohli",
+            "birthYear": 1988,
+            "deathYear": null,
+            "description": "Virat Kohli is an Indian international cricketer and former all-format captain of the Indian national cricket team. He is a right-handed batter and an occasional right-arm medium-pace bowler.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Delhi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Virat_Kohli",
+            "interestingFacts": []
+          },
+          {
+            "id": "haile-gebrselassie",
+            "name": "Haile_Gebrselassie",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Haile Gebrselassie is an Ethiopian former long-distance track, road running athlete, and businessman. He won two Olympic gold medals and four World Championship titles over the 10,000 metres and won",
+            "categories": [
+              "athlete",
+              "long_distance_runner",
+              "Olympic_champion"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Assela",
+            "wikipedia": "https://en.wikipedia.org/wiki/Haile_Gebrselassie",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "haile-gebrselassie",
+              "name": "Haile_Gebrselassie",
+              "birthYear": 1973,
+              "deathYear": null,
+              "description": "Haile Gebrselassie is an Ethiopian former long-distance track, road running athlete, and businessman. He won two Olympic gold medals and four World Championship titles over the 10,000 metres and won",
+              "categories": [
+                "athlete",
+                "long_distance_runner",
+                "Olympic_champion"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Assela",
+              "wikipedia": "https://en.wikipedia.org/wiki/Haile_Gebrselassie",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 3
+          },
+          {
+            "person": {
+              "id": "james-fenimore-cooper",
+              "name": "James Fenimore Cooper",
+              "birthYear": 1789,
+              "deathYear": 1851,
+              "description": "James Fenimore Cooper was an American writer of the first half of the 19th century, whose historical romances depicting colonial and indigenous characters from the 17th to the 19th centuries brought",
+              "categories": [
+                "novelist",
+                "writer",
+                "adventure"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Burlington City",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "virat-kohli",
+              "name": "Virat Kohli",
+              "birthYear": 1988,
+              "deathYear": null,
+              "description": "Virat Kohli is an Indian international cricketer and former all-format captain of the Indian national cricket team. He is a right-handed batter and an occasional right-arm medium-pace bowler.",
+              "categories": [
+                "cricketer",
+                "sportsperson"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Delhi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Virat_Kohli",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "mao-zedong",
+          "james-fenimore-cooper",
+          "virat-kohli",
+          "haile-gebrselassie"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "rudyard-kipling",
+          "name": "Rudyard Kipling",
+          "birthYear": 1865,
+          "deathYear": 1936,
+          "description": "Joseph Rudyard Kipling was an English journalist, novelist, poet and short-story writer. He was born in British India, which inspired much of his work.",
+          "categories": [
+            "writer",
+            "poet",
+            "journalist",
+            "Nobel_laureate"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Mumbai",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rudyard_Kipling",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "roald-amundsen",
+            "name": "Roald Amundsen",
+            "birthYear": 1872,
+            "deathYear": 1928,
+            "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+            "categories": [
+              "explorer",
+              "polar_explorer",
+              "navigator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Borge Municipality",
+            "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-noor",
+            "name": "Queen Noor",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "Noor Al Hussein is an American-born Jordanian philanthropist and activist who was the fourth wife and widow of King Hussein of Jordan.",
+            "categories": [
+              "queen",
+              "royal",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Washington, D.C.",
+            "wikipedia": "https://en.wikipedia.org/wiki/Queen_Noor_of_Jordan",
+            "interestingFacts": []
+          },
+          {
+            "id": "a-r-rahman",
+            "name": "A. R. Rahman",
+            "birthYear": 1966,
+            "deathYear": null,
+            "description": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly",
+            "categories": [
+              "musician",
+              "composer",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chennai",
+            "wikipedia": "https://en.wikipedia.org/wiki/A._R._Rahman",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "roald-amundsen",
+              "name": "Roald Amundsen",
+              "birthYear": 1872,
+              "deathYear": 1928,
+              "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+              "categories": [
+                "explorer",
+                "polar_explorer",
+                "navigator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Borge Municipality",
+              "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 7
+          },
+          {
+            "person": {
+              "id": "queen-noor",
+              "name": "Queen Noor",
+              "birthYear": 1951,
+              "deathYear": null,
+              "description": "Noor Al Hussein is an American-born Jordanian philanthropist and activist who was the fourth wife and widow of King Hussein of Jordan.",
+              "categories": [
+                "queen",
+                "royal",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Washington, D.C.",
+              "wikipedia": "https://en.wikipedia.org/wiki/Queen_Noor_of_Jordan",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 86
+          },
+          {
+            "person": {
+              "id": "a-r-rahman",
+              "name": "A. R. Rahman",
+              "birthYear": 1966,
+              "deathYear": null,
+              "description": "Allah Rakha Rahman, also known as ARR, is an Indian music composer, record producer, singer, songwriter, multi-instrumentalist, and philanthropist known for his works in Indian cinema; predominantly",
+              "categories": [
+                "musician",
+                "composer",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chennai",
+              "wikipedia": "https://en.wikipedia.org/wiki/A._R._Rahman",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 101
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "roald-amundsen",
+          "name": "Roald Amundsen",
+          "birthYear": 1872,
+          "deathYear": 1928,
+          "description": "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration.",
+          "categories": [
+            "explorer",
+            "polar_explorer",
+            "navigator"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Borge Municipality",
+          "wikipedia": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "rudyard-kipling",
+          "roald-amundsen",
+          "queen-noor",
+          "a-r-rahman"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "yitzhak-rabin",
+            "name": "Yitzhak Rabin",
+            "birthYear": 1922,
+            "deathYear": 1995,
+            "description": "Yitzhak Rabin was an Israeli statesman and general who was the prime minister of Israel, having served from 1974 to 1977 and again from 1992 until his assassination in 1995.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jerusalem",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yitzhak_Rabin",
+            "interestingFacts": []
+          },
+          {
+            "id": "grace-kelly",
+            "name": "Grace Kelly",
+            "birthYear": 1929,
+            "deathYear": 1982,
+            "description": "Grace Patricia Kelly was an American actress and Princess of Monaco as the wife of Prince Rainier III from their marriage on April 18, 1956 until her death in 1982.",
+            "categories": [
+              "princess",
+              "actor",
+              "royal",
+              "Monaco"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Philadelphia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Grace_Kelly",
+            "interestingFacts": []
+          },
+          {
+            "id": "khan-abdul-ghaffar-khan",
+            "name": "Khan Abdul Ghaffar Khan",
+            "birthYear": 1890,
+            "deathYear": 1988,
+            "description": "Khan Abdul Ghaffar Khan, also known as Bacha Khan and Badshah Khan, was an Indian independence activist from the North-West Frontier Province, and founder of the Khudai Khidmatgar resistance movement",
+            "categories": [
+              "independence_leader",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Hashtnagar",
+            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Ghaffar_Khan",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1992,
+            2045
+          ],
+          [
+            1929,
+            1982
+          ],
+          [
+            1866,
+            1919
+          ],
+          [
+            1890,
+            1995
+          ]
+        ],
+        "correctIndex": 1,
+        "correctRange": [
+          1929,
+          1982
+        ],
+        "usedPeopleIds": [
+          "yitzhak-rabin",
+          "grace-kelly",
+          "khan-abdul-ghaffar-khan"
+        ]
+      },
+      "correctAnswer": 1
+    }
+  ]
+}

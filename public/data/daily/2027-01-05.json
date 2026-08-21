@@ -1,0 +1,770 @@
+{
+  "puzzle_id": "2027-01-05",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "c-s-lewis",
+            "name": "C. S. Lewis",
+            "birthYear": 1898,
+            "deathYear": 1963,
+            "description": "Clive Staples Lewis was a British author, literary scholar and Anglican lay theologian. He held academic positions in English literature at both Magdalen College, Oxford (1925–1954), and Magdalene",
+            "categories": [
+              "novelist",
+              "academic",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Belfast",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._S._Lewis",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "hypatia",
+            "name": "Hypatia",
+            "birthYear": 360,
+            "deathYear": 415,
+            "description": "Alexandrian mathematician, astronomer, and philosopher, one of the first notable women in mathematics",
+            "categories": [
+              "Scientists",
+              "Philosophers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "expert",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hypatia",
+            "interestingFacts": [
+              "She was murdered by a Christian mob, possibly for her pagan philosophical views",
+              "She edited Ptolemy's Almagest and Euclid's Elements"
+            ]
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "hypatia",
+          "name": "Hypatia",
+          "birthYear": 360,
+          "deathYear": 415,
+          "description": "Alexandrian mathematician, astronomer, and philosopher, one of the first notable women in mathematics",
+          "categories": [
+            "Scientists",
+            "Philosophers"
+          ],
+          "region": "Ancient Egypt",
+          "difficulty": "expert",
+          "birthPlace": "Alexandria, Egypt",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hypatia",
+          "interestingFacts": [
+            "She was murdered by a Christian mob, possibly for her pagan philosophical views",
+            "She edited Ptolemy's Almagest and Euclid's Elements"
+          ]
+        },
+        "cluster": [
+          {
+            "id": "robert-millikan",
+            "name": "Robert Millikan",
+            "birthYear": 1868,
+            "deathYear": 1953,
+            "description": "Robert Andrews Millikan was an American experimental physicist who received the Nobel Prize in Physics in 1923 \"for his work on the elementary charge of electricity and on the photoelectric effect.\"",
+            "categories": [
+              "physicist",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Morrison",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Andrews_Millikan",
+            "interestingFacts": []
+          },
+          {
+            "id": "igor-stravinsky",
+            "name": "Igor Stravinsky",
+            "birthYear": 1882,
+            "deathYear": 1971,
+            "description": "Igor Fyodorovich Stravinsky was a Russian composer and conductor with French and American citizenship.",
+            "categories": [
+              "composer",
+              "conductor",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lomonosov",
+            "wikipedia": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-s-lewis",
+            "name": "C. S. Lewis",
+            "birthYear": 1898,
+            "deathYear": 1963,
+            "description": "Clive Staples Lewis was a British author, literary scholar and Anglican lay theologian. He held academic positions in English literature at both Magdalen College, Oxford (1925–1954), and Magdalene",
+            "categories": [
+              "novelist",
+              "academic",
+              "theologian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Belfast",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._S._Lewis",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1883,
+        "usedPeopleIds": [
+          "c-s-lewis",
+          "robert-millikan",
+          "hypatia",
+          "igor-stravinsky"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "patrick-leigh-fermor",
+              "name": "Patrick Leigh Fermor",
+              "birthYear": 1915,
+              "deathYear": 2011,
+              "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+              "categories": [
+                "writer",
+                "traveler",
+                "soldier",
+                "adventurer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+              "interestingFacts": []
+            },
+            {
+              "id": "kublai-khan",
+              "name": "Kublai Khan",
+              "birthYear": 1215,
+              "deathYear": 1294,
+              "description": "Mongol emperor who founded the Yuan dynasty of China and was grandson of Genghis Khan",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Central Asia",
+              "difficulty": "medium",
+              "birthPlace": "Mongolia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kublai_Khan",
+              "interestingFacts": [
+                "He attempted to invade Japan twice, but both fleets were destroyed by typhoons called 'kamikaze'",
+                "He hosted Marco Polo at his court for 17 years"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "jeremy-bentham",
+              "name": "Jeremy Bentham",
+              "birthYear": 1748,
+              "deathYear": 1832,
+              "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+              "categories": [
+                "philosopher",
+                "jurist",
+                "social_reformer"
+              ],
+              "region": "",
+              "difficulty": "difficult",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+              "interestingFacts": []
+            },
+            {
+              "id": "hildegard-of-bingen",
+              "name": "Hildegard of Bingen",
+              "birthYear": 1098,
+              "deathYear": 1179,
+              "description": "German Benedictine abbess, writer, composer, philosopher, and mystic",
+              "categories": [
+                "Religious Leaders",
+                "Musicians",
+                "Scientists"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "expert",
+              "birthPlace": "Bermersheim, Germany",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+              "interestingFacts": [
+                "She composed over 70 musical works, more than most medieval composers",
+                "She wrote medical and scientific texts describing the use of herbs and natural remedies"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "washington-irving",
+              "name": "Washington Irving",
+              "birthYear": 1783,
+              "deathYear": 1859,
+              "description": "Washington Irving was an American short-story writer, essayist, biographer, historian, and diplomat of the early 19th century.",
+              "categories": [
+                "writer",
+                "historian",
+                "essayist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "New York City",
+              "wikipedia": "https://en.wikipedia.org/wiki/Washington_Irving",
+              "interestingFacts": []
+            },
+            {
+              "id": "patrick-henry",
+              "name": "Patrick Henry",
+              "birthYear": 1736,
+              "deathYear": 1799,
+              "description": "Patrick Henry was an American politician, planter and orator who declared to the Second Virginia Convention (1775): \"Give me liberty or give me death!\" A Founding Father, he served as the first and",
+              "categories": [
+                "politician",
+                "orator",
+                "founding_father",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Hanover County",
+              "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Henry",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "francisco-pizarro",
+              "name": "Francisco Pizarro",
+              "birthYear": 1478,
+              "deathYear": 1541,
+              "description": "Francisco Pizarro, 1st Marquess of the Conquest, was a Spanish conquistador, best known for his expeditions that led to the Spanish conquest of the Inca Empire.",
+              "categories": [
+                "conquistador",
+                "explorer",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Trujillo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+              "interestingFacts": []
+            },
+            {
+              "id": "kishore-kumar",
+              "name": "Kishore Kumar",
+              "birthYear": 1929,
+              "deathYear": 1987,
+              "description": "Kishore Kumar was an Indian playback singer, musician and actor. He is widely regarded as one of the greatest, most influential and dynamic singers in the history of Indian music.",
+              "categories": [
+                "singer",
+                "actor",
+                "filmmaker"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Khandwa",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kishore_Kumar",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "washington-irving",
+            "name": "Washington Irving",
+            "birthYear": 1783,
+            "deathYear": 1859,
+            "description": "Washington Irving was an American short-story writer, essayist, biographer, historian, and diplomat of the early 19th century.",
+            "categories": [
+              "writer",
+              "historian",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "New York City",
+            "wikipedia": "https://en.wikipedia.org/wiki/Washington_Irving",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-henry",
+            "name": "Patrick Henry",
+            "birthYear": 1736,
+            "deathYear": 1799,
+            "description": "Patrick Henry was an American politician, planter and orator who declared to the Second Virginia Convention (1775): \"Give me liberty or give me death!\" A Founding Father, he served as the first and",
+            "categories": [
+              "politician",
+              "orator",
+              "founding_father",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hanover County",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Henry",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "patrick-leigh-fermor",
+          "kublai-khan",
+          "jeremy-bentham",
+          "hildegard-of-bingen",
+          "washington-irving",
+          "patrick-henry",
+          "francisco-pizarro",
+          "kishore-kumar"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "ngugi-wa-thiong-o",
+          "name": "Ngũgĩ_wa_Thiong'o",
+          "birthYear": 1938,
+          "deathYear": 2025,
+          "description": "Ngũgĩ wa Thiong'o was a Kenyan author and academic, who has been described as East Africa's leading novelist and an important figure in modern African literature.",
+          "categories": [
+            "writer",
+            "novelist",
+            "playwright",
+            "academic"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kamirithu",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ngugi_wa_Thiong'o",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "sardar-vallabhbhai-patel",
+            "name": "Sardar Vallabhbhai Patel",
+            "birthYear": 1875,
+            "deathYear": 1950,
+            "description": "Vallabhbhai Patel, commonly known as Sardar Patel, was a Gandhian Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nadiad",
+            "wikipedia": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          },
+          {
+            "id": "canute-the-great",
+            "name": "Canute the Great",
+            "birthYear": 994,
+            "deathYear": 1035,
+            "description": "Cnut, also known as Canute and with the epithet the Great, was King of England from 1016, King of Denmark from 1018, and King of Norway from 1028 until his death in 1035.",
+            "categories": [
+              "king",
+              "monarch",
+              "Viking"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Denmark",
+            "wikipedia": "https://en.wikipedia.org/wiki/Canute",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "miles-davis",
+              "name": "Miles Davis",
+              "birthYear": 1926,
+              "deathYear": 1991,
+              "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+              "categories": [
+                "musician",
+                "trumpeter",
+                "jazz_pioneer",
+                "composer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Alton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 53
+          },
+          {
+            "person": {
+              "id": "sardar-vallabhbhai-patel",
+              "name": "Sardar Vallabhbhai Patel",
+              "birthYear": 1875,
+              "deathYear": 1950,
+              "description": "Vallabhbhai Patel, commonly known as Sardar Patel, was a Gandhian Indian independence activist, lawyer and statesman who served as the first Deputy Prime Minister and Home Minister of India from 1947",
+              "categories": [
+                "politician",
+                "independence_leader",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nadiad",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 12
+          },
+          {
+            "person": {
+              "id": "canute-the-great",
+              "name": "Canute the Great",
+              "birthYear": 994,
+              "deathYear": 1035,
+              "description": "Cnut, also known as Canute and with the epithet the Great, was King of England from 1016, King of Denmark from 1018, and King of Norway from 1028 until his death in 1035.",
+              "categories": [
+                "king",
+                "monarch",
+                "Viking"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Denmark",
+              "wikipedia": "https://en.wikipedia.org/wiki/Canute",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "ngugi-wa-thiong-o",
+          "sardar-vallabhbhai-patel",
+          "miles-davis",
+          "canute-the-great"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "jimmy-carter",
+          "name": "Jimmy Carter",
+          "birthYear": 1924,
+          "deathYear": 2024,
+          "description": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+          "categories": [
+            "president",
+            "politician",
+            "humanitarian",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Lillian G. Carter Nursing Center",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "amelia-earhart",
+            "name": "Amelia Earhart",
+            "birthYear": 1897,
+            "deathYear": 1937,
+            "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+            "categories": [
+              "Explorers"
+            ],
+            "region": "Americas",
+            "difficulty": "easy",
+            "birthPlace": "Atchison, Kansas, USA",
+            "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+            "interestingFacts": [
+              "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+              "She set numerous aviation records before her disappearance at age 39"
+            ]
+          },
+          {
+            "id": "chinua-achebe",
+            "name": "Chinua_Achebe",
+            "birthYear": 1930,
+            "deathYear": 2013,
+            "description": "Chinua Achebe was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature.",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet",
+              "literary_critic"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Ogidi",
+            "wikipedia": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+            "interestingFacts": []
+          },
+          {
+            "id": "erik-erikson",
+            "name": "Erik Erikson",
+            "birthYear": 1902,
+            "deathYear": 1994,
+            "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+            "categories": [
+              "psychologist",
+              "psychoanalyst",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "chinua-achebe",
+              "name": "Chinua_Achebe",
+              "birthYear": 1930,
+              "deathYear": 2013,
+              "description": "Chinua Achebe was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet",
+                "literary_critic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Ogidi",
+              "wikipedia": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 83
+          },
+          {
+            "person": {
+              "id": "erik-erikson",
+              "name": "Erik Erikson",
+              "birthYear": 1902,
+              "deathYear": 1994,
+              "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+              "categories": [
+                "psychologist",
+                "psychoanalyst",
+                "developmental_psychology"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Frankfurt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 70
+          },
+          {
+            "person": {
+              "id": "amelia-earhart",
+              "name": "Amelia Earhart",
+              "birthYear": 1897,
+              "deathYear": 1937,
+              "description": "American aviation pioneer and the first woman to fly solo across the Atlantic Ocean",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Americas",
+              "difficulty": "easy",
+              "birthPlace": "Atchison, Kansas, USA",
+              "wikipedia": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+              "interestingFacts": [
+                "She disappeared over the Pacific Ocean during her attempt to circumnavigate the globe",
+                "She set numerous aviation records before her disappearance at age 39"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 13
+          }
+        ],
+        "usedPeopleIds": [
+          "jimmy-carter",
+          "amelia-earhart",
+          "chinua-achebe",
+          "erik-erikson"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "dhirubhai-ambani",
+            "name": "Dhirubhai Ambani",
+            "birthYear": 1932,
+            "deathYear": 2002,
+            "description": "Dhirajlal Hirachand \"Dhirubhai\" Ambani was an Indian businessman who founded Reliance Industries in 1958. Ambani took Reliance public in 1977.",
+            "categories": [
+              "businessperson",
+              "industrialist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Junagadh",
+            "wikipedia": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-r-r-martin",
+            "name": "George R. R. Martin",
+            "birthYear": 1948,
+            "deathYear": null,
+            "description": "George Raymond Richard Martin, also known by the initials GRRM, is an American author, screenwriter, and television producer.",
+            "categories": [
+              "novelist",
+              "writer",
+              "fantasy"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bayonne",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+            "interestingFacts": []
+          },
+          {
+            "id": "c-v-raman",
+            "name": "C. V. Raman",
+            "birthYear": 1888,
+            "deathYear": 1970,
+            "description": "Chandrasekhara Venkata Raman was an Indian physicist known for his work in the field of light scattering. Using a spectrograph that he developed, he and his student K. S.",
+            "categories": [
+              "scientist",
+              "physicist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Tiruchirappalli",
+            "wikipedia": "https://en.wikipedia.org/wiki/C._V._Raman",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1980,
+            2002
+          ],
+          [
+            1888,
+            2026
+          ],
+          [
+            1948,
+            1970
+          ],
+          [
+            1916,
+            1938
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1948,
+          1970
+        ],
+        "usedPeopleIds": [
+          "dhirubhai-ambani",
+          "george-r-r-martin",
+          "c-v-raman"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

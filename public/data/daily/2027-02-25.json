@@ -1,0 +1,770 @@
+{
+  "puzzle_id": "2027-02-25",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "jonathan-swift",
+            "name": "Jonathan Swift",
+            "birthYear": 1667,
+            "deathYear": 1745,
+            "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+            "categories": [
+              "writer",
+              "satirist",
+              "essayist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+            "interestingFacts": []
+          },
+          {
+            "id": "denzel-washington",
+            "name": "Denzel Washington",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+            "categories": [
+              "actor",
+              "director",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Vernon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "jeff-bezos",
+            "name": "Jeff Bezos",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albuquerque",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+            "interestingFacts": []
+          },
+          {
+            "id": "jim-carrey",
+            "name": "Jim Carrey",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newmarket",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 0,
+        "outlier": {
+          "id": "jonathan-swift",
+          "name": "Jonathan Swift",
+          "birthYear": 1667,
+          "deathYear": 1745,
+          "description": "Jonathan Swift was an Anglo-Irish writer, essayist, satirist, and Anglican cleric. He was the author of the satirical prose novel Gulliver's Travels (1726) and the creator of the fictional island of",
+          "categories": [
+            "writer",
+            "satirist",
+            "essayist"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Dublin",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "denzel-washington",
+            "name": "Denzel Washington",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Denzel Hayes Washington Jr. is an American actor and producer. Known for his dramatic roles on stage and screen, he has received numerous accolades including two Academy Awards, an Actor Award, two",
+            "categories": [
+              "actor",
+              "director",
+              "producer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mount Vernon",
+            "wikipedia": "https://en.wikipedia.org/wiki/Denzel_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "jim-carrey",
+            "name": "Jim Carrey",
+            "birthYear": 1962,
+            "deathYear": null,
+            "description": "James Eugene Carrey is a Canadian and American actor and comedian. Known primarily for his energetic slapstick performances, he is regarded as one of the most prominent comedic actors of his",
+            "categories": [
+              "actor",
+              "comedian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Newmarket",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jim_Carrey",
+            "interestingFacts": []
+          },
+          {
+            "id": "jeff-bezos",
+            "name": "Jeff Bezos",
+            "birthYear": 1964,
+            "deathYear": null,
+            "description": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company.",
+            "categories": [
+              "entrepreneur",
+              "businessman",
+              "investor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Albuquerque",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1960,
+        "usedPeopleIds": [
+          "jonathan-swift",
+          "denzel-washington",
+          "jeff-bezos",
+          "jim-carrey"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "kim-jong-il",
+              "name": "Kim Jong Il",
+              "birthYear": 1941,
+              "deathYear": 2011,
+              "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+              "categories": [
+                "politician",
+                "dictator"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Vyatskoye",
+              "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+              "interestingFacts": []
+            },
+            {
+              "id": "sean-connery",
+              "name": "Sean Connery",
+              "birthYear": 1930,
+              "deathYear": 2020,
+              "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+              "categories": [
+                "actor",
+                "film"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Fountainbridge",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "averroes",
+              "name": "Averroes",
+              "birthYear": 1126,
+              "deathYear": 1198,
+              "description": "Ibn Rushd, Latinized as Averroes, was an Andalusian polymath and jurist who was proficient in a variety of intellectual fields, including philosophy, theology, medicine, astronomy, physics,",
+              "categories": [
+                "Scientists",
+                "Writers",
+                "Philosophers"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Córdoba",
+              "wikipedia": "https://en.wikipedia.org/wiki/Averroes",
+              "interestingFacts": []
+            },
+            {
+              "id": "ernest-shackleton",
+              "name": "Ernest Shackleton",
+              "birthYear": 1874,
+              "deathYear": 1922,
+              "description": "Sir Ernest Henry Shackleton was an Anglo-Irish Antarctic explorer who led three British expeditions to the Antarctic.",
+              "categories": [
+                "explorer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kilkea Castle",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "giuseppe-verdi",
+              "name": "Giuseppe Verdi",
+              "birthYear": 1813,
+              "deathYear": 1901,
+              "description": "Giuseppe Fortunino Francesco Verdi was an Italian composer best known for his operas. He was born near Busseto, a small town in the modern province of Parma, to a family of moderate means, receiving",
+              "categories": [
+                "composer",
+                "opera"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Le Roncole",
+              "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+              "interestingFacts": []
+            },
+            {
+              "id": "antonie-van-leeuwenhoek",
+              "name": "Antonie van Leeuwenhoek",
+              "birthYear": 1632,
+              "deathYear": 1723,
+              "description": "Antonie Philips van Leeuwenhoek was a Dutch microbiologist and microscopist in the Golden Age of Dutch art, science and technology.",
+              "categories": [
+                "microscopist",
+                "biologist",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Delft",
+              "wikipedia": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "ray-kurzweil",
+              "name": "Ray Kurzweil",
+              "birthYear": 1948,
+              "deathYear": null,
+              "description": "Raymond Kurzweil is an American computer scientist, author, entrepreneur, futurist, and inventor. He is involved in fields such as optical character recognition (OCR), text-to-speech synthesis,",
+              "categories": [
+                "inventor",
+                "computer_scientist",
+                "futurist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Queens",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+              "interestingFacts": []
+            },
+            {
+              "id": "napoleon-bonaparte",
+              "name": "Napoleon Bonaparte",
+              "birthYear": 1769,
+              "deathYear": 1821,
+              "description": "French military commander and emperor who conquered much of Europe in the early 19th century",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Ajaccio, Corsica",
+              "wikipedia": "https://en.wikipedia.org/wiki/Napoleon",
+              "interestingFacts": [
+                "He was actually average height for his era — the myth of his shortness came from British propaganda",
+                "He implemented the Napoleonic Code, which still forms the basis of civil law in many countries"
+              ]
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "kim-jong-il",
+            "name": "Kim Jong Il",
+            "birthYear": 1941,
+            "deathYear": 2011,
+            "description": "Kim Jong Il was a Soviet-born North Korean politician and dictator who was the second supreme leader of North Korea from the death of his father Kim Il Sung in 1994 until his own death in 2011.",
+            "categories": [
+              "politician",
+              "dictator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Vyatskoye",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jong-il",
+            "interestingFacts": []
+          },
+          {
+            "id": "sean-connery",
+            "name": "Sean Connery",
+            "birthYear": 1930,
+            "deathYear": 2020,
+            "description": "Sir Thomas Sean Connery was a Scottish actor and film producer. Connery was the first actor to portray the fictional British secret agent James Bond in motion pictures, starring in seven Bond films",
+            "categories": [
+              "actor",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Fountainbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sean_Connery",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "kim-jong-il",
+          "sean-connery",
+          "averroes",
+          "ernest-shackleton",
+          "giuseppe-verdi",
+          "antonie-van-leeuwenhoek",
+          "ray-kurzweil",
+          "napoleon-bonaparte"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "stephen-king",
+          "name": "Stephen King",
+          "birthYear": 1947,
+          "deathYear": null,
+          "description": "Stephen Edwin King is an American author. Dubbed the \"King of Horror\", he is widely known for his horror fiction and has also explored other genres, among them suspense, crime, science-fiction,",
+          "categories": [
+            "writer",
+            "novelist",
+            "screenwriter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Portland",
+          "wikipedia": "https://en.wikipedia.org/wiki/Stephen_King",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "angelina-jolie",
+            "name": "Angelina Jolie",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Angelina Jolie is an American actress, filmmaker, and humanitarian. She is the recipient of numerous accolades, including an Academy Award, a Tony Award and three Golden Globe Awards.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angelina_Jolie",
+            "interestingFacts": []
+          },
+          {
+            "id": "tom-brady",
+            "name": "Tom Brady",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Thomas Edward Patrick Brady Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 23 seasons.",
+            "categories": [
+              "football_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Mateo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brady",
+            "interestingFacts": []
+          },
+          {
+            "id": "walter-sisulu",
+            "name": "Walter_Sisulu",
+            "birthYear": 1912,
+            "deathYear": 2003,
+            "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+            "categories": [
+              "politician",
+              "anti_apartheid_activist",
+              "ANC_leader"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Transkei",
+            "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "walter-sisulu",
+              "name": "Walter_Sisulu",
+              "birthYear": 1912,
+              "deathYear": 2003,
+              "description": "Walter Max Ulyate Sisulu was a South African anti-apartheid activist and member of the African National Congress (ANC).",
+              "categories": [
+                "politician",
+                "anti_apartheid_activist",
+                "ANC_leader"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Transkei",
+              "wikipedia": "https://en.wikipedia.org/wiki/Walter_Sisulu",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 56
+          },
+          {
+            "person": {
+              "id": "angelina-jolie",
+              "name": "Angelina Jolie",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Angelina Jolie is an American actress, filmmaker, and humanitarian. She is the recipient of numerous accolades, including an Academy Award, a Tony Award and three Golden Globe Awards.",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Los Angeles",
+              "wikipedia": "https://en.wikipedia.org/wiki/Angelina_Jolie",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 51
+          },
+          {
+            "person": {
+              "id": "tom-brady",
+              "name": "Tom Brady",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Thomas Edward Patrick Brady Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 23 seasons.",
+              "categories": [
+                "football_player",
+                "athlete",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Mateo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brady",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 49
+          }
+        ],
+        "usedPeopleIds": [
+          "stephen-king",
+          "angelina-jolie",
+          "tom-brady",
+          "walter-sisulu"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "julius-malema",
+            "name": "Julius_Malema",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Julius Sello Malema is a South African politician. He is the founder and leader of the Economic Freedom Fighters (EFF), a communist and black nationalist political party since 2013.",
+            "categories": [
+              "politician",
+              "activist",
+              "South_African_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Seshego",
+            "wikipedia": "https://en.wikipedia.org/wiki/Julius_Malema",
+            "interestingFacts": []
+          },
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "sachin-tendulkar",
+            "name": "Sachin Tendulkar",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Sachin Ramesh Tendulkar is an Indian former international cricketer who captained the Indian national team. Tendulkar is widely regarded as one of the greatest cricketers in the history of cricket.",
+            "categories": [
+              "cricketer",
+              "sportsperson"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Mumbai",
+            "wikipedia": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "yuan-longping",
+            "name": "Yuan Longping",
+            "birthYear": 1930,
+            "deathYear": 2021,
+            "description": "Yuan Longping was a Chinese agronomist and inventor. He was a member of the Chinese Academy of Engineering known for developing the first hybrid rice varieties in the 1970s, part of the Green",
+            "categories": [
+              "agronomist",
+              "scientist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Peking Union Medical College Hospital",
+            "wikipedia": "https://en.wikipedia.org/wiki/Yuan_Longping",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 8
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 43
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 46
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 51
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 54
+          }
+        ],
+        "usedPeopleIds": [
+          "julius-malema",
+          "yuan-longping",
+          "sachin-tendulkar",
+          "robert-noyce"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "ed-sheeran",
+            "name": "Ed Sheeran",
+            "birthYear": 1991,
+            "deathYear": null,
+            "description": "Edward Christopher Sheeran is an English singer-songwriter. Born in Halifax, West Yorkshire, and raised in Framlingham, Suffolk, he began writing songs around the age of eleven.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Halifax",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-theroux",
+            "name": "Paul Theroux",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Paul Edward Theroux is an American novelist and travel writer who has written numerous books, including the travelogue The Great Railway Bazaar (1975).",
+            "categories": [
+              "writer",
+              "traveler",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Theroux",
+            "interestingFacts": []
+          },
+          {
+            "id": "donald-trump",
+            "name": "Donald Trump",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States.",
+            "categories": [
+              "president",
+              "politician",
+              "businessman",
+              "television_personality"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Jamaica Hospital Medical Center",
+            "wikipedia": "https://en.wikipedia.org/wiki/Donald_Trump",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1991,
+            2026
+          ],
+          [
+            2036,
+            2071
+          ],
+          [
+            1946,
+            1981
+          ],
+          [
+            1941,
+            2026
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1991,
+          2026
+        ],
+        "usedPeopleIds": [
+          "ed-sheeran",
+          "paul-theroux",
+          "donald-trump"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

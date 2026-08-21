@@ -1,0 +1,791 @@
+{
+  "puzzle_id": "2027-03-23",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "erik-erikson",
+            "name": "Erik Erikson",
+            "birthYear": 1902,
+            "deathYear": 1994,
+            "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+            "categories": [
+              "psychologist",
+              "psychoanalyst",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-juliana",
+            "name": "Queen Juliana",
+            "birthYear": 1909,
+            "deathYear": 2004,
+            "description": "Juliana was Queen of the Netherlands from 1948 until her abdication in 1980.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Netherlands"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "The Hague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Juliana_of_the_Netherlands",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther-king-jr",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "minister",
+              "orator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-iv",
+            "name": "King James IV",
+            "birthYear": 1473,
+            "deathYear": 1513,
+            "description": "James IV was King of Scotland from 11 June 1488 until his death at the Battle of Flodden in 1513. He inherited the throne at the age of fifteen on the death of his father, James III, at the Battle of",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Holyrood Abbey",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_IV_of_Scotland",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 3,
+        "outlier": {
+          "id": "king-james-iv",
+          "name": "King James IV",
+          "birthYear": 1473,
+          "deathYear": 1513,
+          "description": "James IV was King of Scotland from 11 June 1488 until his death at the Battle of Flodden in 1513. He inherited the throne at the age of fifteen on the death of his father, James III, at the Battle of",
+          "categories": [
+            "monarch",
+            "king",
+            "Stuart"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Holyrood Abbey",
+          "wikipedia": "https://en.wikipedia.org/wiki/James_IV_of_Scotland",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "erik-erikson",
+            "name": "Erik Erikson",
+            "birthYear": 1902,
+            "deathYear": 1994,
+            "description": "Erik Homburger Erikson was a German-American child psychoanalyst and visual artist known for his theory on psychosocial development of human beings. He coined the phrase identity crisis.",
+            "categories": [
+              "psychologist",
+              "psychoanalyst",
+              "developmental_psychology"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Frankfurt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erik_Erikson",
+            "interestingFacts": []
+          },
+          {
+            "id": "queen-juliana",
+            "name": "Queen Juliana",
+            "birthYear": 1909,
+            "deathYear": 2004,
+            "description": "Juliana was Queen of the Netherlands from 1948 until her abdication in 1980.",
+            "categories": [
+              "queen",
+              "monarch",
+              "Netherlands"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "The Hague",
+            "wikipedia": "https://en.wikipedia.org/wiki/Juliana_of_the_Netherlands",
+            "interestingFacts": []
+          },
+          {
+            "id": "martin-luther-king-jr",
+            "name": "Martin Luther King Jr.",
+            "birthYear": 1929,
+            "deathYear": 1968,
+            "description": "Martin Luther King Jr. was an American civil rights activist and Baptist minister who was a prominent leader of the civil rights movement from 1955 until his assassination in 1968.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "minister",
+              "orator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Atlanta",
+            "wikipedia": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1913,
+        "usedPeopleIds": [
+          "erik-erikson",
+          "queen-juliana",
+          "martin-luther-king-jr",
+          "king-james-iv"
+        ]
+      },
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "larry-page",
+              "name": "Larry Page",
+              "birthYear": 1973,
+              "deathYear": null,
+              "description": "Lawrence Edward Page is an American businessman and computer scientist who co-founded Google with Sergey Brin. Page is a centibillionaire and among the richest people in the world.",
+              "categories": [
+                "computer_scientist",
+                "entrepreneur",
+                "Google"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "East Lansing",
+              "wikipedia": "https://en.wikipedia.org/wiki/Larry_Page",
+              "interestingFacts": []
+            },
+            {
+              "id": "paul-theroux",
+              "name": "Paul Theroux",
+              "birthYear": 1941,
+              "deathYear": null,
+              "description": "Paul Edward Theroux is an American novelist and travel writer who has written numerous books, including the travelogue The Great Railway Bazaar (1975).",
+              "categories": [
+                "writer",
+                "traveler",
+                "novelist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Medford",
+              "wikipedia": "https://en.wikipedia.org/wiki/Paul_Theroux",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "j-r-r-tolkien",
+              "name": "J. R. R. Tolkien",
+              "birthYear": 1892,
+              "deathYear": 1973,
+              "description": "John Ronald Reuel Tolkien was an English writer and academic philologist. He was the author of the high fantasy works The Hobbit (1937) and The Lord of the Rings (1954–1955).",
+              "categories": [
+                "novelist",
+                "philologist",
+                "academic"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Bloemfontein",
+              "wikipedia": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+              "interestingFacts": []
+            },
+            {
+              "id": "queen-mary-ii",
+              "name": "Queen Mary II",
+              "birthYear": 1662,
+              "deathYear": 1695,
+              "description": "Mary II was Queen of England, Scotland, and Ireland with her husband, King William III and II, from 1689 until her death in 1694.",
+              "categories": [
+                "monarch",
+                "queen",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "St James's Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_II_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "florence-nightingale",
+              "name": "Florence Nightingale",
+              "birthYear": 1820,
+              "deathYear": 1910,
+              "description": "Florence Nightingale was an English social reformer, statistician and the founder of modern nursing. Nightingale came to prominence while serving as a manager and trainer of nurses during the Crimean",
+              "categories": [
+                "nurse",
+                "social_reformer",
+                "statistician"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Florence",
+              "wikipedia": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+              "interestingFacts": []
+            },
+            {
+              "id": "rajiv-gandhi",
+              "name": "Rajiv Gandhi",
+              "birthYear": 1944,
+              "deathYear": 1991,
+              "description": "Rajiv Ratna Gandhi was an Indian aircraft pilot, technocrat and statesman who served as the prime minister of India from 1984 to 1989 for two terms.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Mumbai",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "constantine-the-great",
+              "name": "Constantine the Great",
+              "birthYear": 272,
+              "deathYear": 337,
+              "description": "Constantine I, also known as Constantine the Great, was Roman emperor from AD 306 to 337 and the first Roman emperor to convert to Christianity.",
+              "categories": [
+                "emperor",
+                "Roman_history",
+                "Christianity"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Niš",
+              "wikipedia": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+              "interestingFacts": []
+            },
+            {
+              "id": "david-lloyd-george",
+              "name": "David Lloyd George",
+              "birthYear": 1863,
+              "deathYear": 1945,
+              "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Manchester",
+              "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "larry-page",
+            "name": "Larry Page",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Lawrence Edward Page is an American businessman and computer scientist who co-founded Google with Sergey Brin. Page is a centibillionaire and among the richest people in the world.",
+            "categories": [
+              "computer_scientist",
+              "entrepreneur",
+              "Google"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "East Lansing",
+            "wikipedia": "https://en.wikipedia.org/wiki/Larry_Page",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-theroux",
+            "name": "Paul Theroux",
+            "birthYear": 1941,
+            "deathYear": null,
+            "description": "Paul Edward Theroux is an American novelist and travel writer who has written numerous books, including the travelogue The Great Railway Bazaar (1975).",
+            "categories": [
+              "writer",
+              "traveler",
+              "novelist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Medford",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Theroux",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "larry-page",
+          "paul-theroux",
+          "j-r-r-tolkien",
+          "queen-mary-ii",
+          "florence-nightingale",
+          "rajiv-gandhi",
+          "constantine-the-great",
+          "david-lloyd-george"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "habib-bourguiba",
+          "name": "Habib_Bourguiba",
+          "birthYear": 1903,
+          "deathYear": 2000,
+          "description": "Habib Bourguiba was a Tunisian politician and statesman who served as the prime minister of the Kingdom of Tunisia from 1956 to 1957, and then as the first president of Tunisia from 1957 to 1987.",
+          "categories": [
+            "politician",
+            "independence_leader",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Monastir",
+          "wikipedia": "https://en.wikipedia.org/wiki/Habib_Bourguiba",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "mary-wollstonecraft",
+            "name": "Mary Wollstonecraft",
+            "birthYear": 1759,
+            "deathYear": 1797,
+            "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+            "categories": [
+              "Philosophers",
+              "Writers"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "expert",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+            "interestingFacts": [
+              "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+              "Her work is considered one of the earliest works of feminist philosophy"
+            ]
+          },
+          {
+            "id": "democritus",
+            "name": "Democritus",
+            "birthYear": -460,
+            "deathYear": -360,
+            "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+            "categories": [
+              "philosopher",
+              "physicist",
+              "atomic_theory"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Miletus",
+            "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+            "interestingFacts": []
+          },
+          {
+            "id": "recep-tayyip-erdogan",
+            "name": "Recep Tayyip Erdogan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+            "categories": [
+              "politician",
+              "president",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Istanbul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "recep-tayyip-erdogan",
+              "name": "Recep Tayyip Erdogan",
+              "birthYear": 1954,
+              "deathYear": null,
+              "description": "Recep Tayyip Erdoğan is a Turkish politician who has been the president of Turkey since 2014. He previously served as the 25th prime minister from 2003 to 2014 as part of the Justice and Development",
+              "categories": [
+                "politician",
+                "president",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Istanbul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdoğan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 46
+          },
+          {
+            "person": {
+              "id": "mary-wollstonecraft",
+              "name": "Mary Wollstonecraft",
+              "birthYear": 1759,
+              "deathYear": 1797,
+              "description": "English writer and philosopher, advocate for women's rights, author of A Vindication of the Rights of Woman",
+              "categories": [
+                "Philosophers",
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "expert",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft",
+              "interestingFacts": [
+                "She died from complications of childbirth — her daughter was Mary Shelley, author of Frankenstein",
+                "Her work is considered one of the earliest works of feminist philosophy"
+              ]
+            },
+            "originalIndex": 0,
+            "overlap": 0
+          },
+          {
+            "person": {
+              "id": "democritus",
+              "name": "Democritus",
+              "birthYear": -460,
+              "deathYear": -360,
+              "description": "Democritus was a pre-Socratic Greek philosopher from Abdera, primarily remembered today for his formulation of an atomic theory of the universe.",
+              "categories": [
+                "philosopher",
+                "physicist",
+                "atomic_theory"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Miletus",
+              "wikipedia": "https://en.wikipedia.org/wiki/Democritus",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "habib-bourguiba",
+          "mary-wollstonecraft",
+          "democritus",
+          "recep-tayyip-erdogan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "imam-al-ghazali",
+            "name": "Al-Ghazali",
+            "birthYear": 1058,
+            "deathYear": 1111,
+            "description": "Persian theologian and philosopher who reconciled Sufism with orthodox Islam",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "expert",
+            "birthPlace": "Tus, Persia (modern Iran)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Al-Ghazali",
+            "interestingFacts": [
+              "He suffered a spiritual crisis that left him unable to speak for months",
+              "His work The Incoherence of the Philosophers challenged the authority of Aristotelian logic"
+            ]
+          },
+          {
+            "id": "king-michael-i-of-romania",
+            "name": "King Michael I of Romania",
+            "birthYear": 1921,
+            "deathYear": 2017,
+            "description": "Michael I was the last king of Romania, reigning from 20 July 1927 to 8 June 1930 and again from 6 September 1940 until his forced abdication on 30 December 1947.",
+            "categories": [
+              "king",
+              "monarch",
+              "Romania",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Foișor Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_I_of_Romania",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-meiji",
+            "name": "Emperor Meiji",
+            "birthYear": 1852,
+            "deathYear": 1912,
+            "description": "Emperor Meiji was Emperor of Japan from 30 January 1867 until his death in 1912. The Meiji Restoration proclaimed the Empire of Japan in 1868, beginning the Meiji era.",
+            "categories": [
+              "emperor",
+              "statesman",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Site of the Nakayama Residence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+            "interestingFacts": []
+          },
+          {
+            "id": "gamal-abdel-nasser",
+            "name": "Gamal_Abdel_Nasser",
+            "birthYear": 1918,
+            "deathYear": 1970,
+            "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "pan_Africanist",
+              "Arab_nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bakos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "king-michael-i-of-romania",
+            "name": "King Michael I of Romania",
+            "birthYear": 1921,
+            "deathYear": 2017,
+            "description": "Michael I was the last king of Romania, reigning from 20 July 1927 to 8 June 1930 and again from 6 September 1940 until his forced abdication on 30 December 1947.",
+            "categories": [
+              "king",
+              "monarch",
+              "Romania",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Foișor Castle",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_I_of_Romania",
+            "interestingFacts": []
+          },
+          {
+            "id": "gamal-abdel-nasser",
+            "name": "Gamal_Abdel_Nasser",
+            "birthYear": 1918,
+            "deathYear": 1970,
+            "description": "Gamal Abdel Nasser Hussein was an Egyptian military officer and revolutionary who served as the second president of Egypt from 1954 until his death in 1970.",
+            "categories": [
+              "politician",
+              "military_leader",
+              "pan_Africanist",
+              "Arab_nationalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bakos",
+            "wikipedia": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 3,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 3
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 66
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 69
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 794
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 860
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 863
+          }
+        ],
+        "usedPeopleIds": [
+          "imam-al-ghazali",
+          "king-michael-i-of-romania",
+          "emperor-meiji",
+          "gamal-abdel-nasser"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "king-simeon-ii",
+            "name": "King Simeon II",
+            "birthYear": 1937,
+            "deathYear": null,
+            "description": "Simeon Borisov Saxe-Coburg-Gotha is a Bulgarian politician who was the last Tsar of the Tsardom of Bulgaria as Simeon II (1943-1946) and served as prime minister of the Republic of Bulgaria as Simeon",
+            "categories": [
+              "king",
+              "monarch",
+              "politician",
+              "Bulgaria"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Sofia",
+            "wikipedia": "https://en.wikipedia.org/wiki/Simeon_Saxe-Coburg-Gotha",
+            "interestingFacts": []
+          },
+          {
+            "id": "kwame-nkrumah",
+            "name": "Kwame Nkrumah",
+            "birthYear": 1909,
+            "deathYear": 1972,
+            "description": "Kwame Nkrumah, was a Ghanaian politician, political theorist, and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "pan_Africanist",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nkroful",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+            "interestingFacts": []
+          },
+          {
+            "id": "emperor-hirohito",
+            "name": "Emperor Hirohito",
+            "birthYear": 1901,
+            "deathYear": 1989,
+            "description": "Emperor Shōwa, personal name Hirohito, was Emperor of Japan from 25 December 1926 until his death on 7 January 1989.",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Japan",
+              "World_War_II"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Akasaka Estate",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hirohito",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1937,
+            1972
+          ],
+          [
+            1982,
+            2017
+          ],
+          [
+            1901,
+            2026
+          ],
+          [
+            1892,
+            1927
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1937,
+          1972
+        ],
+        "usedPeopleIds": [
+          "king-simeon-ii",
+          "kwame-nkrumah",
+          "emperor-hirohito"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

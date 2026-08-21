@@ -1,0 +1,764 @@
+{
+  "puzzle_id": "2027-01-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "alvar-nunez-cabeza-de-vaca",
+            "name": "Álvar Núñez Cabeza de Vaca",
+            "birthYear": 1485,
+            "deathYear": 1559,
+            "description": "Álvar Núñez Cabeza de Vaca was a Spanish explorer of the New World, and one of four survivors of the 1527 Narváez expedition.",
+            "categories": [
+              "explorer",
+              "writer",
+              "conquistador"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jerez de la Frontera",
+            "wikipedia": "https://en.wikipedia.org/wiki/Álvar_Núñez_Cabeza_de_Vaca",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          },
+          {
+            "id": "ed-sheeran",
+            "name": "Ed Sheeran",
+            "birthYear": 1991,
+            "deathYear": null,
+            "description": "Edward Christopher Sheeran is an English singer-songwriter. Born in Halifax, West Yorkshire, and raised in Framlingham, Suffolk, he began writing songs around the age of eleven.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Halifax",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "alvar-nunez-cabeza-de-vaca",
+            "name": "Álvar Núñez Cabeza de Vaca",
+            "birthYear": 1485,
+            "deathYear": 1559,
+            "description": "Álvar Núñez Cabeza de Vaca was a Spanish explorer of the New World, and one of four survivors of the 1527 Narváez expedition.",
+            "categories": [
+              "explorer",
+              "writer",
+              "conquistador"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Jerez de la Frontera",
+            "wikipedia": "https://en.wikipedia.org/wiki/Álvar_Núñez_Cabeza_de_Vaca",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-orwell",
+            "name": "George Orwell",
+            "birthYear": 1903,
+            "deathYear": 1950,
+            "description": "Eric Arthur Blair was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell.",
+            "categories": [
+              "novelist",
+              "essayist",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Motihari",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Orwell",
+            "interestingFacts": []
+          },
+          {
+            "id": "jane-goodall",
+            "name": "Jane Goodall",
+            "birthYear": 1934,
+            "deathYear": 2025,
+            "description": "Dame Valerie Jane Morris Goodall was an English primatologist and anthropologist. Regarded as a pioneer in primate ethology, and described by many publications as \"the world's preeminent chimpanzee",
+            "categories": [
+              "primatologist",
+              "anthropologist",
+              "conservationist",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hampstead",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jane_Goodall",
+            "interestingFacts": []
+          },
+          {
+            "id": "ed-sheeran",
+            "name": "Ed Sheeran",
+            "birthYear": 1991,
+            "deathYear": null,
+            "description": "Edward Christopher Sheeran is an English singer-songwriter. Born in Halifax, West Yorkshire, and raised in Framlingham, Suffolk, he began writing songs around the age of eleven.",
+            "categories": [
+              "singer",
+              "songwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Halifax",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "alvar-nunez-cabeza-de-vaca",
+          "jane-goodall",
+          "george-orwell",
+          "ed-sheeran"
+        ]
+      },
+      "correctAnswer": [
+        "alvar-nunez-cabeza-de-vaca",
+        "george-orwell",
+        "jane-goodall",
+        "ed-sheeran"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "who-doesnt-belong",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "angelina-jolie",
+            "name": "Angelina Jolie",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Angelina Jolie is an American actress, filmmaker, and humanitarian. She is the recipient of numerous accolades, including an Academy Award, a Tony Award and three Golden Globe Awards.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angelina_Jolie",
+            "interestingFacts": []
+          },
+          {
+            "id": "lin-manuel-miranda",
+            "name": "Lin-Manuel Miranda",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Lin-Manuel Miranda is an American songwriter, actor, filmmaker, librettist, and producer. He created the Broadway musicals In the Heights and Hamilton, and the soundtracks for the animated films",
+            "categories": [
+              "composer",
+              "lyricist",
+              "actor",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+            "interestingFacts": []
+          },
+          {
+            "id": "blaise-pascal",
+            "name": "Blaise Pascal",
+            "birthYear": 1623,
+            "deathYear": 1662,
+            "description": "Blaise Pascal was a French mathematician, physicist, inventor, philosopher, and Catholic writer.",
+            "categories": [
+              "mathematician",
+              "physicist",
+              "philosopher",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "birth house of Blaise Pascal",
+            "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Pascal",
+            "interestingFacts": []
+          },
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          }
+        ],
+        "correctIndex": 2,
+        "outlier": {
+          "id": "blaise-pascal",
+          "name": "Blaise Pascal",
+          "birthYear": 1623,
+          "deathYear": 1662,
+          "description": "Blaise Pascal was a French mathematician, physicist, inventor, philosopher, and Catholic writer.",
+          "categories": [
+            "mathematician",
+            "physicist",
+            "philosopher",
+            "inventor"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "birth house of Blaise Pascal",
+          "wikipedia": "https://en.wikipedia.org/wiki/Blaise_Pascal",
+          "interestingFacts": []
+        },
+        "cluster": [
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          },
+          {
+            "id": "angelina-jolie",
+            "name": "Angelina Jolie",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Angelina Jolie is an American actress, filmmaker, and humanitarian. She is the recipient of numerous accolades, including an Academy Award, a Tony Award and three Golden Globe Awards.",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Los Angeles",
+            "wikipedia": "https://en.wikipedia.org/wiki/Angelina_Jolie",
+            "interestingFacts": []
+          },
+          {
+            "id": "lin-manuel-miranda",
+            "name": "Lin-Manuel Miranda",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Lin-Manuel Miranda is an American songwriter, actor, filmmaker, librettist, and producer. He created the Broadway musicals In the Heights and Hamilton, and the soundtracks for the animated films",
+            "categories": [
+              "composer",
+              "lyricist",
+              "actor",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+            "interestingFacts": []
+          }
+        ],
+        "clusterAvgBirth": 1969,
+        "usedPeopleIds": [
+          "angelina-jolie",
+          "lin-manuel-miranda",
+          "blaise-pascal",
+          "bill-bryson"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "kishore-kumar",
+            "name": "Kishore Kumar",
+            "birthYear": 1929,
+            "deathYear": 1987,
+            "description": "Kishore Kumar was an Indian playback singer, musician and actor. He is widely regarded as one of the greatest, most influential and dynamic singers in the history of Indian music.",
+            "categories": [
+              "singer",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Khandwa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kishore_Kumar",
+            "interestingFacts": []
+          },
+          {
+            "id": "henry-ford",
+            "name": "Henry Ford",
+            "birthYear": 1863,
+            "deathYear": 1947,
+            "description": "Henry Ford was an American industrialist and business magnate. As the founder of the Ford Motor Company, he is credited as a pioneer in making automobiles affordable for middle-class Americans",
+            "categories": [
+              "industrialist",
+              "businessman",
+              "inventor"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Springwells Township",
+            "wikipedia": "https://en.wikipedia.org/wiki/Henry_Ford",
+            "interestingFacts": []
+          },
+          {
+            "id": "charles-babbage",
+            "name": "Charles Babbage",
+            "birthYear": 1791,
+            "deathYear": 1871,
+            "description": "Charles Babbage was an English polymath. A mathematician, philosopher, inventor and mechanical engineer, Babbage originated the concept of a digital programmable computer.",
+            "categories": [
+              "inventor",
+              "mathematician",
+              "computer_pioneer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Walworth",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charles_Babbage",
+            "interestingFacts": []
+          },
+          {
+            "id": "nadia-comaneci",
+            "name": "Nadia Comăneci",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Nadia Elena Comăneci Conner is a Romanian retired gymnast. She is a five-time Olympic gold medalist, all in individual events.",
+            "categories": [
+              "athlete",
+              "gymnastics",
+              "Romanian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Onești",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          0,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "kishore-kumar",
+            "name": "Kishore Kumar",
+            "birthYear": 1929,
+            "deathYear": 1987,
+            "description": "Kishore Kumar was an Indian playback singer, musician and actor. He is widely regarded as one of the greatest, most influential and dynamic singers in the history of Indian music.",
+            "categories": [
+              "singer",
+              "actor",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Khandwa",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kishore_Kumar",
+            "interestingFacts": []
+          },
+          {
+            "id": "nadia-comaneci",
+            "name": "Nadia Comăneci",
+            "birthYear": 1961,
+            "deathYear": null,
+            "description": "Nadia Elena Comăneci Conner is a Romanian retired gymnast. She is a five-time Olympic gold medalist, all in individual events.",
+            "categories": [
+              "athlete",
+              "gymnastics",
+              "Romanian_sport"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Onești",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nadia_Comăneci",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 32,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 32
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 66
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 72
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 98
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 138
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 170
+          }
+        ],
+        "usedPeopleIds": [
+          "kishore-kumar",
+          "henry-ford",
+          "charles-babbage",
+          "nadia-comaneci"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "leopold-sedar-senghor",
+          "name": "Leopold_Sédar_Senghor",
+          "birthYear": 1906,
+          "deathYear": 2001,
+          "description": "Léopold Sédar Senghor was a Senegalese politician, cultural theorist and poet who served as the first president of Senegal from 1960 to 1980.",
+          "categories": [
+            "politician",
+            "poet",
+            "writer",
+            "intellectual"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Joal-Fadiouth",
+          "wikipedia": "https://en.wikipedia.org/wiki/Léopold_Sédar_Senghor",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "naomi-osaka",
+            "name": "Naomi Osaka",
+            "birthYear": 1997,
+            "deathYear": null,
+            "description": "Naomi Osaka is a Japanese professional tennis player. She was ranked as the world No. 1 in women's singles by the WTA for 25 weeks starting in January 2019, the first Asian player to hold the top",
+            "categories": [
+              "tennis_player",
+              "athlete",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Chūō-ku",
+            "wikipedia": "https://en.wikipedia.org/wiki/Naomi_Osaka",
+            "interestingFacts": []
+          },
+          {
+            "id": "hannibal-barca",
+            "name": "Hannibal Barca",
+            "birthYear": -247,
+            "deathYear": -183,
+            "description": "Carthaginian general who led one of the most audacious military campaigns in history, crossing the Alps with elephants",
+            "categories": [
+              "Military Leaders"
+            ],
+            "region": "Ancient Rome",
+            "difficulty": "medium",
+            "birthPlace": "Carthage (modern Tunisia)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+            "interestingFacts": [
+              "He crossed the Alps with war elephants, losing nearly half his army in the process",
+              "He remained undefeated on Italian soil for 15 years"
+            ]
+          },
+          {
+            "id": "ronald-reagan",
+            "name": "Ronald Reagan",
+            "birthYear": 1911,
+            "deathYear": 2004,
+            "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+            "categories": [
+              "president",
+              "politician",
+              "actor",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Birthplace of Ronald Reagan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "ronald-reagan",
+              "name": "Ronald Reagan",
+              "birthYear": 1911,
+              "deathYear": 2004,
+              "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+              "categories": [
+                "president",
+                "politician",
+                "actor",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Birthplace of Ronald Reagan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 5
+          },
+          {
+            "person": {
+              "id": "naomi-osaka",
+              "name": "Naomi Osaka",
+              "birthYear": 1997,
+              "deathYear": null,
+              "description": "Naomi Osaka is a Japanese professional tennis player. She was ranked as the world No. 1 in women's singles by the WTA for 25 weeks starting in January 2019, the first Asian player to hold the top",
+              "categories": [
+                "tennis_player",
+                "athlete",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Chūō-ku",
+              "wikipedia": "https://en.wikipedia.org/wiki/Naomi_Osaka",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 91
+          },
+          {
+            "person": {
+              "id": "hannibal-barca",
+              "name": "Hannibal Barca",
+              "birthYear": -247,
+              "deathYear": -183,
+              "description": "Carthaginian general who led one of the most audacious military campaigns in history, crossing the Alps with elephants",
+              "categories": [
+                "Military Leaders"
+              ],
+              "region": "Ancient Rome",
+              "difficulty": "medium",
+              "birthPlace": "Carthage (modern Tunisia)",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hannibal",
+              "interestingFacts": [
+                "He crossed the Alps with war elephants, losing nearly half his army in the process",
+                "He remained undefeated on Italian soil for 15 years"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 2153
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "ronald-reagan",
+          "name": "Ronald Reagan",
+          "birthYear": 1911,
+          "deathYear": 2004,
+          "description": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+          "categories": [
+            "president",
+            "politician",
+            "actor",
+            "statesman"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Birthplace of Ronald Reagan",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "leopold-sedar-senghor",
+          "naomi-osaka",
+          "hannibal-barca",
+          "ronald-reagan"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "florence-nightingale",
+            "name": "Florence Nightingale",
+            "birthYear": 1820,
+            "deathYear": 1910,
+            "description": "Florence Nightingale was an English social reformer, statistician and the founder of modern nursing. Nightingale came to prominence while serving as a manager and trainer of nurses during the Crimean",
+            "categories": [
+              "nurse",
+              "social_reformer",
+              "statistician"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Florence",
+            "wikipedia": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-lloyd-george",
+            "name": "David Lloyd George",
+            "birthYear": 1863,
+            "deathYear": 1945,
+            "description": "David Lloyd George, 1st Earl Lloyd-George of Dwyfor, was Prime Minister of the United Kingdom from 1916 to 1922.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Manchester",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington-carver",
+            "name": "George Washington Carver",
+            "birthYear": 1864,
+            "deathYear": 1943,
+            "description": "George Washington Carver was an American agricultural scientist and inventor who promoted alternative crops to cotton and methods to prevent soil depletion.",
+            "categories": [
+              "scientist",
+              "botanist",
+              "inventor",
+              "educator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "United States",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1808,
+            1854
+          ],
+          [
+            1920,
+            1966
+          ],
+          [
+            1820,
+            1945
+          ],
+          [
+            1864,
+            1910
+          ]
+        ],
+        "correctIndex": 3,
+        "correctRange": [
+          1864,
+          1910
+        ],
+        "usedPeopleIds": [
+          "florence-nightingale",
+          "david-lloyd-george",
+          "george-washington-carver"
+        ]
+      },
+      "correctAnswer": 3
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "puzzle_id": "2027-06-17",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "samuel-eto-o",
+            "name": "Samuel_Eto'o",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Samuel Eto'o Fils is a Cameroonian football administrator and former player who is the current president of the Cameroonian Football Federation.",
+            "categories": [
+              "footballer",
+              "athlete",
+              "Cameroon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Douala",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Eto'o",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "cleopatra",
+            "name": "Cleopatra VII",
+            "birthYear": -69,
+            "deathYear": -30,
+            "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "easy",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+            "interestingFacts": [
+              "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+              "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+            ]
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "cleopatra",
+            "name": "Cleopatra VII",
+            "birthYear": -69,
+            "deathYear": -30,
+            "description": "Last active ruler of the Ptolemaic Kingdom of Egypt, known for her relationships with Julius Caesar and Mark Antony",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient Egypt",
+            "difficulty": "easy",
+            "birthPlace": "Alexandria, Egypt",
+            "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+            "interestingFacts": [
+              "She spoke nine languages and was the first Ptolemaic ruler to learn Egyptian",
+              "She lived closer in time to the Moon landing than to the building of the Great Pyramid"
+            ]
+          },
+          {
+            "id": "ella-maillart",
+            "name": "Ella Maillart",
+            "birthYear": 1903,
+            "deathYear": 1997,
+            "description": "Ella Maillart was a Swiss adventurer, travel writer and photographer, as well as a sportswoman.",
+            "categories": [
+              "traveler",
+              "writer",
+              "photographer",
+              "explorer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Plainpalais",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ella_Maillart",
+            "interestingFacts": []
+          },
+          {
+            "id": "jackie-chan",
+            "name": "Jackie Chan",
+            "birthYear": 1954,
+            "deathYear": null,
+            "description": "Chan Kong-sang, also known as Fang Shilong and known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting",
+            "categories": [
+              "actor",
+              "martial_artist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Victoria Peak",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jackie_Chan",
+            "interestingFacts": []
+          },
+          {
+            "id": "samuel-eto-o",
+            "name": "Samuel_Eto'o",
+            "birthYear": 1981,
+            "deathYear": null,
+            "description": "Samuel Eto'o Fils is a Cameroonian football administrator and former player who is the current president of the Cameroonian Football Federation.",
+            "categories": [
+              "footballer",
+              "athlete",
+              "Cameroon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Douala",
+            "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Eto'o",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jackie-chan",
+          "cleopatra",
+          "ella-maillart",
+          "samuel-eto-o"
+        ]
+      },
+      "correctAnswer": [
+        "cleopatra",
+        "ella-maillart",
+        "jackie-chan",
+        "samuel-eto-o"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "genghis-khan",
+              "name": "Genghis Khan",
+              "birthYear": 1162,
+              "deathYear": 1227,
+              "description": "Founder and first Great Khan of the Mongol Empire, the largest contiguous land empire in history",
+              "categories": [
+                "Rulers",
+                "Military Leaders"
+              ],
+              "region": "Central Asia",
+              "difficulty": "easy",
+              "birthPlace": "Khentii, Mongolia",
+              "wikipedia": "https://en.wikipedia.org/wiki/Genghis_Khan",
+              "interestingFacts": [
+                "About 0.5% of the world's male population may be descended from him",
+                "His empire had a postal system that could deliver messages across Asia in days"
+              ]
+            },
+            {
+              "id": "henry-ford",
+              "name": "Henry Ford",
+              "birthYear": 1863,
+              "deathYear": 1947,
+              "description": "Henry Ford was an American industrialist and business magnate. As the founder of the Ford Motor Company, he is credited as a pioneer in making automobiles affordable for middle-class Americans",
+              "categories": [
+                "industrialist",
+                "businessman",
+                "inventor"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Springwells Township",
+              "wikipedia": "https://en.wikipedia.org/wiki/Henry_Ford",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "nader-shah",
+              "name": "Nader Shah",
+              "birthYear": 1688,
+              "deathYear": 1747,
+              "description": "Nader Shah Afshar was the founder of the Afsharid dynasty of Iran and one of the most powerful rulers in Iranian history, ruling as the emperor of Iran (Persia) from 1736 to 1747, when he was",
+              "categories": [
+                "shah",
+                "monarch",
+                "military_leader",
+                "Persian_Empire"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Dastgerd",
+              "wikipedia": "https://en.wikipedia.org/wiki/Nader_Shah",
+              "interestingFacts": []
+            },
+            {
+              "id": "king-james-ii",
+              "name": "King James II",
+              "birthYear": 1633,
+              "deathYear": 1701,
+              "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+              "categories": [
+                "monarch",
+                "king",
+                "Stuart"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "London",
+              "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "franz-joseph-i-of-austria",
+              "name": "Franz Joseph I of Austria",
+              "birthYear": 1830,
+              "deathYear": 1916,
+              "description": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+              "categories": [
+                "monarch",
+                "Austrian_history",
+                "emperor"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Schönbrunn Palace",
+              "wikipedia": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+              "interestingFacts": []
+            },
+            {
+              "id": "cristiano-ronaldo",
+              "name": "Cristiano Ronaldo",
+              "birthYear": 1985,
+              "deathYear": null,
+              "description": "Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.",
+              "categories": [
+                "athlete",
+                "footballer",
+                "Portuguese_sport"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Funchal",
+              "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "hypatia",
+              "name": "Hypatia",
+              "birthYear": 360,
+              "deathYear": 415,
+              "description": "Alexandrian mathematician, astronomer, and philosopher, one of the first notable women in mathematics",
+              "categories": [
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "Ancient Egypt",
+              "difficulty": "expert",
+              "birthPlace": "Alexandria, Egypt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hypatia",
+              "interestingFacts": [
+                "She was murdered by a Christian mob, possibly for her pagan philosophical views",
+                "She edited Ptolemy's Almagest and Euclid's Elements"
+              ]
+            },
+            {
+              "id": "rainer-maria-rilke",
+              "name": "Rainer Maria Rilke",
+              "birthYear": 1875,
+              "deathYear": 1926,
+              "description": "René Karl Wilhelm Johann Josef Maria Rilke, known as Rainer Maria Rilke, was an Austrian poet. Acclaimed as an idiosyncratic and expressive poet, he is widely recognized as a significant writer in",
+              "categories": [
+                "poet",
+                "writer",
+                "German_literature"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Prague",
+              "wikipedia": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "nader-shah",
+            "name": "Nader Shah",
+            "birthYear": 1688,
+            "deathYear": 1747,
+            "description": "Nader Shah Afshar was the founder of the Afsharid dynasty of Iran and one of the most powerful rulers in Iranian history, ruling as the emperor of Iran (Persia) from 1736 to 1747, when he was",
+            "categories": [
+              "shah",
+              "monarch",
+              "military_leader",
+              "Persian_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dastgerd",
+            "wikipedia": "https://en.wikipedia.org/wiki/Nader_Shah",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-james-ii",
+            "name": "King James II",
+            "birthYear": 1633,
+            "deathYear": 1701,
+            "description": "James II and VII was King of England and Ireland as James II and King of Scotland as James VII from February 1685 until he was deposed in the 1688 Glorious Revolution.",
+            "categories": [
+              "monarch",
+              "king",
+              "Stuart"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/James_II_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "genghis-khan",
+          "henry-ford",
+          "nader-shah",
+          "king-james-ii",
+          "franz-joseph-i-of-austria",
+          "cristiano-ronaldo",
+          "hypatia",
+          "rainer-maria-rilke"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "george-vi",
+          "name": "George VI",
+          "birthYear": 1895,
+          "deathYear": 1952,
+          "description": "George VI was King of the United Kingdom and the Dominions of the British Commonwealth from 11 December 1936 until his death in 1952.",
+          "categories": [
+            "monarch",
+            "king"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "York Cottage",
+          "wikipedia": "https://en.wikipedia.org/wiki/George_VI",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "carl-jung",
+            "name": "Carl Jung",
+            "birthYear": 1875,
+            "deathYear": 1961,
+            "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+            "categories": [
+              "psychologist",
+              "psychiatrist",
+              "analytical_psychology"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Kesswil",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+            "interestingFacts": []
+          },
+          {
+            "id": "jean-paul-sartre",
+            "name": "Jean-Paul Sartre",
+            "birthYear": 1905,
+            "deathYear": 1980,
+            "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+            "categories": [
+              "philosopher",
+              "writer",
+              "existentialism",
+              "Nobel_laureate"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-iv",
+            "name": "King Edward IV",
+            "birthYear": 1442,
+            "deathYear": 1483,
+            "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+            "categories": [
+              "monarch",
+              "king",
+              "York"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Rouen",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "carl-jung",
+              "name": "Carl Jung",
+              "birthYear": 1875,
+              "deathYear": 1961,
+              "description": "Carl Gustav Jung was a Swiss psychiatrist, psychotherapist, and psychologist who founded the school of analytical psychology.",
+              "categories": [
+                "psychologist",
+                "psychiatrist",
+                "analytical_psychology"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Kesswil",
+              "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jung",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 57
+          },
+          {
+            "person": {
+              "id": "jean-paul-sartre",
+              "name": "Jean-Paul Sartre",
+              "birthYear": 1905,
+              "deathYear": 1980,
+              "description": "Jean-Paul Charles Aymard Sartre was a French philosopher, political activist, and writer, considered a leading figure in 20th-century French philosophy and Marxism.",
+              "categories": [
+                "philosopher",
+                "writer",
+                "existentialism",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Paris",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 47
+          },
+          {
+            "person": {
+              "id": "king-edward-iv",
+              "name": "King Edward IV",
+              "birthYear": 1442,
+              "deathYear": 1483,
+              "description": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until he died in 1483.",
+              "categories": [
+                "monarch",
+                "king",
+                "York"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Rouen",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_IV_of_England",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 0
+          }
+        ],
+        "usedPeopleIds": [
+          "george-vi",
+          "carl-jung",
+          "jean-paul-sartre",
+          "king-edward-iv"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "bear-grylls",
+            "name": "Bear Grylls",
+            "birthYear": 1974,
+            "deathYear": null,
+            "description": "Edward Michael \"Bear\" Grylls is a British adventurer, television presenter and former SAS trooper. He holds several world records in hostile environments, and appeared in numerous wilderness survival",
+            "categories": [
+              "adventurer",
+              "television_presenter",
+              "writer",
+              "survivalist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bear_Grylls",
+            "interestingFacts": []
+          },
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "bal-gangadhar-tilak",
+            "name": "Bal Gangadhar Tilak",
+            "birthYear": 1856,
+            "deathYear": 1920,
+            "description": "Bal Gangadhar Tilak, was an Indian nationalist and self-rule activist in the Indian independence movement. He was one third of the Lal Bal Pal triumvirate.",
+            "categories": [
+              "politician",
+              "independence_leader",
+              "journalist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Ratnagiri",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+            "interestingFacts": []
+          },
+          {
+            "id": "ranjit-singh",
+            "name": "Ranjit Singh",
+            "birthYear": 1780,
+            "deathYear": 1839,
+            "description": "Ranjit Singh was the founder and the first maharaja of the Sikh Empire, ruling from 1801 until his death in 1839.",
+            "categories": [
+              "maharaja",
+              "monarch",
+              "military_leader",
+              "Sikh_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gujranwala",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ranjit_Singh",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "george-washington",
+            "name": "George Washington",
+            "birthYear": 1732,
+            "deathYear": 1799,
+            "description": "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+            "categories": [
+              "politician",
+              "founding_father",
+              "president",
+              "general",
+              "statesman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "George Washington Birthplace National Monument",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Washington",
+            "interestingFacts": []
+          },
+          {
+            "id": "ranjit-singh",
+            "name": "Ranjit Singh",
+            "birthYear": 1780,
+            "deathYear": 1839,
+            "description": "Ranjit Singh was the founder and the first maharaja of the Sikh Empire, ruling from 1801 until his death in 1839.",
+            "categories": [
+              "maharaja",
+              "monarch",
+              "military_leader",
+              "Sikh_Empire"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gujranwala",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ranjit_Singh",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 48,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 48
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 76
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 118
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 124
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 194
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 242
+          }
+        ],
+        "usedPeopleIds": [
+          "bear-grylls",
+          "george-washington",
+          "bal-gangadhar-tilak",
+          "ranjit-singh"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "bernard-montgomery",
+            "name": "Bernard Montgomery",
+            "birthYear": 1887,
+            "deathYear": 1976,
+            "description": "Field Marshal Bernard Law Montgomery, 1st Viscount Montgomery of Alamein, was a senior British Army officer who served in the First World War, the Irish War of Independence, and the Second World War.",
+            "categories": [
+              "military_officer",
+              "field_marshal"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kennington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bernard_Montgomery",
+            "interestingFacts": []
+          },
+          {
+            "id": "malcolm-x",
+            "name": "Malcolm X",
+            "birthYear": 1925,
+            "deathYear": 1965,
+            "description": "Malcolm X was an African American revolutionary, civil rights activist, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965.",
+            "categories": [
+              "civil_rights_leader",
+              "activist",
+              "orator",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Omaha",
+            "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_X",
+            "interestingFacts": []
+          },
+          {
+            "id": "mahatma-gandhi",
+            "name": "Mahatma Gandhi",
+            "birthYear": 1869,
+            "deathYear": 1948,
+            "description": "Indian lawyer and anti-colonial nationalist who led India to independence through nonviolent resistance",
+            "categories": [
+              "Political Leaders"
+            ],
+            "region": "India",
+            "difficulty": "easy",
+            "birthPlace": "Porbandar, India",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+            "interestingFacts": [
+              "He walked approximately 79,000 km in his lifetime — equivalent to walking around the Earth twice",
+              "He was nominated for the Nobel Peace Prize five times but never received it"
+            ]
+          }
+        ],
+        "ranges": [
+          [
+            1925,
+            1948
+          ],
+          [
+            1892,
+            1915
+          ],
+          [
+            1869,
+            1976
+          ],
+          [
+            1958,
+            1981
+          ]
+        ],
+        "correctIndex": 0,
+        "correctRange": [
+          1925,
+          1948
+        ],
+        "usedPeopleIds": [
+          "bernard-montgomery",
+          "malcolm-x",
+          "mahatma-gandhi"
+        ]
+      },
+      "correctAnswer": 0
+    }
+  ]
+}

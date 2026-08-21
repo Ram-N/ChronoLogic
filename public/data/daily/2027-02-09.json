@@ -1,0 +1,855 @@
+{
+  "puzzle_id": "2027-02-09",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "tom-brady",
+              "name": "Tom Brady",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Thomas Edward Patrick Brady Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 23 seasons.",
+              "categories": [
+                "football_player",
+                "athlete",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Mateo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brady",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-kani",
+              "name": "John_Kani",
+              "birthYear": 1943,
+              "deathYear": null,
+              "description": "Bonisile John Kani is a South African actor. He is known for portraying T'Chaka in the Marvel Cinematic Universe films Captain America: Civil War (2016) and Black Panther (2018), Rafiki in The Lion",
+              "categories": [
+                "actor",
+                "playwright",
+                "activist"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "New Brighton",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_Kani",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "siddhartha-gautama",
+              "name": "Siddhartha Gautama",
+              "birthYear": -500,
+              "deathYear": -500,
+              "description": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded",
+              "categories": [
+                "religious_figure",
+                "philosopher",
+                "spiritual_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Lumbini",
+              "wikipedia": "https://en.wikipedia.org/wiki/Gautama_Buddha",
+              "interestingFacts": []
+            },
+            {
+              "id": "andy-murray",
+              "name": "Andy Murray",
+              "birthYear": 1987,
+              "deathYear": null,
+              "description": "Sir Andrew Barron Murray is a British professional tennis coach and former player. He was ranked as the world No.",
+              "categories": [
+                "tennis_player",
+                "athlete"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Glasgow",
+              "wikipedia": "https://en.wikipedia.org/wiki/Andy_Murray",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "leif-erikson",
+              "name": "Leif Erikson",
+              "birthYear": 970,
+              "deathYear": 1020,
+              "description": "Norse explorer generally considered the first European to reach North America, about 500 years before Columbus",
+              "categories": [
+                "Explorers"
+              ],
+              "region": "Medieval Europe",
+              "difficulty": "medium",
+              "birthPlace": "Iceland",
+              "wikipedia": "https://en.wikipedia.org/wiki/Leif_Erikson",
+              "interestingFacts": [
+                "He established a settlement at Vinland, in modern-day Newfoundland, Canada",
+                "His father was Erik the Red, who founded the first Norse settlement in Greenland"
+              ]
+            },
+            {
+              "id": "jane-austen",
+              "name": "Jane Austen",
+              "birthYear": 1775,
+              "deathYear": 1817,
+              "description": "English novelist known for her social commentary and wit, author of Pride and Prejudice",
+              "categories": [
+                "Writers"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "Steventon, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
+              "interestingFacts": [
+                "All her novels were published anonymously during her lifetime, credited only to 'A Lady'",
+                "She died at 41 of an unknown illness, possibly Addison's disease"
+              ]
+            }
+          ],
+          [
+            {
+              "id": "hernan-cortes",
+              "name": "Hernan Cortes",
+              "birthYear": 1485,
+              "deathYear": 1547,
+              "description": "Hernán Cortés, 1st Marquis of the Valley of Oaxaca was a Spanish conquistador, military commander, explorer, captain general, and writer who led an expedition that caused the fall of the Aztec Empire",
+              "categories": [
+                "conquistador",
+                "explorer",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Medellín",
+              "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+              "interestingFacts": []
+            },
+            {
+              "id": "orhan-pamuk",
+              "name": "Orhan Pamuk",
+              "birthYear": 1952,
+              "deathYear": null,
+              "description": "Ferit Orhan Pamuk is a Turkish novelist, screenwriter, academic, and recipient of the 2006 Nobel Prize in Literature.",
+              "categories": [
+                "writer",
+                "novelist",
+                "Nobel_laureate"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Istanbul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Orhan_Pamuk",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 0,
+        "correctPair": [
+          {
+            "id": "tom-brady",
+            "name": "Tom Brady",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Thomas Edward Patrick Brady Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 23 seasons.",
+            "categories": [
+              "football_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Mateo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brady",
+            "interestingFacts": []
+          },
+          {
+            "id": "john-kani",
+            "name": "John_Kani",
+            "birthYear": 1943,
+            "deathYear": null,
+            "description": "Bonisile John Kani is a South African actor. He is known for portraying T'Chaka in the Marvel Cinematic Universe films Captain America: Civil War (2016) and Black Panther (2018), Rafiki in The Lion",
+            "categories": [
+              "actor",
+              "playwright",
+              "activist"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "New Brighton",
+            "wikipedia": "https://en.wikipedia.org/wiki/John_Kani",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "tom-brady",
+          "john-kani",
+          "siddhartha-gautama",
+          "andy-murray",
+          "leif-erikson",
+          "jane-austen",
+          "hernan-cortes",
+          "orhan-pamuk"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "lin-manuel-miranda",
+            "name": "Lin-Manuel Miranda",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Lin-Manuel Miranda is an American songwriter, actor, filmmaker, librettist, and producer. He created the Broadway musicals In the Heights and Hamilton, and the soundtracks for the animated films",
+            "categories": [
+              "composer",
+              "lyricist",
+              "actor",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+            "interestingFacts": []
+          },
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-beckham",
+            "name": "David Beckham",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jordan",
+            "name": "Michael Jordan",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "jules-verne",
+            "name": "Jules Verne",
+            "birthYear": 1828,
+            "deathYear": 1905,
+            "description": "Jules Gabriel Verne was a French novelist, poet, and playwright.",
+            "categories": [
+              "writer",
+              "novelist",
+              "science_fiction"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Nantes",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jules_Verne",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jordan",
+            "name": "Michael Jordan",
+            "birthYear": 1963,
+            "deathYear": null,
+            "description": "Michael Jeffrey Jordan, also known by his initials MJ, is an American businessman, former professional basketball player, and former baseball player.",
+            "categories": [
+              "basketball_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jordan",
+            "interestingFacts": []
+          },
+          {
+            "id": "david-beckham",
+            "name": "David Beckham",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+            "categories": [
+              "footballer",
+              "athlete"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham",
+            "interestingFacts": []
+          },
+          {
+            "id": "lin-manuel-miranda",
+            "name": "Lin-Manuel Miranda",
+            "birthYear": 1980,
+            "deathYear": null,
+            "description": "Lin-Manuel Miranda is an American songwriter, actor, filmmaker, librettist, and producer. He created the Broadway musicals In the Heights and Hamilton, and the soundtracks for the animated films",
+            "categories": [
+              "composer",
+              "lyricist",
+              "actor",
+              "playwright"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lin-Manuel_Miranda",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "lin-manuel-miranda",
+          "david-beckham",
+          "jules-verne",
+          "michael-jordan"
+        ]
+      },
+      "correctAnswer": [
+        "jules-verne",
+        "michael-jordan",
+        "david-beckham",
+        "lin-manuel-miranda"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "longest-overlap",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "queen-elizabeth-ii",
+          "name": "Queen Elizabeth II",
+          "birthYear": 1926,
+          "deathYear": 2022,
+          "description": "Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022.",
+          "categories": [
+            "monarch",
+            "queen"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "17 Bruton Street, Mayfair",
+          "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_II",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "jacob-zuma",
+            "name": "Jacob_Zuma",
+            "birthYear": 1942,
+            "deathYear": null,
+            "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+            "categories": [
+              "politician",
+              "statesman",
+              "South_African_politics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Nkandla",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+            "interestingFacts": []
+          },
+          {
+            "id": "frank-sinatra",
+            "name": "Frank Sinatra",
+            "birthYear": 1915,
+            "deathYear": 1998,
+            "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+            "categories": [
+              "singer",
+              "actor",
+              "entertainer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Hoboken",
+            "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+            "interestingFacts": []
+          },
+          {
+            "id": "eleanor-roosevelt",
+            "name": "Eleanor Roosevelt",
+            "birthYear": 1884,
+            "deathYear": 1962,
+            "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+            "categories": [
+              "activist",
+              "diplomat",
+              "writer",
+              "first_lady",
+              "humanitarian"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Manhattan",
+            "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "jacob-zuma",
+              "name": "Jacob_Zuma",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Jacob Gedleyihlekisa Zuma is a South African politician who served as the president of South Africa from 2009 to 2018. He is also referred to by his initials JZ and clan names Nxamalala and Msholozi.",
+              "categories": [
+                "politician",
+                "statesman",
+                "South_African_politics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nkandla",
+              "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Zuma",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "overlap": 80
+          },
+          {
+            "person": {
+              "id": "frank-sinatra",
+              "name": "Frank Sinatra",
+              "birthYear": 1915,
+              "deathYear": 1998,
+              "description": "Francis Albert Sinatra was an American singer and actor. Nicknamed the \"Chairman of the Board\" and \"Ol' Blue Eyes\", he is regarded as one of the most influential entertainers of the 20th century.",
+              "categories": [
+                "singer",
+                "actor",
+                "entertainer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Hoboken",
+              "wikipedia": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "overlap": 72
+          },
+          {
+            "person": {
+              "id": "eleanor-roosevelt",
+              "name": "Eleanor Roosevelt",
+              "birthYear": 1884,
+              "deathYear": 1962,
+              "description": "Anna Eleanor Roosevelt was an American political figure, diplomat, and activist. She was the longest-serving first lady of the United States, during her husband Franklin D.",
+              "categories": [
+                "activist",
+                "diplomat",
+                "writer",
+                "first_lady",
+                "humanitarian"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Manhattan",
+              "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "overlap": 36
+          }
+        ],
+        "usedPeopleIds": [
+          "queen-elizabeth-ii",
+          "jacob-zuma",
+          "frank-sinatra",
+          "eleanor-roosevelt"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "vikram-seth",
+          "name": "Vikram Seth",
+          "birthYear": 1952,
+          "deathYear": null,
+          "description": "Vikram Seth is an Indian novelist and poet. The author of three novels and several collections of poetry, he is a recipient of the Padma Shri, a Sahitya Akademi Award, the Pravasi Bharatiya Samman,",
+          "categories": [
+            "writer",
+            "poet",
+            "novelist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Kolkata",
+          "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Seth",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "mustafa-kemal-ataturk",
+            "name": "Mustafa Kemal Ataturk",
+            "birthYear": 1881,
+            "deathYear": 1938,
+            "description": "Mustafa Kemal Atatürk was a Turkish field marshal and statesperson who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938.",
+            "categories": [
+              "statesman",
+              "military_leader",
+              "reformer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Thessaloniki",
+            "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Ataturk",
+            "interestingFacts": []
+          },
+          {
+            "id": "michael-jackson",
+            "name": "Michael Jackson",
+            "birthYear": 1958,
+            "deathYear": 2009,
+            "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+            "categories": [
+              "musician",
+              "singer",
+              "dancer",
+              "cultural_icon"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gary",
+            "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+            "interestingFacts": []
+          },
+          {
+            "id": "humayun",
+            "name": "Humayun",
+            "birthYear": 1508,
+            "deathYear": 1556,
+            "description": "Nasir al-Din Muhammad, commonly known by his regnal name Humayun, was the second Mughal emperor, who ruled much of what is now eastern Afghanistan, Bangladesh, Northern India, and Pakistan from 1530",
+            "categories": [
+              "emperor",
+              "monarch",
+              "Mughal_Empire"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Kabul",
+            "wikipedia": "https://en.wikipedia.org/wiki/Humayun",
+            "interestingFacts": []
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "michael-jackson",
+              "name": "Michael Jackson",
+              "birthYear": 1958,
+              "deathYear": 2009,
+              "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+              "categories": [
+                "musician",
+                "singer",
+                "dancer",
+                "cultural_icon"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gary",
+              "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 6
+          },
+          {
+            "person": {
+              "id": "mustafa-kemal-ataturk",
+              "name": "Mustafa Kemal Ataturk",
+              "birthYear": 1881,
+              "deathYear": 1938,
+              "description": "Mustafa Kemal Atatürk was a Turkish field marshal and statesperson who was the founder of the Republic of Turkey and served as its first president from 1923 until his death in 1938.",
+              "categories": [
+                "statesman",
+                "military_leader",
+                "reformer"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Thessaloniki",
+              "wikipedia": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Ataturk",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 71
+          },
+          {
+            "person": {
+              "id": "humayun",
+              "name": "Humayun",
+              "birthYear": 1508,
+              "deathYear": 1556,
+              "description": "Nasir al-Din Muhammad, commonly known by his regnal name Humayun, was the second Mughal emperor, who ruled much of what is now eastern Afghanistan, Bangladesh, Northern India, and Pakistan from 1530",
+              "categories": [
+                "emperor",
+                "monarch",
+                "Mughal_Empire"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Kabul",
+              "wikipedia": "https://en.wikipedia.org/wiki/Humayun",
+              "interestingFacts": []
+            },
+            "originalIndex": 2,
+            "gap": 444
+          }
+        ],
+        "correctIndex": 1,
+        "correctPerson": {
+          "id": "michael-jackson",
+          "name": "Michael Jackson",
+          "birthYear": 1958,
+          "deathYear": 2009,
+          "description": "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most culturally significant figures of the 20th",
+          "categories": [
+            "musician",
+            "singer",
+            "dancer",
+            "cultural_icon"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Gary",
+          "wikipedia": "https://en.wikipedia.org/wiki/Michael_Jackson",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "vikram-seth",
+          "mustafa-kemal-ataturk",
+          "michael-jackson",
+          "humayun"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "type": "death-order",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "arthur-wellesley-1st-duke-of-wellington",
+            "name": "Arthur Wellesley, 1st Duke of Wellington",
+            "birthYear": 1769,
+            "deathYear": 1852,
+            "description": "Field Marshal Arthur Wellesley, 1st Duke of Wellington, was a British Army officer and statesman. A leading figure in early-19th-century British politics, Wellesley served as Prime Minister of the",
+            "categories": [
+              "military_leader",
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "jeremy-bentham",
+            "name": "Jeremy Bentham",
+            "birthYear": 1748,
+            "deathYear": 1832,
+            "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+            "categories": [
+              "philosopher",
+              "jurist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "jeremy-bentham",
+            "name": "Jeremy Bentham",
+            "birthYear": 1748,
+            "deathYear": 1832,
+            "description": "Jeremy Bentham was an English philosopher, jurist, and social reformer regarded as the founder of modern utilitarianism.",
+            "categories": [
+              "philosopher",
+              "jurist",
+              "social_reformer"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+            "interestingFacts": []
+          },
+          {
+            "id": "arthur-wellesley-1st-duke-of-wellington",
+            "name": "Arthur Wellesley, 1st Duke of Wellington",
+            "birthYear": 1769,
+            "deathYear": 1852,
+            "description": "Field Marshal Arthur Wellesley, 1st Duke of Wellington, was a British Army officer and statesman. A leading figure in early-19th-century British politics, Wellesley served as Prime Minister of the",
+            "categories": [
+              "military_leader",
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Dublin",
+            "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington",
+            "interestingFacts": []
+          },
+          {
+            "id": "paul-dirac",
+            "name": "Paul Dirac",
+            "birthYear": 1902,
+            "deathYear": 1984,
+            "description": "Paul Adrien Maurice Dirac was an English theoretical physicist who is considered to be one of the founders of quantum mechanics.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "difficult",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dirac",
+            "interestingFacts": []
+          },
+          {
+            "id": "robert-noyce",
+            "name": "Robert Noyce",
+            "birthYear": 1927,
+            "deathYear": 1990,
+            "description": "Robert Norton Noyce, nicknamed \"the Mayor of Silicon Valley\", was an American physicist and entrepreneur who co-founded Fairchild Semiconductor in 1957 and Intel Corporation in 1968.",
+            "categories": [
+              "inventor",
+              "engineer",
+              "microchip",
+              "Intel"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Burlington",
+            "wikipedia": "https://en.wikipedia.org/wiki/Robert_Noyce",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "jeremy-bentham",
+          "arthur-wellesley-1st-duke-of-wellington",
+          "robert-noyce",
+          "paul-dirac"
+        ]
+      },
+      "correctAnswer": [
+        "jeremy-bentham",
+        "arthur-wellesley-1st-duke-of-wellington",
+        "paul-dirac",
+        "robert-noyce"
+      ]
+    }
+  ]
+}

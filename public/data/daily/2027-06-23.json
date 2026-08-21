@@ -1,0 +1,804 @@
+{
+  "puzzle_id": "2027-06-23",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "banksy",
+            "name": "Banksy",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Banksy is a pseudonymous England-based street artist, political activist, and film director. He has never publicly confirmed his identity.",
+            "categories": [
+              "street_artist",
+              "activist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Banksy",
+            "interestingFacts": []
+          },
+          {
+            "id": "isabella-bird",
+            "name": "Isabella Bird",
+            "birthYear": 1831,
+            "deathYear": 1904,
+            "description": "Isabella Lucy Bishop  was an English explorer, writer, photographer and naturalist. Alongside fellow Englishwoman Fanny Jane Butler, she founded the John Bishop Memorial Hospital in Srinagar in",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Boroughbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isabella_Bird",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "isabella-bird",
+            "name": "Isabella Bird",
+            "birthYear": 1831,
+            "deathYear": 1904,
+            "description": "Isabella Lucy Bishop  was an English explorer, writer, photographer and naturalist. Alongside fellow Englishwoman Fanny Jane Butler, she founded the John Bishop Memorial Hospital in Srinagar in",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Boroughbridge",
+            "wikipedia": "https://en.wikipedia.org/wiki/Isabella_Bird",
+            "interestingFacts": []
+          },
+          {
+            "id": "patrick-leigh-fermor",
+            "name": "Patrick Leigh Fermor",
+            "birthYear": 1915,
+            "deathYear": 2011,
+            "description": "Sir Patrick Michael Leigh Fermor was an English writer, scholar, soldier and polyglot. He played a prominent role in the Cretan resistance during the Second World War, and was widely seen as",
+            "categories": [
+              "writer",
+              "traveler",
+              "soldier",
+              "adventurer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "London",
+            "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Leigh_Fermor",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          },
+          {
+            "id": "banksy",
+            "name": "Banksy",
+            "birthYear": 1973,
+            "deathYear": null,
+            "description": "Banksy is a pseudonymous England-based street artist, political activist, and film director. He has never publicly confirmed his identity.",
+            "categories": [
+              "street_artist",
+              "activist",
+              "filmmaker"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Bristol",
+            "wikipedia": "https://en.wikipedia.org/wiki/Banksy",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "banksy",
+          "jack-kerouac",
+          "patrick-leigh-fermor",
+          "isabella-bird"
+        ]
+      },
+      "correctAnswer": [
+        "isabella-bird",
+        "patrick-leigh-fermor",
+        "jack-kerouac",
+        "banksy"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "garibaldi",
+              "name": "Garibaldi",
+              "birthYear": 1807,
+              "deathYear": 1882,
+              "description": "Giuseppe Maria Garibaldi was an Italian general, revolutionary and republican. He contributed to the Unification of Italy (Risorgimento) and the creation of the Kingdom of Italy.",
+              "categories": [
+                "revolutionary",
+                "military_leader",
+                "Italian_unification"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Nice",
+              "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi",
+              "interestingFacts": []
+            },
+            {
+              "id": "vladimir-putin",
+              "name": "Vladimir Putin",
+              "birthYear": 1952,
+              "deathYear": null,
+              "description": "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 2000 to 2008.",
+              "categories": [
+                "politician",
+                "president",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "V.F. Snegiryov Maternity Hospital No.6",
+              "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "horatio-nelson",
+              "name": "Horatio Nelson",
+              "birthYear": 1758,
+              "deathYear": 1805,
+              "description": "Vice-Admiral of the White Horatio Nelson, 1st Viscount Nelson, 1st Duke of Bronte was a British Royal Navy officer whose leadership, grasp of strategy, and unconventional tactics led to multiple",
+              "categories": [
+                "naval_officer",
+                "military_leader"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Burnham Thorpe",
+              "wikipedia": "https://en.wikipedia.org/wiki/Horatio_Nelson,_1st_Viscount_Nelson",
+              "interestingFacts": []
+            },
+            {
+              "id": "edward-i",
+              "name": "Edward I",
+              "birthYear": 1239,
+              "deathYear": 1307,
+              "description": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+              "categories": [
+                "monarch",
+                "king"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Palace of Westminster",
+              "wikipedia": "https://en.wikipedia.org/wiki/Edward_I_of_England",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "atal-bihari-vajpayee",
+              "name": "Atal Bihari Vajpayee",
+              "birthYear": 1924,
+              "deathYear": 2018,
+              "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+              "categories": [
+                "politician",
+                "prime_minister",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Gwalior",
+              "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+              "interestingFacts": []
+            },
+            {
+              "id": "ben-okri",
+              "name": "Ben_Okri",
+              "birthYear": 1959,
+              "deathYear": null,
+              "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+              "categories": [
+                "writer",
+                "novelist",
+                "poet"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Minna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "anton-chekhov",
+              "name": "Anton Chekhov",
+              "birthYear": 1860,
+              "deathYear": 1904,
+              "description": "Anton Pavlovich Chekhov was a Russian playwright and short story writer. Widely considered one of the greatest writers of all time, his career as a playwright produced four classics, and his best",
+              "categories": [
+                "writer",
+                "playwright",
+                "Russian_literature"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Taganrog",
+              "wikipedia": "https://en.wikipedia.org/wiki/Anton_Chekhov",
+              "interestingFacts": []
+            },
+            {
+              "id": "john-f-kennedy",
+              "name": "John F. Kennedy",
+              "birthYear": 1917,
+              "deathYear": 1963,
+              "description": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Brookline",
+              "wikipedia": "https://en.wikipedia.org/wiki/John_F._Kennedy",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 2,
+        "correctPair": [
+          {
+            "id": "atal-bihari-vajpayee",
+            "name": "Atal Bihari Vajpayee",
+            "birthYear": 1924,
+            "deathYear": 2018,
+            "description": "Atal Bihari Vajpayee was an Indian writer, poet and statesman who served as the prime minister of India, from 1998 to 2004, and previously for two weeks in 1996.",
+            "categories": [
+              "politician",
+              "prime_minister",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Gwalior",
+            "wikipedia": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+            "interestingFacts": []
+          },
+          {
+            "id": "ben-okri",
+            "name": "Ben_Okri",
+            "birthYear": 1959,
+            "deathYear": null,
+            "description": "Sir Ben Golden Emuobowho Okri is a Nigerian-born British poet and novelist. Considered one of the foremost African authors in the postmodern and post-colonial traditions, Okri has been compared to",
+            "categories": [
+              "writer",
+              "novelist",
+              "poet"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Minna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ben_Okri",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "garibaldi",
+          "vladimir-putin",
+          "horatio-nelson",
+          "edward-i",
+          "atal-bihari-vajpayee",
+          "ben-okri",
+          "anton-chekhov",
+          "john-f-kennedy"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "raphael",
+          "name": "Raphael",
+          "birthYear": 1483,
+          "deathYear": 1520,
+          "description": "Raffaello Sanzio da Urbino, now generally known in English as Raphael, was an Italian painter and architect of the High Renaissance.",
+          "categories": [
+            "painter",
+            "artist",
+            "architect",
+            "renaissance"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Urbino",
+          "wikipedia": "https://en.wikipedia.org/wiki/Raphael",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "morarji-desai",
+            "name": "Morarji Desai",
+            "birthYear": 1896,
+            "deathYear": 1995,
+            "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+            "categories": [
+              "politician",
+              "prime_minister"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Valsad district",
+            "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+            "interestingFacts": []
+          },
+          {
+            "id": "charlize-theron",
+            "name": "Charlize_Theron",
+            "birthYear": 1975,
+            "deathYear": null,
+            "description": "Charlize Theron is a South African and American actress and producer. One of the world's highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to",
+            "categories": [
+              "actor",
+              "filmmaker",
+              "Academy_Award_winner"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Benoni",
+            "wikipedia": "https://en.wikipedia.org/wiki/Charlize_Theron",
+            "interestingFacts": []
+          },
+          {
+            "id": "suleiman-the-magnificent",
+            "name": "Suleiman the Magnificent",
+            "birthYear": 1494,
+            "deathYear": 1566,
+            "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Islamic Golden Age",
+            "difficulty": "medium",
+            "birthPlace": "Trabzon, Turkey",
+            "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+            "interestingFacts": [
+              "He personally led 13 major military campaigns",
+              "He was also known as 'The Lawgiver' for his extensive legal reforms"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "suleiman-the-magnificent",
+              "name": "Suleiman the Magnificent",
+              "birthYear": 1494,
+              "deathYear": 1566,
+              "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Islamic Golden Age",
+              "difficulty": "medium",
+              "birthPlace": "Trabzon, Turkey",
+              "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+              "interestingFacts": [
+                "He personally led 13 major military campaigns",
+                "He was also known as 'The Lawgiver' for his extensive legal reforms"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 11
+          },
+          {
+            "person": {
+              "id": "morarji-desai",
+              "name": "Morarji Desai",
+              "birthYear": 1896,
+              "deathYear": 1995,
+              "description": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+              "categories": [
+                "politician",
+                "prime_minister"
+              ],
+              "region": "",
+              "difficulty": "hard",
+              "birthPlace": "Valsad district",
+              "wikipedia": "https://en.wikipedia.org/wiki/Morarji_Desai",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 413
+          },
+          {
+            "person": {
+              "id": "charlize-theron",
+              "name": "Charlize_Theron",
+              "birthYear": 1975,
+              "deathYear": null,
+              "description": "Charlize Theron is a South African and American actress and producer. One of the world's highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to",
+              "categories": [
+                "actor",
+                "filmmaker",
+                "Academy_Award_winner"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Benoni",
+              "wikipedia": "https://en.wikipedia.org/wiki/Charlize_Theron",
+              "interestingFacts": []
+            },
+            "originalIndex": 1,
+            "gap": 492
+          }
+        ],
+        "correctIndex": 2,
+        "correctPerson": {
+          "id": "suleiman-the-magnificent",
+          "name": "Suleiman the Magnificent",
+          "birthYear": 1494,
+          "deathYear": 1566,
+          "description": "Longest-reigning Sultan of the Ottoman Empire, presiding over its golden age",
+          "categories": [
+            "Rulers"
+          ],
+          "region": "Islamic Golden Age",
+          "difficulty": "medium",
+          "birthPlace": "Trabzon, Turkey",
+          "wikipedia": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+          "interestingFacts": [
+            "He personally led 13 major military campaigns",
+            "He was also known as 'The Lawgiver' for his extensive legal reforms"
+          ]
+        },
+        "usedPeopleIds": [
+          "raphael",
+          "morarji-desai",
+          "charlize-theron",
+          "suleiman-the-magnificent"
+        ]
+      },
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          },
+          {
+            "id": "pyotr-ilyich-tchaikovsky",
+            "name": "Pyotr Ilyich Tchaikovsky",
+            "birthYear": 1840,
+            "deathYear": 1893,
+            "description": "Pyotr Ilyich Tchaikovsky was a Russian composer of the Romantic period. He was the first Russian composer whose music made a lasting impression internationally.",
+            "categories": [
+              "composer",
+              "classical_music"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Votkinsk",
+            "wikipedia": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+            "interestingFacts": []
+          },
+          {
+            "id": "lata-mangeshkar",
+            "name": "Lata Mangeshkar",
+            "birthYear": 1929,
+            "deathYear": 2022,
+            "description": "Lata Dinanath Mangeshkar was an Indian playback singer and occasional music composer. She is considered to be one of the greatest and most influential singers of the Indian subcontinent.",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Indore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+            "interestingFacts": []
+          },
+          {
+            "id": "galileo-galilei",
+            "name": "Galileo Galilei",
+            "birthYear": 1564,
+            "deathYear": 1642,
+            "description": "Italian astronomer and physicist, called the father of modern observational astronomy",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Renaissance Europe",
+            "difficulty": "easy",
+            "birthPlace": "Pisa, Italy",
+            "wikipedia": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+            "interestingFacts": [
+              "He was placed under house arrest for supporting the heliocentric model of the solar system",
+              "He discovered four of Jupiter's moons, now called the Galilean moons"
+            ]
+          }
+        ],
+        "correctPair": [
+          0,
+          2
+        ],
+        "correctPeople": [
+          {
+            "id": "bill-bryson",
+            "name": "Bill Bryson",
+            "birthYear": 1951,
+            "deathYear": null,
+            "description": "William McGuire Bryson is an American journalist and author who was naturalized as a British citizen in 2014.",
+            "categories": [
+              "writer",
+              "traveler",
+              "humorist"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Des Moines",
+            "wikipedia": "https://en.wikipedia.org/wiki/Bill_Bryson",
+            "interestingFacts": []
+          },
+          {
+            "id": "lata-mangeshkar",
+            "name": "Lata Mangeshkar",
+            "birthYear": 1929,
+            "deathYear": 2022,
+            "description": "Lata Dinanath Mangeshkar was an Indian playback singer and occasional music composer. She is considered to be one of the greatest and most influential singers of the Indian subcontinent.",
+            "categories": [
+              "singer",
+              "musician",
+              "film"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Indore",
+            "wikipedia": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 22,
+        "allDistances": [
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 22
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 89
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 111
+          },
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 276
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 365
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 387
+          }
+        ],
+        "usedPeopleIds": [
+          "bill-bryson",
+          "pyotr-ilyich-tchaikovsky",
+          "lata-mangeshkar",
+          "galileo-galilei"
+        ]
+      },
+      "correctAnswer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "historical-intersection",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "people": [
+          {
+            "id": "aruna-asaf-ali",
+            "name": "Aruna Asaf Ali",
+            "birthYear": 1909,
+            "deathYear": 1996,
+            "description": "Aruna Asaf Ali was an Indian educator, political activist, and publisher. An active participant in the Indian independence movement, she is widely remembered for hoisting the Indian National flag at",
+            "categories": [
+              "independence_leader",
+              "politician"
+            ],
+            "region": "",
+            "difficulty": "hard",
+            "birthPlace": "Kalka",
+            "wikipedia": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
+            "interestingFacts": []
+          },
+          {
+            "id": "rowan-atkinson",
+            "name": "Rowan Atkinson",
+            "birthYear": 1955,
+            "deathYear": null,
+            "description": "Rowan Sebastian Atkinson is an English actor, comedian, and writer. He first gained success on the sketch comedy show Not the Nine O'Clock News (1979–1982), before going on to play the title roles in",
+            "categories": [
+              "actor",
+              "comedian",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Consett",
+            "wikipedia": "https://en.wikipedia.org/wiki/Rowan_Atkinson",
+            "interestingFacts": []
+          },
+          {
+            "id": "miles-davis",
+            "name": "Miles Davis",
+            "birthYear": 1926,
+            "deathYear": 1991,
+            "description": "Miles Dewey Davis III was an American trumpeter, bandleader, composer, and painter. He is among the most influential and acclaimed figures in the history of jazz and 20th-century music.",
+            "categories": [
+              "musician",
+              "trumpeter",
+              "jazz_pioneer",
+              "composer"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Alton",
+            "wikipedia": "https://en.wikipedia.org/wiki/Miles_Davis",
+            "interestingFacts": []
+          }
+        ],
+        "ranges": [
+          [
+            1909,
+            1945
+          ],
+          [
+            1909,
+            2026
+          ],
+          [
+            1955,
+            1991
+          ],
+          [
+            2001,
+            2037
+          ]
+        ],
+        "correctIndex": 2,
+        "correctRange": [
+          1955,
+          1991
+        ],
+        "usedPeopleIds": [
+          "aruna-asaf-ali",
+          "rowan-atkinson",
+          "miles-davis"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}
