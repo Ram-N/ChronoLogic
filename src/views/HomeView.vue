@@ -50,6 +50,15 @@
         </p>
       </div>
 
+      <!-- Daily Challenge Button -->
+      <button
+        @click="startDaily"
+        class="w-full bg-accent-copper text-white px-10 py-4 rounded-2xl text-lg font-semibold
+               hover:bg-accent-copper/90 active:scale-95 transition-all touch-target shadow-lg mb-3"
+      >
+        Daily Challenge
+      </button>
+
       <!-- Start Button -->
       <button
         @click="startGame"
@@ -103,5 +112,9 @@ async function startGame() {
   gameStore.resetSession()
   await gameStore.startNewRound()
   router.push('/play')
+}
+
+function startDaily() {
+  router.push('/daily')
 }
 </script>

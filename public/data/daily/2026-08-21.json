@@ -1,0 +1,779 @@
+{
+  "puzzle_id": "2026-08-21",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "who-came-first",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "people": [
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          },
+          {
+            "id": "marcus-aurelius",
+            "name": "Marcus Aurelius",
+            "birthYear": 121,
+            "deathYear": 180,
+            "description": "Marcus Aurelius Antoninus was Roman emperor from 161 to 180 and a Stoic philosopher. He was a member of the Nerva–Antonine dynasty, the last of the rulers later known as the Five Good Emperors and",
+            "categories": [
+              "emperor",
+              "philosopher",
+              "Roman_history",
+              "Stoicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-carl-xvi-gustaf",
+            "name": "King Carl XVI Gustaf",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Carl XVI Gustaf is King of Sweden since 15 September 1973. Having reigned for 52 years, he is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
+            "categories": [
+              "king",
+              "monarch",
+              "Sweden"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Haga Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          }
+        ],
+        "correctOrder": [
+          {
+            "id": "laozi",
+            "name": "Laozi",
+            "birthYear": -601,
+            "deathYear": -531,
+            "description": "Ancient Chinese philosopher and writer, traditionally considered the founder of Taoism",
+            "categories": [
+              "Philosophers",
+              "Religious Leaders"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Chu, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Laozi",
+            "interestingFacts": [
+              "His existence is debated — some scholars believe 'Laozi' represents multiple authors",
+              "The Tao Te Ching attributed to him is one of the most translated works in world literature"
+            ]
+          },
+          {
+            "id": "marcus-aurelius",
+            "name": "Marcus Aurelius",
+            "birthYear": 121,
+            "deathYear": 180,
+            "description": "Marcus Aurelius Antoninus was Roman emperor from 161 to 180 and a Stoic philosopher. He was a member of the Nerva–Antonine dynasty, the last of the rulers later known as the Five Good Emperors and",
+            "categories": [
+              "emperor",
+              "philosopher",
+              "Roman_history",
+              "Stoicism"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Rome",
+            "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+            "interestingFacts": []
+          },
+          {
+            "id": "freya-stark",
+            "name": "Freya Stark",
+            "birthYear": 1893,
+            "deathYear": 1993,
+            "description": "Dame Freya Madeline Stark was a British-Italian explorer and travel writer. She wrote more than two dozen books on her travels in the Middle East and Afghanistan as well as several autobiographical",
+            "categories": [
+              "explorer",
+              "traveler",
+              "writer"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Paris",
+            "wikipedia": "https://en.wikipedia.org/wiki/Freya_Stark",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-carl-xvi-gustaf",
+            "name": "King Carl XVI Gustaf",
+            "birthYear": 1946,
+            "deathYear": null,
+            "description": "Carl XVI Gustaf is King of Sweden since 15 September 1973. Having reigned for 52 years, he is the longest-reigning monarch in Swedish history and the second longest-serving current head of state.",
+            "categories": [
+              "king",
+              "monarch",
+              "Sweden"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Haga Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_XVI_Gustaf",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "marcus-aurelius",
+          "laozi",
+          "king-carl-xvi-gustaf",
+          "freya-stark"
+        ]
+      },
+      "correctAnswer": [
+        "laozi",
+        "marcus-aurelius",
+        "freya-stark",
+        "king-carl-xvi-gustaf"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "shared-lifetime",
+      "difficulty": "easy",
+      "points": 10,
+      "roundData": {
+        "pairs": [
+          [
+            {
+              "id": "elon-musk",
+              "name": "Elon_Musk",
+              "birthYear": 1971,
+              "deathYear": null,
+              "description": "Elon Reeve Musk is a businessman and former public official who is the CEO and largest shareholder of Tesla and SpaceX.",
+              "categories": [
+                "entrepreneur",
+                "technology",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Pretoria",
+              "wikipedia": "https://en.wikipedia.org/wiki/Elon_Musk",
+              "interestingFacts": []
+            },
+            {
+              "id": "sor-juana-ines-de-la-cruz",
+              "name": "Sor Juana Inés de la Cruz",
+              "birthYear": 1651,
+              "deathYear": 1695,
+              "description": "Juana Inés de Asbaje y Ramírez de Santillana, better known as Sor Juana Inés de la Cruz, was a Hieronymite nun and a Novohispanic writer, philosopher, composer and poet of the Baroque period,",
+              "categories": [
+                "Writers",
+                "Musicians",
+                "Scientists",
+                "Philosophers"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Nepantla de Sor Juana Inés de la Cruz",
+              "wikipedia": "https://en.wikipedia.org/wiki/Sor_Juana_Inés_de_la_Cruz",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "george-lucas",
+              "name": "George Lucas",
+              "birthYear": 1944,
+              "deathYear": null,
+              "description": "George Walton Lucas Jr. is an American filmmaker, philanthropist, and entrepreneur. He created the Star Wars franchise and its fictional universe, the Indiana Jones franchise, and founded Lucasfilm,",
+              "categories": [
+                "filmmaker",
+                "producer",
+                "screenwriter"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Modesto",
+              "wikipedia": "https://en.wikipedia.org/wiki/George_Lucas",
+              "interestingFacts": []
+            },
+            {
+              "id": "tom-brady",
+              "name": "Tom Brady",
+              "birthYear": 1977,
+              "deathYear": null,
+              "description": "Thomas Edward Patrick Brady Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 23 seasons.",
+              "categories": [
+                "football_player",
+                "athlete",
+                "businessman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "San Mateo",
+              "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brady",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "joe-biden",
+              "name": "Joe Biden",
+              "birthYear": 1942,
+              "deathYear": null,
+              "description": "Joseph Robinette Biden Jr. is an American former politician who was the 46th president of the United States from 2021 to 2025.",
+              "categories": [
+                "president",
+                "politician",
+                "statesman"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Scranton",
+              "wikipedia": "https://en.wikipedia.org/wiki/Joe_Biden",
+              "interestingFacts": []
+            },
+            {
+              "id": "osman-i",
+              "name": "Osman I",
+              "birthYear": 1258,
+              "deathYear": 1326,
+              "description": "Osman I or Osman Ghazi was the eponymous founder of the Ottoman Empire. While initially a small Turkoman principality during Osman's lifetime, his beylik transformed into a vast empire in the",
+              "categories": [
+                "sultan",
+                "monarch",
+                "Ottoman_Empire",
+                "founder"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Söğüt",
+              "wikipedia": "https://en.wikipedia.org/wiki/Osman_I",
+              "interestingFacts": []
+            }
+          ],
+          [
+            {
+              "id": "alexander-hamilton",
+              "name": "Alexander Hamilton",
+              "birthYear": 1757,
+              "deathYear": 1804,
+              "description": "Alexander Hamilton was an American military officer, statesman, and Founding Father who served as the first U.S. secretary of the treasury from 1789 to 1795 under the presidency of George Washington.",
+              "categories": [
+                "founding_father",
+                "politician",
+                "statesman",
+                "economist"
+              ],
+              "region": "",
+              "difficulty": "easy",
+              "birthPlace": "Charlestown",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Hamilton",
+              "interestingFacts": []
+            },
+            {
+              "id": "francis-drake",
+              "name": "Francis Drake",
+              "birthYear": 1540,
+              "deathYear": 1596,
+              "description": "Sir Francis Drake was an English explorer and privateer best known for making the second circumnavigation of the world in a single expedition between 1577 and 1580.",
+              "categories": [
+                "explorer",
+                "sea_captain",
+                "privateer"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Tavistock",
+              "wikipedia": "https://en.wikipedia.org/wiki/Francis_Drake",
+              "interestingFacts": []
+            }
+          ]
+        ],
+        "correctIndex": 1,
+        "correctPair": [
+          {
+            "id": "george-lucas",
+            "name": "George Lucas",
+            "birthYear": 1944,
+            "deathYear": null,
+            "description": "George Walton Lucas Jr. is an American filmmaker, philanthropist, and entrepreneur. He created the Star Wars franchise and its fictional universe, the Indiana Jones franchise, and founded Lucasfilm,",
+            "categories": [
+              "filmmaker",
+              "producer",
+              "screenwriter"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Modesto",
+            "wikipedia": "https://en.wikipedia.org/wiki/George_Lucas",
+            "interestingFacts": []
+          },
+          {
+            "id": "tom-brady",
+            "name": "Tom Brady",
+            "birthYear": 1977,
+            "deathYear": null,
+            "description": "Thomas Edward Patrick Brady Jr. is an American former professional football quarterback who played in the National Football League (NFL) for 23 seasons.",
+            "categories": [
+              "football_player",
+              "athlete",
+              "businessman"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "San Mateo",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Brady",
+            "interestingFacts": []
+          }
+        ],
+        "usedPeopleIds": [
+          "elon-musk",
+          "sor-juana-ines-de-la-cruz",
+          "george-lucas",
+          "tom-brady",
+          "joe-biden",
+          "osman-i",
+          "alexander-hamilton",
+          "francis-drake"
+        ]
+      },
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "type": "time-twins",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "people": [
+          {
+            "id": "herodotus",
+            "name": "Herodotus",
+            "birthYear": -484,
+            "deathYear": -425,
+            "description": "Ancient Greek historian known as the 'Father of History' for his systematic approach to collecting materials",
+            "categories": [
+              "Writers"
+            ],
+            "region": "Ancient Greece",
+            "difficulty": "expert",
+            "birthPlace": "Halicarnassus (modern Bodrum, Turkey)",
+            "wikipedia": "https://en.wikipedia.org/wiki/Herodotus",
+            "interestingFacts": [
+              "His Histories is the first great prose work in European literature",
+              "He traveled extensively from Egypt to Babylon to gather information for his histories"
+            ]
+          },
+          {
+            "id": "carl-sagan",
+            "name": "Carl Sagan",
+            "birthYear": 1934,
+            "deathYear": 1996,
+            "description": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan",
+            "categories": [
+              "astronomer",
+              "scientist",
+              "author",
+              "science_communicator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Sagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "king-edward-vi",
+            "name": "King Edward VI",
+            "birthYear": 1537,
+            "deathYear": 1553,
+            "description": "Edward VI was King of England and Ireland from 28 January 1547 until his death in 1553. He was crowned on 20 February 1547 at the age of nine.",
+            "categories": [
+              "monarch",
+              "king",
+              "Tudor"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Hampton Court Palace",
+            "wikipedia": "https://en.wikipedia.org/wiki/Edward_VI_of_England",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          }
+        ],
+        "correctPair": [
+          1,
+          3
+        ],
+        "correctPeople": [
+          {
+            "id": "carl-sagan",
+            "name": "Carl Sagan",
+            "birthYear": 1934,
+            "deathYear": 1996,
+            "description": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan",
+            "categories": [
+              "astronomer",
+              "scientist",
+              "author",
+              "science_communicator"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Brooklyn",
+            "wikipedia": "https://en.wikipedia.org/wiki/Carl_Sagan",
+            "interestingFacts": []
+          },
+          {
+            "id": "jack-kerouac",
+            "name": "Jack Kerouac",
+            "birthYear": 1922,
+            "deathYear": 1969,
+            "description": "Jean-Louis Lebris de Kérouac, known as Jack Kerouac, was an American novelist and poet who, alongside William S. Burroughs and Allen Ginsberg, was a pioneer of the Beat Generation.",
+            "categories": [
+              "writer",
+              "novelist",
+              "traveler",
+              "beat_generation"
+            ],
+            "region": "",
+            "difficulty": "easy",
+            "birthPlace": "Lowell",
+            "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kerouac",
+            "interestingFacts": []
+          }
+        ],
+        "birthGap": 12,
+        "allDistances": [
+          {
+            "indices": [
+              1,
+              3
+            ],
+            "dist": 12
+          },
+          {
+            "indices": [
+              2,
+              3
+            ],
+            "dist": 385
+          },
+          {
+            "indices": [
+              1,
+              2
+            ],
+            "dist": 397
+          },
+          {
+            "indices": [
+              0,
+              2
+            ],
+            "dist": 2021
+          },
+          {
+            "indices": [
+              0,
+              3
+            ],
+            "dist": 2406
+          },
+          {
+            "indices": [
+              0,
+              1
+            ],
+            "dist": 2418
+          }
+        ],
+        "usedPeopleIds": [
+          "herodotus",
+          "carl-sagan",
+          "king-edward-vi",
+          "jack-kerouac"
+        ]
+      },
+      "correctAnswer": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "same-generation",
+      "difficulty": "medium",
+      "points": 20,
+      "roundData": {
+        "anchor": {
+          "id": "alexandra-david-neel",
+          "name": "Alexandra David-Néel",
+          "birthYear": 1868,
+          "deathYear": 1969,
+          "description": "Alexandra David-Néel was a French explorer, spiritualist, Buddhist, anarchist, opera singer, and writer. She is most known for her 1924 visit to Lhasa, Tibet, when it was forbidden to foreigners.",
+          "categories": [
+            "explorer",
+            "traveler",
+            "writer",
+            "spiritualist"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Saint-Mandé",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alexandra_David-Néel",
+          "interestingFacts": []
+        },
+        "options": [
+          {
+            "id": "erwin-schrodinger",
+            "name": "Erwin Schrödinger",
+            "birthYear": 1887,
+            "deathYear": 1961,
+            "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+            "categories": [
+              "physicist",
+              "Nobel_laureate",
+              "quantum_mechanics"
+            ],
+            "region": "",
+            "difficulty": "medium",
+            "birthPlace": "Vienna",
+            "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+            "interestingFacts": []
+          },
+          {
+            "id": "alan-turing",
+            "name": "Alan Turing",
+            "birthYear": 1912,
+            "deathYear": 1954,
+            "description": "English mathematician and computer scientist, widely considered the father of theoretical computer science",
+            "categories": [
+              "Scientists",
+              "Inventors"
+            ],
+            "region": "Modern Europe",
+            "difficulty": "easy",
+            "birthPlace": "London, England",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alan_Turing",
+            "interestingFacts": [
+              "He cracked the Enigma code during WWII, helping shorten the war significantly",
+              "He was chemically castrated for being homosexual and died of cyanide poisoning at 41"
+            ]
+          },
+          {
+            "id": "qin-shi-huang",
+            "name": "Qin Shi Huang",
+            "birthYear": -259,
+            "deathYear": -210,
+            "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+            "categories": [
+              "Rulers"
+            ],
+            "region": "Ancient China",
+            "difficulty": "medium",
+            "birthPlace": "Handan, China",
+            "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+            "interestingFacts": [
+              "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+              "He standardized weights, measures, and writing across China"
+            ]
+          }
+        ],
+        "rankedOptions": [
+          {
+            "person": {
+              "id": "erwin-schrodinger",
+              "name": "Erwin Schrödinger",
+              "birthYear": 1887,
+              "deathYear": 1961,
+              "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+              "categories": [
+                "physicist",
+                "Nobel_laureate",
+                "quantum_mechanics"
+              ],
+              "region": "",
+              "difficulty": "medium",
+              "birthPlace": "Vienna",
+              "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+              "interestingFacts": []
+            },
+            "originalIndex": 0,
+            "gap": 19
+          },
+          {
+            "person": {
+              "id": "alan-turing",
+              "name": "Alan Turing",
+              "birthYear": 1912,
+              "deathYear": 1954,
+              "description": "English mathematician and computer scientist, widely considered the father of theoretical computer science",
+              "categories": [
+                "Scientists",
+                "Inventors"
+              ],
+              "region": "Modern Europe",
+              "difficulty": "easy",
+              "birthPlace": "London, England",
+              "wikipedia": "https://en.wikipedia.org/wiki/Alan_Turing",
+              "interestingFacts": [
+                "He cracked the Enigma code during WWII, helping shorten the war significantly",
+                "He was chemically castrated for being homosexual and died of cyanide poisoning at 41"
+              ]
+            },
+            "originalIndex": 1,
+            "gap": 44
+          },
+          {
+            "person": {
+              "id": "qin-shi-huang",
+              "name": "Qin Shi Huang",
+              "birthYear": -259,
+              "deathYear": -210,
+              "description": "First Emperor of a unified China who began construction of the Great Wall and was buried with the Terracotta Army",
+              "categories": [
+                "Rulers"
+              ],
+              "region": "Ancient China",
+              "difficulty": "medium",
+              "birthPlace": "Handan, China",
+              "wikipedia": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+              "interestingFacts": [
+                "His tomb is guarded by an estimated 8,000 life-size terracotta soldiers",
+                "He standardized weights, measures, and writing across China"
+              ]
+            },
+            "originalIndex": 2,
+            "gap": 2127
+          }
+        ],
+        "correctIndex": 0,
+        "correctPerson": {
+          "id": "erwin-schrodinger",
+          "name": "Erwin Schrödinger",
+          "birthYear": 1887,
+          "deathYear": 1961,
+          "description": "Erwin Rudolf Josef Alexander Schrödinger, sometimes anglicised as Schroedinger or Schrodinger, was an Austrian theoretical physicist who developed fundamental results in quantum theory.",
+          "categories": [
+            "physicist",
+            "Nobel_laureate",
+            "quantum_mechanics"
+          ],
+          "region": "",
+          "difficulty": "medium",
+          "birthPlace": "Vienna",
+          "wikipedia": "https://en.wikipedia.org/wiki/Erwin_Schrödinger",
+          "interestingFacts": []
+        },
+        "usedPeopleIds": [
+          "alexandra-david-neel",
+          "erwin-schrodinger",
+          "alan-turing",
+          "qin-shi-huang"
+        ]
+      },
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "type": "age-at-event",
+      "difficulty": "hard",
+      "points": 40,
+      "roundData": {
+        "person": {
+          "id": "ryszard-kapuscinski",
+          "name": "Ryszard Kapuscinski",
+          "birthYear": 1932,
+          "deathYear": 2007,
+          "description": "Ryszard Kapuściński was a Polish journalist, photographer and author. He received many prestigious awards and was considered a candidate for the Nobel Prize in Literature.",
+          "categories": [
+            "journalist",
+            "writer",
+            "traveler",
+            "reporter"
+          ],
+          "region": "",
+          "difficulty": "easy",
+          "birthPlace": "Pinsk",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ryszard_Kapuściński",
+          "interestingFacts": []
+        },
+        "event": {
+          "id": "the-holocaust",
+          "name": "The Holocaust",
+          "startYear": 1941,
+          "endYear": 1945,
+          "description": "Systematic genocide of six million Jews by Nazi Germany",
+          "categories": [
+            "political"
+          ],
+          "region": "Europe"
+        },
+        "correctAge": 9,
+        "ageOptions": [
+          14,
+          24,
+          9,
+          4
+        ],
+        "correctIndex": 2,
+        "usedPeopleIds": [
+          "ryszard-kapuscinski"
+        ]
+      },
+      "correctAnswer": 2
+    }
+  ]
+}

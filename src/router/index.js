@@ -21,6 +21,16 @@ const routes = [
     name: 'settings',
     component: () => import('@/views/SettingsView.vue'),
   },
+  {
+    path: '/daily',
+    name: 'daily',
+    component: () => import('@/views/DailyView.vue'),
+  },
+  {
+    path: '/daily/results',
+    name: 'daily-results',
+    component: () => import('@/views/DailyResultsView.vue'),
+  },
 ]
 
 const router = createRouter({
