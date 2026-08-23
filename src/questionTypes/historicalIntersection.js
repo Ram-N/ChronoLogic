@@ -3,6 +3,7 @@ const now = new Date().getFullYear()
 export default {
   id: 'historical-intersection',
   name: 'Historical Intersection',
+  game: 'coexist',
   difficulty: 'hard',
   requiresEvents: false,
 

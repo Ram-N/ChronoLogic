@@ -8,6 +8,7 @@ function wasAliveDuring(person, event) {
 export default {
   id: 'historical-age-match',
   name: 'Historical Age Match',
+  game: 'historia',
   difficulty: 'expert',
   requiresEvents: true,
 

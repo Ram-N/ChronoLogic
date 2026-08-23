@@ -9,6 +9,7 @@ import {
 export default {
   id: 'time-gap',
   name: 'Time Gap',
+  game: 'chronologic',
   difficulty: 'easy',
   requiresEvents: false,
 

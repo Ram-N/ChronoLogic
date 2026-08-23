@@ -1,6 +1,7 @@
 export default {
   id: 'age-at-death-order',
   name: 'Age-at-Death Order',
+  game: 'chronologic',
   difficulty: 'hard',
   requiresEvents: false,
 

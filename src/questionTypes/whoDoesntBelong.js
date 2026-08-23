@@ -1,6 +1,7 @@
 export default {
   id: 'who-doesnt-belong',
   name: "Who Doesn't Belong?",
+  game: 'coexist',
   difficulty: 'medium',
   requiresEvents: false,
 

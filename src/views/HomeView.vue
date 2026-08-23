@@ -7,7 +7,7 @@
 
       <!-- Description -->
       <p class="text-ink-500 mb-10 leading-relaxed">
-        Two historical figures appear. You guess how far apart they lived.
+        Three games. One shared cast of historical figures.
         Build your intuition for how history fits together.
       </p>
 
@@ -83,16 +83,41 @@
         Daily Challenge
       </button>
 
-      <!-- Start Button -->
-      <button
-        @click="startGame"
-        :disabled="peopleStore.isLoading"
-        class="w-full bg-accent-teal text-white px-10 py-4 rounded-2xl text-lg font-semibold
-               hover:bg-accent-teal/90 active:scale-95 transition-all touch-target
-               disabled:opacity-50 disabled:cursor-not-allowed shadow-lg"
-      >
-        {{ peopleStore.isLoading ? 'Loading...' : 'Start Playing' }}
-      </button>
+      <!-- Three Game Launch Buttons -->
+      <div class="flex flex-col gap-3">
+        <button
+          @click="startGame('chronologic', '/play')"
+          :disabled="peopleStore.isLoading"
+          class="w-full bg-accent-teal text-white px-6 py-4 rounded-2xl text-base font-semibold
+                 hover:bg-accent-teal/90 active:scale-95 transition-all touch-target
+                 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
+        >
+          <span class="block font-bold text-lg">ChronoLogic</span>
+          <span class="block text-sm opacity-80">Estimate gaps &amp; rank people in time</span>
+        </button>
+
+        <button
+          @click="startGame('coexist', '/coexist')"
+          :disabled="peopleStore.isLoading"
+          class="w-full bg-parchment-200 text-ink-700 px-6 py-4 rounded-2xl text-base font-semibold
+                 hover:bg-parchment-300 active:scale-95 transition-all touch-target
+                 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
+        >
+          <span class="block font-bold text-lg">CoExist</span>
+          <span class="block text-sm opacity-60">Did their lives overlap? Find out.</span>
+        </button>
+
+        <button
+          @click="startGame('historia', '/historia')"
+          :disabled="peopleStore.isLoading"
+          class="w-full bg-parchment-200 text-ink-700 px-6 py-4 rounded-2xl text-base font-semibold
+                 hover:bg-parchment-300 active:scale-95 transition-all touch-target
+                 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
+        >
+          <span class="block font-bold text-lg">Historia</span>
+          <span class="block text-sm opacity-60">People &amp; the events that shaped their era</span>
+        </button>
+      </div>
 
       <p v-if="peopleStore.error" class="text-red-600 mt-4 text-sm">
         {{ peopleStore.error }}
@@ -434,10 +459,11 @@ const activeChipCount = computed(() => {
 // Navigation
 // ---------------------------------------------------------------------------
 
-async function startGame() {
+async function startGame(game, route) {
+  gameStore.setActiveGame(game)
   gameStore.resetSession()
   await gameStore.startNewRound()
-  router.push('/play')
+  router.push(route)
 }
 
 function startDaily() {

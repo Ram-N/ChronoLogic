@@ -8,6 +8,7 @@ function wasAliveDuring(person, event) {
 export default {
   id: 'age-at-event',
   name: 'Age at Event',
+  game: 'historia',
   difficulty: 'hard',
   requiresEvents: true,
 

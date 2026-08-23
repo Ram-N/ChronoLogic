@@ -76,8 +76,11 @@ const router = useRouter()
 const gameStore = useGameStore()
 
 function playAgain() {
+  const route = gameStore.activeGame === 'coexist' ? '/coexist'
+              : gameStore.activeGame === 'historia' ? '/historia'
+              : '/play'
   gameStore.resetSession()
   gameStore.startNewRound()
-  router.push('/play')
+  router.push(route)
 }
 </script>

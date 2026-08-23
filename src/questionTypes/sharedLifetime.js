@@ -1,6 +1,7 @@
 export default {
   id: 'shared-lifetime',
   name: 'Shared Lifetime',
+  game: 'coexist',
   difficulty: 'medium',
   requiresEvents: false,
 

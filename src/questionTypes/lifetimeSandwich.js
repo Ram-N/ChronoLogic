@@ -1,6 +1,7 @@
 export default {
   id: 'lifetime-sandwich',
   name: 'Lifetime Sandwich',
+  game: 'coexist',
   difficulty: 'medium',
   requiresEvents: false,
 

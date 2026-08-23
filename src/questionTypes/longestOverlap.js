@@ -1,6 +1,7 @@
 export default {
   id: 'longest-overlap',
   name: 'Longest Overlap',
+  game: 'chronologic',
   difficulty: 'medium',
   requiresEvents: false,
 

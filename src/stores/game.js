@@ -23,6 +23,7 @@ export const useGameStore = defineStore('game', () => {
   // Settings
   const difficulty = ref('all')
   const selectedCategories = ref([])
+  const activeGame = ref('chronologic') // 'chronologic' | 'coexist' | 'historia'
 
   // Derived from difficulty: controls which event importance levels appear on timeline markers
   // easy → Level 1 only, medium → Level 1+2, all/expert → all levels
@@ -72,7 +73,7 @@ export const useGameStore = defineStore('game', () => {
 
   // Actions
   async function startNewRound() {
-    const type = pickRandomType()
+    const type = pickRandomType(activeGame.value)
     if (!type) {
       console.error('No question types registered')
       return
@@ -91,9 +92,18 @@ export const useGameStore = defineStore('game', () => {
     const data = type.generateRound(pool, pickAvailable, events)
 
     if (!data) {
-      // Type couldn't generate (e.g. not enough people) — try another
-      const fallback = getQuestionType('time-gap')
-      const fallbackData = fallback.generateRound(pool, pickAvailable, [])
+      // Type couldn't generate (e.g. not enough people) — fall back to a safe type for this game
+      const fallbackId = activeGame.value === 'chronologic' ? 'time-gap'
+                       : activeGame.value === 'coexist'     ? 'shared-lifetime'
+                       : 'who-alive-during'
+      const fallback = getQuestionType(fallbackId)
+      let fallbackEvents = []
+      if (fallback.requiresEvents) {
+        const eventsStore = useEventsStore()
+        await eventsStore.loadEvents()
+        fallbackEvents = eventsStore.allEvents
+      }
+      const fallbackData = fallback.generateRound(pool, pickAvailable, fallbackEvents)
       roundType.value = fallback.id
       roundData.value = fallbackData
     } else {
@@ -160,6 +170,10 @@ export const useGameStore = defineStore('game', () => {
     selectedCategories.value = cats
   }
 
+  function setActiveGame(game) {
+    activeGame.value = game
+  }
+
   return {
     roundType,
     roundData,
@@ -174,6 +188,7 @@ export const useGameStore = defineStore('game', () => {
     roundHistory,
     difficulty,
     selectedCategories,
+    activeGame,
     markerImportance,
     accuracy,
     startNewRound,
@@ -181,5 +196,6 @@ export const useGameStore = defineStore('game', () => {
     resetSession,
     setDifficulty,
     setCategories,
+    setActiveGame,
   }
 })

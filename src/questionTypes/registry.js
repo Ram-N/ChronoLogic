@@ -16,7 +16,8 @@ export function getEnabledTypes() {
   return [...types.values()]
 }
 
-export function pickRandomType() {
+export function pickRandomType(game) {
   const all = getEnabledTypes()
-  return all[Math.floor(Math.random() * all.length)]
+  const pool = game ? all.filter(t => t.game === game) : all
+  return pool[Math.floor(Math.random() * pool.length)]
 }

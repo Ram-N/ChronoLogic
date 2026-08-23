@@ -1,6 +1,7 @@
 export default {
   id: 'who-came-first',
   name: 'Who Came First?',
+  game: 'chronologic',
   difficulty: 'easy',
   requiresEvents: false,
 

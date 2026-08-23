@@ -1,6 +1,7 @@
 export default {
   id: 'birth-closest-event',
   name: 'Born Closest to Event',
+  game: 'historia',
   difficulty: 'medium',
   requiresEvents: true,
 

@@ -1,4 +1,8 @@
 import { registerQuestionType } from './registry'
+import closestEvent from './closestEvent'
+import eventBetween from './eventBetween'
+import eventOverlapDuration from './eventOverlapDuration'
+import historicalNeighborhood from './historicalNeighborhood'
 import timeGap from './timeGap'
 import closestContemporary from './closestContemporary'
 import whoCameFirst from './whoCameFirst'
@@ -52,4 +56,10 @@ export function registerAllQuestionTypes() {
   // Phase 5: ordering variations
   registerQuestionType(deathOrder)
   registerQuestionType(ageAtDeathOrder)
+
+  // Phase 6: new Historia types
+  registerQuestionType(closestEvent)
+  registerQuestionType(eventBetween)
+  registerQuestionType(eventOverlapDuration)
+  registerQuestionType(historicalNeighborhood)
 }

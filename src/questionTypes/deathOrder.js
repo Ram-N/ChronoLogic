@@ -3,6 +3,7 @@ const now = new Date().getFullYear()
 export default {
   id: 'death-order',
   name: 'Death Order',
+  game: 'chronologic',
   difficulty: 'medium',
   requiresEvents: false,
 

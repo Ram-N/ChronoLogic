@@ -1,6 +1,7 @@
 export default {
   id: 'who-alive-together',
   name: 'Who Was Alive Together?',
+  game: 'coexist',
   difficulty: 'medium',
   requiresEvents: false,
 

@@ -1,6 +1,7 @@
 export default {
   id: 'same-generation',
   name: 'Same Generation?',
+  game: 'chronologic',
   difficulty: 'easy',
   requiresEvents: false,
 

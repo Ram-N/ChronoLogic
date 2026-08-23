@@ -1,6 +1,7 @@
 export default {
   id: 'time-twins',
   name: 'Time Twins',
+  game: 'chronologic',
   difficulty: 'medium',
   requiresEvents: false,
 

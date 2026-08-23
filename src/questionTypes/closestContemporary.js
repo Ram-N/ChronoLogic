@@ -6,6 +6,7 @@ import {
 export default {
   id: 'closest-contemporary',
   name: 'Closest Contemporary',
+  game: 'chronologic',
   difficulty: 'medium',
   requiresEvents: false,
 

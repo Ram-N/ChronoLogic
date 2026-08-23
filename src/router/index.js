@@ -12,6 +12,16 @@ const routes = [
     component: () => import('@/views/GameView.vue'),
   },
   {
+    path: '/coexist',
+    name: 'coexist',
+    component: () => import('@/views/CoExistView.vue'),
+  },
+  {
+    path: '/historia',
+    name: 'historia',
+    component: () => import('@/views/HistoriaView.vue'),
+  },
+  {
     path: '/results',
     name: 'results',
     component: () => import('@/views/ResultsView.vue'),
