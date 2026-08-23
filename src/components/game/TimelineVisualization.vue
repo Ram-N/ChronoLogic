@@ -12,48 +12,70 @@
       <!-- Axis line -->
       <div class="h-px bg-ink-300/30 mb-4"></div>
 
-      <!-- Person A bar -->
-      <div class="mb-3">
-        <div class="text-sm text-ink-700 font-medium mb-1">
-          {{ personA.name }}
-          <span class="text-ink-300 text-xs font-normal ml-1">
-            {{ formatYear(personA.birthYear) }}–{{ formatYear(personA.deathYear) }}
-          </span>
-        </div>
-        <div class="relative h-6">
-          <div
-            class="absolute h-full rounded-md transition-all duration-700 ease-out"
-            :class="overlapWidth > 0 ? 'bg-timeline-barA' : 'bg-timeline-barA'"
-            :style="barStyle(personA)"
-          ></div>
-          <!-- Overlap portion on A -->
-          <div
-            v-if="overlapWidth > 0"
-            class="absolute h-full rounded-r-md bg-timeline-overlap/50 transition-all duration-700 ease-out"
-            :style="overlapStyleA"
-          ></div>
+      <!-- Marker labels (above bars) -->
+      <div v-if="markers.length" class="relative h-8 mb-1">
+        <div
+          v-for="m in markers"
+          :key="m.id"
+          class="absolute -translate-x-1/2 text-center pointer-events-none"
+          :style="{ left: `${m.leftPercent}%` }"
+        >
+          <div class="text-[10px] text-slate-400 leading-tight">{{ m.year }}</div>
+          <div class="text-[9px] text-slate-300 leading-tight truncate max-w-[72px]">{{ m.label }}</div>
         </div>
       </div>
 
-      <!-- Person B bar -->
-      <div>
-        <div class="text-sm text-ink-700 font-medium mb-1">
-          {{ personB.name }}
-          <span class="text-ink-300 text-xs font-normal ml-1">
-            {{ formatYear(personB.birthYear) }}–{{ formatYear(personB.deathYear) }}
-          </span>
+      <!-- Bars area with marker lines overlaid behind bars -->
+      <div class="relative">
+        <div
+          v-for="m in markers"
+          :key="'line-' + m.id"
+          class="absolute top-0 bottom-0 border-l border-dashed border-slate-300/60 pointer-events-none"
+          :style="{ left: `${m.leftPercent}%` }"
+        />
+
+        <!-- Person A bar -->
+        <div class="mb-3">
+          <div class="text-sm text-ink-700 font-medium mb-1">
+            {{ personA.name }}
+            <span class="text-ink-300 text-xs font-normal ml-1">
+              {{ formatYear(personA.birthYear) }}–{{ formatYear(personA.deathYear) }}
+            </span>
+          </div>
+          <div class="relative h-6">
+            <div
+              class="absolute h-full rounded-md transition-all duration-700 ease-out bg-timeline-barA"
+              :style="barStyle(personA)"
+            ></div>
+            <!-- Overlap portion on A -->
+            <div
+              v-if="overlapWidth > 0"
+              class="absolute h-full rounded-r-md bg-timeline-overlap/50 transition-all duration-700 ease-out"
+              :style="overlapStyleA"
+            ></div>
+          </div>
         </div>
-        <div class="relative h-6">
-          <div
-            class="absolute h-full rounded-md transition-all duration-700 ease-out bg-timeline-barB"
-            :style="barStyle(personB)"
-          ></div>
-          <!-- Overlap portion on B -->
-          <div
-            v-if="overlapWidth > 0"
-            class="absolute h-full rounded-l-md bg-timeline-overlap/50 transition-all duration-700 ease-out"
-            :style="overlapStyleB"
-          ></div>
+
+        <!-- Person B bar -->
+        <div>
+          <div class="text-sm text-ink-700 font-medium mb-1">
+            {{ personB.name }}
+            <span class="text-ink-300 text-xs font-normal ml-1">
+              {{ formatYear(personB.birthYear) }}–{{ formatYear(personB.deathYear) }}
+            </span>
+          </div>
+          <div class="relative h-6">
+            <div
+              class="absolute h-full rounded-md transition-all duration-700 ease-out bg-timeline-barB"
+              :style="barStyle(personB)"
+            ></div>
+            <!-- Overlap portion on B -->
+            <div
+              v-if="overlapWidth > 0"
+              class="absolute h-full rounded-l-md bg-timeline-overlap/50 transition-all duration-700 ease-out"
+              :style="overlapStyleB"
+            ></div>
+          </div>
         </div>
       </div>
 
@@ -72,6 +94,7 @@
 
 <script setup>
 import { computed } from 'vue'
+import { useTimelineMarkers } from '@/composables/useTimelineMarkers'
 
 const props = defineProps({
   personA: { type: Object, required: true },
@@ -85,6 +108,8 @@ const deathB = computed(() => props.personB.deathYear ?? now)
 const rangeStart = computed(() => Math.min(props.personA.birthYear, props.personB.birthYear) - 20)
 const rangeEnd = computed(() => Math.max(deathA.value, deathB.value) + 20)
 const totalRange = computed(() => rangeEnd.value - rangeStart.value)
+
+const { markers } = useTimelineMarkers(rangeStart, rangeEnd)
 
 const overlapStart = computed(() => Math.max(props.personA.birthYear, props.personB.birthYear))
 const overlapEnd = computed(() => Math.min(deathA.value, deathB.value))

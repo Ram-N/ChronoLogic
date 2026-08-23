@@ -12,44 +12,67 @@
       <!-- Axis line -->
       <div class="h-px bg-ink-300/30 mb-4"></div>
 
-      <!-- Event bars -->
-      <div
-        v-for="(event, index) in events"
-        :key="'event-' + event.id"
-        class="mb-3"
-      >
-        <div class="text-sm font-medium mb-1 text-amber-700">
-          {{ event.name }}
-          <span class="text-ink-300 text-xs font-normal ml-1">
-            {{ formatYear(event.startYear) }}–{{ formatYear(event.endYear) }}
-          </span>
-        </div>
-        <div class="relative h-5">
-          <div
-            class="absolute h-full rounded-md border-2 border-dashed border-amber-400 bg-amber-100/50 transition-all duration-700 ease-out"
-            :style="eventBarStyle(event)"
-          ></div>
+      <!-- Marker labels (above bars) -->
+      <div v-if="markers.length" class="relative h-8 mb-1">
+        <div
+          v-for="m in markers"
+          :key="m.id"
+          class="absolute -translate-x-1/2 text-center pointer-events-none"
+          :style="{ left: `${m.leftPercent}%` }"
+        >
+          <div class="text-[10px] text-slate-400 leading-tight">{{ m.year }}</div>
+          <div class="text-[9px] text-slate-300 leading-tight truncate max-w-[72px]">{{ m.label }}</div>
         </div>
       </div>
 
-      <!-- Person bars -->
-      <div
-        v-for="(person, index) in people"
-        :key="person.id"
-        class="mb-3"
-      >
-        <div class="text-sm font-medium mb-1" :class="labelClass(index)">
-          {{ person.name }}
-          <span class="text-ink-300 text-xs font-normal ml-1">
-            {{ formatYear(person.birthYear) }}–{{ formatYear(person.deathYear) }}
-          </span>
+      <!-- Bars area with marker lines overlaid behind bars -->
+      <div class="relative">
+        <div
+          v-for="m in markers"
+          :key="'line-' + m.id"
+          class="absolute top-0 bottom-0 border-l border-dashed border-slate-300/60 pointer-events-none"
+          :style="{ left: `${m.leftPercent}%` }"
+        />
+
+        <!-- Event bars -->
+        <div
+          v-for="(event, index) in events"
+          :key="'event-' + event.id"
+          class="mb-3"
+        >
+          <div class="text-sm font-medium mb-1 text-amber-700">
+            {{ event.name }}
+            <span class="text-ink-300 text-xs font-normal ml-1">
+              {{ formatYear(event.startYear) }}–{{ formatYear(event.endYear) }}
+            </span>
+          </div>
+          <div class="relative h-5">
+            <div
+              class="absolute h-full rounded-md border-2 border-dashed border-amber-400 bg-amber-100/50 transition-all duration-700 ease-out"
+              :style="eventBarStyle(event)"
+            ></div>
+          </div>
         </div>
-        <div class="relative h-5">
-          <div
-            class="absolute h-full rounded-md transition-all duration-700 ease-out"
-            :class="barClass(index)"
-            :style="personBarStyle(person)"
-          ></div>
+
+        <!-- Person bars -->
+        <div
+          v-for="(person, index) in people"
+          :key="person.id"
+          class="mb-3"
+        >
+          <div class="text-sm font-medium mb-1" :class="labelClass(index)">
+            {{ person.name }}
+            <span class="text-ink-300 text-xs font-normal ml-1">
+              {{ formatYear(person.birthYear) }}–{{ formatYear(person.deathYear) }}
+            </span>
+          </div>
+          <div class="relative h-5">
+            <div
+              class="absolute h-full rounded-md transition-all duration-700 ease-out"
+              :class="barClass(index)"
+              :style="personBarStyle(person)"
+            ></div>
+          </div>
         </div>
       </div>
     </div>
@@ -58,6 +81,7 @@
 
 <script setup>
 import { computed } from 'vue'
+import { useTimelineMarkers } from '@/composables/useTimelineMarkers'
 
 const props = defineProps({
   people: { type: Array, required: true },
@@ -98,6 +122,10 @@ const rangeEnd = computed(() => {
 })
 
 const totalRange = computed(() => rangeEnd.value - rangeStart.value)
+
+// Exclude events already shown as bars so they don't appear as duplicate marker lines
+const excludeIds = computed(() => props.events.map(e => e.id))
+const { markers } = useTimelineMarkers(rangeStart, rangeEnd, { excludeIds })
 
 function toPercent(year) {
   return ((year - rangeStart.value) / totalRange.value) * 100
