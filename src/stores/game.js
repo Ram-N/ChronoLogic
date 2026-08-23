@@ -24,6 +24,14 @@ export const useGameStore = defineStore('game', () => {
   const difficulty = ref('all')
   const selectedCategories = ref([])
 
+  // Derived from difficulty: controls which event importance levels appear on timeline markers
+  // easy → Level 1 only, medium → Level 1+2, all/expert → all levels
+  const markerImportance = computed(() => {
+    if (difficulty.value === 'easy')   return 1
+    if (difficulty.value === 'medium') return 2
+    return 3
+  })
+
   // Recently shown people (avoid repeats)
   const recentPeopleIds = ref([])
 
@@ -166,6 +174,7 @@ export const useGameStore = defineStore('game', () => {
     roundHistory,
     difficulty,
     selectedCategories,
+    markerImportance,
     accuracy,
     startNewRound,
     submitAnswer,

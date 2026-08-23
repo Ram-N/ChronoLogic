@@ -27,12 +27,18 @@
 
       <!-- Bars area with marker lines overlaid behind bars -->
       <div class="relative">
-        <div
-          v-for="m in markers"
-          :key="'line-' + m.id"
-          class="absolute top-0 bottom-0 border-l border-dashed border-slate-300/60 pointer-events-none"
-          :style="{ left: `${m.leftPercent}%` }"
-        />
+        <template v-for="m in markers" :key="'line-' + m.id">
+          <div
+            v-if="m.type === 'point'"
+            class="absolute top-0 bottom-0 w-px bg-slate-400/50 pointer-events-none"
+            :style="{ left: `${m.leftPercent}%` }"
+          />
+          <div
+            v-else
+            class="absolute top-0 bottom-0 bg-slate-200/25 border-l border-r border-dashed border-slate-300/50 pointer-events-none"
+            :style="{ left: `${m.bandLeft}%`, width: `${m.bandWidth}%` }"
+          />
+        </template>
 
         <!-- Event bars -->
         <div
@@ -82,6 +88,7 @@
 <script setup>
 import { computed } from 'vue'
 import { useTimelineMarkers } from '@/composables/useTimelineMarkers'
+import { useGameStore } from '@/stores/game'
 
 const props = defineProps({
   people: { type: Array, required: true },
@@ -125,7 +132,8 @@ const totalRange = computed(() => rangeEnd.value - rangeStart.value)
 
 // Exclude events already shown as bars so they don't appear as duplicate marker lines
 const excludeIds = computed(() => props.events.map(e => e.id))
-const { markers } = useTimelineMarkers(rangeStart, rangeEnd, { excludeIds })
+const gameStore = useGameStore()
+const { markers } = useTimelineMarkers(rangeStart, rangeEnd, { excludeIds, maxImportance: gameStore.markerImportance })
 
 function toPercent(year) {
   return ((year - rangeStart.value) / totalRange.value) * 100

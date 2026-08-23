@@ -27,12 +27,18 @@
 
       <!-- Bars area with marker lines overlaid behind bars -->
       <div class="relative">
-        <div
-          v-for="m in markers"
-          :key="'line-' + m.id"
-          class="absolute top-0 bottom-0 border-l border-dashed border-slate-300/60 pointer-events-none"
-          :style="{ left: `${m.leftPercent}%` }"
-        />
+        <template v-for="m in markers" :key="'line-' + m.id">
+          <div
+            v-if="m.type === 'point'"
+            class="absolute top-0 bottom-0 w-px bg-slate-400/50 pointer-events-none"
+            :style="{ left: `${m.leftPercent}%` }"
+          />
+          <div
+            v-else
+            class="absolute top-0 bottom-0 bg-slate-200/25 border-l border-r border-dashed border-slate-300/50 pointer-events-none"
+            :style="{ left: `${m.bandLeft}%`, width: `${m.bandWidth}%` }"
+          />
+        </template>
 
         <!-- Person A bar -->
         <div class="mb-3">
@@ -95,6 +101,7 @@
 <script setup>
 import { computed } from 'vue'
 import { useTimelineMarkers } from '@/composables/useTimelineMarkers'
+import { useGameStore } from '@/stores/game'
 
 const props = defineProps({
   personA: { type: Object, required: true },
@@ -109,7 +116,8 @@ const rangeStart = computed(() => Math.min(props.personA.birthYear, props.person
 const rangeEnd = computed(() => Math.max(deathA.value, deathB.value) + 20)
 const totalRange = computed(() => rangeEnd.value - rangeStart.value)
 
-const { markers } = useTimelineMarkers(rangeStart, rangeEnd)
+const gameStore = useGameStore()
+const { markers } = useTimelineMarkers(rangeStart, rangeEnd, { maxImportance: gameStore.markerImportance })
 
 const overlapStart = computed(() => Math.max(props.personA.birthYear, props.personB.birthYear))
 const overlapEnd = computed(() => Math.min(deathA.value, deathB.value))
