@@ -2,14 +2,11 @@
   <div class="min-h-screen flex flex-col items-center justify-center px-6 py-12 relative z-10">
     <div class="text-center max-w-md mx-auto">
       <!-- Title -->
-      <h1 class="font-serif text-4xl font-bold text-ink-700 mb-2">ChronoLogic</h1>
-      <p class="text-ink-300 text-lg mb-10">How well do you know the timeline of history?</p>
+      <h1 class="font-serif text-4xl font-bold text-ink-700 mb-2">{{ activeConfig.name }}</h1>
+      <p class="text-ink-300 text-lg mb-10">{{ activeConfig.tagline }}</p>
 
       <!-- Description -->
-      <p class="text-ink-500 mb-10 leading-relaxed">
-        Three games. One shared cast of historical figures.
-        Build your intuition for how history fits together.
-      </p>
+      <p class="text-ink-500 mb-10 leading-relaxed">{{ activeConfig.description }}</p>
 
       <!-- Difficulty Selection -->
       <div class="mb-6">
@@ -74,8 +71,9 @@
         </div>
       </div>
 
-      <!-- Daily Challenge Button -->
+      <!-- Daily Challenge (ChronoLogic only) -->
       <button
+        v-if="activeConfig.showDaily"
         @click="startDaily"
         class="w-full bg-accent-copper text-white px-10 py-4 rounded-2xl text-lg font-semibold
                hover:bg-accent-copper/90 active:scale-95 transition-all touch-target shadow-lg mb-3"
@@ -83,41 +81,56 @@
         Daily Challenge
       </button>
 
-      <!-- Three Game Launch Buttons -->
-      <div class="flex flex-col gap-3">
+      <!-- Single-game mode: one Play button -->
+      <template v-if="gameMode">
         <button
-          @click="startGame('chronologic', '/play')"
+          @click="startGame(gameMode, activeConfig.route)"
           :disabled="peopleStore.isLoading"
-          class="w-full bg-accent-teal text-white px-6 py-4 rounded-2xl text-base font-semibold
+          class="w-full bg-accent-teal text-white px-10 py-4 rounded-2xl text-lg font-semibold
                  hover:bg-accent-teal/90 active:scale-95 transition-all touch-target
-                 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
+                 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg"
         >
-          <span class="block font-bold text-lg">ChronoLogic</span>
-          <span class="block text-sm opacity-80">Estimate gaps &amp; rank people in time</span>
+          {{ peopleStore.isLoading ? 'Loading...' : 'Play' }}
         </button>
+      </template>
 
-        <button
-          @click="startGame('coexist', '/coexist')"
-          :disabled="peopleStore.isLoading"
-          class="w-full bg-parchment-200 text-ink-700 px-6 py-4 rounded-2xl text-base font-semibold
-                 hover:bg-parchment-300 active:scale-95 transition-all touch-target
-                 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
-        >
-          <span class="block font-bold text-lg">CoExist</span>
-          <span class="block text-sm opacity-60">Did their lives overlap? Find out.</span>
-        </button>
+      <!-- Multi-game mode (dev / no env var): three named buttons -->
+      <template v-else>
+        <div class="flex flex-col gap-3">
+          <button
+            @click="startGame('chronologic', '/play')"
+            :disabled="peopleStore.isLoading"
+            class="w-full bg-accent-teal text-white px-6 py-4 rounded-2xl text-base font-semibold
+                   hover:bg-accent-teal/90 active:scale-95 transition-all touch-target
+                   disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
+          >
+            <span class="block font-bold text-lg">ChronoLogic</span>
+            <span class="block text-sm opacity-80">Estimate gaps &amp; rank people in time</span>
+          </button>
 
-        <button
-          @click="startGame('historia', '/historia')"
-          :disabled="peopleStore.isLoading"
-          class="w-full bg-parchment-200 text-ink-700 px-6 py-4 rounded-2xl text-base font-semibold
-                 hover:bg-parchment-300 active:scale-95 transition-all touch-target
-                 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
-        >
-          <span class="block font-bold text-lg">Historia</span>
-          <span class="block text-sm opacity-60">People &amp; the events that shaped their era</span>
-        </button>
-      </div>
+          <button
+            @click="startGame('coexist', '/coexist')"
+            :disabled="peopleStore.isLoading"
+            class="w-full bg-parchment-200 text-ink-700 px-6 py-4 rounded-2xl text-base font-semibold
+                   hover:bg-parchment-300 active:scale-95 transition-all touch-target
+                   disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
+          >
+            <span class="block font-bold text-lg">CoExist</span>
+            <span class="block text-sm opacity-60">Did their lives overlap? Find out.</span>
+          </button>
+
+          <button
+            @click="startGame('historia', '/historia')"
+            :disabled="peopleStore.isLoading"
+            class="w-full bg-parchment-200 text-ink-700 px-6 py-4 rounded-2xl text-base font-semibold
+                   hover:bg-parchment-300 active:scale-95 transition-all touch-target
+                   disabled:opacity-50 disabled:cursor-not-allowed shadow-lg text-left"
+          >
+            <span class="block font-bold text-lg">Historia</span>
+            <span class="block text-sm opacity-60">People &amp; the events that shaped their era</span>
+          </button>
+        </div>
+      </template>
 
       <p v-if="peopleStore.error" class="text-red-600 mt-4 text-sm">
         {{ peopleStore.error }}
@@ -141,6 +154,44 @@ const peopleStore = usePeopleStore()
 const gameStore = useGameStore()
 
 const showCustomize = ref(false)
+
+// ---------------------------------------------------------------------------
+// Game-mode config (driven by VITE_GAME_MODE env var, set per Vercel project)
+// ---------------------------------------------------------------------------
+const GAME_CONFIGS = {
+  chronologic: {
+    name: 'ChronoLogic',
+    tagline: 'How well do you know the timeline of history?',
+    description: 'Two historical figures appear. Estimate how far apart they lived and rank them in time. Build your intuition for how history fits together.',
+    route: '/play',
+    showDaily: true,
+  },
+  coexist: {
+    name: 'CoExist',
+    tagline: 'Did their lives intersect?',
+    description: 'Four historical figures appear. Discover who lived at the same time — and who never crossed paths.',
+    route: '/coexist',
+    showDaily: false,
+  },
+  historia: {
+    name: 'Historia',
+    tagline: 'People and the events that shaped their era.',
+    description: 'Connect historical figures to the events that defined their world. Who was alive when history changed?',
+    route: '/historia',
+    showDaily: false,
+  },
+}
+
+const MULTI_GAME_CONFIG = {
+  name: 'ChronoLogic',
+  tagline: 'How well do you know the timeline of history?',
+  description: 'Three games. One shared cast of historical figures. Build your intuition for how history fits together.',
+  showDaily: true,
+}
+
+// The env var is baked in at build time per Vercel project
+const gameMode = import.meta.env.VITE_GAME_MODE || ''
+const activeConfig = gameMode ? GAME_CONFIGS[gameMode] ?? MULTI_GAME_CONFIG : MULTI_GAME_CONFIG
 
 const difficultyLevels = [
   { value: 'all', label: 'All' },
