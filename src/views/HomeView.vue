@@ -72,13 +72,10 @@
       </div>
 
       <!-- Daily Challenge (ChronoLogic only) -->
-      <button
-        v-if="activeConfig.showDaily"
-        @click="startDaily"
-        class="w-full bg-accent-copper text-white px-10 py-4 rounded-2xl text-lg font-semibold
-               hover:bg-accent-copper/90 active:scale-95 transition-all touch-target shadow-lg mb-3"
-      >
-        Daily Challenge
+      <!-- Same look as BorderLine's Daily Puzzle button, shared across the GenWise games -->
+      <button v-if="activeConfig.showDaily" @click="startDaily" class="daily-cta touch-target mb-3">
+        <span class="daily-cta-label">Daily Puzzle</span>
+        <span class="daily-cta-date">{{ dailyDate }}</span>
       </button>
 
       <!-- Single-game mode: one Play button -->
@@ -188,6 +185,8 @@ const MULTI_GAME_CONFIG = {
   description: 'Three games. One shared cast of historical figures. Build your intuition for how history fits together.',
   showDaily: true,
 }
+
+const dailyDate = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
 
 // The env var is baked in at build time per Vercel project
 const gameMode = import.meta.env.VITE_GAME_MODE || ''
@@ -521,3 +520,10 @@ function startDaily() {
   router.push('/daily')
 }
 </script>
+
+<style scoped>
+.daily-cta { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 16px 20px; background: #FF9800; color: #fff; border: 0; border-radius: 10px; cursor: pointer; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; text-align: left; transition: background 0.15s; }
+.daily-cta:hover { background: #F57C00; }
+.daily-cta-label { font-size: 1.15rem; font-weight: 700; }
+.daily-cta-date { font-size: 0.9rem; opacity: 0.9; }
+</style>
