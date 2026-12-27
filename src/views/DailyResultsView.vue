@@ -73,14 +73,8 @@
           Completed in {{ formattedTime }}
         </p>
 
-        <!-- Share button -->
-        <button
-          @click="copyShareText"
-          class="w-full bg-accent-teal text-white px-6 py-3 rounded-xl font-semibold
-                 hover:bg-accent-teal/90 active:scale-95 transition-all shadow-md mb-3"
-        >
-          {{ copied ? 'Copied!' : 'Copy Result' }}
-        </button>
+        <!-- Standard GenWise Share + Copy (games-api share.js) -->
+        <genwise-share v-if="shareOpts" class="mb-3" :options.prop="shareOpts" />
 
         <button
           @click="$router.push('/')"
@@ -95,14 +89,13 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { ArrowLeft } from 'lucide-vue-next'
 import { useDailyStore } from '@/stores/daily'
 
 const router = useRouter()
 const dailyStore = useDailyStore()
-const copied = ref(false)
 
 const TYPE_NAMES = {
   'who-came-first': 'Who Came First?',
@@ -155,40 +148,16 @@ const scoreLabel = computed(() => {
   return 'Better luck tomorrow!'
 })
 
-// The standard GenWise share message from games-api's share.js; a plain text if it didn't load
-function buildShareText() {
-  if (!dailyStore.puzzle) return ''
-  const opts = {
-    game: 'chronologic',
-    date: dailyStore.puzzle.puzzle_id, // YYYY-MM-DD
-    score: `${dailyStore.totalScore}/${dailyStore.maxScore}`,
-    perfect: dailyStore.totalScore === dailyStore.maxScore,
-    streak: dailyStore.currentStreak(), // this device's; ChronoLogic has no accounts yet
-    grid: dailyStore.scores.map(s => s.exact ? '🟩' : '🟥').join(''),
-    lines: [dailyStore.scores.map(s => s.earned).join(' | ')],
-  }
-  return window.genwiseShare?.text(opts)
-    ?? [`ChronoLogic ${opts.date} — ${opts.score}`, opts.grid, ...(opts.streak >= 2 ? [`🔥 ${opts.streak}-day streak`] : []), ...opts.lines, 'https://chronologic.genwise.in/daily'].join('\n')
-}
-
-async function copyShareText() {
-  const text = buildShareText()
-  try {
-    await navigator.clipboard.writeText(text)
-    copied.value = true
-    setTimeout(() => { copied.value = false }, 2000)
-  } catch {
-    // Fallback
-    const el = document.createElement('textarea')
-    el.value = text
-    document.body.appendChild(el)
-    el.select()
-    document.execCommand('copy')
-    document.body.removeChild(el)
-    copied.value = true
-    setTimeout(() => { copied.value = false }, 2000)
-  }
-}
+// Fields for the standard GenWise share message; games-api's share.js lays it out
+const shareOpts = computed(() => dailyStore.puzzle && {
+  game: 'chronologic',
+  date: dailyStore.puzzle.puzzle_id, // YYYY-MM-DD
+  score: `${dailyStore.totalScore}/${dailyStore.maxScore}`,
+  perfect: dailyStore.totalScore === dailyStore.maxScore,
+  streak: dailyStore.currentStreak(), // this device's; ChronoLogic has no accounts yet
+  grid: dailyStore.scores.map(s => s.exact ? '🟩' : '🟥').join(''),
+  lines: [dailyStore.scores.map(s => s.earned).join(' | ')],
+})
 
 onMounted(async () => {
   // Handle direct navigation to /daily/results

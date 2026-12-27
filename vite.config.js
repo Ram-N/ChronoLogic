@@ -3,7 +3,10 @@ import vue from '@vitejs/plugin-vue'
 import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
-  plugins: [vue()],
+  plugins: [
+    // <genwise-*> elements come from games-api's scripts (share.js)
+    vue({ template: { compilerOptions: { isCustomElement: (tag) => tag.startsWith('genwise-') } } }),
+  ],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
