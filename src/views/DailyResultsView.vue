@@ -163,11 +163,12 @@ function buildShareText() {
     date: dailyStore.puzzle.puzzle_id, // YYYY-MM-DD
     score: `${dailyStore.totalScore}/${dailyStore.maxScore}`,
     perfect: dailyStore.totalScore === dailyStore.maxScore,
+    streak: dailyStore.currentStreak(), // this device's; ChronoLogic has no accounts yet
     grid: dailyStore.scores.map(s => s.exact ? '🟩' : '🟥').join(''),
     lines: [dailyStore.scores.map(s => s.earned).join(' | ')],
   }
   return window.genwiseShare?.text(opts)
-    ?? [`ChronoLogic ${opts.date} — ${opts.score}`, opts.grid, ...opts.lines, 'https://chronologic.genwise.in/daily'].join('\n')
+    ?? [`ChronoLogic ${opts.date} — ${opts.score}`, opts.grid, ...(opts.streak >= 2 ? [`🔥 ${opts.streak}-day streak`] : []), ...opts.lines, 'https://chronologic.genwise.in/daily'].join('\n')
 }
 
 async function copyShareText() {

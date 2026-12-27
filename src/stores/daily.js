@@ -114,6 +114,19 @@ export const useDailyStore = defineStore('daily', () => {
     }))
   }
 
+  /** Consecutive days with a finished daily on this device, ending today (or yesterday, if today isn't played yet). */
+  function currentStreak() {
+    const day = new Date(`${todayDateStr()}T00:00:00Z`)
+    const played = () => localStorage.getItem(storageKey(day.toISOString().slice(0, 10))) !== null
+    if (!played()) day.setUTCDate(day.getUTCDate() - 1)
+    let streak = 0
+    while (played()) {
+      streak++
+      day.setUTCDate(day.getUTCDate() - 1)
+    }
+    return streak
+  }
+
   function elapsedSeconds() {
     if (!startTime.value) return 0
     return Math.floor(((endTime.value ?? Date.now()) - startTime.value) / 1000)
@@ -137,5 +150,6 @@ export const useDailyStore = defineStore('daily', () => {
     loadPuzzle,
     submitAnswer,
     elapsedSeconds,
+    currentStreak,
   }
 })
