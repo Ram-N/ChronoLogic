@@ -155,12 +155,19 @@ const scoreLabel = computed(() => {
   return 'Better luck tomorrow!'
 })
 
+// The standard GenWise share message from games-api's share.js; a plain text if it didn't load
 function buildShareText() {
   if (!dailyStore.puzzle) return ''
-  const puzzleId = dailyStore.puzzle.puzzle_id
-  const scoreStr = dailyStore.scores.map(s => s.earned).join(' | ')
-  const qs = dailyStore.scores.map(s => s.exact ? '🟩' : '🟥').join('')
-  return `ChronoLogic Daily\n${puzzleId} — ${dailyStore.totalScore}/${dailyStore.maxScore}\n${qs}\n${scoreStr}`
+  const opts = {
+    game: 'chronologic',
+    date: dailyStore.puzzle.puzzle_id, // YYYY-MM-DD
+    score: `${dailyStore.totalScore}/${dailyStore.maxScore}`,
+    perfect: dailyStore.totalScore === dailyStore.maxScore,
+    grid: dailyStore.scores.map(s => s.exact ? '🟩' : '🟥').join(''),
+    lines: [dailyStore.scores.map(s => s.earned).join(' | ')],
+  }
+  return window.genwiseShare?.text(opts)
+    ?? [`ChronoLogic ${opts.date} — ${opts.score}`, opts.grid, ...opts.lines, 'https://chronologic.genwise.in/daily'].join('\n')
 }
 
 async function copyShareText() {
