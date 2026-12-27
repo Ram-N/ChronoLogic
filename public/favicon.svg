@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <circle cx="50" cy="50" r="45" fill="#3D6960" />
-  <text x="50" y="62" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#FAF7F0" text-anchor="middle">CS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <mask id="gap-chronologic"><rect width="256" height="256" fill="#fff"/><rect x="10" y="44" width="202" height="202" rx="48" fill="#000"/></mask>
+  <rect x="52" y="18" width="186" height="186" rx="40" fill="#F5B400" transform="rotate(8 145 111)" mask="url(#gap-chronologic)"/>
+  <rect x="18" y="52" width="186" height="186" rx="40" fill="#B26A2E"/>
+  <g transform="translate(111 145) scale(0.85) translate(-128 -128)">
+  <path d="M84,74 L172,74 M84,182 L172,182 M94,76 C94,124 162,132 162,180 M162,76 C162,124 94,132 94,180" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>
