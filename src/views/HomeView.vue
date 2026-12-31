@@ -1,8 +1,10 @@
 <template>
   <div class="min-h-screen flex flex-col items-center justify-center px-6 py-12 relative z-10">
     <div class="text-center max-w-md mx-auto">
-      <!-- Every GenWise splash starts with the brand -->
-      <img src="/brand/genwise-games-on-light.svg" alt="GenWise Games" class="h-7 mx-auto mb-8" />
+      <!-- Every GenWise splash starts with the brand, linking to the games menu -->
+      <a href="https://games.genwise.in" class="block w-fit mx-auto mb-8" title="More GenWise Games">
+        <img src="/brand/genwise-games-on-light.svg" alt="GenWise Games" class="h-7" />
+      </a>
       <!-- Title -->
       <h1 class="font-serif text-4xl font-bold text-ink-700 mb-2">{{ activeConfig.name }}</h1>
       <p class="text-ink-300 text-lg mb-10">{{ activeConfig.tagline }}</p>
